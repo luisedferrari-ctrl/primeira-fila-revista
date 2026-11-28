@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -47,12 +47,23 @@ jobs:
           def check(name,ok,detail=''):
               report['checks'].append({'name':name,'ok':bool(ok),'detail':detail})
               if not ok: report['failures'].append(name)
+          def internal_link_ok(page,href):
+              target=href.split('#',1)[0]
+              try:
+                  return page.request.get(target,timeout=10000).ok
+              except Exception:
+                  return False
           def inspect(page,label):
               page.evaluate("async () => { for(const i of document.images){i.loading='eager';} await Promise.race([Promise.allSettled([...document.images].map(i=>i.decode())),new Promise(r=>setTimeout(r,12000))]); }")
               check(label+' overflow',page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'))
               for i in page.locator('img').all():
                   data=i.evaluate("(i)=>({src:i.currentSrc||i.src,ok:i.complete&&i.naturalWidth>0&&!i.hidden&&i.getBoundingClientRect().width>0})")
                   check(label+' image '+data['src'],data['ok'])
+              links=page.locator('a[href]').evaluate_all("(a)=>a.map(x=>x.href)")
+              origin=urlparse(base)
+              local_links=sorted({href.split('#',1)[0] for href in links if (urlparse(href).scheme,urlparse(href).netloc)==(origin.scheme,origin.netloc)})
+              for href in local_links:
+                  check(label+' local link '+href,internal_link_ok(page,href))
               page.screenshot(path=str(out/(label+'.png')),full_page=True,timeout=30000)
           try:
               with sync_playwright() as p:
@@ -66,6 +77,10 @@ jobs:
                   fixture.locator('img').evaluate('(i)=>i.decode().catch(()=>{})')
                   check('negative image control',not fixture.locator('img').evaluate('(i)=>i.complete&&i.naturalWidth>0&&!i.hidden&&i.getBoundingClientRect().width>0'))
                   check('negative overflow control',fixture.evaluate('document.documentElement.scrollWidth > innerWidth + 1'))
+                  check('positive link control',internal_link_ok(fixture,base+'/'+root.as_posix()+'/'))
+                  missing=Path('__entressala_a01_missing_link__.html')
+                  assert not missing.exists()
+                  check('negative link control',not internal_link_ok(fixture,base+'/'+missing.as_posix()))
                   fixture.close()
                   check('article count',len(routes)>=4)
                   for width,height in [(390,844),(1440,900)]:
