@@ -86,3 +86,7 @@ A aprovação editorial final dos novos extraordinários é delegada pelo usuár
 - Ausência de revisão/observação, decisão negativa, revisão vencida ou alteração da arte/legenda implica bloqueio; não declarar uma aprovação humana que não ocorreu. Aprovação anterior ao conteúdo final não é suficiente.
 
 A v1 fica preservada para registros históricos, inclusive BABYMETAL. Para novas submissões, usar exclusivamente a v2 e revalidar o pacote. O nome deste documento e a rotina CI existentes são mantidos para compatibilidade de links; a versão declarada é que determina a política. Nenhuma alteração nas rotinas regulares.
+
+
+## Harmonização prospectiva — 28/11/2026
+A partir de 30/11, aplicar também `instagram/social_qa.py` e [QA social compartilhado](./social-qa.md): mesmos critérios de capa, proporção (obra autêntica somente quando assunto, sem dispensa global) e recibo de segunda passagem para regular e extraordinário. O SHA-256 original também é confrontado com o histórico compartilhado, quando registrado. Para novos extraordinários o preflight e a conferência de hashes imediatamente antes de create/update continuam obrigatórios. Não há interceptação técnica de chamadas diretas ao Metricool; não instalar gateway adicional. Preservar registros anteriores.

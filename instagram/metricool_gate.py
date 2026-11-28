@@ -19,6 +19,7 @@ import re
 import sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
+from social_qa import REQUIRED_REVIEW, visual_issues, review_issues, prior_source_hash, sha_ok
 
 try:
     from PIL import Image
@@ -28,11 +29,6 @@ except ImportError:  # environment error becomes a blocking finding
 POLICY_VERSION = "entressala-metricool-extra-2026-11-25-v2"
 BRAND_ID = "8230360"
 TZ = ZoneInfo("America/Sao_Paulo")
-REQUIRED_REVIEW = (
-    "facts_checked", "rights_evidence_checked", "subject_match_checked",
-    "visual_mobile_checked", "caption_checked", "dedupe_checked",
-    "editorial_appeal_checked", "authenticity_checked",
-)
 ALLOWED_LICENSES = {"CC BY", "CC BY-SA", "CC0", "PUBLIC DOMAIN", "WRITTEN PERMISSION"}
 PHOTO_TYPES = {"authentic_photo"}
 ALLOWED_TYPES = PHOTO_TYPES | {"authentic_artwork", "venue_photo", "ai_generated", "text_only", "official_poster"}
@@ -175,6 +171,7 @@ def preflight(post, assets_root, history, now=None):
     images = []
     kinds = []
     checked_ids = set()
+    checked_hashes = set()
     known_used = history.get("used_sources", {}) if isinstance(history, dict) else {}
     if not isinstance(known_used, dict):
         known_used = {}
@@ -187,7 +184,11 @@ def preflight(post, assets_root, history, now=None):
             fail("MANIFEST_INVALID", label, "Lamina nao e objeto.")
             continue
         media_kind = slide.get("media_kind")
-        kinds.append(media_kind)
+        kinds.append(
+            "photo" if media_kind=="authentic_photo" or (media_kind=="venue_photo" and slide.get("venue_is_subject") is True)
+            else "artwork" if media_kind=="authentic_artwork" and artwork_exception
+            else "poster" if media_kind=="official_poster" else "text" if media_kind=="text_only"
+            else "synthetic" if media_kind=="ai_generated" else "invalid")
         if media_kind not in ALLOWED_TYPES:
             fail("MEDIA_INVALID", label+".media_kind", "Tipo de midia nao identificado.")
         source_id = normalize(slide.get("source_image_id"))
@@ -197,6 +198,11 @@ def preflight(post, assets_root, history, now=None):
             fail("MEDIA_DUPLICATE", label+".source_image_id", "Fonte de imagem repetida no post ou historico.")
         if source_id:
             checked_ids.add(source_id)
+        source_hash=slide.get("source_image_sha256")
+        if sha_ok(source_hash):
+            if source_hash in checked_hashes or prior_source_hash(known_used,source_hash) is not None:
+                fail("MEDIA_DUPLICATE",label+".source_image_sha256","SHA-256 da foto-fonte ja utilizado neste post ou no historico compartilhado.")
+            checked_hashes.add(source_hash)
         if not valid_url(slide.get("media_url")):
             fail("MEDIA_URL_MISSING", label+".media_url", "URL HTTPS do arquivo final ausente.")
         file_rel=slide.get("file")
@@ -228,8 +234,6 @@ def preflight(post, assets_root, history, now=None):
             not nonblank(rights.get("credit"),4)):
             fail("RIGHTS_MISSING", label+".rights", "Direitos de reutilizacao nao estao documentados conforme politica.")
         is_venue_subject = (media_kind == "venue_photo" and slide.get("venue_is_subject") is True)
-        if i == 0 and media_kind != "authentic_photo" and not is_venue_subject and not (artwork_exception and media_kind=="authentic_artwork"):
-            fail("COVER_NOT_AUTHENTIC", label+".media_kind", "Capa sem fotografia real pertinente.")
         if media_kind == "venue_photo" and not slide.get("venue_is_subject"):
             fail("COVER_NOT_RELEVANT", label+".media_kind", "Predio nao representa a atracao quando o predio nao e noticia.")
         if not slide.get("subject_specific"):
@@ -242,33 +246,11 @@ def preflight(post, assets_root, history, now=None):
             fail("VISUAL_TEXT_MISSING",label+".visible_text.where", "Local nao visivel no slide de evento.")
         if i == len(slides)-1 and "siga @entressala_" not in normalize(visible.get("cta")):
             fail("CTA_MISSING",label+".visible_text.cta", "CTA visual ausente no ultimo slide.")
-    if slides and not artwork_exception:
-        ratio=sum(1 for s in slides if isinstance(s, dict) and (s.get("media_kind") in PHOTO_TYPES or (s.get("media_kind") == "venue_photo" and s.get("venue_is_subject") is True)))/len(slides)
-        if ratio < .8:
-            fail("PHOTO_RATIO", "slides", "Proporcao fotografica de "+str(round(ratio*100))+"%, abaixo de 80%.")
-    review=post.get("editorial_review") if isinstance(post.get("editorial_review"),dict) else {}
-    findings=review.get("findings") if isinstance(review.get("findings"),dict) else {}
-    if (review.get("reviewer_type") != "assistant" or
-        not nonblank(review.get("reviewer"),4) or
-        "chatgpt" not in normalize(review.get("reviewer")) or
-        review.get("decision") != "APPROVED" or
-        not valid_url(review.get("evidence_url")) or
-        any(review.get(f) is not True for f in REQUIRED_REVIEW) or
-        any(not nonblank(findings.get(f),15) for f in REQUIRED_REVIEW)):
-        fail("REVIEW_MISSING","editorial_review", "Segunda passagem editorial aprovada pelo ChatGPT, com observacoes e evidencias, e obrigatoria.")
-    try:
-        reviewed=parse_aware(review.get("checked_at"))
-        if not timedelta() <= now-reviewed <= timedelta(hours=48):
-            fail("REVIEW_STALE", "editorial_review.checked_at", "Revisao editorial fora da janela de 48 horas.")
-    except (ValueError,TypeError):
-        fail("REVIEW_STALE", "editorial_review.checked_at", "Revisao sem timestamp valido.")
+    for code,field,finding in visual_issues(kinds):
+        fail(code,field,finding)
     expected_review_hashes=[s.get("final_sha256") for s in slides if isinstance(s,dict)]
-    expected_caption_hash=hashlib.sha256(caption.encode("utf-8")).hexdigest() if isinstance(caption,str) else None
-    if (not expected_review_hashes or
-        review.get("reviewed_media_sha256") != expected_review_hashes or
-        not expected_caption_hash or
-        review.get("reviewed_caption_sha256") != expected_caption_hash):
-        fail("REVIEW_CONTENT_MISMATCH","editorial_review", "Revisao nao corresponde a todas as imagens e a legenda finais.")
+    for code,field,finding in review_issues(post.get("editorial_review"),expected_review_hashes,caption,now):
+        fail(code,field,finding)
     remote=post.get("remote_checks") if isinstance(post.get("remote_checks"),dict) else {}
     if not (remote.get("brand_connected") is True and
             remote.get("duplicate_absent") is True and

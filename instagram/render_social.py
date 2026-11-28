@@ -5,6 +5,7 @@ Requires: pillow, requests. Run on GitHub Actions; images fetched from Wikimedia
 not baked into this repository. A bad fetch or invalid rights stops publication output.
 """
 import argparse
+import base64
 import hashlib
 import io
 import json
@@ -25,6 +26,8 @@ from editorial_option_b import (
     is_option_b_post, validate_option_b_post, validate_option_b_slide,
     validate_news_service, slide_service, draw_news_first_card,
 )
+
+from social_qa import VERSION as SOCIAL_QA_VERSION, EFFECTIVE_DATE as SOCIAL_QA_DATE, visual_issues, review_issues, prior_source_hash, sha, sha_ok
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SOURCE = ROOT / 'fila-editorial.json'
@@ -132,7 +135,7 @@ def check_image_uniqueness(manifest, history):
             if owner and owner.get('post_id') != post['id']:
                 raise ValueError('Previously used image cannot be reused: {} (prior post {})'.format(
                     key, owner.get('post_id')))
-            known[key] = {'post_id': post['id'], 'publish_local_date': post['publish_local_date']}
+            known[key] = {**(owner or {}), 'post_id': post['id'], 'publish_local_date': post['publish_local_date']}
     return known
 
 
@@ -231,6 +234,7 @@ def fetch_photo(slide, test_placeholders=False, slide_number=0):
     img = Image.open(io.BytesIO(response.content)).convert('RGB')
     if min(img.size) < 700:
         raise ValueError('Image insufficiently resolved: {} {}'.format(filename, img.size))
+    img.info['entressala_source_sha256'] = sha(response.content)
     PHOTO_CACHE[key] = img.copy()
     return img
 
@@ -470,6 +474,13 @@ def validate(post):
                 raise ValueError('Mass attraction after secondary attraction: ' + post['id'])
             if tier == 'secondary':
                 secondary_seen = True
+    if post.get('publish_local_date', '') >= SOCIAL_QA_DATE:
+        kinds = ['photo' if s.get('asset_type', 'photo') in ('photo', 'authorized_photo')
+                 else 'poster' if s.get('asset_type') == 'official_poster' else 'invalid'
+                 for s in slides]
+        issues = visual_issues(kinds)
+        if issues:
+            raise ValueError('SOCIAL_QA: ' + '; '.join(code + ': ' + finding for code, _, finding in issues))
     return True
 
 def validate_manifest(manifest):
@@ -513,6 +524,52 @@ def create_credits(post):
     out.append('Quando aplicável, respeitar todas as condições de atribuição e compartilhamento de obras CC BY-SA.')
     return '\n'.join(out) + '\n'
 
+def final_caption(post, credits_url):
+    # Identical to eV3LegendaComCreditos_: hash the text actually sent to Buffer.
+    caption = str(post.get('caption') or '')
+    if credits_url not in caption:
+        caption += '\n\nCréditos e licença: ' + credits_url
+    if not caption or len(caption.encode('utf-16-le'))//2 > 2200:
+        raise ValueError('Final caption exceeds Instagram limit')
+    return caption
+
+def candidate_signature(post):
+    payload = {k:v for k,v in post.items() if k != 'editorial_review'} if post.get('publish_local_date','') >= SOCIAL_QA_DATE else post
+    return sha(json.dumps(payload, sort_keys=True, ensure_ascii=False).encode('utf-8'))
+
+def write_social_preview(folder, post, files, signature, credits_url, source_hashes, test_only=False):
+    # Small UTF-8 JSON previews from actual final JPEGs, because the Chat GitHub
+    # connector cannot read binary repository files. No new service or trigger.
+    media = []
+    hashes = []
+    for path in files:
+        digest = sha(path.read_bytes())
+        hashes.append(digest)
+        with Image.open(path) as im:
+            if im.format != 'JPEG' or im.size != (W,H):
+                raise ValueError('Invalid final JPEG for editorial review')
+            mobile=im.convert('RGB')
+            mobile.thumbnail((390,488), Image.Resampling.LANCZOS)
+            buf=io.BytesIO()
+            mobile.save(buf,'JPEG',quality=83,optimize=True)
+        media.append({'file':path.name,'final_sha256':digest,'preview_jpeg_base64':base64.b64encode(buf.getvalue()).decode('ascii')})
+    caption=final_caption(post, credits_url)
+    credits_hash=sha((folder/'CREDITOS.md').read_bytes())
+    preview={'version':SOCIAL_QA_VERSION,'id':post['id'],'test_only':test_only,
+             'candidate_sha256':signature,'media_sha256':hashes,
+             'source_sha256':source_hashes,'caption_sha256':sha(caption.encode('utf-8')),
+             'credits_sha256':credits_hash,'caption':caption,'media':media}
+    (folder/'QA-PREVIEW.json').write_text(json.dumps(preview,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+    review=post.get('editorial_review')
+    issues=review_issues(review,hashes,caption,datetime.now(ZoneInfo('America/Sao_Paulo')))
+    if not isinstance(review,dict) or review.get('reviewed_candidate_sha256')!=signature or review.get('reviewed_credits_sha256')!=credits_hash:
+        issues.append(('REVIEW_CONTENT_MISMATCH','editorial_review','Pauta ou creditos mudaram depois da revisao.'))
+    qa={k:v for k,v in preview.items() if k not in ('caption','media')}
+    qa['status']='TEST_ONLY' if test_only else 'APPROVED' if not issues else 'BLOCKED_REVIEW' if review else 'PENDING_REVIEW'
+    qa['issues']=[{'code':c,'field':f,'finding':m} for c,f,m in issues]
+    qa['preview_file']='instagram/assets/'+post['id']+'/QA-PREVIEW.json'
+    return qa
+
 def render(manifest_path, test_placeholders=False):
     manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
     validate_manifest(manifest)
@@ -534,11 +591,15 @@ def render(manifest_path, test_placeholders=False):
         credits_url = 'https://github.com/{}/blob/{}/instagram/assets/{}/CREDITOS.md'.format(OWNER, BRANCH, post['id'])
         firstcomment = (['Fontes e direitos das imagens: ' + credits_url] if is_new_post(post)
                         else ['Créditos das fotografias (todas de arquivo, com cortes e sobreposição editorial):'])
-        signature = hashlib.sha256(json.dumps(post, sort_keys=True, ensure_ascii=False).encode('utf-8')).hexdigest()
+        unified = post.get('publish_local_date','') >= SOCIAL_QA_DATE
+        signature = candidate_signature(post)
         sigfile = folder / '_source_hash.txt'
         expected_files = [folder / '{:02d}.jpg'.format(index) for index in range(1, len(post['slides']) + 1)]
         cached = (not test_placeholders and sigfile.exists() and sigfile.read_text().strip() == signature
                   and all(p.exists() and p.stat().st_size > 50000 for p in expected_files))
+        if unified and cached and not all(sha_ok(known_sources.get(image_key(s),{}).get('source_image_sha256')) for s in post['slides']):
+            cached = False
+        source_hashes = []
         if cached:
             print('Reusing already credited JPEGs (no Wikimedia download): ' + post['id'], flush=True)
         for index, slide in enumerate(post['slides'], start=1):
@@ -551,6 +612,15 @@ def render(manifest_path, test_placeholders=False):
                             if is_option_b_post(post) else
                             draw_card(img, slide, index, len(post['slides']), fresh=is_new_post(post)))
                 composed.save(folder / filename, 'JPEG', quality=89, optimize=True, subsampling=0)
+            if unified and not test_placeholders:
+                key = image_key(slide)
+                digest = known_sources.get(key,{}).get('source_image_sha256') if cached else img.info.get('entressala_source_sha256')
+                conflict=prior_source_hash(known_sources,digest,key,post['id'])
+                if conflict is not None:
+                    raise ValueError('Original source SHA-256 already used across channels: ' + conflict)
+                known_sources[key]['source_image_sha256']=digest
+                known_sources[key]['channel']='Buffer'
+                source_hashes.append(digest)
             rawpath = 'instagram/assets/{}/{}'.format(post['id'], filename)
             urls.append('https://raw.githubusercontent.com/{}/{}/{}'.format(OWNER, BRANCH, rawpath))
             if not is_new_post(post):
@@ -566,6 +636,11 @@ def render(manifest_path, test_placeholders=False):
         item['credits_document'] = credits_url
         item['first_comment'] = '\n'.join(firstcomment)[:2100]
         item['assetsReady'] = not test_placeholders
+        if unified:
+            qa=write_social_preview(folder,post,expected_files,signature,credits_url,source_hashes,test_placeholders)
+            item['editorial_qa']=qa
+            item['assetsReady']=not test_placeholders and qa['status']=='APPROVED'
+            print('SOCIAL_QA '+post['id']+' '+qa['status'],flush=True)
         if is_new_post(post):
             item['date_city_visible'] = True
             item['image_uniqueness_checked'] = not test_placeholders
