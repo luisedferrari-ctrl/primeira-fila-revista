@@ -1009,9 +1009,7 @@
       "body": "Feira do Livro no Festival Mário de Andrade (28/11, 10h–19h); leitura de poemas por Vera Holtz às 20h. Confirme a capacidade do auditório."
     }
   ],
-  "qaPending": [
-    "Confirmar deploy externo e HTTP da edição antes de distribuir."
-  ],
+  "qaPending": [],
   "researchSha": "e48dddb70c1a6a900b195fcae6c41f799835730e",
   "qaRecovery": {
     "date": "2026-11-26",
@@ -1032,6 +1030,8 @@
   "id": "EC-2026-11-26",
   "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-26/",
   "previewQaEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/45908152269",
-  "publicationVerification": "PENDING_PRODUCTION_SMOKE",
+  "publicationVerification": "VERIFIED_PRODUCTION_SMOKE",
+  "publishedVerifiedAt": "2026-11-26T20:14:23-03:00",
+  "publicationEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/45909727462",
   "editorialRights": "Somente as duas imagens de arquivo com licença/autor identificados são exibidas; demais composições originais tipográficas, sem fotos não autorizadas. Disponibilidade variável e sessões não confirmadas explicitamente identificadas."
 }
