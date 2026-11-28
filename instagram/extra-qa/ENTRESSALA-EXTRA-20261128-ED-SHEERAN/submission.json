@@ -1,6 +1,6 @@
 {
   "post_id": "ENTRESSALA-EXTRA-20261128-ED-SHEERAN",
-  "status": "METRICOOL_RESERVED",
+  "status": "METRICOOL_SCHEDULED",
   "policy_version": "entressala-metricool-extra-2026-11-25-v2",
   "approval_digest": "5b682270320ae3e56bcf9769a4364b18ed664399c1ee5e13b5b67296d534859f",
   "manifest_blob": "d8e0d9a4d043dbef48d3055604ad8a042bf63962",
@@ -20,5 +20,22 @@
     "published_scanned": 14,
     "duplicates": 0
   },
-  "notes": "Reserva antes da única chamada. Não representa publicação."
+  "notes": "Reserva antes da única chamada. Não representa publicação.",
+  "receipt": {
+    "id": 445691040,
+    "uuid": "9002957260217532489",
+    "status": "PENDING",
+    "public_url": null,
+    "planner_url": "https://app.metricool.com/planner/calendar?blogId=8230360&openWithPostUuid=9002957260217532489",
+    "publicationDate": {
+      "dateTime": "2026-11-28T15:30:00",
+      "timezone": "America/Sao_Paulo"
+    },
+    "autoPublish": true,
+    "caption_matched": true,
+    "media_count": 1,
+    "media": [
+      "https://static.metricool.com/planner/202611/8230360-file-969130387536406392.jpeg"
+    ]
+  }
 }
