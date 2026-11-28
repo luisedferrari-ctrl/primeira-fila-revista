@@ -1,0 +1,160 @@
+function pesquisarComClaude() {
+
+  const fuso = "America/Sao_Paulo";
+  const data = Utilities.formatDate(
+    new Date(), fuso, "yyyy-MM-dd"
+  );
+
+  const pasta = DriveApp.getFolderById(
+    "ID_PASTA_04_SISTEMA"
+  );
+
+  const entrada = "GPT-PAUTA-" + data + ".json";
+  const saida = "CLAUDE-PESQUISA-" + data + ".json";
+
+  // 1. Não cobrar novamente se já existe relatório.
+  if (pasta.getFilesByName(saida).hasNext()) {
+    console.log("Relatório já existe. Nenhum custo novo.");
+    return;
+  }
+
+  // 2. Só chamar Claude se o ChatGPT preparou uma pauta.
+  const arquivos = pasta.getFilesByName(entrada);
+
+  if (!arquivos.hasNext()) {
+    console.log("SEM PRÉ-PAUTA DO CHATGPT.");
+    console.log("Claude não foi chamado. Custo zero.");
+    return;
+  }
+
+  const pauta = JSON.parse(
+    arquivos.next().getBlob().getDataAsString("UTF-8")
+  );
+
+  const lacunas = Array.isArray(pauta.lacunas)
+    ? pauta.lacunas
+        .filter(x => x && typeof x.pergunta === "string"
+          && x.pergunta.trim())
+        .slice(0, 2)
+        .map(x => x.pergunta.slice(0, 450))
+    : [];
+
+  if (lacunas.length === 0) {
+    console.log("Nenhuma lacuna relevante.");
+    console.log("Claude não foi chamado. Custo zero.");
+    return;
+  }
+
+  // 3. Chave privada já salva no projeto.
+  const chave = PropertiesService
+    .getScriptProperties()
+    .getProperty("ANTHROPIC_API_KEY");
+
+  if (!chave) {
+    throw new Error("Chave ANTHROPIC_API_KEY ausente.");
+  }
+
+  const pedido = [
+    "Você é pesquisador complementar de uma revista",
+    "premium de cultura, cinema e esportes.",
+    "Data atual: " + data + ".",
+    "Região: Indaiatuba, Campinas e São Paulo.",
+    "Investigue SOMENTE as dúvidas abaixo.",
+    "Faça pesquisa atual na web, priorizando fontes oficiais.",
+    "Não repita toda a programação cultural.",
+    "Não invente eventos, sessões ou disponibilidade.",
+    "Para cada descoberta informe nome, data, local,",
+    "justificativa e URL oficial completa.",
+    "Indique dados sem confirmação.",
+    "Procure até quatro achados por dúvida.",
+    "Responda de maneira curta, em português.",
+    "",
+    "Contexto editorial:",
+    String(pauta.pauta_resumo || "").slice(0, 1500),
+    "",
+    "DÚVIDAS PRIORITÁRIAS:",
+    lacunas.map((x, i) => (i + 1) + ". " + x).join("\n")
+  ].join("\n");
+
+  // 4. UMA chamada à API, com custo limitado por execução.
+  const resposta = UrlFetchApp.fetch(
+    "https://api.anthropic.com/v1/messages",
+    {
+      method: "post",
+      contentType: "application/json",
+      headers: {
+        "x-api-key": chave,
+        "anthropic-version": "2026-10-21"
+      },
+      payload: JSON.stringify({
+        model: "claude-haiku-5-5",
+        max_tokens: 2600,
+        tools: [{
+          type: "web_search_20250305",
+          name: "web_search",
+          max_uses: 3
+        }],
+        messages: [{
+          role: "user",
+          content: pedido
+        }]
+      }),
+      muteHttpExceptions: true
+    }
+  );
+
+  if (resposta.getResponseCode() !== 200) {
+    throw new Error(
+      "Erro da API: " + resposta.getResponseCode() +
+      " - " + resposta.getContentText().slice(0, 300)
+    );
+  }
+
+  const dados = JSON.parse(resposta.getContentText());
+
+  const texto = (dados.content || [])
+    .filter(x => x.type === "text")
+    .map(x => x.text)
+    .join("\n");
+
+  if (!texto.trim()) {
+    throw new Error("Claude não retornou texto.");
+  }
+
+  // 5. Salvar pesquisa e consumo no Drive.
+  const uso = dados.usage || {};
+
+  const relatorio = {
+    origem: "Claude API - pesquisa complementar",
+    data: data,
+    gerado_em: new Date().toISOString(),
+    perguntas: lacunas,
+    pesquisas: [{
+      editoria: "Complemento da pré-pauta",
+      texto: texto,
+      concluida: dados.stop_reason === "end_turn"
+    }],
+    status: dados.stop_reason,
+    consumo: {
+      tokens_entrada: uso.input_tokens || 0,
+      tokens_saida: uso.output_tokens || 0,
+      buscas_web: (uso.server_tool_use || {})
+        .web_search_requests || 0
+    }
+  };
+
+  pasta.createFile(
+    Utilities.newBlob(
+      JSON.stringify(relatorio, null, 2),
+      "application/json",
+      saida
+    )
+  );
+
+  console.log("PESQUISA COMPLEMENTAR SALVA!");
+  console.log("Arquivo: " + saida);
+  console.log("Pesquisas web: " +
+    relatorio.consumo.buscas_web);
+  console.log("Tokens de saída: " +
+    relatorio.consumo.tokens_saida);
+}
