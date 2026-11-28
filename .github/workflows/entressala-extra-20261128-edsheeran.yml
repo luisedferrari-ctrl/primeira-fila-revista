@@ -1,0 +1,47 @@
+name: ENTRESSALA — Ed Sheeran editorial artwork and gate (one-off)
+on:
+  push:
+    branches: ['entressala-extra-20261128-edsheeran']
+    paths:
+      - 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/prepare.py'
+      - 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/manifest.json'
+permissions:
+  contents: write
+jobs:
+  editorial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --disable-pip-version-check pillow requests
+      - name: Prepare authentic art or run existing gate
+        run: |
+          if [ -f 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/manifest.json' ]; then
+            python instagram/metricool_gate.py --manifest 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/manifest.json' --assets-root 'instagram/assets/ENTRESSALA-EXTRA-20261128-ED-SHEERAN' --history instagram/image-history.json --report 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/report.json'
+            python - <<'PY'
+          import hashlib,json,requests,pathlib
+          p=pathlib.Path('instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN')
+          m=json.loads((p/'manifest.json').read_text())
+          a=pathlib.Path('instagram/assets/ENTRESSALA-EXTRA-20261128-ED-SHEERAN')
+          for s in m['slides']:
+              expected=s['final_sha256']
+              r=requests.get(s['media_url'],timeout=30);r.raise_for_status()
+              assert hashlib.sha256(r.content).hexdigest()==expected==hashlib.sha256((a/s['file']).read_bytes()).hexdigest()
+          print("REMOTE_MEDIA_HASH_PASS")
+          PY
+          else
+            python 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/prepare.py'
+          fi
+      - name: Commit only this extraordinary content and evidence to isolated branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add 'instagram/assets/ENTRESSALA-EXTRA-20261128-ED-SHEERAN' 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/hashes.json' 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/QA-PREVIEW.json'
+          if [ -f 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/report.json' ]; then git add 'instagram/extra-qa/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/report.json'; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'assets(entressala): one-off Ed Sheeran editorial evidence'
+            git push origin HEAD:entressala-extra-20261128-edsheeran
+          fi
