@@ -1,0 +1,32 @@
+name: ENTRESSALA - COR05 isolated QA
+on:
+  push:
+    branches: ['entressala-cor05-qa-2026-11-28']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  policy-and-previews:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install bounded test environment
+        run: |
+          pip install pillow requests playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Existing regular and extraordinary gates
+        run: python -m unittest discover -s instagram -p 'test_*.py' -v
+      - name: COR05 isolated deterministic gates
+        run: python -m unittest discover -s controle/cor05 -p 'test_*.py' -v
+      - name: Three historical licensed-photo previews - real Chromium
+        run: python controle/cor05/preview_history.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cor05-isolated-qa-${{ github.sha }}
+          path: cor05-results/
+          retention-days: 30
