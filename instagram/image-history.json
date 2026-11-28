@@ -80,13 +80,14 @@
       "post_id": "ENTRESSALA-EXTRA-20261128-ED-SHEERAN",
       "publish_local_date": "2026-11-28",
       "channel": "Metricool",
-      "status": "METRICOOL_SCHEDULED",
+      "status": "METRICOOL_PUBLISHED",
       "source_image_sha256": "5b6539d3c732336d1cc1f6532439f241bda6d483825bf9ecb83789838ed15ea3",
       "final_sha256": "b4ed09eb07c2d294ad4ff4cbaff44cc3c58e2b13cb7b401ce0c6fb2adfaab188",
       "approval_digest": "5b682270320ae3e56bcf9769a4364b18ed664399c1ee5e13b5b67296d534859f",
       "metricool_uuid": "9002957260217532489",
       "metricool_id": 445691040,
-      "public_url": null
+      "public_url": "https://www.instagram.com/p/DgS565qiNV6/",
+      "published_verified_at": "2026-11-28T22:31:03.620Z"
     }
   },
   "visual_hashes": {
