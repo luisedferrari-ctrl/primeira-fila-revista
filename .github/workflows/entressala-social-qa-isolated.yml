@@ -1,0 +1,36 @@
+name: ENTRESSALA - Social shared QA isolated
+on:
+  push:
+    branches: ['entressala-social-qa-2026-11-28']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Dependencies already used by render
+        run: pip install --disable-pip-version-check pillow requests
+      - name: Run all offline Instagram regressions
+        run: python -m unittest discover -s instagram -p 'test_*.py' -v
+      - name: Check actual historical JPEG decoding into Chat-readable mobile preview (read-only)
+        run: |
+          python - <<'PY'
+          import base64, hashlib, io
+          from pathlib import Path
+          from PIL import Image
+          p=Path('instagram/assets/ENTRESSALA-IG-20261126-VIA-SATELITE/01.jpg')
+          with Image.open(p) as im:
+              assert im.size==(1080,1350)
+              im=im.convert('RGB')
+              im.thumbnail((390,488),Image.Resampling.LANCZOS)
+              out=io.BytesIO();im.save(out,'JPEG',quality=83,optimize=True)
+          print('PREVIEW_SOURCE_SHA256='+hashlib.sha256(p.read_bytes()).hexdigest())
+          encoded=base64.b64encode(out.getvalue()).decode('ascii')
+          for i in range(0,len(encoded),3000): print('PREVIEW_B64='+encoded[i:i+3000])
+          print('HISTORICAL_PREVIEW_PASS')
+          PY
