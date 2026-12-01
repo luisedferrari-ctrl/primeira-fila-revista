@@ -381,6 +381,60 @@
           "cta_label": "Siga @entressala_ para achar a próxima exposição que vale tempo."
         }
       ]
+    },
+    {
+      "id": "ENTRESSALA-IG-20261201-SANDY-JUNIOR",
+      "publish_local_date": "2026-12-01",
+      "valid_through_local_date": "2027-07-25",
+      "verified_at": "2026-12-01T09:10:00-03:00",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A pré-venda confirma uma residência de seis noites de Sandy e Junior em São Paulo.",
+      "source_edition_id": "EC-2026-11-26",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-26/materias/sandy-junior/",
+      "factual_sources": [
+        "https://www.ticketmaster.com.br/event/sandy-e-junior",
+        "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+        "https://commons.wikimedia.org/wiki/File:Sandy_e_Junior_Vogue_May_11,_2004_(32784946157).jpg"
+      ],
+      "caption": "Sandy & Junior voltam a dividir o palco em uma residência de seis noites no Nubank Parque. A pré-venda Elo começa hoje; a venda geral abre em 3 de dezembro.\n\nQUANDO: 01, 03, 09, 11, 23 E 25 JUL 2027 · 19H30 (PORTÕES 16H)\nONDE: Nubank Parque, Rua Palestra Itália, 200 — Água Branca, São Paulo, SP\nINGRESSOS/ENTRADA: R$ 175 A R$ 690 (MEIA/INTEIRA, SEM TAXA NA BILHETERIA); PRÉ-VENDA ELO 01–02 DEZ 2026, 10H; VENDA GERAL 03 DEZ 2026, 10H\nLINK OFICIAL: https://www.ticketmaster.com.br/event/sandy-e-junior\n\nSiga @entressala_ para decidir com antecedência quais grandes noites entram no seu calendário.\n\nFoto de arquivo: Paulo Segura · CC BY-SA 2.0.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "01, 03, 09, 11, 23 E 25 JUL 2027 · 19H30 (PORTÕES 16H)",
+          "where": "Nubank Parque, Rua Palestra Itália, 200 — Água Branca, São Paulo, SP",
+          "admission": "R$ 175 A R$ 690 (MEIA/INTEIRA, SEM TAXA NA BILHETERIA); PRÉ-VENDA ELO 01–02 DEZ 2026, 10H; VENDA GERAL 03 DEZ 2026, 10H",
+          "official_url": "https://www.ticketmaster.com.br/event/sandy-e-junior"
+        }
+      ],
+      "slides": [
+        {
+          "title": "SANDY & JUNIOR VOLTAM EM 2027",
+          "eyebrow": "MÚSICA · SÃO PAULO",
+          "subtitle": "Residência de seis shows abre pré-venda",
+          "asset_type": "photo",
+          "file": "Sandy e Junior Vogue May 11, 2004 (32784946157).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Sandy_e_Junior_Vogue_May_11,_2004_(32784946157).jpg",
+          "photographer": "Paulo Segura",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "year": "2004",
+          "context": "FOTO DE ARQUIVO · SANDY E JUNIOR, MAIO DE 2004",
+          "rights_checked_at": "2026-12-01T09:10:00-03:00",
+          "depicts": "Sandy e Junior fotografados por Paulo Segura em maio de 2004",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "01–25 JUL 2027",
+          "city": "SÃO PAULO",
+          "appeal_tier": "cover",
+          "venue_label": "NUBANK PARQUE",
+          "ticket_label": "R$ 175–690 · MEIA/INTEIRA",
+          "link_label": "ticketmaster.com.br",
+          "cta_label": "Siga @entressala_ para escolher sua próxima grande noite."
+        }
+      ]
     }
   ]
 }
