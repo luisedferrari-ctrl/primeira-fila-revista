@@ -112,6 +112,81 @@
       "date_city_visible": true,
       "image_uniqueness_checked": true,
       "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261201-SANDY-JUNIOR",
+      "publish_local_date": "2026-12-01",
+      "valid_through_local_date": "2027-07-25",
+      "verified_at": "2026-12-01",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A pré-venda confirma uma residência de seis noites de Sandy e Junior em São Paulo.",
+      "source_edition_id": "EC-2026-11-26",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-26/materias/sandy-junior/",
+      "factual_sources": [
+        "https://www.ticketmaster.com.br/event/sandy-e-junior",
+        "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+        "https://commons.wikimedia.org/wiki/File:Sandy_e_Junior_Vogue_May_11,_2004_(32784946157).jpg"
+      ],
+      "caption": "Sandy & Junior voltam a dividir o palco em uma residência de seis noites no Nubank Parque. A pré-venda Elo começa hoje; a venda geral abre em 3 de dezembro.\n\nQUANDO: 01, 03, 09, 11, 23 E 25 JUL 2027 · 19H30 (PORTÕES 16H)\nONDE: Nubank Parque, Rua Palestra Itália, 200 — Água Branca, São Paulo, SP\nINGRESSOS/ENTRADA: R$ 175 A R$ 690 (MEIA/INTEIRA, SEM TAXA NA BILHETERIA); PRÉ-VENDA ELO 01–02 DEZ 2026, 10H; VENDA GERAL 03 DEZ 2026, 10H\nLINK OFICIAL: https://www.ticketmaster.com.br/event/sandy-e-junior\n\nSiga @entressala_ para decidir com antecedência quais grandes noites entram no seu calendário.\n\nFoto de arquivo: Paulo Segura · CC BY-SA 2.0.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "01, 03, 09, 11, 23 E 25 JUL 2027 · 19H30 (PORTÕES 16H)",
+          "where": "Nubank Parque, Rua Palestra Itália, 200 — Água Branca, São Paulo, SP",
+          "admission": "R$ 175 A R$ 690 (MEIA/INTEIRA, SEM TAXA NA BILHETERIA); PRÉ-VENDA ELO 01–02 DEZ 2026, 10H; VENDA GERAL 03 DEZ 2026, 10H",
+          "official_url": "https://www.ticketmaster.com.br/event/sandy-e-junior"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261201-SANDY-JUNIOR/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261201-SANDY-JUNIOR/CREDITOS.md",
+      "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261201-SANDY-JUNIOR/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261201-SANDY-JUNIOR",
+        "test_only": false,
+        "candidate_sha256": "4cd481399a7bb4d8e27b03830612ec112c26e39571da80b59091327d990aa4cd",
+        "media_sha256": [
+          "fe96d069e853b19fdc75cd8b8bebcca1f0890bed24d078ca7aff6281710b3434"
+        ],
+        "source_sha256": [
+          "944f167f851a849bf2781a7e9c349788afd9ad382c1a4b068f7df87c7408fca0"
+        ],
+        "caption_sha256": "ff311881f772ab3dddbff8ec69c623d2245b00e2780b00775d603ad9a5b989ae",
+        "credits_sha256": "fbc54fce1b9437d2c74d4e7d5d4b82288e69e781714935329044b9f6e3594c0d",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261201-SANDY-JUNIOR/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
     }
   ],
   "notice": "Publishing must verify images, factual validity and idempotency. Auto-publish only after verified assets; no synthesized event photography."

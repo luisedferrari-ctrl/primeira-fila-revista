@@ -88,6 +88,12 @@
       "metricool_id": 445691040,
       "public_url": "https://www.instagram.com/p/DgS565qiNV6/",
       "published_verified_at": "2026-11-28T22:31:03.620Z"
+    },
+    "commons:sandy e junior vogue may 11, 2004 (32784946157).jpg": {
+      "post_id": "ENTRESSALA-IG-20261201-SANDY-JUNIOR",
+      "publish_local_date": "2026-12-01",
+      "source_image_sha256": "944f167f851a849bf2781a7e9c349788afd9ad382c1a4b068f7df87c7408fca0",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -108,6 +114,12 @@
       "slide_number": 1,
       "image_key": "commons:the more, the better (다다익선(多多益善)) 백남준 paik namjune(1932~2006).jpg",
       "publish_local_date": "2026-11-26"
+    },
+    "181f3673a65926d9569cced81e5c3f8c4d1e4f3b4f394db94f9f4f9c2f8e2707": {
+      "post_id": "ENTRESSALA-IG-20261201-SANDY-JUNIOR",
+      "slide_number": 1,
+      "image_key": "commons:sandy e junior vogue may 11, 2004 (32784946157).jpg",
+      "publish_local_date": "2026-12-01"
     }
   }
 }
