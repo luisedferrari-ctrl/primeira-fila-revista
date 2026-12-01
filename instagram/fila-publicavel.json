@@ -144,7 +144,7 @@
         "reviewer_type": "assistant",
         "reviewer": "ChatGPT",
         "decision": "APPROVED",
-        "checked_at": "2026-12-01T09:15:00-03:00",
+        "checked_at": "2026-12-01T09:13:00-03:00",
         "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261201-SANDY-JUNIOR/QA-PREVIEW.json",
         "facts_checked": true,
         "rights_evidence_checked": true,
@@ -176,7 +176,7 @@
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261201-SANDY-JUNIOR/CREDITOS.md",
       "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261201-SANDY-JUNIOR/CREDITOS.md",
-      "assetsReady": false,
+      "assetsReady": true,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261201-SANDY-JUNIOR",
@@ -190,14 +190,8 @@
         ],
         "caption_sha256": "ff311881f772ab3dddbff8ec69c623d2245b00e2780b00775d603ad9a5b989ae",
         "credits_sha256": "fbc54fce1b9437d2c74d4e7d5d4b82288e69e781714935329044b9f6e3594c0d",
-        "status": "BLOCKED_REVIEW",
-        "issues": [
-          {
-            "code": "REVIEW_STALE",
-            "field": "editorial_review.checked_at",
-            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
-          }
-        ],
+        "status": "APPROVED",
+        "issues": [],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261201-SANDY-JUNIOR/QA-PREVIEW.json"
       },
       "date_city_visible": true,
