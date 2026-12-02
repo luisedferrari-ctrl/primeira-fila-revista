@@ -466,6 +466,60 @@
         "reviewed_candidate_sha256": "4cd481399a7bb4d8e27b03830612ec112c26e39571da80b59091327d990aa4cd",
         "reviewed_credits_sha256": "fbc54fce1b9437d2c74d4e7d5d4b82288e69e781714935329044b9f6e3594c0d"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261202-CONVIVENCIA",
+      "publish_local_date": "2026-12-02",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-02",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "news",
+      "editorial_scope": "regional",
+      "editorial_angle": "O balanço mede acesso cultural em Campinas sem confundir frequência com público único.",
+      "source_edition_id": "EC-2026-11-26",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-26/materias/convivencia/",
+      "factual_sources": [
+        "https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760",
+        "https://commons.wikimedia.org/wiki/File:Centro_de_Conviv%C3%AAncia_-_Campinas_-_20260912152506.jpeg"
+      ],
+      "caption": "O Centro de Convivência voltou a ocupar um lugar concreto no mapa cultural de Campinas: balanço municipal aponta 59 mil frequentadores em 2026 e 60% da programação gratuita. São dados de frequência e oferta — não de público único —, mas um bom termômetro para acompanhar a retomada do espaço.\n\nDATA DA NOTÍCIA: 20 NOV 2026\nASSUNTO: Centro de Convivência registra 59 mil frequentadores e 60% de eventos gratuitos em 2026\nFONTE: Prefeitura de Campinas\nLINK: https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760\nABRANGÊNCIA: Campinas, SP\n\nSiga @entressala_ para acompanhar a cultura regional com serviço e contexto.\n\nFoto de arquivo: Ygor G. Alves de Souza · CC BY-SA 4.0.",
+      "service_items": [
+        {
+          "kind": "news",
+          "when": "20 NOV 2026",
+          "topic": "Centro de Convivência registra 59 mil frequentadores e 60% de eventos gratuitos em 2026",
+          "source_name": "Prefeitura de Campinas",
+          "source_url": "https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760",
+          "verified": true
+        }
+      ],
+      "slides": [
+        {
+          "title": "CENTRO DE CONVIVÊNCIA RECEBEU 59 MIL PESSOAS",
+          "eyebrow": "CULTURA · CAMPINAS",
+          "subtitle": "60% dos eventos foram gratuitos, diz balanço municipal.",
+          "asset_type": "photo",
+          "file": "Centro de Convivência - Campinas - 20260912152506.jpeg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Centro_de_Conviv%C3%AAncia_-_Campinas_-_20260912152506.jpeg",
+          "photographer": "Ygor G. Alves de Souza",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": "2026",
+          "context": "FOTO DE ARQUIVO · CENTRO DE CONVIVÊNCIA, CAMPINAS",
+          "rights_checked_at": "2026-12-02",
+          "depicts": "Centro de Convivência Cultural de Campinas fotografado em setembro de 2026",
+          "specific_to_subject": true,
+          "venue_is_subject": true,
+          "date_label": "20 NOV 2026",
+          "city": "CAMPINAS",
+          "appeal_tier": "cover",
+          "subject_label": "ACESSO À CULTURA",
+          "news_deck": "59 MIL FREQUENTADORES · 60% GRATUITO",
+          "link_label": "campinas.sp.gov.br",
+          "cta_label": "Siga @entressala_ para acompanhar cultura regional."
+        }
+      ]
     }
   ]
 }
