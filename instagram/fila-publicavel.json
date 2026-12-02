@@ -197,6 +197,81 @@
       "date_city_visible": true,
       "image_uniqueness_checked": true,
       "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261202-CONVIVENCIA",
+      "publish_local_date": "2026-12-02",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-02",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "news",
+      "editorial_scope": "regional",
+      "editorial_angle": "O balanço mede acesso cultural em Campinas sem confundir frequência com público único.",
+      "source_edition_id": "EC-2026-11-26",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-26/materias/convivencia/",
+      "factual_sources": [
+        "https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760",
+        "https://commons.wikimedia.org/wiki/File:Centro_de_Conviv%C3%AAncia_-_Campinas_-_20260912152506.jpeg"
+      ],
+      "caption": "O Centro de Convivência voltou a ocupar um lugar concreto no mapa cultural de Campinas: balanço municipal aponta 59 mil frequentadores em 2026 e 60% da programação gratuita. São dados de frequência e oferta — não de público único —, mas um bom termômetro para acompanhar a retomada do espaço.\n\nDATA DA NOTÍCIA: 20 NOV 2026\nASSUNTO: Centro de Convivência registra 59 mil frequentadores e 60% de eventos gratuitos em 2026\nFONTE: Prefeitura de Campinas\nLINK: https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760\nABRANGÊNCIA: Campinas, SP\n\nSiga @entressala_ para acompanhar a cultura regional com serviço e contexto.\n\nFoto de arquivo: Ygor G. Alves de Souza · CC BY-SA 4.0.",
+      "service_items": [
+        {
+          "kind": "news",
+          "when": "20 NOV 2026",
+          "topic": "Centro de Convivência registra 59 mil frequentadores e 60% de eventos gratuitos em 2026",
+          "source_name": "Prefeitura de Campinas",
+          "source_url": "https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760",
+          "verified": true
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/CREDITOS.md",
+      "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261202-CONVIVENCIA",
+        "test_only": false,
+        "candidate_sha256": "21a22c60571be0a2967eb6ac8d45dbab48a7abb654966666a7d6cfd50229a753",
+        "media_sha256": [
+          "81403e2b767267b1559c7a71d6bbf9d0c398b685caa2b99cf142327a87083f05"
+        ],
+        "source_sha256": [
+          "ec4508f9d0d45306c582f5095c37846a62664c07d0336b99cafd01acc2423e8e"
+        ],
+        "caption_sha256": "b4cf0113287c9de3823b9cdc6f5e849610840645085e418fd3eeb4909be9ac50",
+        "credits_sha256": "64f0ee1223afa445ee298d11989bc4dce228d44b5cbad7a45f3856067f25468f",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
     }
   ],
   "notice": "Publishing must verify images, factual validity and idempotency. Auto-publish only after verified assets; no synthesized event photography."
