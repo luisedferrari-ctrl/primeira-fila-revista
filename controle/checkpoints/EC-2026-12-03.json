@@ -68,10 +68,13 @@
             "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36317/",
             "https://www.sescsp.org.br/programacao/meu-vo-apolinario-2/",
             "https://www.sescsp.org.br/unidades/14-bis/?tipos-linguagens=shows-espetaculos-e-performances",
-            "https://www.sescsp.org.br/programacao/soniquete-6/"
+            "https://www.sescsp.org.br/programacao/soniquete-6/",
+            "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36327/",
+            "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36326/"
           ],
           "findings": [
-            "Pinocchio 6/12 16h Sesc Campinas, crianças até 12 grátis; oficina cartões 7+ com adulto, gratuita; Meu Vô Apolinário Sesc Interlagos 3/12 14h, 4/12 10h, 5/12 15h grátis; Soniquete 5/12 16h Sesc Casa Verde grátis; Dinossauros do Brasil 5/6 15h Sesc 14 Bis; Natal Indaiatuba 5/12 19h parada, 20h30 concerto ACAFI, 6 e 9/12 19h30 Expresso."
+            "Pinocchio 6/12 16h Sesc Campinas, crianças até 12 grátis; oficina cartões 7+ com adulto, gratuita; Meu Vô Apolinário Sesc Interlagos 3/12 14h, 4/12 10h, 5/12 15h grátis; Soniquete 5/12 16h Sesc Casa Verde grátis; Dinossauros do Brasil 5/6 15h Sesc 14 Bis; Natal Indaiatuba 5/12 19h parada, 20h30 concerto ACAFI, 6 e 9/12 19h30 Expresso.",
+            "Biblioteca Indaiatuba, Afronarrando o Natal 5/12 18h, gratuito, autora Joseni; audição de violão 5/12 15/17h; Clube da Leitura ficção científica Sesc 5/12 14h30, 10+, gratuito; cartões 5 e 6/12, 120 min."
           ]
         },
         {
@@ -86,10 +89,15 @@
             "https://campinas.sp.gov.br/noticias/campinas-tem-concertos-cafe-filosofico-e-encontro-sobre-patrimonio-cultural-nesta-semana-155751",
             "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589",
             "https://www.campinas.sp.gov.br/noticias/sinfonica-da-unicamp-celebra-os-60-anos-da-universidade-com-concerto-gratuito-em-campinas-155637",
-            "https://campinasamoreiras.sesisp.org.br/noticia/programacao-semanal-do-centro-cultural-sesi-campinas-amoreiras"
+            "https://campinasamoreiras.sesisp.org.br/noticia/programacao-semanal-do-centro-cultural-sesi-campinas-amoreiras",
+            "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+            "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36307/",
+            "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36325/",
+            "https://cultura.indaiatuba.sp.gov.br/"
           ],
           "findings": [
-            "Café Filosófico 3/12 19h; concertos OSU 3/12 e OSMC 5/6; SESI História Fóssil até 24/01/27, quarta a sáb 10–20h, dom 10–19h, sem reserva; Lucas Mamede SESI 19/12 20h; confirmados via fontes primárias. Agenda Campinas aponta Trio Paulo Bellinati 3/12 18h, Fred Frith 3/12 20h, Romeu e Julieta 3/12 19h30; pendentes fontes do organizador. Excluir mostras fotográficas."
+            "Café Filosófico 3/12 19h; concertos OSU 3/12 e OSMC 5/6; SESI História Fóssil até 24/01/27, quarta a sáb 10–20h, dom 10–19h, sem reserva; Lucas Mamede SESI 19/12 20h; confirmados via fontes primárias. Agenda Campinas aponta Trio Paulo Bellinati 3/12 18h, Fred Frith 3/12 20h, Romeu e Julieta 3/12 19h30; pendentes fontes do organizador. Excluir mostras fotográficas.",
+            "Rechecagem portal municipal Cultura: Jota Quest 13/12 19h30 gratuito, Sunset OSI 4/12 19h gratuito, recital piano 4/12 20h gratuito, literatura/violão incluídos. Corrigido roteiro com oficina de 120 min; evitar horário conflitante."
           ]
         },
         {
@@ -367,15 +375,15 @@
     "counts": {
       "features": 3,
       "news": 1,
-      "highlights": 8,
-      "agenda": 30,
+      "highlights": 9,
+      "agenda": 35,
       "cinema": 6,
       "sports": 3,
-      "radar": 4,
+      "radar": 5,
       "routes": 2
     },
     "home": "index.html",
-    "note": "Corrigida data de encerramento da História Fóssil e ordenação da agenda por período/data inicial; acrescentadas fontes primárias adicionais. QA deve ser do novo commit."
+    "note": "Reforço de descoberta em Indaiatuba e correção de roteiro/serviço, sem imagens novas não autorizadas. Revalidar pacote final."
   },
   "qa": {
     "status": "PENDING_CI",
