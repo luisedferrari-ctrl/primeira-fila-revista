@@ -1,0 +1,297 @@
+{
+  "id": "EC-2026-12-03",
+  "edition": "2026-12-03",
+  "status": "RESEARCH_RIGHTS_IN_PROGRESS",
+  "nextStep": "Obter fotos autênticas licenciadas em CI de leitura; inspecionar bytes, pertinência, SHA-256 e direitos; completar categorias limitadas e serviços; produzir dados+HTML somente após viabilidade de capa e mínimo 80%. Depois copiar A01 exato, executar COR-05 preview, A01 e segunda revisão, gate final. Publicar somente após provas.",
+  "recordedAt": "2026-12-03T08:03:49-03:00",
+  "recordedAtNote": "hora verificada durante pesquisa; não horário de conclusão",
+  "priorCheck": {
+    "mainEdition": 404,
+    "mainHomeBlob": "79e483c564d724e51d2e0e2f90bf1f1efc2c5443",
+    "branchCreatedFrom": "dfb305d595d54cbbf129979f03c329943ada32bb",
+    "preparationWorkflowRunsBeforeCreation": 0,
+    "publicar": [
+      "EC-2026-12-01-A1656.json"
+    ],
+    "enviadasEdition": false,
+    "erros": [
+      "ERRO_manifesto-1rpmZes7nU06UOdaqTLNpXvy_12J8CE5N.txt"
+    ],
+    "errorIdentified": "Erro JSON de alerta anterior EC-2026-12-01-A1656, não edição 03/12; manifesto permanece em Publicar. Não alterar nesta tarefa.",
+    "gmailEditionSent": false,
+    "gmailRecentAlert": "Daniel Caesar, 2/12, não edição",
+    "dispatcherMarker": true,
+    "notes": "Busca Drive por conteúdo não mostrou JSON; leitura direta das três pastas confirmou títulos, IDs e ausência EC-D. Nenhuma outra execução de revista identificada, branch inexistente inicialmente."
+  },
+  "policy": {
+    "ref": "entressala-piloto-2026-11",
+    "sha": "beca33f4d528d1bff5ccc2bc025657868ddc29aa",
+    "cor05": "51714289c11ce4236003f5c19e8a39ed33a1d574",
+    "a01": "2c6050d33191b1e9416e8161f4cfacc530dd4a41"
+  },
+  "claude": {
+    "status": "Nenhum CLAUDE-PESQUISA encontrado na pasta Sistema; relatório de auditoria 2/12 não é pesquisa; não bloqueia."
+  },
+  "research": {
+    "status": "PARTIAL_NOT_APPROVED",
+    "proof": {
+      "checkedDate": "2026-12-03",
+      "coverage": [
+        {
+          "category": "1 ciência/astronomia/tecnologia",
+          "cities": "Campinas e SP, 3–10/12 e radar",
+          "status": "LIMITADA",
+          "urls": [
+            "https://www.sympla.com.br/evento/virada-astronomica-kids-dezembro-cancelada/3589345",
+            "https://hojeali.com/campinas-sp/infantil/",
+            "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-1-a-6-12/",
+            "https://www.sescsp.org.br/unidades/14-bis/?tipos-linguagens=shows-espetaculos-e-performances"
+          ],
+          "findings": [
+            "Virada Astronômica Kids 5–6/12 cancelada no Sympla oficial, excluir; oficina Cartões animados Sesc 6/12 14h; Dinossauros do Brasil 5–6/12 15h Sesc 14 Bis."
+          ],
+          "limitation": "Buscas por MAAS/Pico, planetário/Jean Nicolini e Unicamp sem confirmação adicional específica na resposta. Fazer consulta direta a sites e alternativas para calendário."
+        },
+        {
+          "category": "2 família/educação/cultura",
+          "cities": "Indaiatuba, Campinas, SP",
+          "status": "CONSULTADA COM ACHADOS",
+          "urls": [
+            "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-1-a-6-12/",
+            "https://www.sescsp.org.br/editorial/guia-de-programacao-de-dezembro/",
+            "https://www.sesisp.org.br/evento/82cc0288-8ac9-4d15-8280-0c41cda117f8/uma-historia-fossil",
+            "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36218/",
+            "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36317/",
+            "https://www.sescsp.org.br/programacao/meu-vo-apolinario-2/",
+            "https://www.sescsp.org.br/unidades/14-bis/?tipos-linguagens=shows-espetaculos-e-performances",
+            "https://www.sescsp.org.br/programacao/soniquete-6/"
+          ],
+          "findings": [
+            "Pinocchio 6/12 16h Sesc Campinas, crianças até 12 grátis; oficina cartões 7+ com adulto, gratuita; Meu Vô Apolinário Sesc Interlagos 3/12 14h, 4/12 10h, 5/12 15h grátis; Soniquete 5/12 16h Sesc Casa Verde grátis; Dinossauros do Brasil 5/6 15h Sesc 14 Bis; Natal Indaiatuba 5/12 19h parada, 20h30 concerto ACAFI, 6 e 9/12 19h30 Expresso."
+          ]
+        },
+        {
+          "category": "3 agenda local",
+          "cities": "Campinas, Indaiatuba e entorno",
+          "status": "CONSULTADA COM ACHADOS",
+          "urls": [
+            "https://agenda.campinas.br/eventos",
+            "https://hojeali.com/campinas-sp/infantil/",
+            "https://campinas.com.br/agenda/",
+            "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36218/",
+            "https://campinas.sp.gov.br/noticias/campinas-tem-concertos-cafe-filosofico-e-encontro-sobre-patrimonio-cultural-nesta-semana-155751",
+            "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589",
+            "https://www.campinas.sp.gov.br/noticias/sinfonica-da-unicamp-celebra-os-60-anos-da-universidade-com-concerto-gratuito-em-campinas-155637",
+            "https://campinasamoreiras.sesisp.org.br/noticia/programacao-semanal-do-centro-cultural-sesi-campinas-amoreiras"
+          ],
+          "findings": [
+            "Café Filosófico 3/12 19h; concertos OSU 3/12 e OSMC 5/6; SESI História Fóssil até 24/01/27, quarta a sáb 10–20h, dom 10–19h, sem reserva; Lucas Mamede SESI 19/12 20h; confirmados via fontes primárias. Agenda Campinas aponta Trio Paulo Bellinati 3/12 18h, Fred Frith 3/12 20h, Romeu e Julieta 3/12 19h30; pendentes fontes do organizador. Excluir mostras fotográficas."
+          ]
+        },
+        {
+          "category": "4 bilheterias",
+          "cities": "SP, Campinas, Indaiatuba, semana e julho 2027",
+          "status": "CONSULTADA COM ACHADOS",
+          "urls": [
+            "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+            "https://www.ticketmaster.com.br/event/pre-reserva-bilheteria-sandy-e-junior",
+            "https://www.sympla.com.br/evento/virada-astronomica-kids-dezembro-cancelada/3589345",
+            "https://mariafumacacampinas.com.br/passagens",
+            "https://www.ingresso.com/cinema/kinoplex-dom-pedro?city=campinas"
+          ],
+          "findings": [
+            "Sandy venda geral 3/12 10h; trem especial 5/12 18h, 19/12 18h, 20/12 17h, inteira R$300 e cupom anunciado R$150; 6–12 R$105; até 5 opcional R$65. Data 12/12 consta comunicado antigo, não bilheteria atual; não anunciar disponibilidade. Astro Ingressos citado por prefeitura, disponibilidade deve ser conferida. Eventim/Ingresse ainda precisam consulta específica."
+          ]
+        },
+        {
+          "category": "5 cultura/entretenimento",
+          "cities": "Campinas, São Paulo e nacional",
+          "status": "CONSULTADA COM ACHADOS",
+          "urls": [
+            "https://www.campinas.sp.gov.br/noticias/sinfonica-da-unicamp-celebra-os-60-anos-da-universidade-com-concerto-gratuito-em-campinas-155637",
+            "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589",
+            "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-1-a-6-12/",
+            "https://www.salasaopaulo.com.br/salasp/pt/programacao-ingressos",
+            "https://theatromunicipal.org.br/programacao/",
+            "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
+            "https://www.sescsp.org.br/programacao/os-amores-de-lorca/",
+            "https://www.sescsp.org.br/programacao/interior/",
+            "https://www.sescsp.org.br/programacao/a-avo-inventada/",
+            "https://www.sescsp.org.br/programacao/cao/",
+            "https://www.ticketmaster.com.br/event/vg-sandy-junior"
+          ],
+          "findings": [
+            "Bizet 4/12 20h, 5/6 17h, R$47–290, Municipal; regência Roberto Minczuk, direção João Malatian; exposição Pérolas de Naum até 23/1; Andrea Chénier cancelada, excluir; Kell Smith/Daniel Jobim 5/12 21h R$50–380 Sala São Paulo; Orquestra Jovem 6/12 16h R$30–60; Natal na Sala 12/12 20h R$50; Matinal 13/12 10h50 grátis. Lorca 4/5 LIBRAS, Interior 3/12 Libras, Cão e A Avó Inventada — datas/horários/valores ainda conferir ficha oficial integral. A notícia nova da venda Sandy substitui mera repetição do anúncio anterior."
+          ]
+        },
+        {
+          "category": "6 natureza/experiências",
+          "cities": "Campinas–Jaguariúna, Barueri/Osasco",
+          "status": "CONSULTADA COM ACHADOS",
+          "urls": [
+            "https://mariafumacacampinas.com.br/passagens",
+            "https://campinas.sp.gov.br/noticia/155416",
+            "https://www.sescsp.org.br/programacao/sesc-no-parque-4/",
+            "https://www.sesisp.org.br/evento/82cc0288-8ac9-4d15-8280-0c41cda117f8/uma-historia-fossil"
+          ],
+          "findings": [
+            "Maria Fumaça especial de Natal e percurso histórico regular 5/6 e 12/13 às 10h; Sesc no Parque 5/12 Barueri, 6/12 Osasco 13–17h grátis; instalações de ambiente e mar SESI. Ainda falta checar parques locais e observatórios."
+          ]
+        },
+        {
+          "category": "7 cinema/esportes",
+          "cities": "Indaiatuba, Campinas, SP",
+          "status": "LIMITADA",
+          "urls": [
+            "https://www.topaziocinemas.com.br/programacao",
+            "https://www.ingresso.com/cinema/kinoplex-dom-pedro?city=campinas",
+            "https://marconacional.com.br/cinemas/sp/campinas/",
+            "https://lnb.com.br/nbb/tabela-de-jogos/",
+            "https://www.paulistano.org.br/noticias/paulistano-conhece-tabela-do-primeiro-turno-do-nbb-caixa-2026-27"
+          ],
+          "findings": [
+            "Topázio listou datas 3–9/12 e estreias Homem-Aranha (Novo Dia), Noite Ainda Mais Infeliz, Verão da Lata, O Nascimento de Cristo, Tudo Pode Ser Visto; HTML mistura dias, confirmar dia de cada sessão antes de publicar. Ingresso.com Kinoplex lista datas e filmes, mas indexação exibiu 2/12; horários datados de 3/12 em agregador requerem checagem oficial. NBB Paulistano x Pinheiros 5/12 11h Sesi Leopoldina (LNB); clube confirma 5/12, demais ingressos pendentes. Futebol/tênis/vôlei/F1 ainda sem verificação suficiente."
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "id": "sandy-venda",
+          "class": "radar",
+          "title": "Sandy e Junior: venda geral em 3/12",
+          "service": "Venda geral 3/12 às 10h BRT; 1, 3, 9, 11, 23, 25/7/2027; Nubank Parque, portões 16h, show 19h30; compra presencial 3/12 somente com pré-reserva, disponibilidade sujeita a confirmação.",
+          "sources": [
+            "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+            "https://nubankparque.com/sandy-e-junior/",
+            "https://www.ticketmaster.com.br/event/pre-reserva-bilheteria-sandy-e-junior"
+          ],
+          "photo": {
+            "file": "Sandy e Junior 2019 3.jpg",
+            "credit": "Cartão ELO / Wikimedia Commons — CC BY 3.0",
+            "license": "CC BY 3.0",
+            "holder": "Cartão ELO",
+            "rights": "https://commons.wikimedia.org/wiki/File:Sandy_e_Junior_2019_3.jpg",
+            "context": "Arquivo, 2019: imagem real extraída de vídeo licenciado, não foto da turnê de 2027",
+            "download": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sandy_e_Junior_2019_3.jpg",
+            "sourceInspection": "Imagem original aberta via web; dupla fotografada em estúdio. Licença e revisão Commons de 12/01/2024 verificadas. curl DNS falhou; download local falhou."
+          }
+        },
+        {
+          "id": "cafe-filosofico",
+          "class": "event",
+          "title": "Ana Suy e Christian Dunker no Café Filosófico",
+          "service": "3/12 19h, teatro do Centro de Convivência, Campinas, gratuito via Astro Ingressos (retirada desde 2/12 12h, 2/CPF), transmissão ao vivo no YouTube do Café Filosófico CPFL; confirmar disponibilidade.",
+          "sources": [
+            "https://campinas.sp.gov.br/noticias/campinas-tem-concertos-cafe-filosofico-e-encontro-sobre-patrimonio-cultural-nesta-semana-155751"
+          ],
+          "photo": {
+            "file": "Ana Suy.jpg",
+            "credit": "Gabi Maistrovicz / Wikimedia Commons — CC BY 4.0",
+            "holder": "Gabi Maistrovicz",
+            "license": "CC BY 4.0",
+            "rights": "https://commons.wikimedia.org/wiki/File:Fotografia_de_Gabi_Maistrovicz.jpg",
+            "context": "Arquivo: retrato de Ana Suy de 11/03/2025, não imagem da palestra",
+            "download": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ana_Suy.jpg",
+            "sourceInspection": "Licença VRT 2026031210004973 confirmada na página; original via web retornou inacessível; inspeção visual pendente."
+          }
+        },
+        {
+          "id": "carlos-gomes",
+          "class": "news",
+          "title": "Unicamp lança álbum de memória musical com Valsa Eva de Carlos Gomes redescoberta",
+          "service": "Notícia oficial de 26/11; lançamento e concerto 3/12, 19h, Teatro de Arena do Ciclo Básico da Unicamp, entrada gratuita; regência Cinthia Alireti.",
+          "sources": [
+            "https://www.campinas.sp.gov.br/noticias/sinfonica-da-unicamp-celebra-os-60-anos-da-universidade-com-concerto-gratuito-em-campinas-155637",
+            "https://campinas.sp.gov.br/noticias/campinas-tem-concertos-cafe-filosofico-e-encontro-sobre-patrimonio-cultural-nesta-semana-155751"
+          ],
+          "photo": {
+            "file": "Carlos Gomes portrait, 1880.jpg",
+            "credit": "Autor desconhecido / Galeria de Fotos de Carlos Gomes / Wikimedia Commons — domínio público",
+            "holder": "Autor desconhecido (acervo histórico)",
+            "license": "PUBLIC DOMAIN",
+            "rights": "https://commons.wikimedia.org/wiki/File:Carlos_Gomes_portrait,_1880.jpg",
+            "context": "Arquivo: retrato histórico do compositor Carlos Gomes, 1880, não foto da OSU",
+            "download": "https://upload.wikimedia.org/wikipedia/commons/0/05/Carlos_Gomes_portrait%2C_1880.jpg",
+            "sourceInspection": "Domínio público indicado na página de licença; original via web inacessível; inspeção visual pendente."
+          }
+        },
+        {
+          "id": "mangueira",
+          "class": "event",
+          "title": "Velha Guarda Musical da Mangueira no Sesc Campinas",
+          "service": "5/12 19h, Espaço Multiuso, Sesc Campinas; ingressos a partir de R$15, 12 anos, app Credencial Sesc SP/Central; confirmar disponibilidade.",
+          "sources": [
+            "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-1-a-6-12/",
+            "https://campinas.com.br/agenda/"
+          ],
+          "photo": {
+            "file": "Velha Guarda da Mangueira, 2007.jpg",
+            "credit": "Jussara Razzé / Wikimedia Commons — CC BY-SA 4.0",
+            "holder": "Jussara Razzé",
+            "license": "CC BY-SA 4.0",
+            "rights": "https://commons.wikimedia.org/wiki/File:Velha_Guarda_da_Mangueira,_2007.jpg",
+            "context": "Arquivo, 2007, Velha Guarda da Mangueira; não foto do show de 5/12",
+            "sourceInspection": "Licença e autoria constam no resultado indexado da página Commons; acesso direto falhou duas vezes. Original e pertinência exata ao grupo musical pendentes; não aprovada."
+          }
+        },
+        {
+          "id": "sinfonica-campinas",
+          "class": "event",
+          "title": "Do Clássico ao Épico: Mozart e Borodin na Sinfônica de Campinas",
+          "service": "5 e 6/12 às 18h, teatro do Centro de Convivência Carlos Gomes; R$30 inteira/R$15 meia, Astro Ingressos; regência Martin Jorge, violino Gabriela Queiroz. Confirmar bilheteria.",
+          "sources": [
+            "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589",
+            "https://campinas.sp.gov.br/noticias/campinas-tem-concertos-cafe-filosofico-e-encontro-sobre-patrimonio-cultural-nesta-semana-155751"
+          ],
+          "photo": {
+            "file": "Apresentação junina da Sinfônica de Campinas 2.jpg",
+            "credit": "MPMrocha / Wikimedia Commons — CC BY-SA 4.0 (a conferir)",
+            "holder": "MPMrocha",
+            "license": "CC BY-SA 4.0",
+            "rights": "https://commons.wikimedia.org/wiki/File:Apresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg",
+            "context": "Arquivo de apresentação junina da mesma orquestra, não foto do concerto atual",
+            "sourceInspection": "Resultado indexado informa licença e autoria; página completa e imagem original não abertas. Candidata pendente."
+          }
+        }
+      ],
+      "excluded": [
+        "Virada Astronômica Kids 5–6/12 cancelada oficialmente.",
+        "Andrea Chénier cancelada no Theatro Municipal.",
+        "Daniel Caesar show 2/12 cancelado, alerta anterior; vencido.",
+        "Mostras centradas em fotografia excluídas.",
+        "Trem 12/12 não confirmado na bilheteria atual, não afirmar venda.",
+        "Imagem municipal com crédito mas sem licença explícita não é autorização. Foto FML locomotiva CC BY-SA 2.5 não corresponde ao padrão de licença aceito pelo gate, não usar nem mudar gate."
+      ]
+    }
+  },
+  "photoAcquisition": {
+    "status": "PENDING",
+    "attempts": [
+      {
+        "candidate": "sandy-venda",
+        "method": "curl local",
+        "result": "DNS Could not resolve host upload.wikimedia.org"
+      },
+      {
+        "candidate": "sandy-venda",
+        "method": "download local",
+        "result": "download failed"
+      },
+      {
+        "candidate": "cafe-filosofico/carlos-gomes",
+        "method": "web original",
+        "result": "inacessível; página de licença consultada"
+      }
+    ],
+    "note": "Nenhum arquivo local aprovado, nem hash. Pautas não aprovadas. Teste de aquisição isolado somente leitura; sem tokens, sem publicação, sem alteração de main. Se falha sistêmica persistir, registrar e parar sem inventar."
+  },
+  "html": {
+    "status": "NOT_STARTED"
+  },
+  "qa": {
+    "status": "NOT_RUN"
+  },
+  "distribution": {
+    "status": "NOT_ENQUEUED"
+  }
+}

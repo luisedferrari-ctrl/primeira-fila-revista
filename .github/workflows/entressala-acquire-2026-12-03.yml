@@ -1,0 +1,55 @@
+name: ENTRESSALA - EC-2026-12-03 aquisicao de fontes (somente leitura)
+on:
+  push:
+    branches: [entressala-edicao-2026-12-03]
+    paths: ['.github/workflows/entressala-acquire-2026-12-03.yml']
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - id: sandy-venda
+            filename: "Sandy e Junior 2019 3.jpg"
+          - id: cafe-filosofico
+            filename: "Ana Suy.jpg"
+          - id: carlos-gomes
+            filename: "Carlos Gomes portrait, 1880.jpg"
+          - id: mangueira
+            filename: "Velha Guarda da Mangueira, 2007.jpg"
+          - id: sinfonica-campinas
+            filename: "Apresentação junina da Sinfônica de Campinas 2.jpg"
+    steps:
+      - name: Obter bytes da fonte original licenciada
+        env:
+          ITEM_ID: ${{ matrix.id }}
+          FILE_NAME: ${{ matrix.filename }}
+        run: |
+          python - <<'PY'
+          import os, hashlib, base64, urllib.parse, urllib.request
+          from pathlib import Path
+          name=os.environ['FILE_NAME'].replace(' ','_')
+          d=hashlib.md5(name.encode()).hexdigest()
+          url='https://upload.wikimedia.org/wikipedia/commons/'+d[0]+'/'+d[:2]+'/'+urllib.parse.quote(name)
+          req=urllib.request.Request(url,headers={'User-Agent':'ENTRESSALA Editorial Verification/1.0 (licensed image acquisition; public educational culture magazine)'})
+          with urllib.request.urlopen(req,timeout=25) as resp:
+              assert resp.status==200 and resp.headers.get_content_type()=='image/jpeg', 'invalid status or MIME'
+              raw=resp.read(3000000)
+          assert raw.startswith(b'\xff\xd8') and raw.endswith(b'\xff\xd9'), 'not complete JPEG'
+          Path('asset.jpg').write_bytes(raw)
+          print('SOURCE_URL='+url)
+          print('SOURCE_SHA256='+hashlib.sha256(raw).hexdigest())
+          print('SOURCE_BYTES='+str(len(raw)))
+          b64=base64.b64encode(raw).decode()
+          for i in range(0,len(b64),4096):
+              print('PUBLIC_IMAGE_CHUNK:%06d:%s'%(i//4096,b64[i:i+4096]))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: licensed-source-${{ matrix.id }}
+          path: asset.jpg
+          retention-days: 7
