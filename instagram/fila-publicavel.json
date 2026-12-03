@@ -282,6 +282,80 @@
       "date_city_visible": true,
       "image_uniqueness_checked": true,
       "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS",
+      "publish_local_date": "2026-12-03",
+      "valid_through_local_date": "2026-12-06",
+      "verified_at": "2026-12-03",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "O concerto aproxima Mozart e Borodin em duas sessões de fim de tarde, com serviço cultural claro para Campinas.",
+      "source_edition_id": "EC-2026-12-03",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-03/materias/sinfonica-campinas/",
+      "factual_sources": [
+        "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589",
+        "https://commons.wikimedia.org/wiki/File:Apresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg"
+      ],
+      "caption": "Mozart e Borodin se encontram em duas sessões de fim de tarde da Sinfônica de Campinas. O programa “Do Clássico ao Épico” reúne o Concerto para Violino nº 5, de Mozart, e a Sinfonia nº 2, de Borodin, sob regência de Martin Jorge, com Gabriela Queiroz como solista.\n\nQUANDO: 05 E 06 DEZ 2026 · 18H\nONDE: Teatro do Centro de Convivência Cultural Carlos Gomes · Praça Imprensa Fluminense, s/n · Campinas, SP\nINGRESSOS: R$ 30 (inteira) · R$ 15 (meia)\nLINK OFICIAL: https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589\n\nSiga @entressala_ para encontrar bons programas culturais da região com serviço já conferido.\n\nFoto de arquivo: MPMrocha · CC BY-SA 4.0.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "05 E 06 DEZ 2026 · 18H",
+          "where": "Teatro do Centro de Convivência Cultural Carlos Gomes · Praça Imprensa Fluminense, s/n · Campinas, SP",
+          "admission": "R$ 30 (inteira) · R$ 15 (meia)",
+          "official_url": "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS/CREDITOS.md",
+      "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS",
+        "test_only": false,
+        "candidate_sha256": "72c7e0926971621b37dd7b8109de1bf61c782cc876590fee63d8efa34c007267",
+        "media_sha256": [
+          "d65af4c7cb9ab36ffb39236986f8c343f3aee8aeb68de6ecc87de8b9eaa2c5fd"
+        ],
+        "source_sha256": [
+          "e1b30ea1c5b69d3ed7b10abaf848fc8a3e85982e554374965cfa19e54d69edf3"
+        ],
+        "caption_sha256": "53b6eabe524404114ad826a5a8aa44aba0c3d56e92d93feae9cbff3ef59a2305",
+        "credits_sha256": "c3141db36adc489770480e3f5bba13c3d3665a22375791babeeec95ab3e3a24f",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
     }
   ],
   "notice": "Publishing must verify images, factual validity and idempotency. Auto-publish only after verified assets; no synthesized event photography."

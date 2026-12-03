@@ -100,6 +100,12 @@
       "publish_local_date": "2026-12-02",
       "source_image_sha256": "ec4508f9d0d45306c582f5095c37846a62664c07d0336b99cafd01acc2423e8e",
       "channel": "Buffer"
+    },
+    "commons:apresentação junina da sinfônica de campinas 2.jpg": {
+      "post_id": "ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS",
+      "publish_local_date": "2026-12-03",
+      "source_image_sha256": "e1b30ea1c5b69d3ed7b10abaf848fc8a3e85982e554374965cfa19e54d69edf3",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -132,6 +138,12 @@
       "slide_number": 1,
       "image_key": "commons:centro de convivência - campinas - 20260912152506.jpeg",
       "publish_local_date": "2026-12-02"
+    },
+    "1f730ff90dfc0dfc0dec0dec0ded0ddf0def05f705f305fa05fb05fd07f705ed": {
+      "post_id": "ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS",
+      "slide_number": 1,
+      "image_key": "commons:apresentação junina da sinfônica de campinas 2.jpg",
+      "publish_local_date": "2026-12-03"
     }
   }
 }
