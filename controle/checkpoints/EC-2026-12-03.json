@@ -1,10 +1,10 @@
 {
   "id": "EC-2026-12-03",
   "edition": "2026-12-03",
-  "status": "REVIEW_RECORDED_PENDING_FINAL_CI",
-  "nextStep": "Comprovar gate final e A01 do commit de revisão; comparar blobs públicos com commit de preview aprovado; somente então publicar atomicamente e comprovar smoke de produção.",
-  "recordedAt": "2026-12-03T08:16:23-03:00",
-  "recordedAtNote": "hora real da revisão",
+  "status": "PRODUCTION_VERIFIED_MANIFEST_ENQUEUED",
+  "nextStep": "Somente comprovar processamento deste mesmo manifesto ID 1zP2U0TWQNvJRZuDC5V8mniUFQBOUAFZ_ em 02 - Enviadas e Gmail Enviados aos quatro destinatários. Não recriar nem enviar diretamente. Se pendente/erro, registrar evidência.",
+  "recordedAt": "2026-12-03T08:19:48-03:00",
+  "recordedAtNote": "horário real de criação do manifesto no Drive; checkpoint após releitura",
   "priorCheck": {
     "mainEdition": 404,
     "mainHomeBlob": "79e483c564d724e51d2e0e2f90bf1f1efc2c5443",
@@ -30,7 +30,11 @@
     "a01": "2c6050d33191b1e9416e8161f4cfacc530dd4a41"
   },
   "claude": {
-    "status": "Nenhum CLAUDE-PESQUISA encontrado na pasta Sistema; relatório de auditoria 2/12 não é pesquisa; não bloqueia."
+    "status": "INCOMPLETE_MAX_TOKENS",
+    "file": "CLAUDE-PESQUISA-2026-12-02.json",
+    "driveId": "1O_FOE-8FBeKDPuboYN1Y-QxINxR3C9Ep",
+    "generatedAt": "2026-12-02T23:09:59.140Z",
+    "note": "Encontrado na releitura do Sistema; 0/3 lacunas concluídas, sem fontes e status max_tokens. Pesquisa própria já realizada; não bloqueia."
   },
   "research": {
     "status": "COMPLETED_WITH_LIMITATIONS",
@@ -356,7 +360,7 @@
     "note": "Quatro originais preservados byte a byte, SHA-256 independente conferido; imagens efetivamente inspecionadas em contato de fontes baixadas; fonte autor/licença Sinfônica verificada integralmente (28/06/2025). Candidata Mangueira rejeitada por pertinência específica insuficiente. Revisão final ainda não realizada. Revisão final efetiva registrada em editorial_gate.json e checkpoint, 08:16 BRT."
   },
   "html": {
-    "status": "READY_FOR_QA",
+    "status": "PUBLISHED_VERIFIED",
     "files": [
       "edicoes/2026-12-03/index.html",
       "edicoes/2026-12-03/estilo.css",
@@ -386,7 +390,7 @@
     "note": "Reforço de descoberta em Indaiatuba e correção de roteiro/serviço, sem imagens novas não autorizadas. Revalidar pacote final."
   },
   "qa": {
-    "status": "REVIEW_RECORDED_PENDING_FINAL_CI",
+    "status": "APPROVED",
     "a01Pinned": "2c6050d33191b1e9416e8161f4cfacc530dd4a41",
     "gatePinned": "51714289c11ce4236003f5c19e8a39ed33a1d574",
     "previewCommit": "b478f2bbc787f4526ddcafba66f7b078fe0203bb",
@@ -416,9 +420,42 @@
       "metadata_sha256": "09579addb74ec368be1c8ffc8458aa93f885f3a6052ec8f3d2104b8569425f84",
       "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47093824180",
       "browser_commit": "b478f2bbc787f4526ddcafba66f7b078fe0203bb"
-    }
+    },
+    "reviewCommit": "b5778175c0470fdcbc24007d329af572521ce102",
+    "finalGate": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47094373007",
+    "finalGateVerdict": "PASS_EVIDENCE_STRUCTURE",
+    "finalBrowser": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47094373044",
+    "finalBrowserArtifact": 15712607626,
+    "finalBrowserVerdict": "PASS",
+    "screenshotsIdentical": 10,
+    "publicBlobsIdentical": 13
   },
   "distribution": {
-    "status": "NOT_ENQUEUED"
+    "status": "ENQUEUED_PENDING_DISPATCH",
+    "manifest": "EC-2026-12-03.json",
+    "driveFileId": "1zP2U0TWQNvJRZuDC5V8mniUFQBOUAFZ_",
+    "sha256": "55f74c4525007e42a9ca8a966d18596316323398cbd6cbe9757809f2e9903354",
+    "size": 1618,
+    "queuedAt": "2026-12-03T08:19:48-03:00",
+    "verifiedBytes": true,
+    "verifiedUnique": true,
+    "dispatcherActive": true,
+    "priorDedup": "3 pastas e Gmail sem EC-D imediatamente antes do upload",
+    "lastCheck": "Manifesto único em 01 - Publicar, ausente 02/03, Gmail sem assunto da edição",
+    "separateIssue": "Alerta anterior EC-2026-12-01-A1656.json ainda em 01, com erro de caractere de controle JSON registrado em 03; não alterado."
+  },
+  "publication": {
+    "status": "VERIFIED_PRODUCTION_SMOKE",
+    "commit": "c589ab6ef6612f1f804097ce0b19017fd7870867",
+    "smoke": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47094572339",
+    "verifiedAt": "2026-12-03T08:18:07-03:00",
+    "routesHttp200": 8,
+    "canonicalCommit": "b94ea744a378183e7d2cc1ab6e93b512414ba290",
+    "canonicalBlob": "70ee55cb6d66c7f6e1ceb232ee585ef72c8f3557",
+    "canonicalSmoke": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47094748487",
+    "canonicalSmokeVerifiedAt": "2026-12-03T08:19:14-03:00",
+    "canonicalOnlyOperationalChanges": true,
+    "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-03/",
+    "note": "Web direto no Chat retornou inacessível; smoke externo real comprovou HTTP 200, marca e noindex em oito rotas nos dois commits. Somente 13 blobs públicos publicados, sem controles."
   }
 }
