@@ -551,6 +551,59 @@
         "reviewed_candidate_sha256": "21a22c60571be0a2967eb6ac8d45dbab48a7abb654966666a7d6cfd50229a753",
         "reviewed_credits_sha256": "64f0ee1223afa445ee298d11989bc4dce228d44b5cbad7a45f3856067f25468f"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS",
+      "publish_local_date": "2026-12-03",
+      "valid_through_local_date": "2026-12-06",
+      "verified_at": "2026-12-03",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "O concerto aproxima Mozart e Borodin em duas sessões de fim de tarde, com serviço cultural claro para Campinas.",
+      "source_edition_id": "EC-2026-12-03",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-03/materias/sinfonica-campinas/",
+      "factual_sources": [
+        "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589",
+        "https://commons.wikimedia.org/wiki/File:Apresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg"
+      ],
+      "caption": "Mozart e Borodin se encontram em duas sessões de fim de tarde da Sinfônica de Campinas. O programa “Do Clássico ao Épico” reúne o Concerto para Violino nº 5, de Mozart, e a Sinfonia nº 2, de Borodin, sob regência de Martin Jorge, com Gabriela Queiroz como solista.\n\nQUANDO: 05 E 06 DEZ 2026 · 18H\nONDE: Teatro do Centro de Convivência Cultural Carlos Gomes · Praça Imprensa Fluminense, s/n · Campinas, SP\nINGRESSOS: R$ 30 (inteira) · R$ 15 (meia)\nLINK OFICIAL: https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589\n\nSiga @entressala_ para encontrar bons programas culturais da região com serviço já conferido.\n\nFoto de arquivo: MPMrocha · CC BY-SA 4.0.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "05 E 06 DEZ 2026 · 18H",
+          "where": "Teatro do Centro de Convivência Cultural Carlos Gomes · Praça Imprensa Fluminense, s/n · Campinas, SP",
+          "admission": "R$ 30 (inteira) · R$ 15 (meia)",
+          "official_url": "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589"
+        }
+      ],
+      "slides": [
+        {
+          "title": "MOZART E BORODIN EM CAMPINAS",
+          "eyebrow": "CLÁSSICOS · ORQUESTRA",
+          "subtitle": "Duas sessões de fim de tarde com a Sinfônica de Campinas.",
+          "asset_type": "photo",
+          "file": "Apresentação junina da Sinfônica de Campinas 2.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Apresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg",
+          "photographer": "MPMrocha",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": "2025",
+          "context": "FOTO DE ARQUIVO · SINFÔNICA DE CAMPINAS, TAQUARAL",
+          "rights_checked_at": "2026-12-03",
+          "depicts": "Orquestra Sinfônica de Campinas em apresentação de junho de 2025, no Taquaral",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "05–06 DEZ 2026",
+          "city": "CAMPINAS",
+          "venue_label": "CENTRO DE CONVIVÊNCIA CULTURAL CARLOS GOMES",
+          "ticket_label": "R$ 30 INTEIRA · R$ 15 MEIA",
+          "link_label": "www.campinas.sp.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para escolher cultura perto de você."
+        }
+      ]
     }
   ]
 }
