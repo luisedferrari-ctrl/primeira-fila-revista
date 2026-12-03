@@ -4,7 +4,7 @@
   "id": "EC-2026-12-03",
   "date": "2026-12-03",
   "title": "O tempo de ouvir",
-  "status": "READY_FOR_QA",
+  "status": "PUBLISHED",
   "checkedAt": "2026-12-03",
   "features": [
     {
@@ -36,7 +36,7 @@
       ],
       "relativeUrl": "materias/cafe-filosofico/",
       "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-03/materias/cafe-filosofico/",
-      "editorialStatus": "READY_FOR_QA",
+      "editorialStatus": "PUBLISHED",
       "image": {
         "file": "assets/cafe-filosofico.jpg",
         "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ana_Suy.jpg",
@@ -81,7 +81,7 @@
       ],
       "relativeUrl": "materias/carlos-gomes/",
       "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-03/materias/carlos-gomes/",
-      "editorialStatus": "READY_FOR_QA",
+      "editorialStatus": "PUBLISHED",
       "image": {
         "file": "assets/carlos-gomes.jpg",
         "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Carlos_Gomes_portrait%2C_1880.jpg",
@@ -125,7 +125,7 @@
       ],
       "relativeUrl": "materias/sinfonica-campinas/",
       "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-03/materias/sinfonica-campinas/",
-      "editorialStatus": "READY_FOR_QA",
+      "editorialStatus": "PUBLISHED",
       "image": {
         "file": "assets/sinfonica-campinas.jpg",
         "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Apresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg",
@@ -172,7 +172,7 @@
       ],
       "relativeUrl": "materias/sandy-venda/",
       "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-03/materias/sandy-venda/",
-      "editorialStatus": "READY_FOR_QA",
+      "editorialStatus": "PUBLISHED",
       "image": {
         "file": "assets/sandy-venda.jpg",
         "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sandy_e_Junior_2019_3.jpg",
@@ -208,7 +208,7 @@
       "period": "Próximos 14 dias",
       "headline": "Jota Quest — 196 anos de Indaiatuba",
       "deck": "A banda mineira é a atração anunciada para o aniversário municipal; um programa de pop-rock brasileiro de grande apelo, gratuito e na própria cidade.",
-      "editorialStatus": "READY_FOR_QA"
+      "editorialStatus": "PUBLISHED"
     },
     {
       "id": "bizet",
@@ -225,7 +225,7 @@
       "imageRights": "Sem imagem; nota editorial compacta.",
       "headline": "Os Pescadores de Pérolas",
       "deck": "Bizet antes de Carmen: o triângulo afetivo entre Leïla, Nadir e Zurga, com o famoso dueto e a tradição vocal francesa.",
-      "editorialStatus": "READY_FOR_QA"
+      "editorialStatus": "PUBLISHED"
     },
     {
       "id": "mangueira",
@@ -242,7 +242,7 @@
       "imageRights": "Sem imagem; nota editorial compacta.",
       "headline": "Velha Guarda Musical da Mangueira",
       "deck": "O samba de tradição oral encontra uma plateia próxima: um programa para escutar a história musical da escola, não apenas seus grandes carnavais.",
-      "editorialStatus": "READY_FOR_QA"
+      "editorialStatus": "PUBLISHED"
     },
     {
       "id": "ed-sheeran",
@@ -259,7 +259,7 @@
       "imageRights": "Sem imagem; nota editorial compacta.",
       "headline": "Ed Sheeran — LOOP Tour",
       "deck": "O formato de estádio reúne o repertório conhecido e o novo álbum Play; Isaac Slade, ex-The Fray, abre a noite.",
-      "editorialStatus": "READY_FOR_QA"
+      "editorialStatus": "PUBLISHED"
     },
     {
       "id": "trem-natal",
@@ -276,7 +276,7 @@
       "imageRights": "Sem imagem; nota editorial compacta.",
       "headline": "Maria Fumaça — Natal sobre trilhos",
       "deck": "A viagem especial transforma o patrimônio ferroviário em experiência noturna, com o ritmo da locomotiva como parte do passeio.",
-      "editorialStatus": "READY_FOR_QA"
+      "editorialStatus": "PUBLISHED"
     },
     {
       "id": "ind-natal",
@@ -293,7 +293,7 @@
       "imageRights": "Sem imagem; nota editorial compacta.",
       "headline": "Parada de Natal e concerto ACAFI",
       "deck": "O programa de sábado reúne a ocupação das ruas pelo desfile e o encontro com a música de concerto, sem depender de viagem à capital.",
-      "editorialStatus": "READY_FOR_QA"
+      "editorialStatus": "PUBLISHED"
     },
     {
       "id": "fossil",
@@ -310,7 +310,7 @@
       "imageRights": "Sem imagem; nota editorial compacta.",
       "headline": "Uma História Fóssil — Jonas Arrabal",
       "deck": "Uma instalação artística que permite observar matéria, tempo e vestígios; é arte contemporânea, não exposição paleontológica científica.",
-      "editorialStatus": "READY_FOR_QA"
+      "editorialStatus": "PUBLISHED"
     },
     {
       "id": "pinocchio",
@@ -327,7 +327,7 @@
       "imageRights": "Sem imagem; nota editorial compacta.",
       "headline": "Pinocchio: Olhos de Madeira",
       "deck": "Teatro de animação que oferece uma maneira de revisitar a narrativa clássica por meio do trabalho de manipulação e construção de personagens.",
-      "editorialStatus": "READY_FOR_QA"
+      "editorialStatus": "PUBLISHED"
     },
     {
       "id": "kell",
@@ -344,7 +344,7 @@
       "imageRights": "Sem imagem; nota editorial compacta.",
       "headline": "Kell Smith e Daniel Jobim — tributo a Tom Jobim",
       "deck": "Uma noite dedicada ao repertório de Tom, com a possibilidade de ouvir a canção brasileira na acústica de uma sala de concertos.",
-      "editorialStatus": "READY_FOR_QA"
+      "editorialStatus": "PUBLISHED"
     }
   ],
   "agenda": [
@@ -1129,13 +1129,13 @@
       "body": "No Sesc Campinas, oficina Cartões animados às 14h (duração estimada de 120 minutos) e Brincando em Família às 18h. Ambos no mesmo complexo. Para quem prefere teatro, Pinocchio às 16h é uma alternativa à oficina, não uma combinação sem intervalo."
     }
   ],
-  "qaPending": [
-    "COR-05 revisão e gate final",
-    "A01 visual",
-    "smoke de produção"
-  ],
+  "qaPending": [],
   "researchSha": "faee18df85a2f70fce17369c24b168067cd9c375",
   "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-03/",
-  "publicationVerification": "PENDING_PRODUCTION_SMOKE",
-  "editorialRights": "Quatro fotografias originais de arquivo com créditos e licenças verificadas, sem alterações nos arquivos. Demais notas sem fotografia; estoque não garantido. Cobertura parcial de astronomia especial, cinema IMAX e outros espaços sem confirmação suficiente."
+  "publicationVerification": "VERIFIED_PRODUCTION_SMOKE",
+  "editorialRights": "Quatro fotografias originais de arquivo com créditos e licenças verificadas, sem alterações nos arquivos. Demais notas sem fotografia; estoque não garantido. Cobertura parcial de astronomia especial, cinema IMAX e outros espaços sem confirmação suficiente.",
+  "publishedVerifiedAt": "2026-12-03T08:18:07-03:00",
+  "publicationEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47094572339",
+  "previewQaEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47094373044",
+  "editorialQaEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47094373007"
 }
