@@ -1,9 +1,9 @@
 {
   "id": "EC-2026-12-03",
   "edition": "2026-12-03",
-  "status": "RESEARCH_RIGHTS_IN_PROGRESS",
-  "nextStep": "Obter fotos autênticas licenciadas em CI de leitura; inspecionar bytes, pertinência, SHA-256 e direitos; completar categorias limitadas e serviços; produzir dados+HTML somente após viabilidade de capa e mínimo 80%. Depois copiar A01 exato, executar COR-05 preview, A01 e segunda revisão, gate final. Publicar somente após provas.",
-  "recordedAt": "2026-12-03T08:03:49-03:00",
+  "status": "PREPARED_PENDING_QA",
+  "nextStep": "Aguardar/consultar execuções CI A01 e COR05 preview do commit da preparação; baixar screenshots 390/1440, inspecionar visual e direitos/serviço, revisão vinculada ao digest, repetir gate final e A01; sem publicar antes disso.",
+  "recordedAt": "2026-12-03T08:09:27-03:00",
   "recordedAtNote": "hora verificada durante pesquisa; não horário de conclusão",
   "priorCheck": {
     "mainEdition": 404,
@@ -33,7 +33,7 @@
     "status": "Nenhum CLAUDE-PESQUISA encontrado na pasta Sistema; relatório de auditoria 2/12 não é pesquisa; não bloqueia."
   },
   "research": {
-    "status": "PARTIAL_NOT_APPROVED",
+    "status": "COMPLETED_WITH_LIMITATIONS",
     "proof": {
       "checkedDate": "2026-12-03",
       "coverage": [
@@ -45,10 +45,14 @@
             "https://www.sympla.com.br/evento/virada-astronomica-kids-dezembro-cancelada/3589345",
             "https://hojeali.com/campinas-sp/infantil/",
             "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-1-a-6-12/",
-            "https://www.sescsp.org.br/unidades/14-bis/?tipos-linguagens=shows-espetaculos-e-performances"
+            "https://www.sescsp.org.br/unidades/14-bis/?tipos-linguagens=shows-espetaculos-e-performances",
+            "https://museuabertodeastronomia.com.br/",
+            "https://www.sympla.com.br/evento/virada-astronomica-adultos-dezembro-cancelada/3589364",
+            "https://www.sescsp.org.br/editorial/sesc-14-bis-reune-arte-comunicacao-e-diversidade-na-virada-inclusiva/"
           ],
           "findings": [
-            "Virada Astronômica Kids 5–6/12 cancelada no Sympla oficial, excluir; oficina Cartões animados Sesc 6/12 14h; Dinossauros do Brasil 5–6/12 15h Sesc 14 Bis."
+            "Virada Astronômica Kids 5–6/12 cancelada no Sympla oficial, excluir; oficina Cartões animados Sesc 6/12 14h; Dinossauros do Brasil 5–6/12 15h Sesc 14 Bis.",
+            "MAAS site consultado; atrações permanentes identificadas, não calendário específico. Adultos 12–13 cancelada; Virada Inclusiva com Jogos de Libras e Brincar com Sinais 14 Bis. Sem confirmação específica de observatório municipal/Unicamp, não publicar horário inventado."
           ],
           "limitation": "Buscas por MAAS/Pico, planetário/Jean Nicolini e Unicamp sem confirmação adicional específica na resposta. Fazer consulta direta a sites e alternativas para calendário."
         },
@@ -97,7 +101,9 @@
             "https://www.ticketmaster.com.br/event/pre-reserva-bilheteria-sandy-e-junior",
             "https://www.sympla.com.br/evento/virada-astronomica-kids-dezembro-cancelada/3589345",
             "https://mariafumacacampinas.com.br/passagens",
-            "https://www.ingresso.com/cinema/kinoplex-dom-pedro?city=campinas"
+            "https://www.ingresso.com/cinema/kinoplex-dom-pedro?city=campinas",
+            "https://www.eventim.com.br/campaign/edsheeran",
+            "https://www.teatrosantander.com.br/programacao.html"
           ],
           "findings": [
             "Sandy venda geral 3/12 10h; trem especial 5/12 18h, 19/12 18h, 20/12 17h, inteira R$300 e cupom anunciado R$150; 6–12 R$105; até 5 opcional R$65. Data 12/12 consta comunicado antigo, não bilheteria atual; não anunciar disponibilidade. Astro Ingressos citado por prefeitura, disponibilidade deve ser conferida. Eventim/Ingresse ainda precisam consulta específica."
@@ -118,10 +124,16 @@
             "https://www.sescsp.org.br/programacao/interior/",
             "https://www.sescsp.org.br/programacao/a-avo-inventada/",
             "https://www.sescsp.org.br/programacao/cao/",
-            "https://www.ticketmaster.com.br/event/vg-sandy-junior"
+            "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+            "https://www.sescsp.org.br/programacao/a-terra-prometida/",
+            "https://www.sescsp.org.br/programacao/surda_viradainclusiva/",
+            "https://centrocultural.sp.gov.br/agenda/?acp_cat=teatro",
+            "https://www.sescsp.org.br/editorial/sesc-na-virada-inclusiva-2026-inclusao-e-protagonismo-em-destaque/",
+            "https://www.teatrosantander.com.br/programacao.html"
           ],
           "findings": [
-            "Bizet 4/12 20h, 5/6 17h, R$47–290, Municipal; regência Roberto Minczuk, direção João Malatian; exposição Pérolas de Naum até 23/1; Andrea Chénier cancelada, excluir; Kell Smith/Daniel Jobim 5/12 21h R$50–380 Sala São Paulo; Orquestra Jovem 6/12 16h R$30–60; Natal na Sala 12/12 20h R$50; Matinal 13/12 10h50 grátis. Lorca 4/5 LIBRAS, Interior 3/12 Libras, Cão e A Avó Inventada — datas/horários/valores ainda conferir ficha oficial integral. A notícia nova da venda Sandy substitui mera repetição do anúncio anterior."
+            "Bizet 4/12 20h, 5/6 17h, R$47–290, Municipal; regência Roberto Minczuk, direção João Malatian; exposição Pérolas de Naum até 23/1; Andrea Chénier cancelada, excluir; Kell Smith/Daniel Jobim 5/12 21h R$50–380 Sala São Paulo; Orquestra Jovem 6/12 16h R$30–60; Natal na Sala 12/12 20h R$50; Matinal 13/12 10h50 grátis. Lorca 4/5 LIBRAS, Interior 3/12 Libras, Cão e A Avó Inventada — datas/horários/valores ainda conferir ficha oficial integral. A notícia nova da venda Sandy substitui mera repetição do anúncio anterior.",
+            "CCSP 03–05/12 Sócrates, 03–04 Volmir Cordeiro. Sesc Surda, Terra Prometida. Teatro Santander Quebra-Nozes consta na programação; datas via agenda secundária e calendário do teatro, confirmar sessões. Outros teatros não produziram serviço novo inequívoco nesta busca."
           ]
         },
         {
@@ -141,16 +153,21 @@
         {
           "category": "7 cinema/esportes",
           "cities": "Indaiatuba, Campinas, SP",
-          "status": "LIMITADA",
+          "status": "CONSULTADA COM ACHADOS",
           "urls": [
             "https://www.topaziocinemas.com.br/programacao",
             "https://www.ingresso.com/cinema/kinoplex-dom-pedro?city=campinas",
             "https://marconacional.com.br/cinemas/sp/campinas/",
             "https://lnb.com.br/nbb/tabela-de-jogos/",
-            "https://www.paulistano.org.br/noticias/paulistano-conhece-tabela-do-primeiro-turno-do-nbb-caixa-2026-27"
+            "https://www.paulistano.org.br/noticias/paulistano-conhece-tabela-do-primeiro-turno-do-nbb-caixa-2026-27",
+            "https://www.cineuniplex.com.br/campinas/programacao",
+            "https://cinetopazio.topaziocinemas.com.br/detalhes/4093/estreia-03-12-verao-da-lata",
+            "https://www.on.com/pt-br/events/d-on-club-house-nights-sao-paulo-2026-12-05-9f8b7e21",
+            "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
           ],
           "findings": [
-            "Topázio listou datas 3–9/12 e estreias Homem-Aranha (Novo Dia), Noite Ainda Mais Infeliz, Verão da Lata, O Nascimento de Cristo, Tudo Pode Ser Visto; HTML mistura dias, confirmar dia de cada sessão antes de publicar. Ingresso.com Kinoplex lista datas e filmes, mas indexação exibiu 2/12; horários datados de 3/12 em agregador requerem checagem oficial. NBB Paulistano x Pinheiros 5/12 11h Sesi Leopoldina (LNB); clube confirma 5/12, demais ingressos pendentes. Futebol/tênis/vôlei/F1 ainda sem verificação suficiente."
+            "Topázio listou datas 3–9/12 e estreias Homem-Aranha (Novo Dia), Noite Ainda Mais Infeliz, Verão da Lata, O Nascimento de Cristo, Tudo Pode Ser Visto; HTML mistura dias, confirmar dia de cada sessão antes de publicar. Ingresso.com Kinoplex lista datas e filmes, mas indexação exibiu 2/12; horários datados de 3/12 em agregador requerem checagem oficial. NBB Paulistano x Pinheiros 5/12 11h Sesi Leopoldina (LNB); clube confirma 5/12, demais ingressos pendentes. Futebol/tênis/vôlei/F1 ainda sem verificação suficiente.",
+            "Cine Uniplex explicitamente datado 03/12, Topázio Verão da Lata 03/12 e estreia Homem-Aranha 21h15 Polo; Kinoplex IMAX data não inequívoca, sem horários anunciados. On oficial 5/12, confirmação até 2/12; F1 oficial 6/12 17h UTC+4 = 10h BRT."
           ]
         }
       ],
@@ -260,12 +277,15 @@
         "Daniel Caesar show 2/12 cancelado, alerta anterior; vencido.",
         "Mostras centradas em fotografia excluídas.",
         "Trem 12/12 não confirmado na bilheteria atual, não afirmar venda.",
-        "Imagem municipal com crédito mas sem licença explícita não é autorização. Foto FML locomotiva CC BY-SA 2.5 não corresponde ao padrão de licença aceito pelo gate, não usar nem mudar gate."
+        "Imagem municipal com crédito mas sem licença explícita não é autorização. Foto FML locomotiva CC BY-SA 2.5 não corresponde ao padrão de licença aceito pelo gate, não usar nem mudar gate.",
+        "Foto Mangueira original obtida e inspecionada, mas não prova pertinência específica à Velha Guarda Musical anunciada; mantida apenas como destaque textual. Sem direitos frágeis na capa."
       ]
     }
   },
   "photoAcquisition": {
-    "status": "PENDING",
+    "status": "ORIGINAL_BYTES_ACQUIRED_AND_INSPECTED",
+    "run": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47092462446",
+    "commit": "661534e29a344c714a40a535cc32fdf8e836ad16",
     "attempts": [
       {
         "candidate": "sandy-venda",
@@ -283,13 +303,80 @@
         "result": "inacessível; página de licença consultada"
       }
     ],
-    "note": "Nenhum arquivo local aprovado, nem hash. Pautas não aprovadas. Teste de aquisição isolado somente leitura; sem tokens, sem publicação, sem alteração de main. Se falha sistêmica persistir, registrar e parar sem inventar."
+    "files": [
+      {
+        "id": "sandy-venda",
+        "blob": "25e126fd2ec9909ec0654de38df9132ba8595452",
+        "sha256": "a985262dcb5fbe32daad06b9b6eaaf09bd513941b50c3fe42479978388204a19",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sandy_e_Junior_2019_3.jpg",
+        "evidence": "https://commons.wikimedia.org/wiki/File:Sandy_e_Junior_2019_3.jpg",
+        "license": "CC BY 3.0",
+        "job": 144204696155
+      },
+      {
+        "id": "cafe-filosofico",
+        "blob": "4526baff965e0c54bd1a09dbf401b1c838ea548d",
+        "sha256": "0405b0f7f969d64b23155545faa08f31e9a184ef6f3326d629931db6856d0b6c",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ana_Suy.jpg",
+        "evidence": "https://commons.wikimedia.org/wiki/File:Fotografia_de_Gabi_Maistrovicz.jpg",
+        "license": "CC BY 4.0",
+        "job": 144204695996
+      },
+      {
+        "id": "carlos-gomes",
+        "blob": "dfa19a23e6390a2fed46db32a73aea2ac7b5a4cc",
+        "sha256": "cc48496dcaae107c36a85edc68d3d7ffcef4ad9feb79c1540de9b598564af0a9",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/0/05/Carlos_Gomes_portrait%2C_1880.jpg",
+        "evidence": "https://commons.wikimedia.org/wiki/File:Carlos_Gomes_portrait,_1880.jpg",
+        "license": "PUBLIC DOMAIN",
+        "job": 144204695570
+      },
+      {
+        "id": "sinfonica-campinas",
+        "blob": "0e5bb77ea3004e955b9259493a324495391ad737",
+        "sha256": "e1b30ea1c5b69d3ed7b10abaf848fc8a3e85982e554374965cfa19e54d69edf3",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Apresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg",
+        "evidence": "https://commons.wikimedia.org/wiki/File%3AApresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "job": 144204696165
+      }
+    ],
+    "note": "Quatro originais preservados byte a byte, SHA-256 independente conferido; imagens efetivamente inspecionadas em contato de fontes baixadas; fonte autor/licença Sinfônica verificada integralmente (28/06/2025). Candidata Mangueira rejeitada por pertinência específica insuficiente. Revisão final ainda não realizada."
   },
   "html": {
-    "status": "NOT_STARTED"
+    "status": "READY_FOR_QA",
+    "files": [
+      "edicoes/2026-12-03/index.html",
+      "edicoes/2026-12-03/estilo.css",
+      "edicoes/2026-12-03/agenda.js",
+      "edicoes/2026-12-03/dados/edicao-2026-12-03.json",
+      "edicoes/2026-12-03/editorial_gate.json",
+      "edicoes/2026-12-03/materias/sandy-venda/index.html",
+      "edicoes/2026-12-03/assets/sandy-venda.jpg",
+      "edicoes/2026-12-03/materias/cafe-filosofico/index.html",
+      "edicoes/2026-12-03/assets/cafe-filosofico.jpg",
+      "edicoes/2026-12-03/materias/carlos-gomes/index.html",
+      "edicoes/2026-12-03/assets/carlos-gomes.jpg",
+      "edicoes/2026-12-03/materias/sinfonica-campinas/index.html",
+      "edicoes/2026-12-03/assets/sinfonica-campinas.jpg"
+    ],
+    "counts": {
+      "features": 3,
+      "news": 1,
+      "highlights": 8,
+      "agenda": 30,
+      "cinema": 6,
+      "sports": 3,
+      "radar": 4,
+      "routes": 2
+    },
+    "home": "index.html",
+    "note": "Draft isolado; ainda não aprovado."
   },
   "qa": {
-    "status": "NOT_RUN"
+    "status": "PENDING_CI",
+    "a01Pinned": "2c6050d33191b1e9416e8161f4cfacc530dd4a41",
+    "gatePinned": "51714289c11ce4236003f5c19e8a39ed33a1d574"
   },
   "distribution": {
     "status": "NOT_ENQUEUED"

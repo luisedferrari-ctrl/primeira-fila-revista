@@ -1,0 +1,31 @@
+name: ENTRESSALA - COR05 edition evidence
+on:
+  push:
+    branches: [entressala-edicao-2026-12-03]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.1.0
+      - name: Run pinned COR05 gate
+        run: |
+          mkdir -p cor05-results
+          echo "$GITHUB_SHA" > cor05-results/commit.txt
+          python controle/cor05/editorial_gate.py --root edicoes/2026-12-03 --packet edicoes/2026-12-03/editorial_gate.json --preview --out cor05-results/preview.json
+          if python -c "import json,sys; sys.exit(0 if 'review' in json.load(open('edicoes/2026-12-03/editorial_gate.json')) else 1)"; then
+            python controle/cor05/editorial_gate.py --root edicoes/2026-12-03 --packet edicoes/2026-12-03/editorial_gate.json --out cor05-results/review.json
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cor05-${{ github.sha }}
+          path: cor05-results/
+          retention-days: 30

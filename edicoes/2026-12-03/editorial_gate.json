@@ -1,0 +1,142 @@
+{
+  "version": "entressala-cor05-v1",
+  "id": "EC-2026-12-03",
+  "channel": "revista",
+  "edition_manifest": "dados/edicao-2026-12-03.json",
+  "index": "index.html",
+  "cover_id": "sandy-venda",
+  "units": [
+    {
+      "id": "sandy-venda",
+      "page": "materias/sandy-venda/index.html",
+      "class": "radar",
+      "subject": "Sandy & Junior: a hora de decidir",
+      "sources": [
+        "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+        "https://nubankparque.com/sandy-e-junior/",
+        "https://www.ticketmaster.com.br/event/pre-reserva-bilheteria-sandy-e-junior"
+      ],
+      "checked_at": "2026-12-03",
+      "service": "Venda geral 03/12 às 10h, pelo canal Ticketmaster. Na bilheteria física, 03/12 exige pré-reserva; consulte regras, preços e disponibilidade no canal oficial.",
+      "kind": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sandy_e_Junior_2019_3.jpg",
+      "source_key": "https://commons.wikimedia.org/wiki/File:Sandy_e_Junior_2019_3.jpg",
+      "source_file": "assets/sandy-venda.jpg",
+      "source_sha256": "a985262dcb5fbe32daad06b9b6eaaf09bd513941b50c3fe42479978388204a19",
+      "final_file": "assets/sandy-venda.jpg",
+      "final_sha256": "a985262dcb5fbe32daad06b9b6eaaf09bd513941b50c3fe42479978388204a19",
+      "depicts": "Sandy e Junior em estúdio, conforme descrição da fonte.",
+      "subject_specific": true,
+      "context": "Arquivo, 2019: registro da dupla em estúdio, extraído de vídeo licenciado; não é foto da turnê de 2027.",
+      "archive": true,
+      "rights": {
+        "license": "CC BY 3.0",
+        "holder": "Cartão ELO",
+        "credit": "Cartão ELO / Wikimedia Commons — CC BY 3.0",
+        "evidence_url": "https://commons.wikimedia.org/wiki/File:Sandy_e_Junior_2019_3.jpg",
+        "channels": [
+          "revista"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "cafe-filosofico",
+      "page": "materias/cafe-filosofico/index.html",
+      "class": "event",
+      "subject": "Um vocabulário para o que sentimos",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/campinas-tem-concertos-cafe-filosofico-e-encontro-sobre-patrimonio-cultural-nesta-semana-155751"
+      ],
+      "checked_at": "2026-12-03",
+      "service": "Gratuito; retirada via Astro Ingressos desde 02/12 às 12h, limite de dois por CPF. Transmissão pelo YouTube do Café Filosófico CPFL. Confirme disponibilidade.",
+      "kind": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ana_Suy.jpg",
+      "source_key": "https://commons.wikimedia.org/wiki/File:Fotografia_de_Gabi_Maistrovicz.jpg",
+      "source_file": "assets/cafe-filosofico.jpg",
+      "source_sha256": "0405b0f7f969d64b23155545faa08f31e9a184ef6f3326d629931db6856d0b6c",
+      "final_file": "assets/cafe-filosofico.jpg",
+      "final_sha256": "0405b0f7f969d64b23155545faa08f31e9a184ef6f3326d629931db6856d0b6c",
+      "depicts": "Retrato de Ana Suy, identificado pela fotógrafa na fonte.",
+      "subject_specific": true,
+      "context": "Arquivo, 11/03/2025: retrato de Ana Suy, uma das participantes; não é foto da palestra.",
+      "archive": true,
+      "rights": {
+        "license": "CC BY 4.0",
+        "holder": "Gabi Maistrovicz",
+        "credit": "Gabi Maistrovicz / Wikimedia Commons — CC BY 4.0",
+        "evidence_url": "https://commons.wikimedia.org/wiki/File:Fotografia_de_Gabi_Maistrovicz.jpg",
+        "channels": [
+          "revista"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "carlos-gomes",
+      "page": "materias/carlos-gomes/index.html",
+      "class": "event",
+      "subject": "Uma valsa de Carlos Gomes reencontra Campinas",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/sinfonica-da-unicamp-celebra-os-60-anos-da-universidade-com-concerto-gratuito-em-campinas-155637",
+        "https://campinas.sp.gov.br/noticias/campinas-tem-concertos-cafe-filosofico-e-encontro-sobre-patrimonio-cultural-nesta-semana-155751"
+      ],
+      "checked_at": "2026-12-03",
+      "service": "Entrada gratuita; regência Cinthia Alireti. Lançamento do álbum comemorativo Música e Memória. Confirme acesso e lotação no comunicado.",
+      "kind": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Carlos_Gomes_portrait%2C_1880.jpg",
+      "source_key": "https://commons.wikimedia.org/wiki/File:Carlos_Gomes_portrait,_1880.jpg",
+      "source_file": "assets/carlos-gomes.jpg",
+      "source_sha256": "cc48496dcaae107c36a85edc68d3d7ffcef4ad9feb79c1540de9b598564af0a9",
+      "final_file": "assets/carlos-gomes.jpg",
+      "final_sha256": "cc48496dcaae107c36a85edc68d3d7ffcef4ad9feb79c1540de9b598564af0a9",
+      "depicts": "Retrato histórico de Carlos Gomes, conforme identificação do acervo.",
+      "subject_specific": true,
+      "context": "Arquivo, 1880: retrato histórico do compositor; não é foto da Orquestra Sinfônica da Unicamp.",
+      "archive": true,
+      "rights": {
+        "license": "PUBLIC DOMAIN",
+        "holder": "Autor desconhecido — acervo histórico",
+        "credit": "Autor desconhecido / Galeria de Fotos de Carlos Gomes / Wikimedia Commons — domínio público",
+        "evidence_url": "https://commons.wikimedia.org/wiki/File:Carlos_Gomes_portrait,_1880.jpg",
+        "channels": [
+          "revista"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "sinfonica-campinas",
+      "page": "materias/sinfonica-campinas/index.html",
+      "class": "event",
+      "subject": "Mozart e Borodin, duas escalas de emoção",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589",
+        "https://campinas.sp.gov.br/noticias/campinas-tem-concertos-cafe-filosofico-e-encontro-sobre-patrimonio-cultural-nesta-semana-155751"
+      ],
+      "checked_at": "2026-12-03",
+      "service": "R$30 inteira e R$15 meia, via Astro Ingressos. Regência Martin Jorge; solista Gabriela Queiroz. Confirme disponibilidade.",
+      "kind": "photo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Apresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg",
+      "source_key": "https://commons.wikimedia.org/wiki/File%3AApresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg",
+      "source_file": "assets/sinfonica-campinas.jpg",
+      "source_sha256": "e1b30ea1c5b69d3ed7b10abaf848fc8a3e85982e554374965cfa19e54d69edf3",
+      "final_file": "assets/sinfonica-campinas.jpg",
+      "final_sha256": "e1b30ea1c5b69d3ed7b10abaf848fc8a3e85982e554374965cfa19e54d69edf3",
+      "depicts": "Palco, músicos da Sinfônica de Campinas e público na apresentação junina documentada pelo autor.",
+      "subject_specific": true,
+      "context": "Arquivo, 28/06/2025: apresentação junina da Sinfônica de Campinas no Taquaral, sob outra regência; não é foto do concerto de dezembro de 2026.",
+      "archive": true,
+      "rights": {
+        "license": "CC BY-SA 4.0",
+        "holder": "MPMrocha",
+        "credit": "MPMrocha / Wikimedia Commons — CC BY-SA 4.0",
+        "evidence_url": "https://commons.wikimedia.org/wiki/File%3AApresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg",
+        "channels": [
+          "revista"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    }
+  ]
+}
