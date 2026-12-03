@@ -129,11 +129,15 @@
             "https://www.sescsp.org.br/programacao/surda_viradainclusiva/",
             "https://centrocultural.sp.gov.br/agenda/?acp_cat=teatro",
             "https://www.sescsp.org.br/editorial/sesc-na-virada-inclusiva-2026-inclusao-e-protagonismo-em-destaque/",
-            "https://www.teatrosantander.com.br/programacao.html"
+            "https://www.teatrosantander.com.br/programacao.html",
+            "https://campinas.sp.gov.br/noticias/ana-suy-e-christian-dunker-participam-de-encontro-gratuito-no-centro-de-convivencia-155710",
+            "https://institutocpfl.org.br/agenda/",
+            "https://www.ciddic.unicamp.br/ciddic/concerto-de-lancamento-do-album-unicamp-60-anos-musica-e-memoria-celebra-compositores-da-casa-no-teatro-de-arena/"
           ],
           "findings": [
             "Bizet 4/12 20h, 5/6 17h, R$47–290, Municipal; regência Roberto Minczuk, direção João Malatian; exposição Pérolas de Naum até 23/1; Andrea Chénier cancelada, excluir; Kell Smith/Daniel Jobim 5/12 21h R$50–380 Sala São Paulo; Orquestra Jovem 6/12 16h R$30–60; Natal na Sala 12/12 20h R$50; Matinal 13/12 10h50 grátis. Lorca 4/5 LIBRAS, Interior 3/12 Libras, Cão e A Avó Inventada — datas/horários/valores ainda conferir ficha oficial integral. A notícia nova da venda Sandy substitui mera repetição do anúncio anterior.",
-            "CCSP 03–05/12 Sócrates, 03–04 Volmir Cordeiro. Sesc Surda, Terra Prometida. Teatro Santander Quebra-Nozes consta na programação; datas via agenda secundária e calendário do teatro, confirmar sessões. Outros teatros não produziram serviço novo inequívoco nesta busca."
+            "CCSP 03–05/12 Sócrates, 03–04 Volmir Cordeiro. Sesc Surda, Terra Prometida. Teatro Santander Quebra-Nozes consta na programação; datas via agenda secundária e calendário do teatro, confirmar sessões. Outros teatros não produziram serviço novo inequívoco nesta busca.",
+            "Rechecagem cruzada: CPFL confirma Ana Suy/Dunker 03/12 19h, prefeitura notícia específica confirma retirada; CIDDIC Unicamp confirma concerto, álbum e partitura. Prefeitura indexada confirma Mozart/Borodin, regência e serviço."
           ]
         },
         {
@@ -371,7 +375,7 @@
       "routes": 2
     },
     "home": "index.html",
-    "note": "Draft isolado; ainda não aprovado."
+    "note": "Corrigida data de encerramento da História Fóssil e ordenação da agenda por período/data inicial; acrescentadas fontes primárias adicionais. QA deve ser do novo commit."
   },
   "qa": {
     "status": "PENDING_CI",
