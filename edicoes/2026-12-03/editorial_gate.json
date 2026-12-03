@@ -141,5 +141,24 @@
         "checked_at": "2026-12-03"
       }
     }
-  ]
+  ],
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47093824180",
+    "checked_at": "2026-12-03T08:16:23-03:00",
+    "findings": {
+      "facts": "Conferidos Ticketmaster/Nubank Parque, Prefeitura Campinas/CPFL, Unicamp CIDDIC e Sinfônica municipal; venda geral é fato novo em 03/12. Rechecagem adicional Quebra-Nozes: https://bileto.sympla.com.br/event/124301 confirma datas 12,13,17–23/12, 16h/20h, R$25–250. Pesquisa das sete categorias registrada, cobertura astronômica e IMAX parcial e cancelamentos excluídos.",
+      "rights": "Páginas de origem Wikimedia Commons verificadas: Cartão ELO CC BY 3.0; Gabi Maistrovicz CC BY 4.0 (VRT); Carlos Gomes 1880 domínio público; MPMrocha CC BY-SA 4.0. Quatro originais recuperados via CI 47092462446, hashes SHA-256 conferidos e créditos/licenças visíveis; imagem Mangueira rejeitada por pertinência insuficiente.",
+      "subject": "Quatro fotografias reais específicas e contextualizadas: dupla em estúdio 2019, retrato Ana Suy 2025, retrato histórico Carlos Gomes 1880, apresentação da mesma Sinfônica Campinas 2025 sob outra regência. Todas explicitamente de arquivo; nenhuma apresentada como registro do evento futuro. Foto da Sinfônica distante, mas pertinente e identificada.",
+      "visual": "A01 real Chromium run 47093824180, artefato 15713011996: PASS 146 verificações sem falhas, controles positivos/negativos, 5 páginas em 390 e 1440, imagens carregadas, navegação/filtros/overflow. Inspeção efetiva de capa, índice integral e quatro artigos em ambas larguras: legíveis, sem cortes observados, créditos visíveis. Oito capturas das matérias idênticas às do ensaio preliminar por SHA.",
+      "service": "Conferidos datas/horários/locais, valores quando publicados, canais oficiais e ressalvas de lotação. Agenda 35 entradas, 6 cinema com sessões datadas, 3 esporte, 5 radar, 2 roteiros, 9 destaques. Sem inventar estoque; omitidos horários IMAX sem data inequívoca, cancelamentos e programas científicos sem confirmação específica.",
+      "dedupe": "Main dfb305d595d54cbbf129979f03c329943ada32bb sem edição de 03/12; conferidas pastas Drive 01/02/03 e Gmail sem EC-D. Alerta antigo malformado EC-2026-12-01-A1656 separado, não alterado. Agenda deduplicada, remissões de radar não são atrações adicionais; Sandy agora abertura de venda."
+    },
+    "package_sha256": "62f57d20014745c5a6193fc63bff61b052182f8de80ae448462e3c42c755fdf1",
+    "metadata_sha256": "09579addb74ec368be1c8ffc8458aa93f885f3a6052ec8f3d2104b8569425f84",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47093824180",
+    "browser_commit": "b478f2bbc787f4526ddcafba66f7b078fe0203bb"
+  }
 }
