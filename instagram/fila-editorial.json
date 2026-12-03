@@ -608,7 +608,7 @@
         "reviewer_type": "assistant",
         "reviewer": "ChatGPT",
         "decision": "APPROVED",
-        "checked_at": "2026-12-03T09:10:00-03:00",
+        "checked_at": "2026-12-03T09:09:00-03:00",
         "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS/QA-PREVIEW.json",
         "facts_checked": true,
         "rights_evidence_checked": true,
