@@ -22,6 +22,7 @@ from urllib.parse import quote, urlsplit, urlunsplit
 
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
+from editorial_origin import validate_origin_shape
 from editorial_option_b import (
     is_option_b_post, validate_option_b_post, validate_option_b_slide,
     validate_news_service, slide_service, draw_news_first_card,
@@ -404,13 +405,7 @@ def validate(post):
         raise ValueError('Instagram caption too long: ' + post['id'])
     fresh = is_new_post(post)
     if fresh:
-        edition = str(post.get('source_edition_id') or '')
-        article = str(post.get('source_article_url') or '')
-        if not re.fullmatch(r'EC-\d{4}-\d{2}-\d{2}', edition):
-            raise ValueError('Source edition ID missing or invalid: ' + post['id'])
-        origin = 'https://primeira-fila-revista.pages.dev/edicoes/{}/'.format(edition[3:])
-        if not article.startswith(origin) or article == origin:
-            raise ValueError('Source edition article URL missing or mismatched: ' + post['id'])
+        validate_origin_shape(post)
         if not post.get('verified_at') or not post.get('valid_through_local_date') or not post.get('factual_sources'):
             raise ValueError('Verified source, expiry and fact-check are required: ' + post['id'])
         validate_social_service(post)

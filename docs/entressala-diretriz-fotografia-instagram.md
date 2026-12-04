@@ -106,3 +106,6 @@ Não criar posts retroativos, agendamentos nem alterar os registros históricos 
 Lei 9.610/1998, arts. 29 e 79: https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html  
 Manual do Senado: https://www12.senado.leg.br/manualdecomunicacao/guia-de-direitos-autorais  
 Fotos CC: https://commons.wikimedia.org/wiki/File:Eddie_Vedder_2018.jpg ; https://commons.wikimedia.org/wiki/File:Racionais_MC%27s_(12197937363).jpg ; https://commons.wikimedia.org/wiki/File:Estação_Cultura_Campinas.jpg
+
+## Origem editorial — revisão prospectiva de 04/12/2026
+Após integração e verificação dos gates, a última edição publicada pode fornecer tanto matérias de página própria como destaques formalmente PUBLISHED, com ID e prova no HTML. Avaliar todas as alternativas relevantes antes de bloquear; não usar pauta externa à edição. A regra não muda direitos de Instagram, autenticidade, unicidade, serviço, CTA ou QA.

@@ -192,6 +192,16 @@
           "format": "date-time"
         }
       }
+    },
+    "source_item_kind": {
+      "enum": [
+        "article",
+        "highlight"
+      ]
+    },
+    "source_item_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
     }
   },
   "allOf": [
@@ -213,7 +223,7 @@
         ],
         "properties": {
           "origin_id": {
-            "pattern": "^edition:EC-20[0-9]{2}-[0-9]{2}-[0-9]{2}:article:.+"
+            "pattern": "^edition:EC-20[0-9]{2}-[0-9]{2}-[0-9]{2}:(?:article|highlight):.+$"
           }
         }
       }
@@ -257,6 +267,62 @@
         "required": [
           "qa"
         ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "source_item_kind": {
+            "const": "highlight"
+          }
+        },
+        "required": [
+          "source_item_kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "source_item_id",
+          "source_edition_id",
+          "source_article_url"
+        ],
+        "properties": {
+          "publication_channel": {
+            "const": "regular"
+          },
+          "origin_id": {
+            "pattern": "^edition:EC-20[0-9]{2}-[0-9]{2}-[0-9]{2}:highlight:[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "publication_channel": {
+            "const": "regular"
+          }
+        },
+        "required": [
+          "publication_channel"
+        ],
+        "not": {
+          "properties": {
+            "source_item_kind": {
+              "const": "highlight"
+            }
+          },
+          "required": [
+            "source_item_kind"
+          ]
+        }
+      },
+      "then": {
+        "properties": {
+          "origin_id": {
+            "pattern": "^edition:EC-20[0-9]{2}-[0-9]{2}-[0-9]{2}:article:.+$"
+          }
+        }
       }
     }
   ],

@@ -10,6 +10,8 @@ on:
       - 'instagram/editorial_option_b.py'
       - 'instagram/pipeline_preflight.py'
       - 'instagram/test_pipeline_preflight.py'
+      - 'instagram/editorial_origin.py'
+      - 'instagram/test_editorial_origin.py'
   schedule:
     - cron: '27 15 * * *' # fallback existente, 12:27 BRT
 permissions:
@@ -50,12 +52,12 @@ jobs:
           done
       - name: Validar sintaxe e manifests editoriais
         run: |
-          python -m py_compile instagram/render_social.py instagram/pipeline_preflight.py
+          python -m py_compile instagram/render_social.py instagram/pipeline_preflight.py instagram/editorial_origin.py
           python -m json.tool instagram/fila-editorial.json > /dev/null
           python -m json.tool instagram/image-history.json > /dev/null
       - name: Testes de politica e origem sem rede
         run: python -m unittest discover -s instagram -p 'test_*.py' -v
-      - name: Exigir pauta do dia e materia da ultima edicao publicada
+      - name: Exigir pauta do dia e item da ultima edicao publicada
         run: python instagram/pipeline_preflight.py --source-root canonical-source --manifest instagram/fila-editorial.json
       - name: Renderizar fotografias autorizadas com protecao antirreuso
         run: python instagram/render_social.py

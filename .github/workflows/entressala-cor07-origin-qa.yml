@@ -1,0 +1,43 @@
+name: ENTRESSALA - COR07 origem e direitos (somente leitura)
+on:
+  push:
+    branches: [entressala-cor07-origem-direitos-20261204]
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: b94ea744a378183e7d2cc1ab6e93b512414ba290
+          path: canonical-source
+          sparse-checkout: edicoes
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install --disable-pip-version-check pillow requests
+      - name: Suite social completa sem publicacao
+        run: python -m unittest discover -s instagram -p 'test_*.py' -v
+      - name: Suite COR05 completa sem publicacao
+        run: python -m unittest discover -s controle/cor05 -p 'test_*.py' -v
+      - name: Validar codigo versionado Apps Script sem APIs
+        run: node instagram/test_source_origin.js
+      - name: Reproduzir inventario real de 03-12 sem fila nem envio
+        run: |
+          PYTHONPATH=instagram python - <<'PY'
+          from pipeline_preflight import latest_edition
+          e=latest_edition('canonical-source','2026-12-04')
+          assert e['id']=='EC-2026-12-03', e
+          assert len(e['articles'])==4 and len(e['highlights'])==9, e
+          assert not e['excluded_highlights'], e
+          print('REAL_EDITION_REPLAY_OK', e)
+          PY

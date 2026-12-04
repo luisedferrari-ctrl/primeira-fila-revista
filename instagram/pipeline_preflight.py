@@ -5,7 +5,7 @@ import pathlib
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
-SITE = 'https://primeira-fila-revista.pages.dev'
+from editorial_origin import SITE, highlight_registry, validate_origin_membership
 
 
 def latest_edition(root, today):
@@ -27,8 +27,10 @@ def latest_edition(root, today):
         articles = sorted(p.parent.name for p in (path.parents[1] / 'materias').glob('*/index.html'))
         if not articles:
             raise ValueError('Published edition has no articles: ' + day)
+        highlights, excluded = highlight_registry(data, (path.parents[1] / 'index.html').read_text(encoding='utf-8'), articles, data['publicUrl'])
         editions.append({'id': data['id'], 'date': day, 'url': data['publicUrl'],
-                         'publication_evidence': data['publicationEvidence'], 'articles': articles})
+                         'publication_evidence': data['publicationEvidence'], 'articles': articles,
+                         'highlights': highlights, 'excluded_highlights': excluded})
     if not editions:
         raise ValueError('NO_PUBLISHED_EDITION_IN_MAIN: source unavailable or no eligible edition; never infer from Instagram queue')
     return max(editions, key=lambda item: item['date'])
@@ -42,11 +44,7 @@ def inspect_queue(manifest, edition, today):
     if len(candidates) != 1:
         raise ValueError('EDITORIAL_BLOCKED: expected one approved candidate for ' + today + ', found ' + str(len(candidates)))
     p = candidates[0]
-    if p.get('source_edition_id') != edition['id']:
-        raise ValueError('Candidate does not use latest published edition in main')
-    allowed = {edition['url'] + 'materias/' + slug + '/' for slug in edition['articles']}
-    if p.get('source_article_url') not in allowed:
-        raise ValueError('Candidate source article is not present in main')
+    validate_origin_membership(p, edition)
     checked = date.fromisoformat(p['verified_at'])
     age = (date.fromisoformat(today) - checked).days
     if not 0 <= age <= 2 or p['valid_through_local_date'] < today:

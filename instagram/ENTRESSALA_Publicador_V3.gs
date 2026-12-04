@@ -42,15 +42,32 @@ function eV3Encontrar_(id) {
   if (!p) throw new Error('Post ausente do manifesto: ' + id);
   return p;
 }
+function eV3ValidarOrigemEditorial_(post) {
+  const edition = post.source_edition_id;
+  const url = post.source_article_url;
+  if (typeof edition !== 'string' || typeof url !== 'string' || !/^EC-\d{4}-\d{2}-\d{2}$/.test(edition)) return false;
+  const base = 'https://primeira-fila-revista.pages.dev/edicoes/' + edition.slice(3) + '/';
+  const kind = post.source_item_kind === undefined ? 'article' : post.source_item_kind;
+  const sid = post.source_item_id;
+  const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+  if (kind === 'article') {
+    const prefix = base + 'materias/';
+    if (!url.startsWith(prefix) || !url.endsWith('/')) return false;
+    const id = url.slice(prefix.length, -1);
+    return slug.test(id) && (sid == null || sid === id);
+  }
+  if (kind === 'highlight' && typeof sid === 'string' && slug.test(sid)) {
+    return url === base + '#destaques' || url === base + '#destaque-' + sid;
+  }
+  return false;
+}
+
 function eV3VerificarMidias_(post) {
   if (!post.approved || !post.eligibleForScheduling || post.assetsReady!==true) throw new Error('Post não autorizado ou imagens não renderizadas: ' + post.id);
   if (!post.verified_at || !post.publish_local_date || !post.valid_through_local_date || !post.factual_sources?.length) throw new Error('Sem fontes, prazo ou revisão: ' + post.id);
   if (post.publish_local_date >= '2026-11-19') {
-    const edition=String(post.source_edition_id || '');
-    const article=String(post.source_article_url || '');
-    const prefix='https://primeira-fila-revista.pages.dev/edicoes/'+edition.slice(3)+'/materias/';
-    if (!/^EC-\d{4}-\d{2}-\d{2}$/.test(edition) || !article.startsWith(prefix) || article===prefix) {
-      throw new Error('Post sem vínculo verificável com a matéria da edição regular: ' + post.id);
+    if (!eV3ValidarOrigemEditorial_(post)) {
+      throw new Error('Post sem vínculo verificável com a pauta da edição regular: ' + post.id);
     }
     if (post.date_city_visible !== true || post.image_uniqueness_checked !== true ||
         (post.publish_local_date >= '2026-11-23' && post.newsfirst_option_b_checked !== true)) {
