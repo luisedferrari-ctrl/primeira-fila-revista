@@ -1,0 +1,52 @@
+name: ENTRESSALA - COR07 permalinks (read only)
+on:
+  push:
+    branches: [entressala-cor07-permalinks-20261204]
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: b94ea744a378183e7d2cc1ab6e93b512414ba290
+          path: canonical-source
+          sparse-checkout: edicoes
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install pillow requests playwright==1.51.0
+      - name: Existing and new gates
+        run: |
+          python -m unittest discover -s instagram -p 'test_*.py' -v
+          python -m unittest discover -s controle/cor05 -p 'test_*.py' -v
+          node instagram/test_legacy_publisher_origin.js
+      - name: Real edition replay
+        run: |
+          cp -r controle/cor07/permalinks/2026-12-03/materias/destaque-* canonical-source/edicoes/2026-12-03/materias/
+          python instagram/editorial_origin.py --edition-root canonical-source/edicoes/2026-12-03 --check
+          PYTHONPATH=instagram python - <<'PY'
+          from pipeline_preflight import latest_edition
+          e=latest_edition('canonical-source','2026-12-04')
+          assert e['id']=='EC-2026-12-03' and len(e['articles'])==4 and len(e['highlights'])==9 and not e['excluded_highlights'],e
+          print('REAL_EDITION_REPLAY_OK 4 + 9',e)
+          PY
+      - name: Browser QA
+        run: |
+          python -m playwright install --with-deps chromium
+          python controle/cor07/qa_permalinks.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cor07-permalink-qa-${{ github.sha }}
+          path: cor07-results/
+          retention-days: 30
