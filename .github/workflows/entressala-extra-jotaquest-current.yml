@@ -1,0 +1,29 @@
+name: ENTRESSALA - Jota Quest official current photo
+on:
+  push:
+    branches: [entressala-extra-20261204-jotaquest-atual]
+    paths:
+      - 'instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/render-current.py'
+      - '.github/workflows/entressala-extra-jotaquest-current.yml'
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: entressala-extra-20261204-jotaquest-atual
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --disable-pip-version-check pillow requests
+      - run: python instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/render-current.py
+      - name: Save actual photo and mobile preview
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add instagram/assets/ENTRESSALA-EXTRA-20261204-JOTA-QUEST instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/QA-PREVIEW-CURRENT.json instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/hashes-current.json
+          git commit -m 'build: current official release photo or documented CC0 alternative'
+          git push origin HEAD:entressala-extra-20261204-jotaquest-atual
