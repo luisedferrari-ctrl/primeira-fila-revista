@@ -1,7 +1,7 @@
-# Fotografia real de arquivo — Jota Quest
-Rogério Flausino no Brasília Music Festival, 26/09/2003. Marcello Casal Jr./Agência Brasil. CC BY 3.0 Brasil. Fotografia de arquivo, não é registro do show de dezembro de 2026. Corte, gradiente e diagramação ENTRESSALA.
-Fonte: https://commons.wikimedia.org/wiki/File:Rogerio_flausino.jpeg
-Licença: https://creativecommons.org/licenses/by/3.0/br/
-SHA-1 original: 6eeac9737d8588af4d8802d454c18991c30d1d1b
-SHA-256 original: 032691a37ab3fa72e2585f6a39bf7b208ed147a05f6a64609fb2b5ae65325f81
-SHA-256 final: 5cc89f894ddd285a59663bd7ca088b11679465b51d3da1f67e15e6221e2b6226
+# Fotografia real
+DIVULGAÇÃO OFICIAL • Prefeitura de Indaiatuba • 30/11/2026
+Fonte original: https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/
+URL: https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg
+Foto redimensionada proporcionalmente; texto fora da fotografia. Não é registro do show futuro em Indaiatuba.
+SHA-256 original: 55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67
+SHA-256 final: 1220cc03479e5af3d4ea37f1c0215e8d7efec649912ebfd8b39d60b5a3526cbe

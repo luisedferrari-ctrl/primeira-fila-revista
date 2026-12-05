@@ -1,0 +1,26 @@
+{
+  "id": "ENTRESSALA-EXTRA-20261204-JOTA-QUEST",
+  "variant": "press",
+  "source_url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+  "source_page": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+  "source_image_id": "press:indaiatuba:release-1282:stg_7844",
+  "credit": "DIVULGAÇÃO OFICIAL • Prefeitura de Indaiatuba • 30/11/2026",
+  "source_sha1": "0135b6e255ffe1210c19d4cce0d4db7d5bd6a196",
+  "source_sha256": "55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67",
+  "source_size": [
+    1500,
+    999
+  ],
+  "final_sha256": "1220cc03479e5af3d4ea37f1c0215e8d7efec649912ebfd8b39d60b5a3526cbe",
+  "final_size": [
+    1080,
+    1350
+  ],
+  "attempts": [
+    {
+      "source": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+      "result": "downloaded official release image"
+    }
+  ],
+  "photo_transform": "proportional resize only; no crop or overlays"
+}
