@@ -106,6 +106,19 @@
       "publish_local_date": "2026-12-03",
       "source_image_sha256": "e1b30ea1c5b69d3ed7b10abaf848fc8a3e85982e554374965cfa19e54d69edf3",
       "channel": "Buffer"
+    },
+    "press:indaiatuba:release-1282:stg_7844": {
+      "post_id": "ENTRESSALA-EXTRA-20261204-JOTA-QUEST",
+      "publish_local_date": "2026-12-04",
+      "channel": "Metricool",
+      "status": "METRICOOL_PUBLISHED",
+      "source_image_sha256": "55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67",
+      "final_sha256": "1220cc03479e5af3d4ea37f1c0215e8d7efec649912ebfd8b39d60b5a3526cbe",
+      "metricool_uuid": "-7974906054878016990",
+      "metricool_id": 454897722,
+      "public_url": "https://www.instagram.com/p/Dgi95KRCAjQ/",
+      "incident": "PRE_GATE_SUBMISSION",
+      "approval_digest": null
     }
   },
   "visual_hashes": {

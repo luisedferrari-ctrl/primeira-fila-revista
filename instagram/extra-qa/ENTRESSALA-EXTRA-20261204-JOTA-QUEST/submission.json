@@ -1,0 +1,37 @@
+{
+  "post_id": "ENTRESSALA-EXTRA-20261204-JOTA-QUEST",
+  "status": "METRICOOL_PUBLISHED",
+  "incident": "PRE_GATE_SUBMISSION",
+  "approval_digest": null,
+  "pre_submission_gate_executed": false,
+  "notes": "Publicação anterior à implantação COR08, feita sem execução do gate final. Registro retrospectivo factual, não constitui aprovação retroativa. Nenhuma republicação. A imagem pública efetiva não foi baixada do Instagram para comparar bytes.",
+  "source_image_id": "press:indaiatuba:release-1282:stg_7844",
+  "source_image_sha256": "55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67",
+  "final_sha256": "1220cc03479e5af3d4ea37f1c0215e8d7efec649912ebfd8b39d60b5a3526cbe",
+  "approved_candidate_commit": null,
+  "asset_commit": "5a74cb8516bcb79463e464a3ac032fa5634353ca",
+  "media_url": "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/5a74cb8516bcb79463e464a3ac032fa5634353ca/instagram/assets/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/01.jpg",
+  "source_page": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+  "credit": "DIVULGAÇÃO OFICIAL • Prefeitura de Indaiatuba • 30/11/2026",
+  "express_permission": false,
+  "receipt": {
+    "id": 454897722,
+    "uuid": "-7974906054878016990",
+    "status": "PUBLISHED",
+    "public_url": "https://www.instagram.com/p/Dgi95KRCAjQ/",
+    "planner_url": "https://app.metricool.com/planner/calendar?blogId=8230360&openWithPostUuid=-7974906054878016990",
+    "publicationDate": {
+      "dateTime": "2026-12-04T21:14:00",
+      "timezone": "America/Sao_Paulo"
+    },
+    "media": [
+      "https://static.metricool.com/planner/202612/8230360-file-8465608210838477879.jpeg"
+    ],
+    "autoPublish": true
+  },
+  "remediation": {
+    "cor08_commit": "33970efb1224d47b7b96dd16620f5dcc440a37c9",
+    "qa_run": 47453112743,
+    "future_gate_required": true
+  }
+}
