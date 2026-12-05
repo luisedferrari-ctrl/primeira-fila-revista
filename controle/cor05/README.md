@@ -22,3 +22,6 @@ Contrato comum: rights {license:"OFFICIAL PRESS RELEASE", evidence_url, source_i
 
 ## COR09 — revista, a partir de 10/12/2026
 A política canônica incorpora um segundo denominador obrigatório (features + news + highlights), preservando o denominador histórico COR05 e os permalinks COR07. Copiar revista_visual.py ao lado dos quatro módulos COR05 do mesmo commit. Preparar visual_gate.json e email-preview.html conforme [contrato COR09](../cor09/README.md). Rodar COR05 --preview, A01 e QA real dos screenshots inclusive e-mail; preencher review COR09 primeiro, depois recalcular o digest COR05 e emitir sua revisão. Falha estrutural ou estética bloqueia a edição. Não altera regular ou Metricool.
+
+### COR09.1 — gate v2 de densidade reforçada
+Para revista a partir de 10/12, o módulo revista_visual.py exige 100% features + news, ceil(90% dos highlights), e mantém o piso global de 80%; com 4 + 9, exige 13. Meta 13–15 fotos, nota específica obrigatória se universo <13, e-mail mínimo 3 (meta 4). Visual_gate.json version=entressala-cor09-v2. Os demais módulos, direitos, A01, QA, C02 e smoke permanecem. Consultar política canônica e pinar o commit que passar CI. Não usar o protótipo de 03/12 como aprovação.

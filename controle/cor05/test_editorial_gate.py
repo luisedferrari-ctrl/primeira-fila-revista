@@ -43,6 +43,13 @@ class GateTest(unittest.TestCase):
         r=check(self.packet,self.root,require_review=False)
         self.assertEqual(r["verdict"],"PASS_PREVIEW_STRUCTURE",r)
         self.assertEqual((r["photo_count"],r["minimum"],r["denominator"]),(4,4,5))
+    def test_prospective_cor09_cannot_be_skipped(self):
+        self.packet["id"]="EC-2026-12-10"
+        p=self.root/"edition.json"
+        data=json.loads(p.read_text()); data["id"]=self.packet["id"]; p.write_text(json.dumps(data))
+        result=check(self.packet,self.root,require_review=False)
+        self.assertEqual(result["verdict"],"BLOCKED")
+        self.assertIn("COR09_INPUT_INVALID",[x["code"] for x in result["errors"]])
     def test_omitted_unit(self):
         self.packet["units"].pop()
         self.code(self.packet,"DENOMINATOR_MISMATCH")

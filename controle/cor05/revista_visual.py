@@ -8,7 +8,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 
-VERSION = "entressala-cor09-v1"
+VERSION = "entressala-cor09-v2"
 FINDINGS = ("cover", "density_rhythm", "hierarchy", "image_quality", "mobile", "desktop", "email", "email_rights")
 PHOTO = {"photo", "authorized_photo", "authentic_artwork"}
 SITE = "https://primeira-fila-revista.pages.dev"
@@ -91,12 +91,13 @@ def check_visual(root, meta, packet, require_review, rights_validator, legacy_va
     rows=meta.get("features",[])+meta.get("news",[])+meta.get("highlights",[])
     ids=[a["id"] for a in rows]
     main={u["id"]:u for u in packet["units"]}
+    expected_main={a["id"] for a in meta.get("features",[])+meta.get("news",[])}
     highlight_rows=meta.get("highlights",[])
     expected_highlights={a["id"] for a in highlight_rows}
     hrows=v.get("highlights",[])
     if not isinstance(hrows,list): raise ValueError("highlights must be a list")
     extra={u["id"]:u for u in hrows}
-    if len(ids)!=len(set(ids)) or not ids or len(extra)!=len(hrows) or set(extra)!=expected_highlights or set(main)&set(extra) or set(main)|set(extra)!=set(ids):
+    if len(ids)!=len(set(ids)) or not ids or len(main)!=len(packet["units"]) or set(main)!=expected_main or len(extra)!=len(hrows) or set(extra)!=expected_highlights or set(main)&set(extra) or set(main)|set(extra)!=set(ids):
         bad("DENOMINATOR","features+news+highlights")
     cards=Cards("data-entressala-unit")
     cards.feed(file(root,packet["index"]).read_text(encoding="utf-8"))
@@ -139,8 +140,19 @@ def check_visual(root, meta, packet, require_review, rights_validator, legacy_va
             bad("CARD_CREDIT",ident); continue
         approved[ident]=u
         count+=1
-    minimum=math.ceil(.8*len(ids))
+    # COR09.1: independent coverage, never compensate a missing main story
+    # with surplus highlight photos. Keep the original global floor.
+    main_count=len(expected_main & approved.keys())
+    highlight_count=len(expected_highlights & approved.keys())
+    main_minimum=len(expected_main)
+    highlight_minimum=(9*len(expected_highlights)+9)//10
+    minimum=max(math.ceil(.8*len(ids)),main_minimum+highlight_minimum)
+    if main_count<main_minimum: bad("MAIN_PHOTO_RATIO",f"{main_count}/{main_minimum}; 100% required")
+    if highlight_count<highlight_minimum: bad("HIGHLIGHT_PHOTO_RATIO",f"{highlight_count}/{len(expected_highlights)}; min {highlight_minimum}")
     if count<minimum: bad("PHOTO_RATIO",f"{count}/{len(ids)}; min {minimum}")
+    # Planning target, not permission to manufacture or drop stories.
+    if len(ids)<13 and not text(v.get("density_target_note"),40):
+        bad("DENSITY_TARGET_NOTE","fewer than 13 legitimate editorial units; specific explanation required")
     email=file(root,"email-preview.html")
     mail=Cards("data-entressala-email-unit")
     mail.feed(email.read_text(encoding="utf-8"))
@@ -166,4 +178,4 @@ def check_visual(root, meta, packet, require_review, rights_validator, legacy_va
         if not (review.get("decision")=="APPROVED" and review.get("reviewer_type")=="assistant" and "chatgpt" in str(review.get("reviewer","")).lower() and text(review.get("checked_at")) and url(review.get("browser_run_url")) and re.fullmatch(r"[a-f0-9]{40}",str(review.get("browser_commit",""))) and all(url(review.get(k)) for k in ("mobile_screenshot_url","desktop_screenshot_url","email_screenshot_url")) and all(text(review.get("findings",{}).get(k),30) for k in FINDINGS)):
             bad("AESTHETIC_REVIEW","actual screenshot review required")
         if review.get("package_sha256")!=package or review.get("metadata_sha256")!=metadata or review.get("email_sha256")!=sha(email): bad("REVIEW_HASH","package, metadata, email")
-    return {"version":VERSION,"errors":errors,"verdict":"BLOCKED" if errors else "PASS_STRUCTURE_ONLY","photo_count":count,"denominator":len(ids),"minimum":minimum,"package_sha256":package,"metadata_sha256":metadata,"email_sha256":sha(email)}
+    return {"version":VERSION,"errors":errors,"verdict":"BLOCKED" if errors else "PASS_STRUCTURE_ONLY","photo_count":count,"denominator":len(ids),"minimum":minimum,"main_photo_count":main_count,"main_denominator":len(expected_main),"main_minimum":main_minimum,"highlight_photo_count":highlight_count,"highlight_denominator":len(expected_highlights),"highlight_minimum":highlight_minimum,"planning_photo_target":13,"email_photo_count":len(mail.cards),"email_photo_target":4,"package_sha256":package,"metadata_sha256":metadata,"email_sha256":sha(email)}
