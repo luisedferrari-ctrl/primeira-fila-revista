@@ -98,7 +98,7 @@ class PressPhotoTest(unittest.TestCase):
         p=f.base;r=press("metricool_extra",URL)
         r["evidence_url"]=p["official_source"]["url"]
         p["slides"][0].update(source_image_url=URL,rights=r)
-        p["caption"]+=" Foto: "+r["credit"]
+        p["caption"]+=" Foto: "+r["credit"]+" "+r["evidence_url"]
         p["editorial_review"]["reviewed_caption_sha256"]=hashlib.sha256(p["caption"].encode()).hexdigest()
         return f,p
 
