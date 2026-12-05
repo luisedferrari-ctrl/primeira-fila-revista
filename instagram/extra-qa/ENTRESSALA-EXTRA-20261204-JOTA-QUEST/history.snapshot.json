@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "effective_from": "2026-11-19",
+  "used_sources": {
+    "commons:parque ecológico - indaiatuba - panoramio.jpg": {
+      "post_id": "ENTRESSALA-IG-20261117-LANCAMENTO",
+      "publish_local_date": "2026-11-17"
+    },
+    "commons:estação cultura campinas.jpg": {
+      "post_id": "ENTRESSALA-IG-20261117-LANCAMENTO",
+      "publish_local_date": "2026-11-17"
+    },
+    "commons:concerto na sala são paulo.jpg": {
+      "post_id": "ENTRESSALA-IG-20261117-LANCAMENTO",
+      "publish_local_date": "2026-11-17"
+    },
+    "commons:teatro municipal castro mendes.jpg": {
+      "post_id": "ENTRESSALA-IG-20261117-LANCAMENTO",
+      "publish_local_date": "2026-11-17"
+    },
+    "commons:pinacoteca de são paulo.jpg": {
+      "post_id": "ENTRESSALA-IG-20261117-LANCAMENTO",
+      "publish_local_date": "2026-11-17"
+    },
+    "commons:eddie vedder 2018.jpg": {
+      "post_id": "ENTRESSALA-IG-20261118-FIMDESEMANA",
+      "publish_local_date": "2026-11-18"
+    },
+    "commons:roger daltrey (2008).jpg": {
+      "post_id": "ENTRESSALA-IG-20261118-FIMDESEMANA",
+      "publish_local_date": "2026-11-18"
+    },
+    "commons:racionais mc's (12197895433).jpg": {
+      "post_id": "ENTRESSALA-IG-20261118-FIMDESEMANA",
+      "publish_local_date": "2026-11-18"
+    },
+    "commons:estação pinacoteca - largo general osório, 66 – luz - são paulo - sp - panoramio (1).jpg": {
+      "post_id": "ENTRESSALA-IG-20261118-FIMDESEMANA",
+      "publish_local_date": "2026-11-18"
+    },
+    "commons:strokeslolympia180220-60.jpg": {
+      "post_id": "ENTRESSALA-EXTRA-20261122-PRIMAVERA",
+      "publish_local_date": "2026-11-22",
+      "channel": "Metricool",
+      "metricool_uuid": "-2847568129183104735",
+      "origin": "CC BY 2.0 Commons"
+    },
+    "commons:gorillaz.jpg": {
+      "post_id": "ENTRESSALA-EXTRA-20261122-PRIMAVERA",
+      "publish_local_date": "2026-11-22",
+      "channel": "Metricool",
+      "metricool_uuid": "-2847568129183104735",
+      "origin": "CC BY 2.0 Commons"
+    },
+    "commons:the pearl fishers final dress rehearsal (16466931637).jpg": {
+      "post_id": "ENTRESSALA-IG-20261124-PESCADORES-DE-PEROLAS",
+      "publish_local_date": "2026-11-24"
+    },
+    "commons:natália timberg.jpg": {
+      "post_id": "ENTRESSALA-IG-20261125-FOLEGO",
+      "publish_local_date": "2026-11-25"
+    },
+    "commons:babymetal, o2 arena, london (31365068001).jpg": {
+      "post_id": "ENTRESSALA-EXTRA-20261125-BABYMETAL",
+      "publish_local_date": "2026-11-25",
+      "channel": "Metricool",
+      "status": "METRICOOL_SCHEDULED",
+      "source_image_sha256": "de36bdd9394cbc5451963e910fc7045c1759457dda3fa1f6a1ae0f487ed38bb5",
+      "final_sha256": "98b3e998aaf30d465201f40123a84ac3359e144f289e15244483c56394501217",
+      "approval_digest": "ffd2c53b0c036641ece32126c2412df79c87fe6742879992aa8c6868ed78d540",
+      "metricool_uuid": "-6251270579229799178",
+      "metricool_id": 442245542,
+      "public_url": null
+    },
+    "commons:the more, the better (다다익선(多多益善)) 백남준 paik namjune(1932~2006).jpg": {
+      "post_id": "ENTRESSALA-IG-20261126-VIA-SATELITE",
+      "publish_local_date": "2026-11-26"
+    },
+    "commons:ed sheeran performing live.jpg": {
+      "post_id": "ENTRESSALA-EXTRA-20261128-ED-SHEERAN",
+      "publish_local_date": "2026-11-28",
+      "channel": "Metricool",
+      "status": "METRICOOL_PUBLISHED",
+      "source_image_sha256": "5b6539d3c732336d1cc1f6532439f241bda6d483825bf9ecb83789838ed15ea3",
+      "final_sha256": "b4ed09eb07c2d294ad4ff4cbaff44cc3c58e2b13cb7b401ce0c6fb2adfaab188",
+      "approval_digest": "5b682270320ae3e56bcf9769a4364b18ed664399c1ee5e13b5b67296d534859f",
+      "metricool_uuid": "9002957260217532489",
+      "metricool_id": 445691040,
+      "public_url": "https://www.instagram.com/p/DgS565qiNV6/",
+      "published_verified_at": "2026-11-28T22:31:03.620Z"
+    },
+    "commons:sandy e junior vogue may 11, 2004 (32784946157).jpg": {
+      "post_id": "ENTRESSALA-IG-20261201-SANDY-JUNIOR",
+      "publish_local_date": "2026-12-01",
+      "source_image_sha256": "944f167f851a849bf2781a7e9c349788afd9ad382c1a4b068f7df87c7408fca0",
+      "channel": "Buffer"
+    },
+    "commons:centro de convivência - campinas - 20260912152506.jpeg": {
+      "post_id": "ENTRESSALA-IG-20261202-CONVIVENCIA",
+      "publish_local_date": "2026-12-02",
+      "source_image_sha256": "ec4508f9d0d45306c582f5095c37846a62664c07d0336b99cafd01acc2423e8e",
+      "channel": "Buffer"
+    },
+    "commons:apresentação junina da sinfônica de campinas 2.jpg": {
+      "post_id": "ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS",
+      "publish_local_date": "2026-12-03",
+      "source_image_sha256": "e1b30ea1c5b69d3ed7b10abaf848fc8a3e85982e554374965cfa19e54d69edf3",
+      "channel": "Buffer"
+    }
+  },
+  "visual_hashes": {
+    "03af93ad507592b5737762577a497a791b4e5ac62ace099c4adc8ad61bd6e4a9": {
+      "post_id": "ENTRESSALA-IG-20261124-PESCADORES-DE-PEROLAS",
+      "slide_number": 1,
+      "image_key": "commons:the pearl fishers final dress rehearsal (16466931637).jpg",
+      "publish_local_date": "2026-11-24"
+    },
+    "1db23e8f9cc739f2b1f2b37131f13b895b2149a128b019f729e341e97fdce396": {
+      "post_id": "ENTRESSALA-IG-20261125-FOLEGO",
+      "slide_number": 1,
+      "image_key": "commons:natália timberg.jpg",
+      "publish_local_date": "2026-11-25"
+    },
+    "05af05bf058f07231d837982db3397b1ed99dba8db249614b5b494f4dd29da49": {
+      "post_id": "ENTRESSALA-IG-20261126-VIA-SATELITE",
+      "slide_number": 1,
+      "image_key": "commons:the more, the better (다다익선(多多益善)) 백남준 paik namjune(1932~2006).jpg",
+      "publish_local_date": "2026-11-26"
+    },
+    "181f3673a65926d9569cced81e5c3f8c4d1e4f3b4f394db94f9f4f9c2f8e2707": {
+      "post_id": "ENTRESSALA-IG-20261201-SANDY-JUNIOR",
+      "slide_number": 1,
+      "image_key": "commons:sandy e junior vogue may 11, 2004 (32784946157).jpg",
+      "publish_local_date": "2026-12-01"
+    },
+    "00000003c598aed8b07090349d208ac4944c96c089848c349202a1cac11c1011": {
+      "post_id": "ENTRESSALA-IG-20261202-CONVIVENCIA",
+      "slide_number": 1,
+      "image_key": "commons:centro de convivência - campinas - 20260912152506.jpeg",
+      "publish_local_date": "2026-12-02"
+    },
+    "1f730ff90dfc0dfc0dec0dec0ded0ddf0def05f705f305fa05fb05fd07f705ed": {
+      "post_id": "ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS",
+      "slide_number": 1,
+      "image_key": "commons:apresentação junina da sinfônica de campinas 2.jpg",
+      "publish_local_date": "2026-12-03"
+    }
+  }
+}

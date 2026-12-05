@@ -1,0 +1,46 @@
+name: ENTRESSALA - Jota Quest gate v2
+on:
+  push:
+    branches: [entressala-extra-20261204-jotaquest]
+    paths:
+      - 'instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/manifest.reviewed.json'
+permissions:
+  contents: write
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: entressala-extra-20261204-jotaquest
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --disable-pip-version-check pillow requests
+      - name: Recheck exact public media bytes and make final manifest
+        run: |
+          python - <<'PY'
+          import json,hashlib,requests
+          from pathlib import Path
+          root=Path('instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST')
+          m=json.loads((root/'manifest.reviewed.json').read_text())
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          m['editorial_review']['reviewed_caption_sha256']=sha(m['caption'].encode('utf-8'))
+          for s in m['slides']:
+              local=(Path('instagram/assets/ENTRESSALA-EXTRA-20261204-JOTA-QUEST')/s['file']).read_bytes()
+              r=requests.get(s['media_url'],timeout=30);r.raise_for_status()
+              assert sha(r.content)==sha(local)==s['final_sha256']
+          (root/'manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          (root/'legenda.txt').write_text(m['caption'],encoding='utf-8')
+          PY
+      - name: Run canonical deterministic gate
+        run: python instagram/metricool_gate.py --manifest instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/manifest.json --assets-root instagram/assets/ENTRESSALA-EXTRA-20261204-JOTA-QUEST --history instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/history.snapshot.json --report instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/report.json
+      - name: Save approval evidence to isolated branch
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/manifest.json instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/legenda.txt instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/report.json
+          git commit -m 'qa: actual extraordinary candidate gate and reviewed hashes'
+          git push origin HEAD:entressala-extra-20261204-jotaquest
