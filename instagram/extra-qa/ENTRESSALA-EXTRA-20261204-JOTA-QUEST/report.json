@@ -1,0 +1,18 @@
+{
+  "policy_version": "entressala-metricool-extra-2026-11-25-v2",
+  "post_id": "ENTRESSALA-EXTRA-20261204-JOTA-QUEST",
+  "checked_at": "2026-12-04T21:01:51.820932-03:00",
+  "verdict": "APPROVED_FOR_METRICOOL_SUBMISSION",
+  "publish_permitted": true,
+  "issues": [],
+  "issue_count": 0,
+  "manifest_sha256": "dd546f207275b11bb16bec909fdc73c442f2240684278bcb31bbd5dd15283901",
+  "media_hashes": [
+    {
+      "file": "01.jpg",
+      "sha256": "5cc89f894ddd285a59663bd7ca088b11679465b51d3da1f67e15e6221e2b6226"
+    }
+  ],
+  "approval_digest": "dd546f207275b11bb16bec909fdc73c442f2240684278bcb31bbd5dd15283901",
+  "caveat": "External facts, copyright, subject match and platform status require actual evidence and a second editorial review pass by ChatGPT. This does not prove independent human review or evidence truth. Direct Metricool API is not technically bound to this gate."
+}

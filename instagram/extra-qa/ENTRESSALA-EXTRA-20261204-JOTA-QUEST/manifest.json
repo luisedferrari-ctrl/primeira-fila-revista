@@ -1,0 +1,85 @@
+{
+  "policy_version": "entressala-metricool-extra-2026-11-25-v2",
+  "publication_channel": "metricool_extra",
+  "brand_id": "8230360",
+  "id": "ENTRESSALA-EXTRA-20261204-JOTA-QUEST",
+  "publish_at": "2026-12-05T10:00:00-03:00",
+  "content_kind": "event",
+  "subject": "Jota Quest — show gratuito de aniversário de Indaiatuba",
+  "headline": "JOTA QUEST em Indaiatuba",
+  "novelty": "Anúncio municipal de 30/11 confirma show gratuito de aniversário em 13/12, encerrando a programação natalina.",
+  "share_reason": "Programa gratuito de forte apelo regional para compartilhar com amigos e fãs da banda.",
+  "recognition_signal": "Banda brasileira de pop-rock conhecida nacionalmente, com apresentação gratuita na cidade prioritária da revista.",
+  "official_source": {
+    "name": "Prefeitura Municipal de Indaiatuba",
+    "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+    "checked_at": "2026-12-04T21:00:55-03:00"
+  },
+  "service": {
+    "when": "13/12/2026, às 19h30",
+    "where": "Palco em frente à Prefeitura — Av. Eng. Fábio Roberto Barnabé, 2800, Indaiatuba (SP)",
+    "admission": "Entrada gratuita",
+    "official_url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/"
+  },
+  "caption": "Jota Quest vai celebrar os 196 anos de Indaiatuba com um show gratuito em dezembro. A apresentação, anunciada pela Prefeitura, também encerra a programação Encantos de Natal — um convite para ouvir pop-rock brasileiro ao vivo, sem pagar ingresso.\n\nQUANDO: 13/12/2026, às 19h30\nONDE: Palco em frente à Prefeitura — Av. Eng. Fábio Roberto Barnabé, 2800, Indaiatuba (SP)\nINGRESSOS: Entrada gratuita.\nFonte oficial: https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/\n\nCompartilhe com quem iria ao show. Siga @entressala_ para descobrir grandes shows e experiências culturais na região.\n\nFoto real de arquivo: Marcello Casal Jr./Agência Brasil, Brasília Music Festival, 26/09/2003. CC BY 3.0 BR. Corte, gradiente e diagramação ENTRESSALA. Não é foto do evento de 2026.\nhttps://commons.wikimedia.org/wiki/File:Rogerio_flausino.jpeg\nhttps://creativecommons.org/licenses/by/3.0/br/\n\n#ENTRESSALA #JotaQuest #Indaiatuba #ShowsGratuitos",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "final_sha256": "5cc89f894ddd285a59663bd7ca088b11679465b51d3da1f67e15e6221e2b6226",
+      "source_image_sha256": "032691a37ab3fa72e2585f6a39bf7b208ed147a05f6a64609fb2b5ae65325f81",
+      "source_image_id": "commons:rogerio flausino.jpeg",
+      "media_url": "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/95e4ab9848ef066adfb07388efda3f3b7e5c356c/instagram/assets/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/01.jpg",
+      "media_kind": "authentic_photo",
+      "subject_specific": true,
+      "rights": {
+        "license": "CC BY",
+        "holder": "Marcello Casal Jr./Agência Brasil",
+        "credit": "Marcello Casal Jr./ABr • arquivo 2003 • CC BY 3.0 BR",
+        "evidence_url": "https://commons.wikimedia.org/wiki/File:Rogerio_flausino.jpeg",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/br/"
+      },
+      "visible_text": {
+        "headline": "JOTA QUEST em Indaiatuba",
+        "when": "13 DEZ 2026 • 19H30",
+        "where": "Palco em frente à Prefeitura, Av. Eng. Fábio Roberto Barnabé, 2800",
+        "source": "Prefeitura de Indaiatuba",
+        "cta": "Siga @entressala_ para descobrir shows."
+      }
+    }
+  ],
+  "editorial_review": {
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT — ENTRESSALA",
+    "decision": "APPROVED",
+    "checked_at": "2026-12-04T21:00:55-03:00",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-extra-20261204-jotaquest/instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/EVIDENCIAS.md",
+    "facts_checked": true,
+    "rights_evidence_checked": true,
+    "subject_match_checked": true,
+    "visual_mobile_checked": true,
+    "caption_checked": true,
+    "dedupe_checked": true,
+    "editorial_appeal_checked": true,
+    "authenticity_checked": true,
+    "findings": {
+      "facts_checked": "Comunicado municipal de 30/11, relido em 04/12, confirma aniversário 196 anos, 13/12 às 19h30, gratuidade, palco em frente à Prefeitura e encerramento do Natal. Página oficial de turismo confirma endereço 2800.",
+      "rights_evidence_checked": "Commons identifica Marcello Casal Jr./ABr, 26/09/2003, CC BY 3.0 Brasil; termos gerais permitem distribuição e adaptação com crédito e indicação de mudanças. Sem autorização nominal. Crédito na imagem e legenda, licença e fonte em URLs.",
+      "subject_match_checked": "Ficha Commons descreve Rogério Flausino no Brasília Music Festival; retrato é fotografia de arquivo pertinente à atração e está identificado como arquivo de 2003.",
+      "visual_mobile_checked": "Prévia 390x488 extraída do JPEG final foi aberta e inspecionada nesta conversa: fotografia dominante, contraste escuro, título forte, data/hora, gratuidade, endereço, fonte, CTA e crédito legíveis, sem sobreposição de elementos.",
+      "caption_checked": "Legenda confere com anúncio, data, horário, endereço, gratuidade, link, CTA e atribuição. Explicita que não é fotografia do evento de 2026.",
+      "dedupe_checked": "Marca conectada, calendário vazio, 18 posts publicados consultados sem Jota Quest/Flausino, inventário compartilhado 86769c6c342e95c5ff311cc2096ffc7a0a3c20f3 sem chave nem hash da fonte. Fila regular consultada anteriormente não contém tema.",
+      "editorial_appeal_checked": "Show gratuito de banda popular em cidade prioritária, uma semana antes, informação acionável para famílias e fãs; uma imagem forte sem inflar carrossel.",
+      "authenticity_checked": "Download original verificado com SHA-1 Commons, dimensões 1999x1311, render Pillow de fotografia real, somente corte, gradiente e tipografia. JPEG final 1080x1350, prévia vinculada ao hash."
+    },
+    "reviewed_media_sha256": [
+      "5cc89f894ddd285a59663bd7ca088b11679465b51d3da1f67e15e6221e2b6226"
+    ],
+    "reviewed_caption_sha256": "d40136c700156b3f6ceddfa41b698f5678ab57ac4cfb36ad8d1f4b0ef81ab40d"
+  },
+  "remote_checks": {
+    "brand_connected": true,
+    "duplicate_absent": true,
+    "checked_at": "2026-12-04T21:00:55-03:00",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-extra-20261204-jotaquest/instagram/extra-qa/ENTRESSALA-EXTRA-20261204-JOTA-QUEST/EVIDENCIAS.md"
+  }
+}
