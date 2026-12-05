@@ -1,0 +1,33 @@
+name: ENTRESSALA - COR08 fotografia de imprensa (read only)
+on:
+  push:
+    branches: [entressala-cor08-fotos-oficiais-20261204]
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install --disable-pip-version-check pillow requests
+      - name: Shared implementation parity
+        run: cmp instagram/press_rights.py controle/cor05/press_rights.py
+      - name: Full social regression
+        run: python -m unittest discover -s instagram -p 'test_*.py' -v
+      - name: Full magazine regression
+        run: python -m unittest discover -s controle/cor05 -p 'test_*.py' -v
+      - name: Legacy Apps Script contract unchanged
+        run: node instagram/test_legacy_publisher_origin.js
+      - name: Schema and syntax
+        run: |
+          python -m json.tool instagram/contracts/entressala-post.v1.schema.json >/dev/null
+          python -m py_compile instagram/press_rights.py instagram/render_social.py instagram/editorial_option_b.py instagram/metricool_gate.py controle/cor05/press_rights.py controle/cor05/revista_rights.py

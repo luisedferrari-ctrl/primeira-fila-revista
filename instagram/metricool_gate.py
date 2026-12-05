@@ -19,6 +19,7 @@ import re
 import sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
+from press_rights import BASIS, valid_press_basis
 from social_qa import REQUIRED_REVIEW, visual_issues, review_issues, prior_source_hash, sha_ok
 
 try:
@@ -228,7 +229,10 @@ def preflight(post, assets_root, history, now=None):
                     except Exception as e:
                         fail("MEDIA_INVALID", label+".file", "Arquivo nao pode ser decodificado: "+str(e))
         rights = slide.get("rights") if isinstance(slide.get("rights"),dict) else {}
-        if (rights.get("license") not in ALLOWED_LICENSES or
+        if rights.get("license") == BASIS:
+            if not (valid_press_basis(rights, channel="metricool_extra", original_url=slide.get("source_image_url"), sources=[source.get("url")]+(post.get("factual_sources") if isinstance(post.get("factual_sources"),list) else []), credit=rights.get("credit"), authentic=media_kind=="authentic_photo") and rights.get("credit","") in str(caption) and rights.get("evidence_url","") in str(caption)):
+                fail("RIGHTS_MISSING",label+".rights","Material de imprensa sem base editorial documentada; nao equivale a licenca expressa.")
+        elif (rights.get("license") not in ALLOWED_LICENSES or
             not nonblank(rights.get("holder"),3) or
             not valid_url(rights.get("evidence_url")) or
             not nonblank(rights.get("credit"),4)):

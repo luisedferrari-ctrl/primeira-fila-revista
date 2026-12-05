@@ -455,7 +455,6 @@
         "source_page_url",
         "license",
         "rights_checked_at",
-        "instagram_use_allowed",
         "depicts",
         "specific_to_subject"
       ],
@@ -500,7 +499,8 @@
           "enum": [
             "photo",
             "authorized_photo",
-            "official_poster"
+            "official_poster",
+            "press_photo"
           ]
         },
         "content_kind": {
@@ -598,6 +598,53 @@
         },
         "cta_label": {
           "type": "string"
+        },
+        "press_rights": {
+          "type": "object",
+          "required": [
+            "license",
+            "evidence_url",
+            "source_image_url",
+            "channels",
+            "distributor",
+            "release_id",
+            "source_credit",
+            "credit",
+            "published_on",
+            "checked_at",
+            "distribution_evidence",
+            "asset_link_evidence",
+            "basis_note",
+            "source_is_official_press_material",
+            "editorial_dissemination_supported",
+            "express_permission",
+            "editorial_only",
+            "restriction_conflict",
+            "photo_transform"
+          ],
+          "properties": {
+            "license": {
+              "const": "OFFICIAL PRESS RELEASE"
+            },
+            "express_permission": {
+              "const": false
+            },
+            "editorial_only": {
+              "const": true
+            },
+            "restriction_conflict": {
+              "const": false
+            },
+            "source_is_official_press_material": {
+              "const": true
+            },
+            "editorial_dissemination_supported": {
+              "const": true
+            },
+            "photo_transform": {
+              "const": "proportional resize only; no crop or overlays"
+            }
+          }
         }
       },
       "allOf": [
@@ -643,6 +690,34 @@
                 "const": "PERMISSAO EDITORIAL"
               }
             }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "asset_type": {
+                "const": "press_photo"
+              }
+            },
+            "required": [
+              "asset_type"
+            ]
+          },
+          "then": {
+            "required": [
+              "image_url",
+              "press_rights"
+            ],
+            "properties": {
+              "license": {
+                "const": "OFFICIAL PRESS RELEASE"
+              }
+            }
+          },
+          "else": {
+            "required": [
+              "instagram_use_allowed"
+            ]
           }
         }
       ]

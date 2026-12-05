@@ -3,6 +3,8 @@ import re
 from datetime import datetime
 from urllib.parse import urlsplit
 
+from press_rights import BASIS, valid_press_basis
+
 PRESS_TERMS = 'EDITORIAL USE TERMS'
 
 def nonblank(v, n):
@@ -18,6 +20,9 @@ def url_ok(v):
 def valid_editorial_rights(rights, channel, unit, *, legacy_validator):
     if not isinstance(rights, dict):
         return False
+    if rights.get('license') == BASIS:
+        return (channel == 'revista' and unit.get('source_sha256') == unit.get('final_sha256')
+                and valid_press_basis(rights, channel=channel, original_url=unit.get('source_url'), sources=unit.get('sources'), credit=rights.get('credit'), authentic=unit.get('kind') in ('photo','authorized_photo')))
     if rights.get('license') != PRESS_TERMS:
         return legacy_validator(rights, channel)
     if channel != 'revista' or unit.get('kind') not in ('photo', 'authorized_photo'):

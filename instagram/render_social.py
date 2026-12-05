@@ -23,6 +23,7 @@ from urllib.parse import quote, urlsplit, urlunsplit
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from editorial_origin import validate_origin_shape
+from press_rights import BASIS, valid_press_basis
 from editorial_option_b import (
     is_option_b_post, validate_option_b_post, validate_option_b_slide,
     validate_news_service, slide_service, draw_news_first_card,
@@ -77,7 +78,7 @@ def safe_https_image_url(url):
 
 
 def image_source_url(slide):
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo'):
+    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
         return slide['image_url']
     return commons_direct_url(slide['file'])
 
@@ -89,16 +90,17 @@ def image_credit_source(slide):
 
 
 def image_license_evidence(slide):
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo'):
-        return slide.get('permission_evidence_url', '')
+    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
+        return slide.get('press_rights', {}).get('evidence_url', '') if slide.get('asset_type') == 'press_photo' else slide.get('permission_evidence_url', '')
     return slide.get('license_url', '')
 
 
 def image_key(slide):
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo'):
+    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
         safe_https_image_url(slide.get('image_url', ''))
         u = urlsplit(slide['image_url'])
-        return slide['asset_type'] + ':' + urlunsplit(('https', u.netloc.casefold(), u.path, '', ''))
+        kind = 'authorized_photo' if slide['asset_type'] == 'press_photo' else slide['asset_type']
+        return kind + ':' + urlunsplit(('https', u.netloc.casefold(), u.path, '', ''))
     filename = unicodedata.normalize('NFKC', str(slide.get('file', '')))
     return 'commons:' + filename.replace('_', ' ').strip().casefold()
 
@@ -206,7 +208,7 @@ def fetch_photo(slide, test_placeholders=False, slide_number=0):
     if key in PHOTO_CACHE:
         return PHOTO_CACHE[key].copy()
     source = image_source_url(slide)
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo'):
+    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
         safe_https_image_url(source)
     response = None
     for attempt in range(1, 5):
@@ -226,7 +228,7 @@ def fetch_photo(slide, test_placeholders=False, slide_number=0):
         break
     else:
         raise RuntimeError('Wikimedia download blocked after pacing/retries: ' + filename + ' (nothing published)')
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo'):
+    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
         safe_https_image_url(response.url)
     if not response.headers.get('Content-Type', '').lower().startswith('image/'):
         raise ValueError('Commons did not return image: ' + source)
@@ -260,17 +262,22 @@ def fit_title(draw, text, max_width=920, max_lines=3):
 
 
 def draw_card(photo, slide, number, total, fresh=False):
-    im = ImageOps.fit(photo, (W, H), method=Image.Resampling.LANCZOS, centering=(0.5, 0.42)).convert('RGBA')
-    overlay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    grad = ImageDraw.Draw(overlay)
-    for y in range(0, 180):
-        a = int(105 * (1 - y / 180))
-        grad.line((0, y, W, y), fill=(6, 15, 12, a))
-    for y in range(675, H):
-        f = min(1.0, (y - 675) / 520.0)
-        a = int(235 * (f ** 0.7))
-        grad.line((0, y, W, y), fill=(6, 15, 12, a))
-    im = Image.alpha_composite(im, overlay)
+    if slide.get('asset_type') == 'press_photo':
+        im = Image.new('RGBA', (W,H), (15,26,25,255))
+        intact = ImageOps.contain(photo.convert('RGB'), (940,610), Image.Resampling.LANCZOS)
+        im.paste(intact, ((W-intact.width)//2, 135+(610-intact.height)//2))
+    else:
+        im = ImageOps.fit(photo, (W, H), method=Image.Resampling.LANCZOS, centering=(0.5, 0.42)).convert('RGBA')
+        overlay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        grad = ImageDraw.Draw(overlay)
+        for y in range(0, 180):
+            a = int(105 * (1 - y / 180))
+            grad.line((0, y, W, y), fill=(6, 15, 12, a))
+        for y in range(675, H):
+            f = min(1.0, (y - 675) / 520.0)
+            a = int(235 * (f ** 0.7))
+            grad.line((0, y, W, y), fill=(6, 15, 12, a))
+        im = Image.alpha_composite(im, overlay)
     draw = ImageDraw.Draw(im)
     x = 70
     draw.text((x, 47), 'E N T R E S S A L A', font=get_font('serif', 28), fill=COLOR_CREAM)
@@ -416,7 +423,15 @@ def validate(post):
         if not slide.get('photographer') or not slide.get('rights_checked_at'):
             raise ValueError('Incomplete attribution/rights: ' + post['id'])
         asset_type = slide.get('asset_type', 'photo')
-        if asset_type in ('official_poster', 'authorized_photo'):
+        if asset_type == 'press_photo':
+            rights = slide.get('press_rights', {})
+            if not (fresh and slide.get('license') == BASIS and slide.get('source_page_url') == rights.get('evidence_url')
+                    and valid_press_basis(rights, channel='regular', original_url=slide.get('image_url'), sources=post.get('factual_sources'), credit=slide['photographer'], authentic=True)
+                    and rights['credit'] in post.get('caption','') and rights['evidence_url'] in post.get('caption','')):
+                raise ValueError('Official press photo lacks documented editorial basis: ' + post['id'])
+            safe_https_image_url(slide['image_url'])
+            safe_https_image_url(slide['source_page_url'])
+        elif asset_type in ('official_poster', 'authorized_photo'):
             if not (fresh and slide.get('image_url') and slide.get('source_page_url')
                     and slide.get('permission_evidence_url') and slide.get('instagram_use_allowed') is True
                     and slide.get('license') == 'PERMISSAO EDITORIAL'):
@@ -473,7 +488,7 @@ def validate(post):
             if tier == 'secondary':
                 secondary_seen = True
     if post.get('publish_local_date', '') >= SOCIAL_QA_DATE:
-        kinds = ['photo' if s.get('asset_type', 'photo') in ('photo', 'authorized_photo')
+        kinds = ['photo' if s.get('asset_type', 'photo') in ('photo', 'authorized_photo', 'press_photo')
                  else 'poster' if s.get('asset_type') == 'official_poster' else 'invalid'
                  for s in slides]
         issues = visual_issues(kinds)
@@ -508,6 +523,10 @@ def create_credits(post):
            'Imagens de arquivo não são necessariamente registros da edição anunciada.',
            'As mídias podem ter cortes, vinheta e texto editorial sobreposto.', '']
     for idx, slide in enumerate(post['slides'], start=1):
+        if slide.get('asset_type') == 'press_photo':
+            rights = slide['press_rights']
+            out.append('{}. **{}** — Foto: {}. Divulgação oficial de {}. Fonte: {}. Original: {}. Base editorial, sem autorização expressa. {}. Foto integral, redimensionada proporcionalmente.'.format(idx, slide['title'], rights['credit'], rights['published_on'], rights['evidence_url'], rights['source_image_url'], rights['basis_note']))
+            continue
         asset_name = ('Cartaz oficial' if slide.get('asset_type') == 'official_poster'
                       else 'Fotografia autorizada' if slide.get('asset_type') == 'authorized_photo'
                       else 'Fotografia')
