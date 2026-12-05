@@ -246,7 +246,7 @@ def check(packet, root, history=None, require_review=True):
         except Exception:
             bad("LOCAL_MEDIA_INVALID",label)
     # COR09 is prospective and revista-only; leave legacy and regular contracts untouched.
-    if channel=="revista" and re.fullmatch(r'EC-20\\d{2}-\\d{2}-\\d{2}',str(packet.get('id',''))) and packet['id'] >= 'EC-2026-12-10':
+    if channel=="revista" and re.fullmatch(r'EC-20\d{2}-\d{2}-\d{2}',str(packet.get('id',''))) and packet['id'] >= 'EC-2026-12-10':
         try:
             from revista_visual import check_visual
             visual=check_visual(root,meta,packet,require_review,valid_editorial_rights,legacy_rights_ok)
