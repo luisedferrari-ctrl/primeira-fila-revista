@@ -12,6 +12,9 @@ on:
       - 'instagram/test_pipeline_preflight.py'
       - 'instagram/editorial_origin.py'
       - 'instagram/test_editorial_origin.py'
+      - 'instagram/press_rights.py'
+      - 'instagram/test_press_rights.py'
+      - 'instagram/editorial_option_b.py'
   schedule:
     - cron: '27 15 * * *' # fallback existente, 12:27 BRT
 permissions:

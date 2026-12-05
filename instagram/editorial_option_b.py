@@ -115,16 +115,21 @@ def draw_news_first_card(photo, post, slide, number, total, get_font):
     service = slide_service(post, slide)
     kind = service["kind"]
     w, h = 1080, 1350
-    im = ImageOps.fit(photo, (w, h), method=Image.Resampling.LANCZOS,
-                      centering=(0.5, 0.42)).convert("RGBA")
-    shade = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    grad = ImageDraw.Draw(shade)
-    for y in range(145):
-        grad.line((0, y, w, y), fill=(8, 13, 20, int(112 * (1 - y / 145))))
-    for y in range(550, h):
-        amount = (y - 550) / 800
-        grad.line((0, y, w, y), fill=(9, 16, 25, int(242 * (amount ** 0.68))))
-    im = Image.alpha_composite(im, shade)
+    if slide.get('asset_type') == 'press_photo':
+        im = Image.new('RGBA', (w,h), (15,26,25,255))
+        intact = ImageOps.contain(photo.convert('RGB'), (950,485), Image.Resampling.LANCZOS)
+        im.paste(intact, ((w-intact.width)//2, 177+(485-intact.height)//2))
+    else:
+        im = ImageOps.fit(photo, (w, h), method=Image.Resampling.LANCZOS,
+                          centering=(0.5, 0.42)).convert("RGBA")
+        shade = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        grad = ImageDraw.Draw(shade)
+        for y in range(145):
+            grad.line((0, y, w, y), fill=(8, 13, 20, int(112 * (1 - y / 145))))
+        for y in range(550, h):
+            amount = (y - 550) / 800
+            grad.line((0, y, w, y), fill=(9, 16, 25, int(242 * (amount ** 0.68))))
+        im = Image.alpha_composite(im, shade)
     d = ImageDraw.Draw(im)
     cream, gold = (255, 252, 244), (238, 189, 96)
     d.text((65, 48), "E N T R E S S A L A", font=get_font("sans_bold", 28), fill=cream)
