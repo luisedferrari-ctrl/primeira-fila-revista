@@ -1,0 +1,24 @@
+name: ENTRESSALA - COR09 prototype visual QA
+on:
+  push:
+    branches: [entressala-cor09-prototipo-20261203]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.1.0 playwright==1.51.0 && python -m playwright install --with-deps chromium
+      - name: Render isolated prototype, no publishing
+        run: python controle/cor09-prototipo/preview.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cor09-prototipo-visual-${{ github.sha }}
+          path: cor09-preview/
+          retention-days: 30

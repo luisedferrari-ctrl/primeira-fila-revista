@@ -1,0 +1,19 @@
+[
+  {
+    "id": "jota-quest",
+    "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+    "release": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+    "sha256": "55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67",
+    "credit": "Divulgação oficial · Prefeitura de Indaiatuba · 30/11/2026",
+    "alt": "Integrantes do Jota Quest no palco, fotografia do release oficial",
+    "status": "CANDIDATA; vínculo ao release e foto inspecionados; revalidar bytes e direitos"
+  },
+  {
+    "id": "fossil",
+    "url": "https://cronos-media.sesisenaisp.org.br/api/media/1-0/files?img=img_66_260520_4c7a22e5-afd0-4acd-a814-6b06c608a857_o.jpg&tipo=s",
+    "release": "https://www.sesisp.org.br/noticia/centros-culturais-do-sesi-recebem-obras-de-arte-ineditas-criadas-para-cada-espaco-expositivo",
+    "credit": "SESI-SP · Divulgação",
+    "alt": "Imagem vinculada ao release da obra Uma história fóssil — candidata a revisar",
+    "status": "CANDIDATA; vínculo textual ao release; bytes, pertinência e direitos pendentes de revisão"
+  }
+]
