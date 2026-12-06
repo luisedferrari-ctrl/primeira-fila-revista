@@ -1,0 +1,110 @@
+[
+  {
+    "id": "rock-concha-alt",
+    "page": "https://portalhortolandia.com.br/noticias/campinas/rock-na-concha-reune-cinco-bandas-em-edicao-gratuita-de-natal-248418/",
+    "direct": "",
+    "credit": "Divulgação/Rodney Cardoso",
+    "date": "2026-12-04",
+    "distributor": "Prefeitura de Campinas / republicação Portal Hortolândia",
+    "description": "Imagem distribuída com o release do Rock na Concha"
+  },
+  {
+    "id": "rock-concha-alt2",
+    "page": "https://www.zatum.com.br/noticia/44307/rock-na-concha-realiza-edicao-natalina-gratuita-na-lagoa-do-taquaral-para-fechar-calendario-de-2026",
+    "direct": "",
+    "credit": "Divulgação/Rodney Cardoso",
+    "date": "2026-12-04",
+    "distributor": "Prefeitura de Campinas / republicação Zatum",
+    "description": "Segunda fonte do mesmo release"
+  },
+  {
+    "id": "sousas-alt",
+    "page": "https://campinas.com.br/agenda/vila-natalina-em-sousas-tem-shows-gratuitos-feira-criativa-e-chegada-do-papai-noel-na-praca-beira-rio/",
+    "direct": "",
+    "credit": "Leonardo Cruz / divulgação",
+    "date": "2026-12-02",
+    "distributor": "Divulgação Prefeitura de Campinas / Campinas.com.br",
+    "description": "Imagem de divulgação da Vila Natalina em Sousas"
+  },
+  {
+    "id": "sousas-alt2",
+    "page": "https://portalhortolandia.com.br/noticias/campinas/vila-natalina-em-sousas-tera-shows-gratuitos-e-papai-noel-247996/",
+    "direct": "",
+    "credit": "Divulgação/Leonardo Cruz",
+    "date": "2026-12-02",
+    "distributor": "Prefeitura de Campinas / Portal Hortolândia",
+    "description": "Segunda fonte do release"
+  },
+  {
+    "id": "caminhos-alt",
+    "page": "https://campinas.com.br/agenda/natal-caminhos-dos-sonhos-2026-em-campinas-tera-vila-do-papai-noel-shows-parada-natalina-e-iluminacao-especial/",
+    "direct": "",
+    "credit": "Rogério Capela / Prefeitura de Campinas (divulgação)",
+    "date": "2026-10-07",
+    "distributor": "Prefeitura de Campinas / Campinas.com.br",
+    "description": "Foto de divulgação do projeto"
+  },
+  {
+    "id": "trilhos-alt",
+    "page": "https://buscadanca.com.br/noticias/trilhos-da-memoria-cia-jovem-danca-jundiai/",
+    "direct": "",
+    "credit": "Divulgação / Cultura Jundiaí",
+    "date": "2026-11-27",
+    "distributor": "Cultura Jundiaí / Busca Dança",
+    "description": "Foto da companhia divulgada para a imprensa"
+  },
+  {
+    "id": "figo",
+    "page": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60269/estao-abertas-as-vendas-de-ingressos-para-a-76-festa-do-figo-e-31-expogoiaba-de-2027/",
+    "direct": "",
+    "credit": "Divulgação",
+    "date": "2026-11-30",
+    "distributor": "Departamento de Jornalismo - Secretaria de Comunicação de Valinhos",
+    "description": "Fotografia promocional da dupla anunciada"
+  },
+  {
+    "id": "natal-jundiai",
+    "page": "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+    "direct": "",
+    "credit": "Fotógrafos PMJ",
+    "date": "2026-12-02",
+    "distributor": "Assessoria de Imprensa de Jundiaí",
+    "description": "Registro real da abertura de 2026"
+  },
+  {
+    "id": "presepios",
+    "page": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+    "direct": "",
+    "credit": "Fotógrafos PMJ",
+    "date": "2026-11-30",
+    "distributor": "Assessoria de Imprensa de Jundiaí",
+    "description": "Fotos das mostras tradicionais"
+  },
+  {
+    "id": "polytheama",
+    "page": "https://jundiai.sp.gov.br/noticias/2026/12/04/teatro-polytheama-recebera-melhorias-para-ampliar-conforto-seguranca-e-qualidade-dos-espetaculos/",
+    "direct": "",
+    "credit": "Fotógrafos PMJ",
+    "date": "2026-12-04",
+    "distributor": "Assessoria de Imprensa de Jundiaí",
+    "description": "Foto do teatro, que é o assunto da notícia"
+  },
+  {
+    "id": "vinhedo",
+    "page": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21883/natal-fantastico-2026-reune-atracoes-culturais-e-programacao-especial-em-vinhedo",
+    "direct": "",
+    "credit": "",
+    "date": "2026-11-30",
+    "distributor": "Prefeitura de Vinhedo",
+    "description": "Imagem da programação; excluir cartazes"
+  },
+  {
+    "id": "macunaima-alt",
+    "page": "https://artequeacontece.com.br/exposicao-celebra-macunaima-com-ilustracoes-e-obras-de-arte/",
+    "direct": "",
+    "credit": "Rovena Rosa / Agência Brasil",
+    "date": "2026-12-04",
+    "distributor": "Agência Brasil / ArteQueAcontece",
+    "description": "Fotografia de reportagem; verificar licença específica da Agência Brasil"
+  }
+]

@@ -1,0 +1,25 @@
+name: ENTRESSALA - segunda busca de imagens especiais
+on:
+  push:
+    branches: [entressala-especial-2026-12-05]
+    paths: ['controle/especial-20261205/fontes-alternativas.json','.github/workflows/entressala-especial-alt.yml']
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.1.0 requests beautifulsoup4 playwright==1.51.0
+      - run: python controle/especial-20261205/acquire-alt.py
+      - run: cp controle/especial-20261205/editorial-draft.json acquisition-alt/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fontes-alternativas-${{ github.sha }}
+          path: acquisition-alt/
+          retention-days: 7
