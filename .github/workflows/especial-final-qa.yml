@@ -2,7 +2,7 @@ name: Especial 05-12 - QA visual final e digests
 on:
   push:
     branches: [entressala-especial-2026-12-05]
-    paths: ['edicoes/2026-12-05/index.html', 'edicoes/2026-12-05/agenda.js']
+    paths: ['edicoes/2026-12-05/index.html', 'edicoes/2026-12-05/agenda.js', 'edicoes/2026-12-05/email-preview.html', '.github/workflows/especial-final-qa.yml', 'index.html']
 permissions:
   contents: read
 jobs:
@@ -37,6 +37,22 @@ jobs:
           PY
           python -m http.server 8123 --directory edicoes/2026-12-05 >/tmp/server.log 2>&1 &
           python controle/especial-20261205/browser-final.py
+          python -m http.server 8124 >/tmp/home-server.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            for w,h in [(390,844),(1440,1000)]:
+              page=b.new_page(viewport={'width':w,'height':h})
+              page.goto('http://127.0.0.1:8124/',wait_until='domcontentloaded')
+              link=page.get_by_role('link',name='Ler a edição especial ↗')
+              assert link.count()==1 and link.is_visible()
+              assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+              page.screenshot(path=f'/tmp/qa/home-{w}.png',full_page=False)
+              assert page.request.get('http://127.0.0.1:8124/edicoes/2026-12-05/').ok
+              page.close()
+            b.close()
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
