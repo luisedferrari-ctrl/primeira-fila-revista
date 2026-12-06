@@ -1,0 +1,24 @@
+name: ENTRESSALA especial - conferência de fontes finais
+on:
+  push:
+    branches: [entressala-especial-2026-12-05]
+    paths: ['controle/especial-20261205/fontes-final.json']
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.1.0 requests beautifulsoup4 playwright==1.51.0
+      - run: python controle/especial-20261205/acquire-final.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: especial-fontes-final
+          path: acquisition-final/
+          retention-days: 7

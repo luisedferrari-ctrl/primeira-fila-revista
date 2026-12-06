@@ -1,0 +1,47 @@
+[
+  {
+    "id": "tarsila-press",
+    "page": "https://alphavilleearredores.com.br/artigo/theatro-municipal-concertos/",
+    "direct": "https://alphavilleearredores.com.br/wp-content/uploads/2026/12/alphaville-arredores-concertos-dezembro-theatro-municipal-de-sao-paulo-2-scaled.jpg",
+    "credit": "Paschoal Rodriguez / Divulgação Theatro Municipal de São Paulo",
+    "date": "2026-12-03",
+    "distributor": "Theatro Municipal de São Paulo",
+    "description": "Foto explicitamente creditada ao fotógrafo e à divulgação do Municipal, a comparar com a imagem oficial."
+  },
+  {
+    "id": "orquestra-release",
+    "page": "https://jundiai.sp.gov.br/noticias/2026/11/16/orquestra-municipal-de-jundiai-recebe-o-renomado-violinista-claudio-cruz-para-concerto-gratuito-no-polytheama/",
+    "direct": "",
+    "credit": "",
+    "date": "2026-11-16",
+    "distributor": "Assessoria de Imprensa Prefeitura de Jundiaí",
+    "description": "Foto de divulgação da OMJ na mesma temporada, arquivo identificado."
+  },
+  {
+    "id": "gloria-rocha",
+    "page": "https://jundiai.sp.gov.br/noticias/2026/12/04/sala-gloria-rocha-abre-espaco-para-artistas-integrarem-programacao-cultural-de-2027/",
+    "direct": "",
+    "credit": "Fotógrafos PMJ",
+    "date": "2026-12-04",
+    "distributor": "Assessoria de Imprensa Prefeitura de Jundiaí",
+    "description": "Fotografia da sala, que é assunto da notícia."
+  },
+  {
+    "id": "trilhos-release",
+    "page": "https://jundiai.sp.gov.br/noticias/tag/cia-jovem-de-danca/",
+    "direct": "",
+    "credit": "",
+    "date": "",
+    "distributor": "Assessoria de Imprensa Prefeitura de Jundiaí",
+    "description": "Procurar release específico da companhia, não aprovar automaticamente."
+  },
+  {
+    "id": "vinhedo-press",
+    "page": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21883/natal-fantastico-2026-reune-atracoes-culturais-e-programacao-especial-em-vinhedo",
+    "direct": "https://www.vinhedo.sp.gov.br/fotos/7714fe3b65a4ff43495977ff2d0972b1.jpg",
+    "credit": "Prefeitura de Vinhedo (autor não identificado)",
+    "date": "2026-11-30",
+    "distributor": "Prefeitura de Vinhedo",
+    "description": "Verificar base de distribuição editorial específica; não aprovar por mera postagem."
+  }
+]
