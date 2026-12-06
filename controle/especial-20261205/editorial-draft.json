@@ -1,0 +1,416 @@
+{
+  "id": "EC-2026-12-05",
+  "date": "2026-12-05",
+  "title": "Dezembro em cena",
+  "subtitle": "Música, arte e encontros para viver o fim do ano",
+  "status": "DRAFT_PHOTO_QA_PENDING",
+  "items": [
+    {
+      "id": "jota-quest",
+      "main": true,
+      "tag": "MÚSICA · INDAIATUBA",
+      "title": "Uma cidade inteira para cantar junto",
+      "event": "Jota Quest — 196 anos de Indaiatuba",
+      "date": "13/12/2026",
+      "time": "19h30",
+      "city": "Indaiatuba",
+      "venue": "Palco externo em frente à Prefeitura",
+      "service": "Entrada gratuita. Av. Eng. Fábio Roberto Barnabé, 2800.",
+      "source": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+      "deck": "O aniversário da cidade termina com um encontro de pop-rock brasileiro e acesso livre.",
+      "body": [
+        "O aniversário de Indaiatuba cai em 9 de dezembro, mas o grande encontro musical está marcado para o domingo seguinte. O show do Jota Quest fecha a programação festiva no palco externo da Prefeitura. A escala é a de uma celebração pública: não há ingresso anunciado, e a proposta é reunir moradores e visitantes no mesmo espaço.",
+        "A banda mineira atravessou gerações com um repertório de pop, soul e rock brasileiro. Para quem costuma viajar à capital para assistir a grandes shows, a oportunidade é inverter o roteiro: fazer do Parque Ecológico e da região central o ponto de encontro da noite.",
+        "Planeje o deslocamento antes de sair, acompanhe comunicados municipais e reserve tempo para a saída após o espetáculo. A foto divulgada pela Prefeitura é uma imagem promocional da banda, não um registro do evento futuro."
+      ]
+    },
+    {
+      "id": "bibi",
+      "main": true,
+      "tag": "TEATRO · CAMPINAS",
+      "title": "Bibi: uma vida inteira em cena",
+      "event": "O Céu de Bibi Ferreira",
+      "date": "10 a 13/12/2026",
+      "time": "Qui–sáb 20h; dom 18h",
+      "city": "Campinas",
+      "venue": "Centro Cultural SESI Campinas, Av. das Amoreiras, 450",
+      "service": "Gratuito, reserva no Meu SESI. Classificação livre.",
+      "source": "https://campinasamoreiras.sesisp.org.br/noticia/o-ceu-de-bibi-ferreira-chega-ao-centro-cultural-sesi-campinas",
+      "deck": "Um tributo à artista que ajudou a definir a história do teatro musical brasileiro.",
+      "body": [
+        "Bibi Ferreira fez da passagem entre canto, palavra e interpretação uma linguagem própria. O espetáculo que chega ao SESI Campinas em 10 de dezembro toma a artista como ponto de partida para um encontro com essa tradição cênica.",
+        "Mais do que uma homenagem biográfica, o programa permite pensar o teatro musical brasileiro como uma história feita de diferentes formas de cantar e representar. A programação complementar reforça essa dimensão: em 12 de dezembro, às 10h, o centro cultural oferece uma palestra sobre a história dos musicais nacionais.",
+        "A reserva para o espetáculo e para a palestra é gratuita pelo Meu SESI. São atividades distintas; consulte a disponibilidade de cada uma antes de organizar a visita."
+      ]
+    },
+    {
+      "id": "rock-concha",
+      "main": true,
+      "tag": "MÚSICA · CAMPINAS",
+      "title": "O outro lado do rock",
+      "event": "Rock na Concha — especial de Natal",
+      "date": "13/12/2026",
+      "time": "A partir das 13h",
+      "city": "Campinas",
+      "venue": "Concha Acústica, Lagoa do Taquaral",
+      "service": "Gratuito. Doações voluntárias de alimentos não perecíveis.",
+      "source": "https://campinas.sp.gov.br/noticias/rock-na-concha-encerra-programacao-de-2026-com-cinco-atracoes-gratuitas-em-campinas-156023",
+      "deck": "Cinco bandas independentes ocupam a Concha Acústica na despedida do calendário anual.",
+      "body": [
+        "O rock independente ganha uma tarde inteira na Lagoa do Taquaral. O festival reúne Machete Bomb, Cidadão José, Madyhouse, Vó Tonha e Batalhão da Morte, em um programa organizado pela Central do Rock.",
+        "A combinação de ritmos, referências urbanas e composições autorais torna o evento uma boa oportunidade para descobrir artistas fora das grandes turnês. O encontro ainda terá uma feira de expositores.",
+        "Há uma campanha voluntária de arrecadação de alimentos para a ONG Isabel de Aragão. A doação não é exigência de entrada. A programação começa às 13h; acompanhe o organizador para alterações de horários."
+      ]
+    },
+    {
+      "id": "tarsila",
+      "main": true,
+      "tag": "MÚSICA E ARTE · SÃO PAULO",
+      "title": "Tarsila ganha o palco",
+      "event": "Tarsila, a brasileira",
+      "date": "11 a 13/12/2026",
+      "time": "11: 20h; 12 e 13: 15h e 20h",
+      "city": "São Paulo",
+      "venue": "Theatro Municipal — Sala de Espetáculos",
+      "service": "Inteiras R$ 30–420, conforme setor; classificação acima de 10 anos. 150 min com intervalo.",
+      "source": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
+      "deck": "O modernismo brasileiro reaparece em uma experiência musical e teatral na capital.",
+      "body": [
+        "A narrativa parte da volta de Tarsila do Amaral de Paris, em 1922, e de seu encontro com o ambiente modernista paulistano. O interesse do espetáculo está em observar como uma biografia visual pode ser traduzida para a cena musical.",
+        "As letras e o texto são assinados por Anna Toledo e José Possi Neto; a montagem conta com direção musical de Guilherme Terra. A produção é uma possibilidade de aproximar a história da arte de públicos que a conhecem principalmente por reproduções dos quadros.",
+        "São cinco sessões anunciadas entre sexta e domingo. Consulte a bilheteria oficial para setores e disponibilidade; a indicação de duração inclui intervalo."
+      ]
+    },
+    {
+      "id": "sinfonica-natal",
+      "tag": "CLÁSSICOS",
+      "title": "A Sinfônica se despede com Natal",
+      "event": "Natal Unimed – NÓS Fazemos Juntos",
+      "date": "12/12/2026",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Teatro de Arena Teresa Aguiar, Centro de Convivência",
+      "service": "Entrada gratuita; classificação livre.",
+      "source": "https://campinas.sp.gov.br/noticias/sinfonica-de-campinas-encerra-temporada-de-2026-com-tres-apresentacoes-no-mes-de-dezembro-155768",
+      "deck": "Evandro Matté rege a despedida da temporada com vozes, dança e música de concerto."
+    },
+    {
+      "id": "sousas",
+      "tag": "EXPERIÊNCIAS",
+      "title": "Sousas em luzes e música",
+      "event": "Vila Natalina Sonho Encantado",
+      "date": "11 a 13/12/2026",
+      "time": "Sex 18–22h; sáb 11–22h; dom 10–16h",
+      "city": "Campinas — Sousas",
+      "venue": "Praça Beira-Rio",
+      "service": "Entrada gratuita; atrações infantis específicas pagas. Feira de artesanato domingo 9–16h.",
+      "source": "https://campinas.sp.gov.br/noticias/distrito-de-sousas-recebe-vila-natalina-com-shows-gratuitos-gastronomia-e-chegada-do-papai-noel-155878",
+      "deck": "Um fim de semana à beira do Atibaia, com tributos musicais, feira e gastronomia."
+    },
+    {
+      "id": "danca",
+      "tag": "DANÇA",
+      "title": "Corpos em movimento pela América Latina",
+      "event": "Dança à Deriva",
+      "date": "7 a 12/12/2026 (programação restante)",
+      "time": "Horários por atividade",
+      "city": "São Paulo",
+      "venue": "Complexo Cultural Funarte SP e Centro Cultural Nave Coletiva",
+      "service": "R$ 20 inteira e R$ 10 meia; vendas Sympla. Consultar programação e classificação.",
+      "source": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-danca-a-deriva-reune-artistas-latino-americanos-em-sao-paulo",
+      "deck": "O encontro reúne pesquisas de dança e performance de nove países, com intercâmbio e espetáculos."
+    },
+    {
+      "id": "bondosas",
+      "tag": "TEATRO",
+      "title": "Três carpideiras e a verdade",
+      "event": "As Bondosas",
+      "date": "6 e 10 a 13/12/2026",
+      "time": "Qui–sáb 20h; dom 19h",
+      "city": "São Paulo",
+      "venue": "Teatro de Arena Eugênio Kusnet, Rua Dr. Teodoro Baima, 94",
+      "service": "R$ 60 inteira; R$ 30 meia; R$ 25 convite amigo/artistas. Bilheteria 1h antes; 14 anos.",
+      "source": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-espetaculo-201cas-bondosas201d-entra-em-cartaz-no-teatro-de-arena-eugenio-kusne/",
+      "deck": "Uma comédia dramática de Ueliton Rocon observa a hipocrisia e as revelações de um velório."
+    },
+    {
+      "id": "caminhos",
+      "tag": "NATAL",
+      "title": "O Natal chega aos bairros",
+      "event": "Natal Caminhos dos Sonhos",
+      "date": "6 a 20/12/2026 (datas anunciadas)",
+      "time": "19h; 17/12 às 20h",
+      "city": "Campinas",
+      "venue": "Bairros e distritos; consulte a agenda oficial",
+      "service": "Apresentações gratuitas em diferentes bairros, com datas e endereços na fonte.",
+      "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+      "deck": "O circuito percorre bairros de Campinas, de Vila Georgina e Ouro Verde a Barão Geraldo."
+    },
+    {
+      "id": "futebol",
+      "tag": "FOTOGRAFIA E ESPORTE",
+      "title": "O jogo visto por outros olhos",
+      "event": "Reinvenções do Jogo",
+      "date": "5/12/2026 a 14/03/2027",
+      "time": "Ter–dom 9–18h; entrada até 17h",
+      "city": "São Paulo",
+      "venue": "Museu do Futebol, Praça Charles Miller, Pacaembu",
+      "service": "R$ 25 inteira; R$ 12,50 meia; gratuito às terças e para crianças até 7 anos.",
+      "source": "https://museudofutebol.org.br/exposicoes/reinvencoes-do-jogo/",
+      "deck": "Fotografias premiadas e imagens históricas se encontram para renovar o olhar sobre o futebol."
+    },
+    {
+      "id": "macunaima",
+      "tag": "LITERATURA E ARTE",
+      "title": "Cem anos de uma invenção brasileira",
+      "event": "Macunaíma: 100 anos de uma criação",
+      "date": "Até 09/05/2027",
+      "time": "Ter–dom 10–17h30",
+      "city": "São Paulo",
+      "venue": "Casa Mário de Andrade, Rua Lopes Chaves, 546",
+      "service": "Entrada gratuita. Visita individual espontânea.",
+      "source": "https://casamariodeandrade.org.br/exposicao/macunaima-100-anos-de-uma-criacao/",
+      "deck": "A exposição acompanha o percurso entre o manuscrito de 1926, o livro e suas múltiplas reinvenções."
+    },
+    {
+      "id": "orquestra-jundiai",
+      "tag": "CLÁSSICOS",
+      "title": "Dois concertos para fechar o ano",
+      "event": "Orquestra Municipal de Jundiaí — Especial de Natal",
+      "date": "12 e 13/12/2026",
+      "time": "20h",
+      "city": "Jundiaí",
+      "venue": "12: Teatro Polytheama; 13: Paróquia N. Sra. da Conceição, Vila Arens",
+      "service": "Gratuito; para Polytheama, ingressos a partir da véspera na bilheteria/totens ou Sympla.",
+      "source": "https://cultura.jundiai.sp.gov.br/agenda-cultural/9o-concerto-da-orquestra-municipal-de-jundiai-temporada-2026/",
+      "deck": "Sob regência de Claudia Feres, a orquestra reúne repertório erudito e canções de Natal."
+    },
+    {
+      "id": "trilhos",
+      "tag": "DANÇA E MEMÓRIA",
+      "title": "A memória encontra seus trilhos",
+      "event": "Trilhos da Memória — Cia Jovem de Dança",
+      "date": "13/12/2026",
+      "time": "15h",
+      "city": "Jundiaí",
+      "venue": "Teatro Polytheama, Rua Barão de Jundiaí, 176",
+      "service": "Gratuito; retirada a partir da véspera na bilheteria/totens ou Sympla. Livre; 55 min.",
+      "source": "https://cultura.jundiai.sp.gov.br/agenda-cultural/estreia-trilhos-da-memoria-cia-jovem-de-danca/",
+      "deck": "A estreia da companhia olha para a memória ferroviária da cidade por meio do movimento."
+    }
+  ],
+  "compact": [
+    {
+      "id": "agenda-1",
+      "title": "Expresso do Natal",
+      "date": "06 e 09/12",
+      "time": "19h30",
+      "city": "Indaiatuba",
+      "venue": "Em frente à Prefeitura",
+      "service": "Gratuito",
+      "source": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36218/",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-2",
+      "title": "Tambores do Sol Nascente",
+      "date": "08/12",
+      "time": "20h",
+      "city": "Indaiatuba",
+      "venue": "Palco em frente à Prefeitura",
+      "service": "Gratuito",
+      "source": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36336/",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-3",
+      "title": "Criarte: exposição de trabalhos",
+      "date": "08/12",
+      "time": "10–15h",
+      "city": "Indaiatuba",
+      "venue": "Espaço Criarte — confirmar no comunicado",
+      "service": "Aberto ao público",
+      "source": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36310/",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-4",
+      "title": "Roda de Histórias",
+      "date": "12/12",
+      "time": "11h",
+      "city": "Indaiatuba",
+      "venue": "Biblioteca Antonio Modanesi",
+      "service": "Gratuito, público infantil e famílias",
+      "source": "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36332/",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-5",
+      "title": "Natal no Mercado de Flores",
+      "date": "12 e 19/12",
+      "time": "9–13h",
+      "city": "Campinas",
+      "venue": "Ceasa, Rod. Dom Pedro I, km 140,5",
+      "service": "Aberto ao público; estacionamento gratuito",
+      "source": "https://campinas.sp.gov.br/noticias/chegada-do-papai-noel-abre-programacao-de-natal-no-mercado-de-flores-da-ceasa-campinas-155750",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-6",
+      "title": "Concerto Do Clássico ao Épico",
+      "date": "06/12",
+      "time": "18h",
+      "city": "Campinas",
+      "venue": "Centro de Convivência, teatro interno",
+      "service": "R$ 30 inteira; R$ 15 meia; descontos específicos",
+      "source": "https://campinas.sp.gov.br/noticias/sinfonica-de-campinas-encerra-temporada-de-2026-com-tres-apresentacoes-no-mes-de-dezembro-155768",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-7",
+      "title": "Natal Caminhos dos Sonhos — Vila Georgina",
+      "date": "06/12",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Campo Corinthinha, Rua Custódio Teixeira, 663",
+      "service": "Gratuito",
+      "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-8",
+      "title": "Natal Caminhos dos Sonhos — Ouro Verde",
+      "date": "07/12",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Praça Emil Rached, Avenida Suaçuna, DIC VI",
+      "service": "Gratuito",
+      "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-9",
+      "title": "Natal Caminhos dos Sonhos — Vila Padre Anchieta",
+      "date": "08/12",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Praça da Integração, Av. Papa João Paulo II",
+      "service": "Gratuito",
+      "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-10",
+      "title": "Natal Caminhos dos Sonhos — San Martin",
+      "date": "09/12",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Techno Park, Rua Pref. Celso Daniel, 16",
+      "service": "Gratuito",
+      "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-11",
+      "title": "Natal Caminhos dos Sonhos — Barão Geraldo",
+      "date": "12/12",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Praça Durval Pattaro",
+      "service": "Gratuito",
+      "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+      "section": "agenda"
+    },
+    {
+      "id": "agenda-12",
+      "title": "Cine Natal — Ebenezer e os Fantasmas do Natal",
+      "date": "06/12",
+      "time": "14h",
+      "city": "Indaiatuba",
+      "venue": "Topázio Cinemas, Shopping Jaraguá",
+      "service": "Entrada solidária: um brinquedo novo ou em bom estado; consultar disponibilidade",
+      "source": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36335/",
+      "section": "cinema"
+    },
+    {
+      "id": "agenda-13",
+      "title": "Cineclube — A Classe Trabalhadora Vai ao Cinema",
+      "date": "06/12",
+      "time": "18–22h",
+      "city": "São Paulo",
+      "venue": "Centro Cultural SP, Sala Lima Barreto",
+      "service": "Gratuito, bilheteria a partir de 1h antes; sujeito à lotação",
+      "source": "https://centrocultural.sp.gov.br/agenda/?acp_cat=cinema&pag=1",
+      "section": "cinema"
+    },
+    {
+      "id": "agenda-14",
+      "title": "Phenomena Festival",
+      "date": "08 a 16/12",
+      "time": "Consultar sessões",
+      "city": "São Paulo",
+      "venue": "Centro Cultural SP, Sala Lima Barreto",
+      "service": "Sessões gratuitas; retirar ingresso a partir de 1h antes, sujeito à lotação",
+      "source": "https://centrocultural.sp.gov.br/agenda/?acp_cat=cinema&pag=1",
+      "section": "cinema"
+    },
+    {
+      "id": "agenda-15",
+      "title": "Great Films x Great Books",
+      "date": "09/12",
+      "time": "19h30–21h30",
+      "city": "São Paulo",
+      "venue": "CCSP, Praça das Bibliotecas",
+      "service": "Gratuito, sujeito à lotação",
+      "source": "https://centrocultural.sp.gov.br/agenda/?acp_cat=cinema&pag=1",
+      "section": "cinema"
+    },
+    {
+      "id": "agenda-16",
+      "title": "Corrida Nossa Senhora da Conceição",
+      "date": "06/12",
+      "time": "7h",
+      "city": "Campinas",
+      "venue": "Largo da Catedral",
+      "service": "3, 6 e 10 km; vagas/inscrições não confirmadas; atenção aos bloqueios",
+      "source": "https://campinas.sp.gov.br/noticias/corrida-nossa-senhora-da-conceicao-recebe-apoio-operacional-da-emdec-neste-domingo-6-156062",
+      "section": "sports"
+    },
+    {
+      "id": "agenda-17",
+      "title": "Pedal Encantado",
+      "date": "15/12",
+      "time": "18h30 concentração; 19h saída",
+      "city": "Indaiatuba",
+      "venue": "Prefeitura – Concha Acústica – retorno",
+      "service": "Doação de 1 kg de alimento; capacete recomendado",
+      "source": "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36344/",
+      "section": "sports"
+    },
+    {
+      "id": "agenda-18",
+      "title": "Parada de Natal Caminhos dos Sonhos",
+      "date": "19/12",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Av. Francisco Glicério",
+      "service": "Gratuito; verificar programação",
+      "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+      "section": "radar"
+    }
+  ],
+  "routes": [
+    {
+      "title": "Sábado: dois ritmos em Campinas",
+      "body": "Em 12/12, comece com o Mercado de Flores, das 9h às 13h. À noite, escolha a Sinfônica às 19h ou o tributo à Legião Urbana às 20h em Sousas. Não tente combinar apresentações simultâneas."
+    },
+    {
+      "title": "Domingo: escolha sua trilha sonora",
+      "body": "No dia 13, Rock na Concha começa às 13h em Campinas. Em Indaiatuba, Jota Quest às 19h30 é a alternativa de fim de tarde. Se optar pelos dois, deixe margem de deslocamento e saída."
+    },
+    {
+      "title": "São Paulo: arte, palco e memória",
+      "body": "Entre 11 e 13/12, uma visita diurna ao Museu do Futebol ou à Casa Mário de Andrade pode anteceder a sessão noturna de Tarsila. Confira os ingressos e o tempo entre bairros."
+    }
+  ]
+}
