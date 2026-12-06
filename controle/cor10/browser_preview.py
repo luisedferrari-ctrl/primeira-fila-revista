@@ -27,7 +27,8 @@ for rel,body in render_files(meta,packet,visual).items():
 assert not check_template(root,meta,packet,False)
 a=check(packet,root,require_review=False)
 b=check_visual(root,meta,packet,False,valid_editorial_rights,legacy_rights_ok)
-assert not a["errors"] and not b["errors"] and not verified_permalinks(root,meta,True)[1],(a,b)
+registry,excluded=verified_permalinks(root,meta,True)
+assert not a["errors"] and not b["errors"] and not excluded and len(registry)==len(meta["highlights"]),(a,b,excluded)
 srv=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=str(root)))
 threading.Thread(target=srv.serve_forever,daemon=True).start()
 url="http://127.0.0.1:"+str(srv.server_port)+"/"

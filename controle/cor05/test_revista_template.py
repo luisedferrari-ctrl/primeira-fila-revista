@@ -82,3 +82,12 @@ class TemplateTests(unittest.TestCase):
         p=Links();p.feed(render_files(self.meta,self.packet,self.visual)["materias/a/index.html"])
         self.assertFalse(p.nested)
         self.assertEqual(p.open,0)
+
+    def test_cor07_title_matches_published_record_not_editorial_headline(self):
+        from editorial_origin import highlight_registry
+        h=render_files(self.meta,self.packet,self.visual)["index.html"]
+        rows=self.meta["highlights"]
+        for row in rows: row.update(editorialStatus="PUBLISHED",editionId=self.meta["id"])
+        found,excluded=highlight_registry(self.meta,h,["a","b","c","d"],"https://example.org/edicoes/2026-12-10/")
+        self.assertEqual(excluded,{})
+        self.assertEqual(set(found),{r["id"] for r in rows})
