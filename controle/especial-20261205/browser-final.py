@@ -6,7 +6,7 @@ report={"browser_commit":subprocess.check_output(["git","rev-parse","HEAD"],text
 with sync_playwright() as p:
  b=p.chromium.launch()
  for w in (390,1440):
-  ctx=b.new_context(viewport={"width":w,"height":844 if w==390 else 1000},device_scale_factor=1)
+  ctx=b.new_context(viewport={"width":w,"height":844 if w==390 else 900},device_scale_factor=1)
   ctx.route(prod+"**",lambda r:r.fulfill(path=str(root/r.request.url[len(prod):])) if (root/r.request.url[len(prod):]).is_file() else r.abort())
   page=ctx.new_page()
   for rel in ["index.html","email-preview.html"]+["materias/"+x.name+"/index.html" for x in sorted((root/"materias").iterdir())]:
@@ -19,10 +19,10 @@ with sync_playwright() as p:
     page.screenshot(path=str(out/f"revista-{w}.png"))
     for n in ("materias","destaques","agenda","cinema","esporte","roteiros"):
      page.locator("#"+n).screenshot(path=str(out/f"{n}-{w}.png"))
-    page.locator("#buscar").fill("Indaiatuba")
+    page.locator("#agenda-search").fill("Indaiatuba")
     assert page.locator("#agenda .agenda-item:visible").count()>0
     assert page.locator("#agenda .agenda-item[hidden]").count()>0
-    page.locator("#buscar").fill("")
+    page.locator("#agenda-search").fill("")
     links=page.locator("a[href]").evaluate_all("(xs)=>xs.map(x=>x.getAttribute('href'))")
     for l in links:
      if l.startswith("materias/"):assert (root/l/"index.html").is_file(),l

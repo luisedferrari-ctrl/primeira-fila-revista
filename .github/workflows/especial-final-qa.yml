@@ -1,0 +1,44 @@
+name: Especial 05-12 - QA visual final e digests
+on:
+  push:
+    branches: [entressala-especial-2026-12-05]
+    paths: ['edicoes/2026-12-05/index.html', 'edicoes/2026-12-05/agenda.js']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          git fetch origin entressala-piloto-2026-11
+          mkdir -p /tmp/entressala-gate /tmp/qa
+          for x in editorial_gate revista_visual editorial_origin revista_rights press_rights; do git show 5dc55d0ce63abc7c417c0be075cfffd604f0875f:controle/cor05/$x.py > /tmp/entressala-gate/$x.py; done
+          pip install pillow playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - run: |
+          PYTHONPATH=/tmp/entressala-gate python - <<'PY'
+          import json
+          from pathlib import Path
+          from editorial_gate import check,legacy_rights_ok
+          from revista_rights import valid_editorial_rights
+          from revista_visual import check_visual
+          from editorial_origin import verified_permalinks
+          r=Path('edicoes/2026-12-05')
+          p=json.loads((r/'editorial_gate.json').read_text())
+          m=json.loads((r/p['edition_manifest']).read_text())
+          a=check(p,r,require_review=False)
+          b=check_visual(r,m,p,False,valid_editorial_rights,legacy_rights_ok)
+          assert not a['errors'] and not b['errors'] and not verified_permalinks(r,m,True)[1], (a,b)
+          Path('/tmp/qa/gates-preview.json').write_text(json.dumps({'cor05':a,'cor09':b},indent=2))
+          PY
+          python -m http.server 8123 --directory edicoes/2026-12-05 >/tmp/server.log 2>&1 &
+          python controle/especial-20261205/browser-final.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: especial-final-qa
+          path: /tmp/qa
