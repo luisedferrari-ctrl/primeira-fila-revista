@@ -1,0 +1,1 @@
+const q=document.getElementById('buscar');q?.addEventListener('input',()=>document.querySelectorAll('#agenda .agenda-item').forEach(el=>{el.hidden=!el.dataset.search.includes(q.value.toLowerCase().trim())}));
