@@ -457,5 +457,29 @@
     "tarsila": "Mesma fotografia integral e creditada da edição, em boletim editorial não comercial de apresentação da pauta; Matéria de imprensa de 03/12 traz o arquivo exato em figura legendada Tarsila, a Brasileira, com crédito explícito ao fotógrafo e à divulgação do Municipal.",
     "polytheama": "Mesma fotografia integral e creditada da edição, em boletim editorial não comercial de apresentação da pauta; Notícia da Assessoria de Imprensa de Jundiaí de 04/12; galeria de imprensa com download explícito do arquivo original e crédito Fotógrafos PMJ.",
     "natal-jundiai": "Mesma fotografia integral e creditada da edição, em boletim editorial não comercial de apresentação da pauta; Comunicado da Assessoria de Imprensa de 02/12 com imagem da abertura e galeria para download, crédito Fotógrafos PMJ."
+  },
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT",
+    "checked_at": "2026-12-05T23:57:05-03:00",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47600544392",
+    "browser_commit": "c0a9575d650234f83e944d3d1d05d32d2c1b7920",
+    "mobile_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47600544392/artifacts/15967206403",
+    "desktop_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47600544392/artifacts/15967206403",
+    "email_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47600544392/artifacts/15967206403",
+    "findings": {
+      "cover": "revista-390.png e revista-1440.png: Jota Quest em fotografia integral de divulgação, identidade da edição, manchete grande e serviço visível; duas chamadas secundárias em desktop.",
+      "density_rhythm": "Quatorze fotos reais, quatro em quatro matérias principais e dez em onze destaques; capa dominante, cards médios e agenda compacta; Vinhedo é exceção tipográfica documentada.",
+      "hierarchy": "Manchete serifada, seções e etiquetas de editoria distinguíveis; cores verde profundo, creme, vermelho e dourado, serviço em caixas claras, chamadas com contraste.",
+      "image_quality": "Fotos integrais com créditos e contexto de arquivo quando aplicável, distintas e verificadas nos originais; palco, elenco, orquestras, dança e Natal são pertinentes às respectivas pautas.",
+      "mobile": "revista-390.png e email-390.png com identidade, foto e manchete na primeira dobra da revista; conteúdo sem corte lateral, acentos corretos e navegação funcional. Browser testou 390 px.",
+      "desktop": "revista-1440.png, materias-1440.png, destaques-1440.png, agenda-1440.png mostram hierarquia de três escalas, fotos visíveis, textos e filtros alinhados, sem overflow.",
+      "email": "email-390.png e email-1440.png revistos após correção UTF-8 e viewport; quatro fotos integrais com créditos visíveis, botão principal, links das matérias e layout responsivo, sem caracteres corrompidos.",
+      "email_rights": "Revisadas as quatro bases editoriais do e-mail: release municipal Jota Quest, figura creditada de Tarsila na matéria de imprensa, galeria de imprensa PMJ Polytheama e comunicado/galeria Natal Jundiaí; uso editorial integral e creditado, sem presumir licença expressa."
+    },
+    "package_sha256": "e7755d228aa62541dd07d1e45c9a11d2ff1aa39d72ebb592c4b6d35649318d48",
+    "metadata_sha256": "0f33d994c28fe1acb09e342cfdf8edd25a79aad59cd513c6f6c5897631a76434",
+    "email_sha256": "bb7843f6747419780aad755c12000ba1c7a2accab044b80c16096c9ca691c6cf"
   }
 }

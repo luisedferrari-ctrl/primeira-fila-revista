@@ -1,0 +1,59 @@
+name: Especial 05-12 - verificacao final dos recibos
+on:
+  push:
+    branches: [entressala-especial-2026-12-05]
+    paths: ['controle/especial-2026-12-05-review05.json']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch origin entressala-piloto-2026-11
+          mkdir -p /tmp/entressala-gate /tmp/dispatch
+          for f in editorial_gate.py revista_visual.py revista_rights.py editorial_origin.py press_rights.py; do
+            git show 5dc55d0ce63abc7c417c0be075cfffd604f0875f:controle/cor05/$f > /tmp/entressala-gate/$f
+          done
+          python -m pip install Pillow
+      - run: |
+          PYTHONPATH=/tmp/entressala-gate python - <<'PY'
+          import json
+          from pathlib import Path
+          from editorial_gate import check, valid_editorial_rights, legacy_rights_ok
+          from revista_visual import check_visual
+          root=Path('edicoes/2026-12-05')
+          p=root/'editorial_gate.json'
+          packet=json.loads(p.read_text())
+          meta=json.loads((root/packet['edition_manifest']).read_text())
+          cor09=check_visual(root,meta,packet,True,valid_editorial_rights,legacy_rights_ok)
+          assert not cor09['errors'], cor09
+          cor05=check(packet,root,require_review=False)
+          assert not cor05['errors'], cor05
+          review=json.loads(Path('controle/especial-2026-12-05-review05.json').read_text())
+          assert review['metadata_sha256']==cor05['metadata_sha256']
+          review['package_sha256']=cor05['package_sha256']
+          packet['review']=review
+          p.write_text(json.dumps(packet,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          cor05=check(packet, root, require_review=True)
+          cor09=check_visual(root,meta,packet,True,valid_editorial_rights,legacy_rights_ok)
+          print(json.dumps({'cor05':cor05,'cor09':cor09},indent=2))
+          assert not cor05['errors'] and not cor09['errors']
+          assert cor09['package_sha256']=='e7755d228aa62541dd07d1e45c9a11d2ff1aa39d72ebb592c4b6d35649318d48'
+          manifest=json.loads(Path('controle/especial-2026-12-05-dispatch.json').read_text())
+          assert manifest['html']==(root/'email-preview.html').read_text()
+          Path('/tmp/dispatch/EC-2026-12-05.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          Path('/tmp/dispatch/validation.json').write_text(json.dumps({'cor05':cor05,'cor09':cor09},indent=2))
+          PY
+          test "$GITHUB_REF_NAME" = entressala-especial-2026-12-05
+          git config user.name 'ENTRESSALA CI'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add edicoes/2026-12-05/editorial_gate.json
+          git commit -m 'Vincula revisao COR05 ao pacote ja aprovado em COR09'
+          git push origin HEAD:entressala-especial-2026-12-05
+          git rev-parse HEAD > /tmp/dispatch/approved-commit.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: especial-dispatch-validated
+          path: /tmp/dispatch
