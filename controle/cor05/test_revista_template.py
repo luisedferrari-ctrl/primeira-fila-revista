@@ -68,3 +68,17 @@ class TemplateTests(unittest.TestCase):
         h=render_files(self.meta,self.packet,self.visual)["index.html"]
         self.assertNotIn('<script>alert(1)</script>',h)
         self.assertIn('&lt;script&gt;',h)
+
+    def test_related_photo_credit_link_not_nested_in_article_link(self):
+        from html.parser import HTMLParser
+        class Links(HTMLParser):
+            def __init__(self):super().__init__();self.open=0;self.nested=False
+            def handle_starttag(self,tag,attrs):
+                if tag=="a":
+                    if self.open:self.nested=True
+                    self.open+=1
+            def handle_endtag(self,tag):
+                if tag=="a":self.open-=1
+        p=Links();p.feed(render_files(self.meta,self.packet,self.visual)["materias/a/index.html"])
+        self.assertFalse(p.nested)
+        self.assertEqual(p.open,0)
