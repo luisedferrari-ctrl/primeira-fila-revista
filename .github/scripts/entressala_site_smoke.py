@@ -1,0 +1,121 @@
+"""Read-only public-site smoke. COR10 checks the approved local edition bytes."""
+import hashlib
+import os
+import re
+import time
+from dataclasses import dataclass
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
+
+CUTOFF = "2026-12-10"
+TEMPLATE = 'name="entressala-template" content="entressala-editorial-template-v1"'
+CSS_MARKERS = ("ENTRESSALA COR10", ".hero{", ".feature-mosaic{", ".highlight-mosaic{", ".agenda-row")
+JS_MARKERS = ("filterAgenda", "agenda-search", "agenda-city", "agenda-period")
+INDEX_MARKERS = (TEMPLATE, "data-entressala-cover", 'data-component="primary-mosaic"', 'data-component="highlight-mosaic"')
+MAX_BYTES = 2 * 1024 * 1024
+
+@dataclass(frozen=True)
+class Target:
+    route: str
+    path: Path
+    markers: tuple
+    exact: bool = False
+
+def latest_edition(repo):
+    dates = sorted(p.name for p in (repo / "edicoes").iterdir()
+                   if p.is_dir() and re.fullmatch(r"20\d{2}-\d{2}-\d{2}", p.name)
+                   and (p / "index.html").is_file())
+    if not dates:
+        raise ValueError("Nenhuma edicao digital encontrada")
+    return dates[-1]
+
+def targets_for(repo, day):
+    root = repo / "edicoes" / day
+    index = root / "index.html"
+    content = index.read_text(encoding="utf-8")
+    cor10 = day >= CUTOFF or TEMPLATE in content
+    if cor10 and TEMPLATE not in content:
+        raise ValueError("COR10 obrigatoria: marcador de template ausente no index")
+    articles = sorted(root.glob("materias/*/index.html"))
+    primary = [p for p in articles if not p.parent.name.startswith("destaque-")]
+    if len(primary) < 3:
+        raise ValueError("Edicao sem tres reportagens principais")
+    prefix = "/edicoes/" + day + "/"
+    targets = [
+        Target("/", repo / "index.html", ("ENTRESSALA",)),
+        Target(prefix, index, ("ENTRESSALA",) + INDEX_MARKERS if cor10 else ("ENTRESSALA",), cor10),
+        Target(prefix+"estilo.css", root/"estilo.css", CSS_MARKERS if cor10 else ("cover",), cor10),
+        Target(prefix+"agenda.js", root/"agenda.js", JS_MARKERS if cor10 else ("agenda",), cor10),
+    ]
+    for p in articles:
+        marks = ("ENTRESSALA", TEMPLATE) if cor10 and p in primary else ("ENTRESSALA",)
+        targets.append(Target(prefix+"materias/"+p.parent.name+"/", p, marks, cor10))
+    # Fail immediately if the checked-out edition itself violates the contract.
+    for target in targets:
+        if not target.path.is_file():
+            raise ValueError("Arquivo local ausente: " + target.route)
+        err = validate(target, 200, target.path.read_bytes())
+        if err:
+            raise ValueError("Contrato local invalido: " + target.route + ": " + err)
+    return ("COR10" if cor10 else "LEGADO"), targets
+
+def validate(target, status, body):
+    if status != 200:
+        return "HTTP " + str(status)
+    if len(body) > MAX_BYTES:
+        return "Resposta acima do limite de verificacao"
+    data = body.decode("utf-8", "replace")
+    for expected in target.markers:
+        if expected.lower() not in data.lower():
+            return "texto esperado ausente (" + expected + ")"
+    if target.route.endswith("/") and "noindex" in data.lower():
+        return "NOINDEX incorreto para publicacao"
+    if target.exact:
+        # Stronger than string markers: stale or substituted COR10 content
+        # cannot pass, including compact note pages without the template meta.
+        if hashlib.sha256(body).digest() != hashlib.sha256(target.path.read_bytes()).digest():
+            return "SHA-256 remoto difere do arquivo aprovado no commit"
+    return None
+
+def main():
+    repo = Path(".")
+    day = latest_edition(repo)
+    layout, targets = targets_for(repo, day)
+    base = os.environ["BASE_URL"].rstrip("/")
+    failures = []
+    for attempt in range(1, 11):
+        failures = []
+        for target in targets:
+            try:
+                req = Request(base+target.route, headers={
+                    "User-Agent": "ENTRESSALA-public-smoke/1.1", "Cache-Control": "no-cache",
+                    "Accept-Encoding": "identity"})
+                with urlopen(req, timeout=18) as response:
+                    error = validate(target, response.status, response.read(MAX_BYTES+1))
+                if error:
+                    failures.append(target.route+": "+error)
+            except (HTTPError, URLError, TimeoutError, OSError) as exc:
+                failures.append(target.route+": "+type(exc).__name__+": "+str(exc)[:170])
+        if not failures:
+            break
+        print(f"Tentativa {attempt}/10: {len(failures)} paginas ainda sem confirmacao:", *failures, sep="\n", flush=True)
+        if attempt < 10:
+            time.sleep(20)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(f"## ENTRESSALA — Site publico\nEdicao: **{day}** — {len(targets)} URLs conferidas.\n\n")
+            f.write(f"Template: **{layout}** · Commit: {os.environ.get('GITHUB_SHA', 'local')}\n\n")
+            f.write(("**SUCESSO**" if not failures else "**FALHA**")+"\n\n")
+            for target in targets:
+                f.write(f"- {base+target.route}\n")
+            if failures:
+                f.write("\n"+"\n".join(failures)+"\n")
+    if failures:
+        raise SystemExit("Site nao passou no teste publico: "+"; ".join(failures))
+    print("CONFIRMADO: HTTP 200 + marca correta + sem noindex em", len(targets), "rotas para", day,
+          "| template", layout, "| commit", os.environ.get("GITHUB_SHA", "local"))
+
+if __name__ == "__main__":
+    main()
