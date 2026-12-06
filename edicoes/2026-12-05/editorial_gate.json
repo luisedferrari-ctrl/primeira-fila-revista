@@ -185,5 +185,24 @@
       "venue_is_subject": true,
       "page": "materias/polytheama/index.html"
     }
-  ]
+  ],
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT",
+    "checked_at": "2026-12-05T23:57:05-03:00",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47600544392",
+    "browser_commit": "c0a9575d650234f83e944d3d1d05d32d2c1b7920",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47600544392/artifacts/15967206403",
+    "findings": {
+      "facts": "Pautas confrontadas com as fontes factuais registradas; datas futuras e notícias diferenciadas, fontes oficiais e permalinks presentes.",
+      "rights": "Quatorze imagens originais de imprensa com evidência COR08 individual, crédito e hashes conferidos; exceção de Vinhedo sem foto por ausência de base suficiente.",
+      "subject": "Jota Quest em material promocional, elenco Bibi, cena Tarsila e interior Polytheama correspondem aos temas, não se apresentam como registros futuros.",
+      "visual": "Capturas finais 390 e 1440 revisadas, capa fotográfica dominante e três cards principais, dez destaques ilustrados, e-mail UTF-8 com quatro fotos; A01 aprovado.",
+      "service": "Datas, horários, locais, ingressos ou condições de acesso e links oficiais nos cards e matérias; informações incertas identificadas, agenda com filtros.",
+      "dedupe": "Quatorze arquivos fotográficos distintos e hashes sem repetição, 15 IDs editoriais distintos e respectivos permalinks, edição especial não reenvia a semanal."
+    },
+    "metadata_sha256": "35ffb0dd34144a1ff935e41cfc71c2592e83d34b881559d1bf450a22d75170ee",
+    "package_sha256": "8f399e316b9987242086638af8b7525c16b8b3e390cbe9e041cdd7b00a967b40"
+  }
 }
