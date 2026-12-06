@@ -1,0 +1,41 @@
+name: ENTRESSALA - COR10 canonical template tests and preview
+on:
+  push:
+    branches: [entressala-piloto-2026-11]
+    paths:
+      - 'controle/cor05/revista_template.py'
+      - 'controle/cor05/test_revista_template.py'
+      - 'controle/cor05/editorial_gate.py'
+      - 'controle/template-editorial-entressala-v1.md'
+      - 'controle/cor10/**'
+      - '.github/workflows/entressala-cor10-qa.yml'
+permissions:
+  contents: read
+jobs:
+  template:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install Pillow==11.1.0 playwright==1.51.0
+          cd controle/cor05
+          python -m unittest discover -p 'test_*.py' -v
+      - run: python -m playwright install --with-deps chromium
+      - name: Render only a temporary copy of the published special; never deploy
+        run: |
+          git fetch origin main
+          mkdir -p /tmp/cor10-sample cor10-preview
+          git archive 8920d2d18ce19600d07415591c9858618d3eac65 edicoes/2026-12-05 | tar -x -C /tmp/cor10-sample
+          COR10_SAMPLE_ROOT=/tmp/cor10-sample/edicoes/2026-12-05 COR10_ARTIFACT_DIR="$PWD/cor10-preview" PYTHONPATH=controle/cor05 python controle/cor10/browser_preview.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cor10-reference-preview
+          path: cor10-preview/
+          retention-days: 30

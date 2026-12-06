@@ -253,6 +253,13 @@ def check(packet, root, history=None, require_review=True):
             errors.extend(visual['errors'])
         except Exception as exc:
             bad('COR09_INPUT_INVALID',str(exc)[:240])
+    # COR10 is a byte-exact template contract, independent from COR09.
+    if channel=="revista" and re.fullmatch(r'EC-20\d{2}-\d{2}-\d{2}',str(packet.get('id',''))) and packet['id'] >= 'EC-2026-12-10':
+        try:
+            from revista_template import check_template
+            errors.extend(check_template(root,meta,packet,require_review))
+        except Exception as exc:
+            bad('COR10_INPUT_INVALID',str(exc)[:240])
     minimum=math.ceil(len(units)*0.8)
     if actual<minimum:
         bad("PHOTO_RATIO","units")

@@ -25,3 +25,6 @@ A política canônica incorpora um segundo denominador obrigatório (features + 
 
 ### COR09.1 — gate v2 de densidade reforçada
 Para revista a partir de 10/12, o módulo revista_visual.py exige 100% features + news, ceil(90% dos highlights), e mantém o piso global de 80%; com 4 + 9, exige 13. Meta 13–15 fotos, nota específica obrigatória se universo <13, e-mail mínimo 3 (meta 4). Visual_gate.json version=entressala-cor09-v2. Os demais módulos, direitos, A01, QA, C02 e smoke permanecem. Consultar política canônica e pinar o commit que passar CI. Não usar o protótipo de 03/12 como aprovação.
+
+## COR10 (10/12 em diante)
+Copiar revista_template.py junto aos cinco módulos existentes do mesmo commit; em candidato sem review, executar `python controle/cor05/revista_template.py --root edicoes/D --render`. O HTML/CSS/JS, páginas principais e e-mail são saídas exatas do template canônico, não editáveis ad hoc. Gate COR05 exige o COR10 além do COR09.1. Incluir template_version e findings.template_fidelity (observação específica da comparação real dos screenshots 390/1440 com o modelo de sete páginas) no visual_gate.json. Ver [contrato](../template-editorial-entressala-v1.md). C02–C05, A01, COR07/08, direitos, smoke e entregas preservados.
