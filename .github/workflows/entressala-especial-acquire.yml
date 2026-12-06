@@ -1,0 +1,24 @@
+name: ENTRESSALA - especial 05/12 - fontes e fotografias
+on:
+  push:
+    branches: [entressala-especial-2026-12-05]
+    paths: ['controle/especial-20261205/fontes.json','controle/especial-20261205/acquire.py','.github/workflows/entressala-especial-acquire.yml']
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.1.0 requests beautifulsoup4 playwright==1.51.0 && python -m playwright install --with-deps chromium
+      - run: python controle/especial-20261205/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fontes-especial-${{ github.sha }}
+          path: acquisition/
+          retention-days: 7

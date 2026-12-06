@@ -1,0 +1,173 @@
+[
+  {
+    "id": "jota-quest",
+    "page": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+    "direct": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+    "credit": "Divulgação",
+    "date": "2026-11-30",
+    "distributor": "Prefeitura de Indaiatuba, release 1282",
+    "description": "Banda Jota Quest no palco; foto da divulgação, não do show futuro"
+  },
+  {
+    "id": "bibi",
+    "page": "https://campinasamoreiras.sesisp.org.br/noticia/o-ceu-de-bibi-ferreira-chega-ao-centro-cultural-sesi-campinas",
+    "direct": "https://cronos-media.sesisenaisp.org.br/api/media/1-0/files?img=img_3_261130_8b00e212-4ce9-48b8-82fb-06dc6afac548_o.jpeg&tipo=p",
+    "credit": "",
+    "date": "2026-12-04",
+    "distributor": "Comunicação Regional SESI Campinas",
+    "description": "Foto vinculada ao release da montagem; identificar autor na fonte"
+  },
+  {
+    "id": "rock-concha",
+    "page": "https://campinas.sp.gov.br/noticias/rock-na-concha-encerra-programacao-de-2026-com-cinco-atracoes-gratuitas-em-campinas-156023",
+    "direct": "",
+    "credit": "Divulgação/Rodney Cardoso",
+    "date": "2026-12-04",
+    "distributor": "Imprensa Prefeitura de Campinas",
+    "description": "Registro de divulgação do festival Rock na Concha"
+  },
+  {
+    "id": "sinfonica-natal",
+    "page": "https://campinas.sp.gov.br/noticias/sinfonica-de-campinas-encerra-temporada-de-2026-com-tres-apresentacoes-no-mes-de-dezembro-155768",
+    "direct": "",
+    "credit": "Firmino Piton",
+    "date": "2026-11-30",
+    "distributor": "Imprensa Prefeitura de Campinas",
+    "description": "Apresentação de Natal da Sinfônica em 2025, expressamente identificada no comunicado"
+  },
+  {
+    "id": "sousas",
+    "page": "https://campinas.sp.gov.br/noticias/distrito-de-sousas-recebe-vila-natalina-com-shows-gratuitos-gastronomia-e-chegada-do-papai-noel-155878",
+    "direct": "",
+    "credit": "Divulgação/Leonardo Cruz",
+    "date": "2026-12-02",
+    "distributor": "Imprensa Prefeitura de Campinas",
+    "description": "Imagem de divulgação da Vila Natalina em Sousas"
+  },
+  {
+    "id": "encantos",
+    "page": "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36218/",
+    "direct": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_whatsapp-image-2025-12-04-at-14.52.59.jpeg",
+    "credit": "Arquivo/SECOM",
+    "date": "2026-11-05",
+    "distributor": "Prefeitura de Indaiatuba, release 1182",
+    "description": "Arquivo de 2025, palco e plateia Encantos de Natal; não é Expresso 2026"
+  },
+  {
+    "id": "ceasa",
+    "page": "https://campinas.sp.gov.br/noticias/chegada-do-papai-noel-abre-programacao-de-natal-no-mercado-de-flores-da-ceasa-campinas-155750",
+    "direct": "",
+    "credit": "Divulgação/Ceasa",
+    "date": "2026-11-30",
+    "distributor": "Imprensa Prefeitura de Campinas",
+    "description": "Registro de divulgação da programação natalina do Mercado de Flores"
+  },
+  {
+    "id": "caminhos",
+    "page": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+    "direct": "",
+    "credit": "",
+    "date": "2026-12-01",
+    "distributor": "Imprensa Prefeitura de Campinas",
+    "description": "Foto do projeto Natal Caminhos dos Sonhos; verificar crédito e data da fonte"
+  },
+  {
+    "id": "bondosas",
+    "page": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-espetaculo-201cas-bondosas201d-entra-em-cartaz-no-teatro-de-arena-eugenio-kusne/",
+    "direct": "",
+    "credit": "divulgação",
+    "date": "2026-12-04",
+    "distributor": "Funarte — Agenda Funarte SP",
+    "description": "Foto promocional do espetáculo As Bondosas"
+  },
+  {
+    "id": "danca",
+    "page": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-danca-a-deriva-reune-artistas-latino-americanos-em-sao-paulo",
+    "direct": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-danca-a-deriva-reune-artistas-latino-americanos-em-sao-paulo/danca-deriva.png/%40%40images/2ce3df33-9666-46d7-a67e-8d471213ad26.png",
+    "credit": "Juan Espinoza",
+    "date": "2026-11-24",
+    "distributor": "Funarte — Agenda Funarte SP",
+    "description": "Fotografia de divulgação do encontro Dança à Deriva"
+  },
+  {
+    "id": "tarsila",
+    "page": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
+    "direct": "",
+    "credit": "",
+    "date": "",
+    "distributor": "Theatro Municipal de São Paulo",
+    "description": "Foto da montagem Tarsila, a brasileira; confirmar crédito, data e base de imprensa"
+  },
+  {
+    "id": "futebol",
+    "page": "https://museudofutebol.org.br/exposicoes/reinvencoes-do-jogo/",
+    "direct": "",
+    "credit": "",
+    "date": "",
+    "distributor": "Museu do Futebol",
+    "description": "Foto de exposição Reinvenções do Jogo; direitos específicos de obras a verificar"
+  },
+  {
+    "id": "macunaima",
+    "page": "https://casamariodeandrade.org.br/exposicao/macunaima-100-anos-de-uma-criacao/",
+    "direct": "",
+    "credit": "Ilustração de Pedro Nava / Coleção Mário de Andrade / IEB-USP",
+    "date": "",
+    "distributor": "Casa Mário de Andrade",
+    "description": "Obra autêntica em exposição, não fotografia; direitos a verificar"
+  },
+  {
+    "id": "coral-jundiai",
+    "page": "https://jundiai.sp.gov.br/noticias/2026/11/17/inscricoes-abertas-para-o-coral-nas-janelas-tradicao-que-celebra-o-natal-no-centro-de-jundiai/?apenas_conteudo=S",
+    "direct": "",
+    "credit": "",
+    "date": "2026-11-17",
+    "distributor": "Prefeitura de Jundiaí",
+    "description": "Foto de divulgação do Coral nas Janelas, verificar data e crédito"
+  },
+  {
+    "id": "trilhos",
+    "page": "https://cultura.jundiai.sp.gov.br/agenda-cultural/estreia-trilhos-da-memoria-cia-jovem-de-danca/",
+    "direct": "",
+    "credit": "",
+    "date": "",
+    "distributor": "Cultura Jundiaí",
+    "description": "Imagem específica da companhia/produção, não cartaz"
+  },
+  {
+    "id": "orquestra-jundiai",
+    "page": "https://cultura.jundiai.sp.gov.br/agenda-cultural/9o-concerto-da-orquestra-municipal-de-jundiai-temporada-2026/",
+    "direct": "",
+    "credit": "",
+    "date": "",
+    "distributor": "Cultura Jundiaí",
+    "description": "Foto da Orquestra Municipal de Jundiaí; verificar crédito e data"
+  },
+  {
+    "id": "criarte",
+    "page": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36310/",
+    "direct": "",
+    "credit": "",
+    "date": "2026-11-26",
+    "distributor": "Prefeitura de Indaiatuba — Imprensa",
+    "description": "Registro do Criarte; rejeitar cartaz ou imagem genérica"
+  },
+  {
+    "id": "arquivo-sp",
+    "page": "https://prefeitura.sp.gov.br/web/cultura/w/arquivo_historico/programacao-de-dezembro-de-2026",
+    "direct": "",
+    "credit": "",
+    "date": "2026-10-08",
+    "distributor": "Secretaria Municipal de Cultura de São Paulo",
+    "description": "Foto específica da exposição São Paulo e seus trabalhadores"
+  },
+  {
+    "id": "fossil",
+    "page": "https://www.sesisp.org.br/noticia/centros-culturais-do-sesi-recebem-obras-de-arte-ineditas-criadas-para-cada-espaco-expositivo",
+    "direct": "https://cronos-media.sesisenaisp.org.br/api/media/1-0/files?img=img_66_260520_4c7a22e5-afd0-4acd-a814-6b06c608a857_o.jpg&tipo=s",
+    "credit": "SESI-SP · Divulgação",
+    "date": "",
+    "distributor": "SESI-SP",
+    "description": "Candidata vinculada à obra Uma História Fóssil, verificar imagem e validade"
+  }
+]
