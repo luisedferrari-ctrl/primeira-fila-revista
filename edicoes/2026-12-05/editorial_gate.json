@@ -1,0 +1,208 @@
+{
+  "version": "entressala-cor05-v1",
+  "id": "EC-2026-12-05",
+  "channel": "revista",
+  "edition_manifest": "dados/edicao-2026-12-05.json",
+  "index": "index.html",
+  "cover_id": "jota-quest",
+  "units": [
+    {
+      "id": "jota-quest",
+      "kind": "photo",
+      "subject": "Jota Quest — 196 anos de Indaiatuba",
+      "subject_specific": true,
+      "depicts": "Fotografia promocional do Jota Quest; não é registro do show futuro.",
+      "context": "Fotografia promocional do Jota Quest; não é registro do show futuro.",
+      "source_url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+      "source_key": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+      "source_file": "assets/jota-quest.jpg",
+      "final_file": "assets/jota-quest.jpg",
+      "source_sha256": "55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67",
+      "final_sha256": "55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67",
+      "sources": [
+        "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/"
+      ],
+      "checked_at": "2026-12-05T23:43:33-03:00",
+      "rights": {
+        "license": "OFFICIAL PRESS RELEASE",
+        "evidence_url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+        "source_image_url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+        "channels": [
+          "revista"
+        ],
+        "distributor": "Prefeitura de Indaiatuba, release 1282",
+        "release_id": "jota-quest / 2026-11-30",
+        "source_credit": "Divulgação / Prefeitura de Indaiatuba",
+        "credit": "Divulgação / Prefeitura de Indaiatuba",
+        "published_on": "2026-11-30",
+        "checked_at": "2026-12-05T23:43:33-03:00",
+        "distribution_evidence": "Release 1282 da assessoria municipal com fotografia da banda e crédito Divulgação no próprio comunicado.",
+        "asset_link_evidence": "Arquivo exato https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg recuperado de https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/; SHA-256 55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67; inspeção visual da fotografia correspondente.",
+        "basis_note": "Base de distribuição editorial de imprensa documentada, não licença geral ou autorização expressa. Uso editorial contextualizado e arquivo integral, sem recorte, sobreposição ou alteração; crédito preservado. Nenhuma restrição específica contraditória identificada na evidência examinada.",
+        "source_is_official_press_material": true,
+        "editorial_dissemination_supported": true,
+        "express_permission": false,
+        "editorial_only": true,
+        "restriction_conflict": false,
+        "photo_transform": "proportional resize only; no crop or overlays"
+      },
+      "service": "13/12/2026 · 19h30 · Palco externo em frente à Prefeitura · Entrada gratuita. Av. Eng. Fábio Roberto Barnabé, 2800.",
+      "class": "event",
+      "page": "materias/jota-quest/index.html"
+    },
+    {
+      "id": "bibi",
+      "kind": "photo",
+      "subject": "O Céu de Bibi Ferreira",
+      "subject_specific": true,
+      "depicts": "Elenco da montagem O Céu de Bibi Ferreira, em fotografia de divulgação publicada em 04/12.",
+      "context": "Elenco da montagem O Céu de Bibi Ferreira, em fotografia de divulgação publicada em 04/12.",
+      "source_url": "https://cronos-media.sesisenaisp.org.br/api/media/1-0/files?img=img_3_261130_8b00e212-4ce9-48b8-82fb-06dc6afac548_o.jpeg&tipo=p",
+      "source_key": "https://cronos-media.sesisenaisp.org.br/api/media/1-0/files?img=img_3_261130_8b00e212-4ce9-48b8-82fb-06dc6afac548_o.jpeg&tipo=p",
+      "source_file": "assets/bibi.jpg",
+      "final_file": "assets/bibi.jpg",
+      "source_sha256": "ae24371d00d992dbe33f39fe4b9e106034ef973ef87d93700e203ee51fdcc252",
+      "final_sha256": "ae24371d00d992dbe33f39fe4b9e106034ef973ef87d93700e203ee51fdcc252",
+      "sources": [
+        "https://campinasamoreiras.sesisp.org.br/noticia/o-ceu-de-bibi-ferreira-chega-ao-centro-cultural-sesi-campinas"
+      ],
+      "checked_at": "2026-12-05T23:43:33-03:00",
+      "rights": {
+        "license": "OFFICIAL PRESS RELEASE",
+        "evidence_url": "https://campinasamoreiras.sesisp.org.br/noticia/o-ceu-de-bibi-ferreira-chega-ao-centro-cultural-sesi-campinas",
+        "source_image_url": "https://cronos-media.sesisenaisp.org.br/api/media/1-0/files?img=img_3_261130_8b00e212-4ce9-48b8-82fb-06dc6afac548_o.jpeg&tipo=p",
+        "channels": [
+          "revista"
+        ],
+        "distributor": "Comunicação Regional SESI Campinas",
+        "release_id": "bibi / 2026-12-04",
+        "source_credit": "Divulgação / SESI-SP (autor não informado)",
+        "credit": "Divulgação / SESI-SP (autor não informado)",
+        "published_on": "2026-12-04",
+        "checked_at": "2026-12-05T23:43:33-03:00",
+        "distribution_evidence": "Comunicado datado de 04/12 assinado Comunicação Regional SESI Campinas, com fotografia específica da montagem embutida no release. O crédito individual não é fornecido; a atribuição à comunicação institucional é identificada como divulgação, não autoria.",
+        "asset_link_evidence": "Arquivo exato https://cronos-media.sesisenaisp.org.br/api/media/1-0/files?img=img_3_261130_8b00e212-4ce9-48b8-82fb-06dc6afac548_o.jpeg&tipo=p recuperado de https://campinasamoreiras.sesisp.org.br/noticia/o-ceu-de-bibi-ferreira-chega-ao-centro-cultural-sesi-campinas; SHA-256 ae24371d00d992dbe33f39fe4b9e106034ef973ef87d93700e203ee51fdcc252; inspeção visual da fotografia correspondente.",
+        "basis_note": "Base de distribuição editorial de imprensa documentada, não licença geral ou autorização expressa. Uso editorial contextualizado e arquivo integral, sem recorte, sobreposição ou alteração; crédito preservado. Nenhuma restrição específica contraditória identificada na evidência examinada.",
+        "source_is_official_press_material": true,
+        "editorial_dissemination_supported": true,
+        "express_permission": false,
+        "editorial_only": true,
+        "restriction_conflict": false,
+        "photo_transform": "proportional resize only; no crop or overlays"
+      },
+      "service": "10 a 13/12/2026 · Qui–sáb 20h; dom 18h · Centro Cultural SESI Campinas, Av. das Amoreiras, 450 · Gratuito, reserva no Meu SESI. Classificação livre.",
+      "class": "event",
+      "page": "materias/bibi/index.html"
+    },
+    {
+      "id": "tarsila",
+      "kind": "photo",
+      "subject": "Tarsila, a brasileira",
+      "subject_specific": true,
+      "depicts": "Cena da produção Tarsila, a brasileira, divulgada à imprensa.",
+      "context": "Cena da produção Tarsila, a brasileira, divulgada à imprensa.",
+      "source_url": "https://alphavilleearredores.com.br/wp-content/uploads/2026/12/alphaville-arredores-concertos-dezembro-theatro-municipal-de-sao-paulo-2-scaled.jpg",
+      "source_key": "https://alphavilleearredores.com.br/wp-content/uploads/2026/12/alphaville-arredores-concertos-dezembro-theatro-municipal-de-sao-paulo-2-scaled.jpg",
+      "source_file": "assets/tarsila.jpg",
+      "final_file": "assets/tarsila.jpg",
+      "source_sha256": "9f310a10e8b4d44f53894bc9ab70a3475d278fd8676f5af848b705fc2875b777",
+      "final_sha256": "9f310a10e8b4d44f53894bc9ab70a3475d278fd8676f5af848b705fc2875b777",
+      "sources": [
+        "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
+        "https://alphavilleearredores.com.br/artigo/theatro-municipal-concertos/"
+      ],
+      "checked_at": "2026-12-05T23:43:33-03:00",
+      "rights": {
+        "license": "OFFICIAL PRESS RELEASE",
+        "evidence_url": "https://alphavilleearredores.com.br/artigo/theatro-municipal-concertos/",
+        "source_image_url": "https://alphavilleearredores.com.br/wp-content/uploads/2026/12/alphaville-arredores-concertos-dezembro-theatro-municipal-de-sao-paulo-2-scaled.jpg",
+        "channels": [
+          "revista"
+        ],
+        "distributor": "Theatro Municipal de São Paulo",
+        "release_id": "tarsila-press / 2026-12-03",
+        "source_credit": "Paschoal Rodriguez / Divulgação Theatro Municipal de São Paulo",
+        "credit": "Paschoal Rodriguez / Divulgação Theatro Municipal de São Paulo",
+        "published_on": "2026-12-03",
+        "checked_at": "2026-12-05T23:43:33-03:00",
+        "distribution_evidence": "Matéria de imprensa de 03/12 traz o arquivo exato em figura legendada Tarsila, a Brasileira, com crédito explícito ao fotógrafo e à divulgação do Municipal.",
+        "asset_link_evidence": "Arquivo exato https://alphavilleearredores.com.br/wp-content/uploads/2026/12/alphaville-arredores-concertos-dezembro-theatro-municipal-de-sao-paulo-2-scaled.jpg recuperado de https://alphavilleearredores.com.br/artigo/theatro-municipal-concertos/; SHA-256 9f310a10e8b4d44f53894bc9ab70a3475d278fd8676f5af848b705fc2875b777; inspeção visual da fotografia correspondente.",
+        "basis_note": "Base de distribuição editorial de imprensa documentada, não licença geral ou autorização expressa. Uso editorial contextualizado e arquivo integral, sem recorte, sobreposição ou alteração; crédito preservado. Nenhuma restrição específica contraditória identificada na evidência examinada.",
+        "source_is_official_press_material": true,
+        "editorial_dissemination_supported": true,
+        "express_permission": false,
+        "editorial_only": true,
+        "restriction_conflict": false,
+        "photo_transform": "proportional resize only; no crop or overlays"
+      },
+      "service": "11 a 13/12/2026 · 11: 20h; 12 e 13: 15h e 20h · Theatro Municipal — Sala de Espetáculos · Inteiras R$ 30–420, conforme setor; classificação acima de 10 anos. 150 min com intervalo.",
+      "class": "event",
+      "page": "materias/tarsila/index.html"
+    },
+    {
+      "id": "polytheama",
+      "kind": "photo",
+      "subject": "Requalificação do Teatro Polytheama",
+      "subject_specific": true,
+      "depicts": "Interior do Teatro Polytheama, objeto da notícia de requalificação.",
+      "context": "Interior do Teatro Polytheama, objeto da notícia de requalificação.",
+      "source_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/polytheama_ar_condicionado_piso_pronto-56.jpg",
+      "source_key": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/polytheama_ar_condicionado_piso_pronto-56.jpg",
+      "source_file": "assets/polytheama.jpg",
+      "final_file": "assets/polytheama.jpg",
+      "source_sha256": "aaf5935cb444a12e6810869ea69775c0704f5e35ef75c0dbf1cc1de80f01f839",
+      "final_sha256": "aaf5935cb444a12e6810869ea69775c0704f5e35ef75c0dbf1cc1de80f01f839",
+      "sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/12/04/teatro-polytheama-recebera-melhorias-para-ampliar-conforto-seguranca-e-qualidade-dos-espetaculos/"
+      ],
+      "checked_at": "2026-12-05T23:43:33-03:00",
+      "rights": {
+        "license": "OFFICIAL PRESS RELEASE",
+        "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/12/04/teatro-polytheama-recebera-melhorias-para-ampliar-conforto-seguranca-e-qualidade-dos-espetaculos/",
+        "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/polytheama_ar_condicionado_piso_pronto-56.jpg",
+        "channels": [
+          "revista"
+        ],
+        "distributor": "Assessoria de Imprensa de Jundiaí",
+        "release_id": "polytheama / 2026-12-04",
+        "source_credit": "Fotógrafos PMJ",
+        "credit": "Fotógrafos PMJ",
+        "published_on": "2026-12-04",
+        "checked_at": "2026-12-05T23:43:33-03:00",
+        "distribution_evidence": "Notícia da Assessoria de Imprensa de Jundiaí de 04/12; galeria de imprensa com download explícito do arquivo original e crédito Fotógrafos PMJ.",
+        "asset_link_evidence": "Arquivo exato https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/polytheama_ar_condicionado_piso_pronto-56.jpg recuperado de https://jundiai.sp.gov.br/noticias/2026/12/04/teatro-polytheama-recebera-melhorias-para-ampliar-conforto-seguranca-e-qualidade-dos-espetaculos/; SHA-256 aaf5935cb444a12e6810869ea69775c0704f5e35ef75c0dbf1cc1de80f01f839; inspeção visual da fotografia correspondente.",
+        "basis_note": "Base de distribuição editorial de imprensa documentada, não licença geral ou autorização expressa. Uso editorial contextualizado e arquivo integral, sem recorte, sobreposição ou alteração; crédito preservado. Nenhuma restrição específica contraditória identificada na evidência examinada.",
+        "source_is_official_press_material": true,
+        "editorial_dissemination_supported": true,
+        "express_permission": false,
+        "editorial_only": true,
+        "restriction_conflict": false,
+        "photo_transform": "proportional resize only; no crop or overlays"
+      },
+      "service": "Notícia de 04/12/2026 · Último dia de atividades antes das obras: 22/12 · Teatro Polytheama · Obras anunciadas; data de reabertura ainda não divulgada.",
+      "class": "news",
+      "venue_photo": true,
+      "venue_is_subject": true,
+      "page": "materias/polytheama/index.html"
+    }
+  ],
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT",
+    "checked_at": "2026-12-05T23:57:05-03:00",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47600544392",
+    "browser_commit": "c0a9575d650234f83e944d3d1d05d32d2c1b7920",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47600544392/artifacts/15967206403",
+    "findings": {
+      "facts": "Pautas confrontadas com as fontes factuais registradas; datas futuras e notícias diferenciadas, fontes oficiais e permalinks presentes.",
+      "rights": "Quatorze imagens originais de imprensa com evidência COR08 individual, crédito e hashes conferidos; exceção de Vinhedo sem foto por ausência de base suficiente.",
+      "subject": "Jota Quest em material promocional, elenco Bibi, cena Tarsila e interior Polytheama correspondem aos temas, não se apresentam como registros futuros.",
+      "visual": "Capturas finais 390 e 1440 revisadas, capa fotográfica dominante e três cards principais, dez destaques ilustrados, e-mail UTF-8 com quatro fotos; A01 aprovado.",
+      "service": "Datas, horários, locais, ingressos ou condições de acesso e links oficiais nos cards e matérias; informações incertas identificadas, agenda com filtros.",
+      "dedupe": "Quatorze arquivos fotográficos distintos e hashes sem repetição, 15 IDs editoriais distintos e respectivos permalinks, edição especial não reenvia a semanal."
+    },
+    "metadata_sha256": "35ffb0dd34144a1ff935e41cfc71c2592e83d34b881559d1bf450a22d75170ee",
+    "package_sha256": "8f399e316b9987242086638af8b7525c16b8b3e390cbe9e041cdd7b00a967b40"
+  }
+}
