@@ -1,0 +1,59 @@
+name: Especial 05-12 - composição e QA em staging
+on:
+  push:
+    branches: [entressala-especial-2026-12-05]
+    paths: [controle/especial-20261205/final-data.json, controle/especial-20261205/selection.json, controle/especial-20261205/build-final.py]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47598146447
+          name: fontes-especial-2aedc201f87769ff3eca3c22cdd484a7fd41649b
+          path: /tmp/photos/first
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47598500302
+          name: fontes-alternativas-61ea819bce215ae54663a3b875c39bbdc2c63b9b
+          path: /tmp/photos/alt
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47599159678
+          name: especial-fontes-final
+          path: /tmp/photos/final
+      - name: Load immutable policy validators and compose
+        run: |
+          git fetch origin entressala-piloto-2026-11
+          mkdir -p /tmp/entressala-gate
+          for x in editorial_gate revista_visual editorial_origin revista_rights press_rights; do git show 5dc55d0ce63abc7c417c0be075cfffd604f0875f:controle/cor05/$x.py > /tmp/entressala-gate/$x.py; done
+          pip install pillow playwright
+          python controle/especial-20261205/build-final.py
+      - name: Commit exact candidate in isolated branch
+        run: |
+          test "$GITHUB_REF_NAME" = "entressala-especial-2026-12-05"
+          git config user.name "ENTRESSALA QA"
+          git config user.email "entressala-qa@users.noreply.github.com"
+          git add edicoes/2026-12-05/
+          git commit -m "Preparar especial Dezembro em cena - aguarda revisao editorial final"
+          git push origin HEAD:entressala-especial-2026-12-05
+      - name: Render browser evidence
+        run: |
+          playwright install chromium
+          python -m http.server 8123 --directory edicoes/2026-12-05 > /tmp/server.log 2>&1 &
+          python controle/especial-20261205/browser-final.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: especial-composicao-qa
+          path: /tmp/qa
