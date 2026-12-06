@@ -1,0 +1,41 @@
+name: ENTRESSALA - new private COR10 edition 06 December
+on:
+  push:
+    branches: [entressala-teste-privado-2026-12-06]
+    paths: ['controle/teste-privado-20261206/**','.github/workflows/entressala-private-20261206.yml']
+permissions:
+  contents: read
+jobs:
+  private:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          git fetch origin main
+          mkdir -p /tmp/private-sample
+          git archive 8920d2d18ce19600d07415591c9858618d3eac65 edicoes/2026-12-05 | tar -x -C /tmp/private-sample
+          pip install Pillow==11.1.0 playwright==1.51.0 requests beautifulsoup4
+          python -m playwright install --with-deps chromium
+      - name: Render canonical template and build a private portable edition
+        env:
+          SAMPLE_ROOT: /tmp/private-sample/edicoes/2026-12-05
+          ISSUE_ROOT: /tmp/private-edition/edicoes/2026-12-06
+          OUTPUT_ROOT: private-output
+          PYTHONPATH: controle/cor05
+        run: |
+          python controle/teste-privado-20261206/build.py
+          python controle/teste-privado-20261206/browser.py
+          cd /tmp/private-edition
+          zip -qr "$GITHUB_WORKSPACE/private-output/ENTRESSALA-canonical-private.zip" edicoes/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: entressala-private-06
+          path: private-output/
+          retention-days: 7
