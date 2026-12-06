@@ -964,5 +964,8 @@
   ],
   "qaPending": [],
   "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-05/",
-  "editorialRights": "COR08: 14 fotografias autênticas com base de distribuição editorial documentada; uma exceção tipográfica. Sem licença geral presumida. Edição especial, distribuição sujeita a aprovação e smoke."
+  "editorialRights": "COR08: 14 fotografias autênticas com base de distribuição editorial documentada; uma exceção tipográfica. Sem licença geral presumida. Edição especial, distribuição sujeita a aprovação e smoke.",
+  "publishedVerifiedAt": "2026-12-06T03:03:01Z",
+  "publicationEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/47601239008",
+  "publicationVerification": "VERIFIED_PRODUCTION_SMOKE"
 }
