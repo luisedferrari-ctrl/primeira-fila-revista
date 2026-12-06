@@ -1,0 +1,22 @@
+name: ENTRESSALA - QA isolada smoke COR10
+on:
+  push:
+    branches: [entressala-smoke-cor10-qa-20261206]
+permissions:
+  contents: read
+jobs:
+  compatibility:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 33083b7f1755b0dcfebaea8dd30a8e9bbae3cf8b
+          path: cor10-reference
+          sparse-checkout: controle/cor05
+          persist-credentials: false
+      - name: Testar edicao legada real e template canonico em copia temporaria
+        env:
+          PYTHONPATH: cor10-reference/controle/cor05
+        run: python .github/scripts/test_entressala_site_smoke.py
