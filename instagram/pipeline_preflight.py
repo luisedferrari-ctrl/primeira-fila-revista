@@ -66,7 +66,12 @@ def main():
         if date.fromisoformat(args.date).weekday() >= 5:
             raise ValueError('NO_REGULAR_SLOT: weekend; no production output')
         manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
-        print('READY_TO_RENDER: ' + inspect_queue(manifest, edition, args.date))
+        candidate_id = inspect_queue(manifest, edition, args.date)
+        from bridge_contract import EFFECTIVE, require_ready
+        if args.date >= EFFECTIVE:
+            ident, slots = require_ready(args.manifest.parent / 'ponte', args.source_root, edition, manifest, args.date)
+            print('BRIDGE_READY_VERIFIED: ' + ident + ' slots=' + ','.join(slots))
+        print('READY_TO_RENDER: ' + candidate_id)
 
 
 if __name__ == '__main__':

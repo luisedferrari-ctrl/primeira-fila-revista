@@ -1,0 +1,93 @@
+"""Synthetic cases plus actual main source in isolated CI. No production writes."""
+import copy, json, tempfile, unittest
+from pathlib import Path
+from bridge_contract import inventory, validate_final, validate_start, require_ready, VERSION
+from pipeline_preflight import latest_edition, inspect_queue
+from test_image_policy import post
+from test_press_rights import PressPhotoTest
+
+DAY="2026-12-08"
+SITE="https://primeira-fila-revista.pages.dev/edicoes/2026-12-05/"
+class BridgeTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
+        self.root=Path(self.tmp.name)
+        self.ed={"id":"EC-2026-12-05","date":"2026-12-05","url":SITE,"articles":["a"],"highlights":{"h":{"url":SITE+"materias/destaque-h/","factual_source":"https://example.org/official"}}}
+        self.items={"article:a":{"source":"https://example.org/a","eligible":True},"highlight:h":{"source":"https://example.org/official","eligible":True}}
+        self.start={"version":VERSION,"date":DAY,"slot":"09","origin":"AGENDADA","at":DAY+"T09:00:00-03:00","attempt_id":"fixture-09","status":"STARTED"}
+        self.p=post("TEST-ONLY",DAY)
+        self.p.update(source_edition_id=self.ed["id"],source_item_kind="highlight",source_item_id="h",source_article_url=SITE+"materias/destaque-h/",verified_at=DAY,valid_through_local_date=DAY)
+        self.r=dict(self.start,status="READY",edition_id=self.ed["id"],candidate_id=self.p["id"],candidate_snapshot=copy.deepcopy(self.p),evaluations=[
+            {"key":"article:a","decision":"REJECTED","code":"EXPIRED","reason":"Official schedule indicates earlier date.","sources":["https://example.org/a"]},
+            {"key":"highlight:h","decision":"SELECTED","reason":"Current verified alternative, complete service.","sources":["https://example.org/official"]}])
+        d=self.root/"edicoes/2026-12-05/dados";d.mkdir(parents=True)
+        (d/"edicao-2026-12-05.json").write_text(json.dumps({"features":[{"id":"a","relativeUrl":"materias/a/","source":"https://example.org/a"}],"highlights":[{"id":"h","editorialStatus":"PUBLISHED","source":"https://example.org/official"}]}))
+    def check(self,r=None,p=True):
+        return validate_final(self.r if r is None else r,self.start,DAY,"09",self.ed,self.items,self.p if p else None)
+    def queue(self):
+        return {"brand":"ENTRESSALA","channel":"@entressala_","posts":[self.p]}
+    def persist(self):
+        d=self.root/"receipts"/DAY;d.mkdir(parents=True,exist_ok=True)
+        for suffix,r in [("start",self.start),("final",self.r)]:
+            (d/("09-"+suffix+".json")).write_text(json.dumps(r))
+    def test_alternative_after_expired_primary_and_no_alert(self):
+        self.assertEqual(self.check(),"READY")
+        self.assertEqual(inspect_queue(self.queue(),self.ed,DAY),"TEST-ONLY")
+    def test_missing_all_items(self):
+        self.r["evaluations"].pop(0)
+        with self.assertRaisesRegex(ValueError,"complete published inventory"):self.check()
+    def test_duplicate_inventory(self):
+        self.r["evaluations"].append(self.r["evaluations"][0])
+        with self.assertRaisesRegex(ValueError,"duplicate"):self.check()
+    def test_correctly_blocked_editorial(self):
+        self.r.update(status="BLOCKED_EDITORIAL",candidate_id=None,candidate_snapshot=None)
+        self.r["evaluations"][1].update(decision="REJECTED",code="RIGHTS",reason="Two distinct checks found no supported rights.",attempts=[{"url":"https://example.org/official","finding":"No evidence of editorial dissemination."},{"url":"https://example.org/press","finding":"No applicable terms for this photo."}])
+        self.assertEqual(self.check(p=False),"BLOCKED_EDITORIAL")
+    def test_one_rights_attempt_not_enough(self):
+        self.r["evaluations"][0].update(code="RIGHTS",attempts=[])
+        with self.assertRaisesRegex(ValueError,"two documented"):self.check()
+    def test_access_block_requires_reason_and_not_success(self):
+        r=dict(self.start,status="BLOCKED_ACCESS",stage="QUEUE",reason="GitHub read returned HTTP 503 twice.",evaluations=[])
+        self.assertEqual(self.check(r,p=False),"BLOCKED_ACCESS")
+        r["reason"]=""
+        with self.assertRaisesRegex(ValueError,"blocker"):self.check(r,p=False)
+    def test_premature_termination_fails_gate(self):
+        self.persist(); (self.root/"receipts"/DAY/"09-final.json").unlink()
+        with self.assertRaisesRegex(ValueError,"no valid READY"):require_ready(self.root/"receipts",self.root,self.ed,self.queue(),DAY)
+    def test_readback_and_idempotence(self):
+        self.persist()
+        q=json.loads(json.dumps(self.queue()))
+        self.assertEqual(require_ready(self.root/"receipts",self.root,self.ed,q,DAY),("TEST-ONLY",["09"]))
+        self.assertEqual(require_ready(self.root/"receipts",self.root,self.ed,q,DAY),("TEST-ONLY",["09"]))
+        q["posts"][0]["editorial_review"]={"decision":"APPROVED"}
+        self.assertEqual(require_ready(self.root/"receipts",self.root,self.ed,q,DAY)[0],"TEST-ONLY")
+        q["posts"][0]["caption"]+=" changed"
+        with self.assertRaisesRegex(ValueError,"snapshot"):require_ready(self.root/"receipts",self.root,self.ed,q,DAY)
+    def test_duplicate_candidate_rejected(self):
+        self.persist();q=self.queue();q["posts"].append(dict(self.p,id="OTHER"))
+        with self.assertRaisesRegex(ValueError,"exactly one"):require_ready(self.root/"receipts",self.root,self.ed,q,DAY)
+    def test_wrong_source_or_unknown_slot(self):
+        self.p["source_edition_id"]="EC-2026-12-03"
+        with self.assertRaisesRegex(ValueError,"latest published"):self.check()
+        with self.assertRaises(ValueError):validate_start(self.start,DAY,"12")
+    def test_press_photo_still_accepted_by_original_validator(self):
+        p=PressPhotoTest().regular()
+        p.update(source_edition_id=self.ed["id"],source_item_kind="highlight",source_item_id="h",source_article_url=SITE+"materias/destaque-h/",verified_at=DAY,valid_through_local_date=DAY,publish_local_date=DAY)
+        self.p=p; self.r.update(candidate_id=p["id"],candidate_snapshot=copy.deepcopy(p))
+        self.assertEqual(self.check(),"READY")
+        self.assertEqual(inspect_queue(self.queue(),self.ed,DAY),p["id"])
+        p["slides"][0]["press_rights"]["channels"]=["revista"]
+        with self.assertRaisesRegex(ValueError,"editorial basis"):inspect_queue(self.queue(),self.ed,DAY)
+
+class ActualSourceTests(unittest.TestCase):
+    def test_public_special_and_regular_origin(self):
+        root=Path("canonical-source")
+        if not root.exists():self.skipTest("actual source fixture not checked out")
+        special=latest_edition(root,DAY)
+        self.assertEqual(special["id"],"EC-2026-12-05")
+        inv=inventory(root,special)
+        self.assertEqual(len(inv),15)
+        self.assertTrue(all(v["eligible"] for v in inv.values()))
+        regular=latest_edition(root,"2026-12-04")
+        self.assertEqual(regular["id"],"EC-2026-12-03")
+        self.assertEqual(len(inventory(root,regular)),13)
