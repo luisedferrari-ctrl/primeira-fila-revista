@@ -1,10 +1,10 @@
 """Synthetic cases plus actual main source in isolated CI. No production writes."""
-import copy, json, tempfile, unittest
+import copy, json, os, tempfile, unittest
 from pathlib import Path
 from bridge_contract import inventory, validate_final, validate_start, require_ready, VERSION
 from pipeline_preflight import latest_edition, inspect_queue
 from test_image_policy import post
-from test_press_rights import PressPhotoTest
+import test_press_rights as press_test
 
 DAY="2026-12-08"
 SITE="https://primeira-fila-revista.pages.dev/edicoes/2026-12-05/"
@@ -71,7 +71,7 @@ class BridgeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"latest published"):self.check()
         with self.assertRaises(ValueError):validate_start(self.start,DAY,"12")
     def test_press_photo_still_accepted_by_original_validator(self):
-        p=PressPhotoTest().regular()
+        p=press_test.PressPhotoTest().regular()
         p.update(source_edition_id=self.ed["id"],source_item_kind="highlight",source_item_id="h",source_article_url=SITE+"materias/destaque-h/",verified_at=DAY,valid_through_local_date=DAY,publish_local_date=DAY)
         self.p=p; self.r.update(candidate_id=p["id"],candidate_snapshot=copy.deepcopy(p))
         self.assertEqual(self.check(),"READY")
@@ -79,10 +79,30 @@ class BridgeTests(unittest.TestCase):
         p["slides"][0]["press_rights"]["channels"]=["revista"]
         with self.assertRaisesRegex(ValueError,"editorial basis"):inspect_queue(self.queue(),self.ed,DAY)
 
+    def test_blocked_access_then_next_slot_recovers(self):
+        self.persist()
+        d=self.root/"receipts"/DAY
+        blocked=dict(self.start,status="BLOCKED_ACCESS",stage="QUEUE",reason="First temporary connector access failure.",evaluations=[])
+        (d/"09-final.json").write_text(json.dumps(blocked))
+        start10=dict(self.start,slot="10",attempt_id="fixture-10",at=DAY+"T10:00:00-03:00")
+        final10=dict(self.r,slot="10",attempt_id="fixture-10",at=DAY+"T10:00:00-03:00")
+        (d/"10-start.json").write_text(json.dumps(start10))
+        (d/"10-final.json").write_text(json.dumps(final10))
+        self.assertEqual(require_ready(self.root/"receipts",self.root,self.ed,self.queue(),DAY),("TEST-ONLY",["10"]))
+
+    def test_blocked_editorial_cannot_leave_alternative_unexplored(self):
+        self.r.update(status="BLOCKED_EDITORIAL",candidate_id=None,candidate_snapshot=None)
+        self.r["evaluations"][1]["decision"]="ALTERNATIVE"
+        with self.assertRaisesRegex(ValueError,"unexplored alternative"):self.check(p=False)
+
+    def test_canonical_source_must_be_retained_in_evaluation(self):
+        self.r["evaluations"][0]["sources"]=["https://example.org/unrelated"]
+        with self.assertRaisesRegex(ValueError,"canonical factual source"):self.check()
+
 class ActualSourceTests(unittest.TestCase):
     def test_public_special_and_regular_origin(self):
         root=Path("canonical-source")
-        if not root.exists():self.skipTest("actual source fixture not checked out")
+        if os.environ.get("ENTRESSALA_BRIDGE_PINNED_QA")!="1" or not root.exists():self.skipTest("pinned historical source test runs only in isolated QA")
         special=latest_edition(root,DAY)
         self.assertEqual(special["id"],"EC-2026-12-05")
         inv=inventory(root,special)

@@ -2,6 +2,8 @@
 **Versão:** 2026-11-18  
 **Status:** diretriz editorial aprovada para novas criações automáticas a partir de 19/11/2026; não autoriza reenviar/editar posts históricos ou dispensar verificações de direitos.
 
+> **Precedência vigente (COR07/COR08, 04/12; CORR-20261207-IG-PONTE, 08/12):** a fotografia real recente da própria produção/turnê com base editorial OFFICIAL PRESS RELEASE documentada é admissível sem autorização nominal, conforme o contrato COR08 ao final deste documento e `instagram/press_rights.py`. Não exigir permissão expressa nem preencher campos fictícios; a mera presença pública não basta. O pedido individual descrito historicamente abaixo não é requisito vigente. A fonte da pauta inclui matérias e todos os destaques PUBLISHED com permalink individual da última edição pública, regular ou especial, e a produtora deve seguir `instagram/ponte-contrato.md`. Preservar autoria, foto integral quando COR08, serviço, CTA, deduplicação, direitos e QA.
+
 ## Princípio
 O Instagram da ENTRESSALA é a extensão visual de uma revista cultural, não um catálogo de pôsteres tipográficos. Fotografias autênticas e relevantes devem ser predominantes. Como padrão, **ao menos 80% dos slides de cada carrossel devem conter imagens fotográficas reais**, idealmente um registro do próprio evento, artista, obra, cena ou espaço noticiado. A fotografia deve dominar a composição; design e tipografia organizam a informação.
 

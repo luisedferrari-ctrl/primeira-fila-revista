@@ -1,0 +1,31 @@
+name: ENTRESSALA - CORR IG bridge hardening isolated QA
+on:
+  push:
+    branches: [entressala-corr-20261207-ig-hardening-qa]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 0035eaaaa9189e21153fc1f80ca7be47eb18f316
+          path: canonical-source
+          persist-credentials: false
+          sparse-checkout: edicoes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check pillow requests
+      - name: Teste completo com fonte historica fixada apenas neste ambiente
+        env:
+          ENTRESSALA_BRIDGE_PINNED_QA: "1"
+        run: python -m unittest discover -s instagram -p 'test_*.py' -v
+      - name: Confirmar que producao nao fica presa ao fixture historico
+        run: python -m unittest discover -s instagram -p 'test_bridge_contract.py' -v
+      - run: node instagram/test_legacy_publisher_origin.js
