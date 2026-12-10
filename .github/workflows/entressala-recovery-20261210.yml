@@ -16,6 +16,9 @@ jobs:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4 pillow
       - run: PYTHONPATH=controle/cor05 python -u controle/recovery/2026-12-10/build.py
+      - name: Include exact canonical modules for independent final validation
+        if: always()
+        run: mkdir -p candidate-output/canonical-modules && cp controle/cor05/{editorial_gate,editorial_origin,press_rights,revista_rights,revista_template,revista_visual}.py candidate-output/canonical-modules/
       - uses: actions/upload-artifact@v4
         if: always()
         with:
