@@ -1,0 +1,16 @@
+{
+  "id": "EC-2026-12-10",
+  "status": "RESEARCH_VERIFIED_BUILD_PENDING",
+  "attempt": "COR11-EC-2026-12-10-MANUAL-201721",
+  "checkedAt": "2026-12-10T20:20:34-03:00",
+  "scope": "Manual current edition only; no distribution or publishing until QA",
+  "next": "Read-only CI build, retrieve actual bytes, stage on preparation branch, COR05/07/09/10 and A01, public smoke and idempotent distribution",
+  "evidence": {
+    "lockBlob": "7e31d731b30da3f9e3c2cae6a84aed8ee725f87a",
+    "sourceCount": 31,
+    "previousSpecial": "EC-2026-12-05 only continuing events and documented assets",
+    "excluded": "Um Conto Cósmico de Natal, 11/12, official Sympla marked canceled: https://www.sympla.com.br/evento/um-conto-cosmico-de-natal-e-os-presentes-do-universo/3663421",
+    "claude": "0/2 concluded; complemented by current research",
+    "coverage": "Campinas, Indaiatuba, Valinhos, Jundiaí, São Paulo, Itu/Salto; music, theater, family, science, cinema, sports, radar; use official sources where available, service uncertainty flagged"
+  }
+}

@@ -1,0 +1,654 @@
+{
+  "day": "2026-12-10",
+  "title": "Dezembro em muitos tons",
+  "primary": [
+    "nando-reis",
+    "sinfonica-natal",
+    "plastico",
+    "jota-quest"
+  ],
+  "news": [
+    "vila-papai-noel"
+  ],
+  "highlights": [
+    "rock-concha",
+    "bibi",
+    "tarsila",
+    "sousas",
+    "danca",
+    "bondosas",
+    "orquestra-jundiai",
+    "trilhos",
+    "natal-jundiai",
+    "presepios"
+  ],
+  "fresh": [
+    {
+      "id": "nando-reis",
+      "title": "Nando Reis — Voz e Violão",
+      "category": "CAPA · MÚSICA",
+      "headline": "Canções que cabem perto",
+      "deck": "Nando Reis e Sebastião Reis levam a Campinas um encontro em escala acústica.",
+      "date": "11/12/2026",
+      "time": "20h abertura; 22h show",
+      "city": "Campinas",
+      "venue": "Multi Arena Campinas, Sousas",
+      "service": "Ingressos anunciados a partir de R$ 120; confirme setor, taxa e disponibilidade. Av. Dr. Antônio Carlos Couto de Barros, 2156.",
+      "source": "https://multiarenacampinas.com.br/nando-reis-voz-e-violao/",
+      "body": [
+        "A força das canções de Nando Reis não depende da amplificação de uma arena. Na sexta-feira, o músico escolhe um formato centrado na voz e no violão, acompanhado do filho Sebastião Reis. A proximidade entre intérprete, texto e melodia é o principal atrativo desta apresentação em Sousas.",
+        "O repertório de quase quatro décadas permite revisitar diferentes fases da composição brasileira sem depender de uma lista antecipada de músicas. A produção recente do artista, incluindo o projeto Uma Estrela Misteriosa Revelará o Segredo, também ajuda a situar essa trajetória. O programa exato do show não foi divulgado na página consultada.",
+        "Para fazer da noite um passeio sem pressa, considere jantar em Sousas antes do espetáculo e prever o deslocamento até a Multi Arena. A abertura está anunciada para as 20h, com show às 22h. A fotografia é promocional e não registra a apresentação futura."
+      ],
+      "type": "evento",
+      "class": "event"
+    },
+    {
+      "id": "sinfonica-natal",
+      "title": "Concerto de Natal — NÓS Fazemos Juntos",
+      "category": "MÚSICA · CAMPINAS",
+      "headline": "Uma orquestra sob o céu de dezembro",
+      "deck": "Vozes, dança e música sinfônica se encontram no Centro de Convivência.",
+      "date": "12/12/2026",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Teatro de Arena Teresa Aguiar, Centro de Convivência",
+      "service": "Entrada gratuita; doação voluntária de 1 kg de alimento. Ao ar livre; confirme condições climáticas.",
+      "source": "https://campinas.sp.gov.br/noticias/concerto-de-natal-da-sinfonica-de-campinas-celebra-a-uniao-com-grandes-vozes-musica-e-danca-156124",
+      "body": [
+        "O Centro de Convivência recebe uma celebração que aproxima o repertório de concerto da memória musical do Natal. A Orquestra Sinfônica Municipal de Campinas, sob regência anunciada de Evandro Matté, divide o programa com Carmen Monarcha, Vitório Scarpi, coral e dança.",
+        "A combinação anunciada inclui referências a Verdi, Bizet, Tchaikovsky, Puccini e Handel, além de música brasileira. O interesse está na alternância de vozes, timbres e movimentos — um convite tanto a quem acompanha regularmente a orquestra quanto a quem deseja conhecer uma apresentação sinfônica.",
+        "O concerto é gratuito, com doação voluntária de alimento. Como acontece em espaço aberto, vale acompanhar eventual comunicado sobre chuva e chegar com antecedência. Não confunda a fotografia de divulgação com registro da apresentação de sábado."
+      ],
+      "type": "evento",
+      "class": "event"
+    },
+    {
+      "id": "plastico",
+      "title": "Plástico, um mito contemporâneo",
+      "category": "TEATRO · MEIO AMBIENTE",
+      "headline": "O palco diante da emergência climática",
+      "deck": "Pamella Villanova transforma uma questão planetária em experiência teatral e oficina.",
+      "date": "11/12/2026",
+      "time": "20h",
+      "city": "Campinas",
+      "venue": "Sesc Campinas, Rua Dom José I, 333, Bonfim",
+      "service": "Ingressos R$ 15, R$ 25 e R$ 50; consulte categoria e disponibilidade. Oficina gratuita em 12 e 13/12, 14h30–17h30, inscrições locais 30 min antes.",
+      "source": "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/",
+      "body": [
+        "Plástico, um mito contemporâneo retorna a Campinas em apresentação única depois de circular pelo Brasil e pelo exterior. O trabalho da atriz Pamella Villanova, do Quintal Garatuja, põe em diálogo a criação teatral e as perguntas que cercam nossa relação com o ambiente.",
+        "Em vez de transformar o palco numa palestra, a pesquisa artística aproxima a emergência climática de imagens, escolhas e comportamentos cotidianos. A circulação da montagem por oito estados e quatro países, informada na divulgação, dá dimensão a um projeto que nasceu na cena campineira.",
+        "O encontro continua no sábado e domingo com uma oficina gratuita de estratégias teatrais para perceber o invisível. São atividades diferentes: a sessão de sexta exige ingresso; a oficina tem inscrição presencial e vagas sujeitas à capacidade. Confira os detalhes e a classificação diretamente no Sesc."
+      ],
+      "type": "evento",
+      "class": "event"
+    },
+    {
+      "id": "vila-papai-noel",
+      "title": "Vila do Papai Noel no Centro de Campinas",
+      "category": "CIDADE · NOTÍCIA",
+      "headline": "O centro volta a ser lugar de encontro",
+      "deck": "A vila inaugurada em 4 de dezembro ganha programação artística gratuita até o dia 23.",
+      "date": "04/12 inauguração; programação até 23/12/2026",
+      "time": "Horários conforme a atração",
+      "city": "Campinas",
+      "venue": "Vila do Papai Noel, Centro de Campinas",
+      "service": "Entrada gratuita. Em 11/12, Projeto Musical Primeira Nota às 20h; outras atividades em 12 e 13/12. Consulte o calendário completo.",
+      "source": "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+      "body": [
+        "A inauguração da Vila do Papai Noel, em 4 de dezembro, acrescentou um novo ponto de encontro à programação do centro de Campinas. Segundo a Prefeitura, o espaço recebeu cerca de três mil pessoas na abertura e ocupa aproximadamente 550 metros quadrados.",
+        "A novidade para os próximos dias é a agenda artística: o Projeto Musical Primeira Nota está anunciado para sexta-feira às 20h, seguido por atividades de dança no sábado e domingo. A iniciativa combina circulação urbana e apresentações gratuitas, além da decoração natalina.",
+        "O passeio pode ser combinado com outras atividades no centro, sem depender de um ingresso de espetáculo. A programação se estende até 23 de dezembro, mas os horários variam por dia. Consulte a divulgação antes da visita. A imagem mostra a inauguração já realizada, não uma representação gerada."
+      ],
+      "type": "noticia",
+      "class": "news"
+    },
+    {
+      "id": "rock-concha",
+      "title": "Rock na Concha — encerramento 2026",
+      "category": "MÚSICA · CAMPINAS",
+      "headline": "Cinco bandas no Taquaral",
+      "deck": "O domingo reúne diferentes vertentes do rock independente em programação gratuita.",
+      "date": "13/12/2026",
+      "time": "A partir das 13h",
+      "city": "Campinas",
+      "venue": "Concha Acústica, Lagoa do Taquaral",
+      "service": "Entrada gratuita; doações voluntárias. Acompanhe atualizações da organização.",
+      "source": "https://campinas.sp.gov.br/noticias/rock-na-concha-encerra-programacao-de-2026-com-cinco-atracoes-gratuitas-em-campinas-156023",
+      "body": [
+        "O encerramento de 2026 reúne Machete Bomb, Cidadão José, Madyhouse, Vó Tonha e Batalhão da Morte. Uma tarde para descobrir a produção musical independente e aproveitar o parque."
+      ],
+      "type": "evento",
+      "class": "event"
+    }
+  ],
+  "photos": {
+    "nando-reis": {
+      "url": "https://campinas.com.br/wp-content/uploads/2026/12/nando-reis-800x480.jpg",
+      "release": "https://campinas.com.br/agenda/nando-reis-apresenta-show-intimista-voz-e-violao-com-seu-filho-sebastiao-no-multi-arena-em-campinas/",
+      "credit": "Jorge Bispo / divulgação",
+      "date": "2026-12-02",
+      "distributor": "Assessoria ERA / divulgação do espetáculo",
+      "context": "Fotografia de divulgação de Nando Reis com violão; não registra o show de 11/12.",
+      "evidence": "A matéria de serviço contém a fotografia creditada ao fotógrafo e à divulgação. A divulgação de 02/12 no Campinas Café atribui o material a Jorge Bispo, via Assessoria ERA.",
+      "extra": "https://campinascafe.com.br/2026/12/02/nando-reis-apresenta-em-dezembro-show-voz-e-violao-no-multi-arena-em-campinas/"
+    },
+    "sinfonica-natal": {
+      "url": "https://campinas.com.br/wp-content/uploads/2026/12/OSMC-Unimed-Orquestra-Sinfonica-foto-Firmino-Piton-scaled-e1796829333815-800x480.jpg",
+      "release": "https://campinas.com.br/agenda/concerto-de-natal-da-sinfonica-de-campinas-no-teatro-de-arena-do-convivencia-reune-solistas-coro-e-danca/",
+      "credit": "Firmino Piton / divulgação",
+      "date": "2026-12-09",
+      "distributor": "Divulgação da Orquestra Sinfônica Municipal de Campinas",
+      "context": "Fotografia de divulgação da Orquestra Sinfônica; não é registro do concerto futuro.",
+      "evidence": "A matéria de agenda associa a imagem creditada a Firmino Piton à divulgação do concerto, corroborada pela comunicação municipal de 09/12.",
+      "extra": "https://campinas.sp.gov.br/noticias/concerto-de-natal-da-sinfonica-de-campinas-celebra-a-uniao-com-grandes-vozes-musica-e-danca-156124"
+    },
+    "plastico": {
+      "url": "https://campinas.com.br/wp-content/uploads/2026/12/Plastico-Foto-Dalton-Yatabe-Chun-scaled-e1796831651548-800x480.jpg",
+      "release": "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/",
+      "credit": "Dalton Yatabe (Chun) / divulgação",
+      "date": null,
+      "distributor": "Divulgação do espetáculo Quintal Garatuja",
+      "context": "Fotografia de divulgação da montagem teatral; não é registro da sessão futura.",
+      "evidence": "A página da agenda credita expressamente a fotografia a Dalton Yatabe (Chun) / divulgação; a Carta Campinas reproduz divulgação do espetáculo com o mesmo crédito.",
+      "extra": "https://cartacampinas.com.br/2026/12/plastico-um-mito-contemporaneo-espetaculo-sobre-crise-climatica-retorna-a-campinas/"
+    },
+    "vila-papai-noel": {
+      "url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg",
+      "release": "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+      "credit": "Rogério Capela / divulgação",
+      "date": "2026-12-04",
+      "distributor": "Prefeitura de Campinas / comunicação municipal",
+      "context": "Fotografia de divulgação da Vila do Papai Noel no centro de Campinas.",
+      "evidence": "Foto creditada à divulgação municipal, associada à cobertura da vila e da sua programação; a notícia municipal registra a abertura em 04/12.",
+      "extra": "https://campinas.sp.gov.br/noticia/156064"
+    },
+    "rock-concha": {
+      "url": "https://campinas.com.br/wp-content/uploads/2026/12/Rock-na-Concha-800x534.jpeg",
+      "release": "https://campinas.com.br/agenda/rock-na-concha-encerra-programacao-de-2026-com-cinco-shows-gratuitos-neste-domingo-veja-as-atracoes/",
+      "credit": "Rodney Cardoso / divulgação",
+      "date": "2026-12-04",
+      "distributor": "Divulgação Rock na Concha / comunicação municipal",
+      "context": "Fotografia de divulgação do projeto Rock na Concha; não é registro dos shows futuros.",
+      "evidence": "A agenda reproduz material de divulgação com crédito Rodney Cardoso; o anúncio municipal de 04/12 confirma a programação do projeto.",
+      "extra": "https://campinas.sp.gov.br/noticias/rock-na-concha-encerra-programacao-de-2026-com-cinco-atracoes-gratuitas-em-campinas-156023"
+    }
+  },
+  "override": {
+    "jota-quest": {
+      "headline": "Domingo para cantar na própria cidade",
+      "deck": "O pop-rock mineiro encerra a semana de aniversário de Indaiatuba com entrada gratuita.",
+      "body": [
+        "O aniversário de 196 anos de Indaiatuba tem seu encontro musical de maior escala no domingo. Jota Quest está anunciado para as 19h30, no palco externo da Prefeitura, com entrada gratuita. É uma oportunidade de ouvir ao vivo uma banda que atravessou gerações do pop brasileiro sem precisar viajar à capital.",
+        "A praça e o espaço do Parque Ecológico ajudam a transformar a apresentação em programa de cidade. Vale organizar o encontro do grupo com antecedência, escolher um ponto de referência e deixar margem para a circulação de público antes e depois do show.",
+        "Não há setlist oficial divulgado na fonte municipal consultada. Confira eventuais alterações da programação e acesso antes de sair. A imagem é a fotografia promocional publicada no comunicado municipal, não registro do show de domingo."
+      ]
+    },
+    "bibi": {
+      "headline": "Bibi Ferreira em cena",
+      "date": "11 a 13/12/2026",
+      "time": "11 e 12 às 20h; 13 às 18h",
+      "deck": "A memória de uma artista completa chega ao palco do SESI Campinas."
+    },
+    "tarsila": {
+      "headline": "Uma brasileira de muitas cores",
+      "deck": "A obra e a trajetória de Tarsila ganham linguagem de musical no Theatro Municipal."
+    },
+    "sousas": {
+      "headline": "Natal às margens do Atibaia",
+      "deck": "Três dias de vila natalina, atrações e feira na Praça Beira-Rio."
+    },
+    "danca": {
+      "date": "11 e 12/12/2026",
+      "time": "Consulte horários por atividade",
+      "deck": "O festival de dança contemporânea chega aos dias finais, com trabalhos de diferentes países."
+    },
+    "bondosas": {
+      "date": "11 a 13/12/2026",
+      "time": "11 e 12 às 20h; 13 às 19h",
+      "deck": "Três carpideiras e a difícil tarefa de transformar a morte em assunto de comédia."
+    },
+    "orquestra-jundiai": {
+      "headline": "Natal em dois endereços",
+      "deck": "A orquestra municipal se apresenta no Polytheama e na paróquia de Vila Arens."
+    },
+    "trilhos": {
+      "deck": "Uma companhia jovem investiga a memória ferroviária de Jundiaí por meio do movimento."
+    },
+    "natal-jundiai": {
+      "deck": "O centro histórico recebe atrações natalinas e brinquedos até o dia 23."
+    },
+    "presepios": {
+      "deck": "Presépios e Papais Noéis convidam a percorrer os espaços culturais centrais de Jundiaí."
+    }
+  },
+  "agenda": [
+    {
+      "id": "roda-historias",
+      "title": "Roda de Histórias — Tati Mendes",
+      "date": "12/12",
+      "time": "11h",
+      "city": "Indaiatuba",
+      "venue": "Biblioteca Municipal, Rua das Primaveras, 450",
+      "service": "Gratuito; público infantil e famílias.",
+      "source": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36332/",
+      "section": "agenda"
+    },
+    {
+      "id": "estante-queer",
+      "title": "Estante Queer — Sismógrafo",
+      "date": "12/12",
+      "time": "9h",
+      "city": "Indaiatuba",
+      "venue": "Biblioteca Municipal",
+      "service": "Gratuito; indicação 14 anos.",
+      "source": "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36355/",
+      "section": "agenda"
+    },
+    {
+      "id": "re-virada",
+      "title": "Re-Virada Regional de Cultura",
+      "date": "12/12",
+      "time": "9h–21h",
+      "city": "Valinhos",
+      "venue": "CACC Adoniran Barbosa",
+      "service": "Gratuito; 17 atrações, dança, circo, música e homenagem a Michael Jackson.",
+      "source": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60300/valinhos-recebe-a-re-virada-regional-de-cultura-2026-no-proximo-dia-12-de-dezembro-com-12-horas-de-programacao-gratuita-no-cacc",
+      "section": "agenda"
+    },
+    {
+      "id": "oficinas-valinhos",
+      "title": "Oficinas de Natal",
+      "date": "12 e 13/12",
+      "time": "9h–18h",
+      "city": "Valinhos",
+      "venue": "Parque da Cidade",
+      "service": "Programação natalina; confirme atividades por faixa etária.",
+      "source": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60282/chegada-especial-do-papai-noel-marca-abertura-da-programacao-de-natal-em-valinhos-nesta-sexta-feira-dia-4",
+      "section": "agenda"
+    },
+    {
+      "id": "feira-valinhos",
+      "title": "Natal na Feira do Produtor",
+      "date": "11/12",
+      "time": "16h–20h",
+      "city": "Valinhos",
+      "venue": "Jardim Centenário",
+      "service": "Consulte programação oficial.",
+      "source": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60282/chegada-especial-do-papai-noel-marca-abertura-da-programacao-de-natal-em-valinhos-nesta-sexta-feira-dia-4",
+      "section": "agenda"
+    },
+    {
+      "id": "projecao-valinhos",
+      "title": "Projeção natalina na Matriz",
+      "date": "11 a 13/12",
+      "time": "19h–21h",
+      "city": "Valinhos",
+      "venue": "Igreja Matriz",
+      "service": "Programação de Natal.",
+      "source": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60282/chegada-especial-do-papai-noel-marca-abertura-da-programacao-de-natal-em-valinhos-nesta-sexta-feira-dia-4",
+      "section": "agenda"
+    },
+    {
+      "id": "coral-valinhos",
+      "title": "Coral de Natal",
+      "date": "15/12",
+      "time": "19h30",
+      "city": "Valinhos",
+      "venue": "Igreja Matriz",
+      "service": "Confira calendário municipal.",
+      "source": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60282/chegada-especial-do-papai-noel-marca-abertura-da-programacao-de-natal-em-valinhos-nesta-sexta-feira-dia-4",
+      "section": "agenda"
+    },
+    {
+      "id": "planetario",
+      "title": "Planetário de Campinas",
+      "date": "13/12",
+      "time": "14h30 e 15h30",
+      "city": "Campinas",
+      "venue": "Planetário, Parque Portugal",
+      "service": "R$ 10 inteira / R$ 5 meia; bilheteria a partir das 14h, consulte lotação.",
+      "source": "https://viva.campinas.br/evento/sessao-do-planetario-de-campinas-2026-12-13",
+      "section": "agenda"
+    },
+    {
+      "id": "maas",
+      "title": "Museu Aberto de Astronomia",
+      "date": "12 e 13/12",
+      "time": "Horários na bilheteria oficial",
+      "city": "Campinas",
+      "venue": "Pico das Cabras, Joaquim Egídio",
+      "service": "Visitação regular, sujeita à disponibilidade e clima. Não confundir com o evento Um Conto Cósmico de Natal de 11/12, cancelado.",
+      "source": "https://picodascabras.com.br/",
+      "section": "agenda"
+    },
+    {
+      "id": "observatorio",
+      "title": "Observações astronômicas",
+      "date": "11 e 13/12",
+      "time": "18h–21h; confirme funcionamento",
+      "city": "Campinas",
+      "venue": "Observatório Jean Nicolini",
+      "service": "Consulte atendimento e condições climáticas na fonte.",
+      "source": "https://viva.campinas.br/evento/noites-de-observacoes-astronomicas-2026-12-04",
+      "section": "agenda"
+    },
+    {
+      "id": "oficina-teatro",
+      "title": "Oficina de teatro e emergência climática",
+      "date": "12 e 13/12",
+      "time": "14h30–17h30",
+      "city": "Campinas",
+      "venue": "Sesc Campinas",
+      "service": "Gratuito; inscrições presenciais 30 minutos antes.",
+      "source": "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/",
+      "section": "agenda"
+    },
+    {
+      "id": "feira-cult",
+      "title": "Feira Cult",
+      "date": "12 e 13/12",
+      "time": "12h–19h",
+      "city": "Campinas",
+      "venue": "Biblioteca Zink, Av. Benjamin Constant, 1633",
+      "service": "Entrada gratuita; oficinas específicas podem exigir inscrição.",
+      "source": "https://campinas.com.br/agenda/feira-cult-reune-mais-de-100-artistas-e-atracoes-culturais-neste-fim-de-semana-na-biblioteca-zink/",
+      "section": "agenda"
+    },
+    {
+      "id": "canoa",
+      "title": "Canoa — pré-estreia e publicações indígenas",
+      "date": "11/12",
+      "time": "18h",
+      "city": "Campinas",
+      "venue": "Casa do Lago, Unicamp",
+      "service": "Gratuito, confira capacidade.",
+      "source": "https://campinas.com.br/agenda/unicamp-recebe-pre-estreia-de-documentario-e-lancamento-de-publicacoes-com-tematica-indigena/",
+      "section": "agenda"
+    },
+    {
+      "id": "trem-natal",
+      "title": "Expresso de Natal — Trem da República",
+      "date": "12/12",
+      "time": "18h recepção; 19h partida",
+      "city": "Itu / Salto",
+      "venue": "Trem da República",
+      "service": "Adulto R$ 299; crianças 6–12 R$ 199; 3–5 R$ 169; confirme vagas e condições.",
+      "source": "https://campinas.com.br/agenda/trem-da-republica-oferece-o-expresso-de-natal-entre-itu-e-salto-com-drinks-e-refeicao/",
+      "section": "agenda"
+    },
+    {
+      "id": "charlie-brown",
+      "title": "Charlie Brown Jr. acústico — Marcão e Thiago Castanho",
+      "date": "12/12",
+      "time": "18h abertura; 21h show",
+      "city": "Campinas",
+      "venue": "Santo Rock Bar, Rua Armando Sales Oliveira, 128",
+      "service": "A partir de R$ 100; consulte disponibilidade.",
+      "source": "https://campinas.com.br/agenda/charlie-brown-jr-acustico-marcao-britto-e-thiago-castanho-fazem-show-no-santo-rock-bar-em-campinas/",
+      "section": "agenda"
+    },
+    {
+      "id": "animalia",
+      "title": "Animalia Fest",
+      "date": "Até 13/12",
+      "time": "Consulte sessões",
+      "city": "São Paulo",
+      "venue": "Centro Cultural São Paulo",
+      "service": "Gratuito; veja retirada de ingressos.",
+      "source": "https://centrocultural.sp.gov.br/agenda/?acp_hoje=1",
+      "section": "agenda"
+    },
+    {
+      "id": "phenomena",
+      "title": "Phenomena Festival",
+      "date": "Até 16/12",
+      "time": "Consulte sessões",
+      "city": "São Paulo",
+      "venue": "Centro Cultural São Paulo",
+      "service": "Gratuito; confirme programação e ingressos.",
+      "source": "https://centrocultural.sp.gov.br/agenda/?acp_hoje=1",
+      "section": "agenda"
+    },
+    {
+      "id": "macunaima",
+      "title": "Macunaíma: 100 anos de uma criação",
+      "date": "Até 09/05/2027",
+      "time": "Ter–dom, 10h–17h30",
+      "city": "São Paulo",
+      "venue": "Casa Mário de Andrade",
+      "service": "Gratuito; confirme funcionamento.",
+      "source": "https://casamariodeandrade.org.br/exposicao/macunaima-100-anos-de-uma-criacao/",
+      "section": "agenda"
+    },
+    {
+      "id": "mercado-flores",
+      "title": "Natal no Mercado de Flores",
+      "date": "12 e 19/12",
+      "time": "9h–13h",
+      "city": "Campinas",
+      "venue": "Ceasa Campinas",
+      "service": "Confira atrações e estacionamento.",
+      "source": "https://campinas.sp.gov.br/noticias/chegada-do-papai-noel-abre-programacao-de-natal-no-mercado-de-flores-da-ceasa-campinas-155750",
+      "section": "agenda"
+    },
+    {
+      "id": "caminhos-barao",
+      "title": "Natal Caminhos dos Sonhos — Barão Geraldo",
+      "date": "12/12",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Praça Durval Pattaro",
+      "service": "Programação gratuita; consulte atualizações.",
+      "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+      "section": "agenda"
+    }
+  ],
+  "cinema": [
+    {
+      "id": "shrek",
+      "title": "Shrek — 25 anos",
+      "date": "Semana de 10/12",
+      "time": "Consulte sessão e dia",
+      "city": "Indaiatuba / Campinas",
+      "venue": "Topázio e Cine Uniplex",
+      "service": "Relançamento dublado; classificação livre no Uniplex. Confira horários antes de comprar.",
+      "source": "https://www.topaziocinemas.com.br/programacao",
+      "section": "cinema"
+    },
+    {
+      "id": "behemoth",
+      "title": "Behemoth! Uma Vida Composta em Peças",
+      "date": "Semana de 10/12",
+      "time": "Consulte sessão e dia",
+      "city": "Indaiatuba",
+      "venue": "Shopping Jaraguá, Topázio",
+      "service": "Drama sobre um violoncelista que retorna a Los Angeles; programação semanal.",
+      "source": "https://www.topaziocinemas.com.br/programacao",
+      "section": "cinema"
+    },
+    {
+      "id": "enfeiticadas",
+      "title": "Enfeitiçadas: Bem-vindos a Hexe",
+      "date": "Semana de 10/12",
+      "time": "Consulte sessões",
+      "city": "Campinas",
+      "venue": "Cine Uniplex",
+      "service": "Animação, 103 min, classificação 10 anos.",
+      "source": "https://www.cineuniplex.com.br/campinas/programacao",
+      "section": "cinema"
+    },
+    {
+      "id": "farofeiros",
+      "title": "Os Farofeiros 3",
+      "date": "Semana de 10/12",
+      "time": "Consulte sessões",
+      "city": "Campinas",
+      "venue": "Cine Uniplex",
+      "service": "Comédia nacional, 103 min, classificação 12 anos.",
+      "source": "https://www.cineuniplex.com.br/campinas/programacao",
+      "section": "cinema"
+    },
+    {
+      "id": "jogos-vorazes",
+      "title": "Jogos Vorazes: Amanhecer na Colheita",
+      "date": "Semana de 10/12",
+      "time": "Consulte sessões",
+      "city": "Campinas",
+      "venue": "Cine Uniplex",
+      "service": "Aventura, 158 min, classificação 16 anos.",
+      "source": "https://www.cineuniplex.com.br/campinas/programacao",
+      "section": "cinema"
+    },
+    {
+      "id": "malu-tatu",
+      "title": "Malu Tatu",
+      "date": "13/12",
+      "time": "15h",
+      "city": "São Paulo",
+      "venue": "CineSesc",
+      "service": "Mostra infantil; consulte retirada e disponibilidade.",
+      "source": "https://www.sescsp.org.br/editorial/em-cartaz-no-cinesesc-3/",
+      "section": "cinema"
+    },
+    {
+      "id": "feito-pipa",
+      "title": "Feito Pipa",
+      "date": "15 e 16/12",
+      "time": "15/12 às 15h; 16/12 às 19h",
+      "city": "São Paulo",
+      "venue": "CineSesc",
+      "service": "Classificação 14 anos; consulte ingresso.",
+      "source": "https://www.sescsp.org.br/editorial/em-cartaz-no-cinesesc-3/",
+      "section": "cinema"
+    }
+  ],
+  "sports": [
+    {
+      "id": "volei-renata",
+      "title": "Vôlei Renata x Praia Clube",
+      "date": "11/12",
+      "time": "14h30",
+      "city": "Campinas",
+      "venue": "Ginásio do Taquaral",
+      "service": "Superliga masculina; confira bilheteria e programação.",
+      "source": "https://voleirenata.com.br/",
+      "section": "sports"
+    },
+    {
+      "id": "corrida-rosa",
+      "title": "Corrida Rosa — 6 km",
+      "date": "13/12",
+      "time": "7h",
+      "city": "Campinas",
+      "venue": "SeoRosa Gramado, Alameda dos Vidoeiros, 455",
+      "service": "Inscrição e vagas na página oficial.",
+      "source": "https://www.ticketsports.com.br/Evento/86153/Cadastro",
+      "section": "sports"
+    },
+    {
+      "id": "corrida-boa",
+      "title": "Corrida Boa de Natal",
+      "date": "12/12",
+      "time": "20h",
+      "city": "Jundiaí",
+      "venue": "Centro histórico",
+      "service": "6 km; consulte inscrições e lote solidário.",
+      "source": "https://jundiai.sp.gov.br/noticias/2026/12/05/corrida-boa-de-natal-une-esporte-solidariedade-e-clima-natalino-no-centro-de-jundiai/",
+      "section": "sports"
+    },
+    {
+      "id": "corrida-jundiai",
+      "title": "Corrida Jundiaí 370 anos — Leva Eu",
+      "date": "13/12",
+      "time": "7h",
+      "city": "Jundiaí",
+      "venue": "Espaço Expressa",
+      "service": "7 km corrida e 3 km caminhada; confira vagas.",
+      "source": "https://www.ticketsports.com.br/Evento/89017/Cadastro",
+      "section": "sports"
+    }
+  ],
+  "radar": [
+    {
+      "id": "bruno-marrone",
+      "title": "Bruno & Marrone — 40 anos inseparáveis",
+      "date": "12/06/2027",
+      "time": "19h",
+      "city": "São Paulo",
+      "venue": "Nubank Parque",
+      "service": "Vendas abertas em 10/12; preços anunciados a partir de R$ 122,50 meia; consulte setores.",
+      "source": "https://www.eventim.com.br/brunoemarrone-40anosinseparaveis",
+      "section": "radar"
+    },
+    {
+      "id": "babymonster",
+      "title": "BABYMONSTER",
+      "date": "18/03/2027",
+      "time": "19h30",
+      "city": "São Paulo",
+      "venue": "Suhai Music Hall",
+      "service": "Consulte etapas de venda e disponibilidade.",
+      "source": "https://www.ticketmaster.com.br/event/pv-babymonster-sao-paulo",
+      "section": "radar"
+    },
+    {
+      "id": "corpo-sonoro",
+      "title": "Corpo Sonoro — Orquestra Experimental de Repertório",
+      "date": "20/12",
+      "time": "11h",
+      "city": "São Paulo",
+      "venue": "Theatro Municipal",
+      "service": "Ingressos R$ 13–50; consulte disponibilidade.",
+      "source": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
+      "section": "radar"
+    },
+    {
+      "id": "parada-campinas",
+      "title": "Parada Natal Caminhos dos Sonhos",
+      "date": "19/12",
+      "time": "19h",
+      "city": "Campinas",
+      "venue": "Avenida Francisco Glicério",
+      "service": "Confira detalhes e alterações.",
+      "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
+      "section": "radar"
+    },
+    {
+      "id": "duna",
+      "title": "Duna — Parte Três",
+      "date": "17/12",
+      "time": "Consulte sessões",
+      "city": "Campinas",
+      "venue": "Cine Uniplex",
+      "service": "Estreia anunciada; confirme sessões na programação.",
+      "source": "https://www.cineuniplex.com.br/campinas/filmes",
+      "section": "radar"
+    },
+    {
+      "id": "vingadores",
+      "title": "Vingadores: Doutor Destino",
+      "date": "16/12",
+      "time": "Consulte sessões",
+      "city": "Campinas",
+      "venue": "Cine Uniplex",
+      "service": "Pré-venda anunciada; confirme disponibilidade.",
+      "source": "https://www.cineuniplex.com.br/campinas/filmes",
+      "section": "radar"
+    }
+  ],
+  "routes": [
+    {
+      "title": "Sexta: dois palcos, duas escolhas",
+      "body": "Nando Reis em Sousas às 22h ou teatro ambiental no Sesc às 20h. Escolha de acordo com o ingresso e o deslocamento; não dependa de conseguir os dois."
+    },
+    {
+      "title": "Sábado: encontro ao ar livre",
+      "body": "A Feira Cult funciona das 12h às 19h. Às 19h, a Sinfônica toca no Centro de Convivência; reserve tempo para chegar e acompanhe o clima."
+    },
+    {
+      "title": "Domingo: da ciência à música",
+      "body": "Visite o Planetário de Campinas no início da tarde, ou curta o Rock na Concha. Em Indaiatuba, Jota Quest começa às 19h30; planeje o trajeto."
+    }
+  ]
+}
