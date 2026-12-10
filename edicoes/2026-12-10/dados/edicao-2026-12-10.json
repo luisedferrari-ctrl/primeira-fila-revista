@@ -1145,5 +1145,8 @@
   ],
   "qaPending": [],
   "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/",
-  "editorialRights": "Fotografias documentadas de divulgação editorial, créditos e contexto preservados. Eventos em continuidade reaproveitam arquivos originais verificados de 05/12; novas pautas têm fotografias próprias. Candidato não publicado até aprovação e smoke público."
+  "editorialRights": "Fotografias documentadas de divulgação editorial, créditos e contexto preservados. Eventos em continuidade reaproveitam arquivos originais verificados de 05/12; novas pautas têm fotografias próprias. Candidato não publicado até aprovação e smoke público.",
+  "publishedVerifiedAt": "2026-12-10T20:53:18-03:00",
+  "publicationEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/48676531286",
+  "publicationVerification": "VERIFIED_PRODUCTION_SMOKE"
 }
