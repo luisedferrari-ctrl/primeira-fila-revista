@@ -1,16 +1,53 @@
 {
   "id": "EC-2026-12-10",
-  "status": "RESEARCH_VERIFIED_BUILD_PENDING",
+  "status": "MANIFEST_ENQUEUED",
   "attempt": "COR11-EC-2026-12-10-MANUAL-201721",
-  "checkedAt": "2026-12-10T20:20:34-03:00",
+  "checkedAt": "2026-12-10T20:56:02-03:00",
   "scope": "Manual current edition only; no distribution or publishing until QA",
-  "next": "Read-only CI build, retrieve actual bytes, stage on preparation branch, COR05/07/09/10 and A01, public smoke and idempotent distribution",
+  "next": "Verify movement to 02 - Enviadas and Gmail Sent (four recipients); never enqueue twice.",
   "evidence": {
     "lockBlob": "7e31d731b30da3f9e3c2cae6a84aed8ee725f87a",
     "sourceCount": 31,
     "previousSpecial": "EC-2026-12-05 only continuing events and documented assets",
     "excluded": "Um Conto Cósmico de Natal, 11/12, official Sympla marked canceled: https://www.sympla.com.br/evento/um-conto-cosmico-de-natal-e-os-presentes-do-universo/3663421",
     "claude": "0/2 concluded; complemented by current research",
-    "coverage": "Campinas, Indaiatuba, Valinhos, Jundiaí, São Paulo, Itu/Salto; music, theater, family, science, cinema, sports, radar; use official sources where available, service uncertainty flagged"
+    "coverage": "Campinas, Indaiatuba, Valinhos, Jundiaí, São Paulo, Itu/Salto; music, theater, family, science, cinema, sports, radar; use official sources where available, service uncertainty flagged",
+    "build": {
+      "run": 48674004733,
+      "template": "COR10",
+      "mainStories": 5,
+      "highlights": 10,
+      "agenda": 34,
+      "editorialPhotos": 15,
+      "emailPhotos": 4
+    },
+    "review": {
+      "preparationCommit": "c17cb62a2b02e32ac8fe89fbfa64c12fbb24f721",
+      "cor05": "8a04fc3f641050a074275a76d3a83a7b2e5d5670",
+      "cor09": "21b0aa0b4f26243d39821abd0ab4ffe91d7aabe8",
+      "visualRun": 48676034746,
+      "emailRun": 48676034806,
+      "verdict": "PASS_EVIDENCE_STRUCTURE",
+      "emailHtmlSha256": "b5ca1df8fbd094ac5c9be56dc8422c9688b75c7788049e1b17ff1d2d1a5bab2e"
+    },
+    "production": {
+      "commit": "eb8c6d01625ce03cc0e7888058c24ddf30c9dbc0",
+      "metadataCommit": "87712ca2f7d82a6e0ce96fbeb90d867f5a82de2f",
+      "canonicalBlob": "300dee44d8f0e0f71b687aa1b5071dbb481a7a9f",
+      "smokeRun": 48676531286,
+      "metadataSmokeRun": 48676783880,
+      "routes": 19,
+      "verifiedAt": "2026-12-10T20:53:18-03:00",
+      "url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/"
+    },
+    "distribution": {
+      "fileId": "1KG6qMFv55_dX_yp_RIdQsf1gUwEfaYW7",
+      "folder": "01 - Publicar",
+      "manifestSha256": "274399361f945e8f49c857e232bc1eccb3ba6b9e42b937a1d8b8b642a962c6f2",
+      "enqueuedAt": "2026-12-10T20:56:02-03:00",
+      "dedupe": "All three folders and Gmail Sent clear before upload",
+      "readback": "6339 bytes, exact approved HTML SHA-256 verified",
+      "state": "QUEUED_NOT_SENT_CONFIRMED"
+    }
   }
 }
