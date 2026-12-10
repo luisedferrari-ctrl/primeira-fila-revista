@@ -1,0 +1,21 @@
+{
+  "id": "EC-2026-12-10",
+  "owner": "manual",
+  "attempt": "COR11-EC-2026-12-10-MANUAL-201721",
+  "acquiredAt": "2026-12-10T20:17:21-03:00",
+  "leaseUntil": "2026-12-10T21:47:21-03:00",
+  "state": "HELD",
+  "origin": "manual requested in current Chat",
+  "preCheck": {
+    "main": "0035eaaaa9189e21153fc1f80ca7be47eb18f316",
+    "branch": "0035eaaaa9189e21153fc1f80ca7be47eb18f316",
+    "edition": "404",
+    "checkpoint": "404",
+    "lock": "404",
+    "mainProducer": "active; last run completed; no concurrent run observed",
+    "alternateProducer": "paused; last run completed; no concurrent run observed",
+    "driveEdition": "absent 01/02/03",
+    "gmailEdition": "absent",
+    "prepActions": "none"
+  }
+}
