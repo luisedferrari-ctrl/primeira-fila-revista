@@ -1,0 +1,62 @@
+name: ENTRESSALA - Email QA 2026-12-10
+on:
+  push:
+    branches: [entressala-edicao-2026-12-10]
+    paths:
+      - '.github/workflows/entressala-email-qa-20261210.yml'
+      - 'edicoes/2026-12-10/visual_gate.json'
+      - 'edicoes/2026-12-10/editorial_gate.json'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright==1.51.0 pillow
+      - run: python -m playwright install --with-deps chromium
+      - name: Browser email and canonical gate
+        run: |
+          mkdir -p email-qa
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          from hashlib import sha256
+          import json, os, threading, functools, http.server
+          root=Path('edicoes/2026-12-10').resolve()
+          httpd=http.server.ThreadingHTTPServer(('127.0.0.1',8766),functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(root.parent.parent)))
+          threading.Thread(target=httpd.serve_forever,daemon=True).start()
+          data={'commit':os.environ['GITHUB_SHA'],'email_sha256':sha256((root/'email-preview.html').read_bytes()).hexdigest(),'checks':[]}
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              for w,h in [(390,844),(1440,900)]:
+                  page=browser.new_page(viewport={'width':w,'height':h})
+                  def image(route):
+                      f=root/'assets'/route.request.url.rsplit('/',1)[-1]
+                      route.fulfill(path=str(f)) if f.is_file() else route.abort()
+                  page.route('https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/assets/**',image)
+                  res=page.goto('http://127.0.0.1:8766/edicoes/2026-12-10/email-preview.html',wait_until='domcontentloaded')
+                  page.evaluate("async()=>{await Promise.allSettled([...document.images].map(i=>i.decode()))}")
+                  c=page.evaluate("""()=>({overflow:document.documentElement.scrollWidth>innerWidth+1,images:[...document.images].map(i=>({src:i.src,loaded:i.complete&&i.naturalWidth>0,alt:i.alt})),edition:[...document.links].some(a=>a.href==='https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/')})""")
+                  c.update(width=w,status=res.status)
+                  page.screenshot(path=f'email-qa/email-{w}.png',full_page=True)
+                  data['checks'].append(c)
+                  page.close()
+              browser.close()
+          data['verdict']='PASS' if all(not c['overflow'] and len(c['images'])==4 and all(i['loaded'] and i['alt'] for i in c['images']) and c['edition'] and c['status']==200 for c in data['checks']) else 'BLOCKED'
+          Path('email-qa/report.json').write_text(json.dumps(data,indent=2))
+          print(json.dumps(data))
+          assert data['verdict']=='PASS'
+          PY
+          if python -c "import json; assert json.load(open('edicoes/2026-12-10/editorial_gate.json')).get('review')"; then
+            python controle/cor05/editorial_gate.py --root edicoes/2026-12-10 --packet edicoes/2026-12-10/editorial_gate.json --out email-qa/final-gate.json
+          else
+            python controle/cor05/editorial_gate.py --root edicoes/2026-12-10 --packet edicoes/2026-12-10/editorial_gate.json --preview --out email-qa/preview-gate.json
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: email-qa-${{ github.sha }}
+          path: email-qa/
+          retention-days: 30
