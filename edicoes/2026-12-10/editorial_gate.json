@@ -230,5 +230,24 @@
       "service": "04/12 inauguração; programação até 23/12/2026 · Horários conforme a atração · Praça Guilherme de Almeida, Centro de Campinas · Entrada gratuita. Em 11/12, Projeto Musical Primeira Nota às 20h; outras atividades em 12 e 13/12. Consulte o calendário completo.",
       "page": "materias/vila-papai-noel/index.html"
     }
-  ]
+  ],
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT",
+    "checked_at": "2026-12-10T20:48:18-03:00",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/48674780762/artifacts/16468297879",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/48674780762",
+    "browser_commit": "7537f7f87c5190736bb8ec4a8c1f41f71033dd63",
+    "findings": {
+      "facts": "Pesquisa e conferência de fontes de programação da edição; pauta cancelada do Pico das Cabras excluída e itens sem confirmação suficiente retirados do radar.",
+      "rights": "Materiais de divulgação com evidência de distribuição, fonte e crédito documentados; reaproveitamento de imagens dos eventos em continuidade, não licença irrestrita.",
+      "subject": "As fotos da capa, matérias e destaques correspondem aos artistas, espetáculos ou locais pautados; legendas de divulgação contextualizam imagens.",
+      "visual": "Inspeção dos screenshots A01 em 390 e 1440 e das duas capturas de e-mail; identidade da referência de 06/12 preservada.",
+      "service": "Datas, horários disponíveis, locais, preços ou gratuidade e links de origem publicados; informações sujeitas a alterações indicadas.",
+      "dedupe": "ID e URL da edição únicos, checagem prévia de Drive e Gmail, imagens reaproveitadas somente quando pertinentes a eventos ainda em programação."
+    },
+    "package_sha256": "2b0d175a7363ab7a10176d746705f48133693b2caa0801bfbf66230ba559b39f",
+    "metadata_sha256": "6ff98f251bd13fe90da3306345b2f825859c318d54d1f17924e01c1d61b10d23"
+  }
 }

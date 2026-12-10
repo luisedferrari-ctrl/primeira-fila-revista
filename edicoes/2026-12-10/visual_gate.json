@@ -446,5 +446,30 @@
     "sinfonica-natal": "Divulgação editorial da pauta desta edição, vitrine de leitura com foto integral e crédito da fonte: A matéria de agenda associa a imagem creditada a Firmino Piton à divulgação do concerto, corroborada pela comunicação municipal de 09/12.",
     "jota-quest": "Divulgação editorial da pauta desta edição, vitrine de leitura com foto integral e crédito da fonte: Release 1282 da assessoria municipal com fotografia da banda e crédito Divulgação no próprio comunicado.",
     "vila-papai-noel": "Divulgação editorial da pauta desta edição, vitrine de leitura com foto integral e crédito da fonte: Foto creditada à divulgação municipal, associada à cobertura da vila e da sua programação; a notícia municipal registra a abertura em 04/12."
+  },
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT",
+    "checked_at": "2026-12-10T20:48:18-03:00",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/48674780762",
+    "browser_commit": "7537f7f87c5190736bb8ec4a8c1f41f71033dd63",
+    "mobile_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/48674780762/artifacts/16468297879",
+    "desktop_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/48674780762/artifacts/16468297879",
+    "email_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/48675436380/artifacts/16467644525",
+    "findings": {
+      "cover": "Nando Reis com violão, fotografia de divulgação de Jorge Bispo, chamada e serviço destacados e legenda legível nos recortes inspecionados.",
+      "density_rhythm": "A página longa mantém cinco matérias, dez destaques com fotos e separação clara de agenda, cinema, esporte, radar e roteiros; grade alternada de cartões.",
+      "hierarchy": "Masthead e título de capa predominam; barras de seção, manchetes em itálico e caixas de serviço distinguem os níveis.",
+      "image_quality": "Inspeção da página completa e das cinco matérias mostra fotografias reconhecíveis dos temas e créditos; materiais promocionais não apresentados como registro de eventos futuros.",
+      "mobile": "390-0.png e 390-1 a 15 conferidos: capa em coluna, navegação e serviço contidos, matérias e destaques legíveis; relatório A01 PASS sem falhas.",
+      "desktop": "1440-0.png e 1440-1 a 15 conferidos: grade responsiva, capa em duas colunas, artigos com imagem ampla, destaques de serviço; A01 PASS.",
+      "email": "email-390.png e email-1440.png conferidos: quatro fotos, créditos, chamadas e links de leitura; sem overflow, imagens carregadas pelo mapeamento de assets e link da edição validado.",
+      "email_rights": "As quatro fotos remetem às mesmas pautas da revista, com créditos e base editorial registrada em email_units. São materiais de divulgação, não licenças gerais nem permissão de uso comercial irrestrito.",
+      "template_fidelity": "Comparação visual de 390-0.png e 1440-0.png com capa-390.png e capa-1440.png da referência privada de 06/12: masthead serifado creme, fundo verde e rubro diagonal, barras douradas, capa foto/manchete e blocos de serviço preservados. A pauta e as fotos são desta edição, não uma cópia da anterior."
+    },
+    "package_sha256": "4f7e39a5b215516a95799c700afd7dd07cfad0ea03b5948f0f687b5939749a7c",
+    "metadata_sha256": "dff2dd6efc5dc864e0ca1afe76adcb01de8f6d1f3b90a901ded5bbc7ae79ae5f",
+    "email_sha256": "b5ca1df8fbd094ac5c9be56dc8422c9688b75c7788049e1b17ff1d2d1a5bab2e"
   }
 }
