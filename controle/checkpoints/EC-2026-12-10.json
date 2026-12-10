@@ -2,9 +2,9 @@
   "id": "EC-2026-12-10",
   "status": "MANIFEST_ENQUEUED",
   "attempt": "COR11-EC-2026-12-10-MANUAL-201721",
-  "checkedAt": "2026-12-10T20:56:02-03:00",
+  "checkedAt": "2026-12-10T20:58:50-03:00",
   "scope": "Manual current edition only; no distribution or publishing until QA",
-  "next": "Verify movement to 02 - Enviadas and Gmail Sent (four recipients); never enqueue twice.",
+  "next": "Existing dispatcher: confirm movement to 02 - Enviadas and Gmail Sent (four recipients). Do not upload or send again. Manual recovery does not homologate scheduled production.",
   "evidence": {
     "lockBlob": "7e31d731b30da3f9e3c2cae6a84aed8ee725f87a",
     "sourceCount": 31,
@@ -47,7 +47,20 @@
       "enqueuedAt": "2026-12-10T20:56:02-03:00",
       "dedupe": "All three folders and Gmail Sent clear before upload",
       "readback": "6339 bytes, exact approved HTML SHA-256 verified",
-      "state": "QUEUED_NOT_SENT_CONFIRMED"
+      "state": "QUEUED_NOT_SENT_CONFIRMED",
+      "remoteReadback": {
+        "bytes": 6339,
+        "sha256": "274399361f945e8f49c857e232bc1eccb3ba6b9e42b937a1d8b8b642a962c6f2",
+        "htmlSha256": "b5ca1df8fbd094ac5c9be56dc8422c9688b75c7788049e1b17ff1d2d1a5bab2e",
+        "verified": true
+      },
+      "lastObservation": {
+        "at": "2026-12-10T20:58:50-03:00",
+        "publicar": 1,
+        "enviadas": 0,
+        "erros": 0,
+        "gmailSent": 0
+      }
     }
   }
 }
