@@ -34,7 +34,7 @@
       "city": "Campinas",
       "venue": "Multi Arena Campinas, Sousas",
       "service": "Ingressos anunciados a partir de R$ 120; confirme setor, taxa e disponibilidade. Av. Dr. Antônio Carlos Couto de Barros, 2156.",
-      "source": "https://multiarenacampinas.com.br/nando-reis-voz-e-violao/",
+      "source": "https://campinas.com.br/agenda/nando-reis-apresenta-show-intimista-voz-e-violao-com-seu-filho-sebastiao-no-multi-arena-em-campinas/",
       "body": [
         "A força das canções de Nando Reis não depende da amplificação de uma arena. Na sexta-feira, o músico escolhe um formato centrado na voz e no violão, acompanhado do filho Sebastião Reis. A proximidade entre intérprete, texto e melodia é o principal atrativo desta apresentação em Sousas.",
         "O repertório de quase quatro décadas permite revisitar diferentes fases da composição brasileira sem depender de uma lista antecipada de músicas. A produção recente do artista, incluindo o projeto Uma Estrela Misteriosa Revelará o Segredo, também ajuda a situar essa trajetória. O programa exato do show não foi divulgado na página consultada.",
@@ -73,7 +73,7 @@
       "time": "20h",
       "city": "Campinas",
       "venue": "Sesc Campinas, Rua Dom José I, 333, Bonfim",
-      "service": "Ingressos R$ 15, R$ 25 e R$ 50; consulte categoria e disponibilidade. Oficina gratuita em 12 e 13/12, 14h30–17h30, inscrições locais 30 min antes.",
+      "service": "Ingressos R$ 15, R$ 25 e R$ 50; consulte categoria e disponibilidade. Oficina gratuita em 12 e 13/12, 14h30–17h30, inscrições locais 30 min antes. · Classificação: 10 anos; acessibilidade em Libras.",
       "source": "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/",
       "body": [
         "Plástico, um mito contemporâneo retorna a Campinas em apresentação única depois de circular pelo Brasil e pelo exterior. O trabalho da atriz Pamella Villanova, do Quintal Garatuja, põe em diálogo a criação teatral e as perguntas que cercam nossa relação com o ambiente.",
@@ -147,11 +147,11 @@
       "url": "https://campinas.com.br/wp-content/uploads/2026/12/Plastico-Foto-Dalton-Yatabe-Chun-scaled-e1796831651548-800x480.jpg",
       "release": "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/",
       "credit": "Dalton Yatabe (Chun) / divulgação",
-      "date": null,
+      "date": "2026-12-07",
       "distributor": "Divulgação do espetáculo Quintal Garatuja",
       "context": "Fotografia de divulgação da montagem teatral; não é registro da sessão futura.",
-      "evidence": "A página da agenda credita expressamente a fotografia a Dalton Yatabe (Chun) / divulgação; a Carta Campinas reproduz divulgação do espetáculo com o mesmo crédito.",
-      "extra": "https://cartacampinas.com.br/2026/12/plastico-um-mito-contemporaneo-espetaculo-sobre-crise-climatica-retorna-a-campinas/"
+      "evidence": "Data de circulação do release: O Regional, 07/12/2026, reproduz texto da divulgação do Quintal Garatuja. A agenda Campinas.com.br credita a fotografia específica a Dalton Yatabe (Chun) / divulgação, corroborada pela publicação da Carta Campinas https://cartacampinas.com.br/2026/12/plastico-um-mito-contemporaneo-espetaculo-sobre-crise-climatica-retorna-a-campinas/. A data da publicação individual desta fotografia não consta nas páginas; 07/12 refere-se ao release textual corroborado, não à captura ou à publicação da foto.",
+      "extra": "https://oregional.net/espetaculo-sobre-crise-climatica-retorna-a-campinas-apos-circular-por-8-estados-e-4-paises-208288"
     },
     "vila-papai-noel": {
       "url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg",
@@ -612,28 +612,6 @@
       "venue": "Avenida Francisco Glicério",
       "service": "Confira detalhes e alterações.",
       "source": "https://campinas.sp.gov.br/noticias/shows-do-natal-caminhos-dos-sonhos-retornam-nesta-quarta-feira-2-em-campinas-155811",
-      "section": "radar"
-    },
-    {
-      "id": "duna",
-      "title": "Duna — Parte Três",
-      "date": "17/12",
-      "time": "Consulte sessões",
-      "city": "Campinas",
-      "venue": "Cine Uniplex",
-      "service": "Estreia anunciada; confirme sessões na programação.",
-      "source": "https://www.cineuniplex.com.br/campinas/filmes",
-      "section": "radar"
-    },
-    {
-      "id": "vingadores",
-      "title": "Vingadores: Doutor Destino",
-      "date": "16/12",
-      "time": "Consulte sessões",
-      "city": "Campinas",
-      "venue": "Cine Uniplex",
-      "service": "Pré-venda anunciada; confirme disponibilidade.",
-      "source": "https://www.cineuniplex.com.br/campinas/filmes",
       "section": "radar"
     }
   ],
