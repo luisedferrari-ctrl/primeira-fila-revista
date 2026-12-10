@@ -1,0 +1,253 @@
+{
+  "version": "entressala-cor05-v1",
+  "id": "EC-2026-12-10",
+  "channel": "revista",
+  "edition_manifest": "dados/edicao-2026-12-10.json",
+  "index": "index.html",
+  "cover_id": "nando-reis",
+  "units": [
+    {
+      "id": "nando-reis",
+      "kind": "photo",
+      "subject": "Nando Reis — Voz e Violão",
+      "subject_specific": true,
+      "depicts": "Fotografia de divulgação de Nando Reis com violão; não registra o show de 11/12.",
+      "context": "Fotografia de divulgação de Nando Reis com violão; não registra o show de 11/12.",
+      "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/nando-reis-800x480.jpg",
+      "source_key": "https://campinas.com.br/wp-content/uploads/2026/12/nando-reis-800x480.jpg",
+      "source_file": "assets/nando-reis.jpg",
+      "final_file": "assets/nando-reis.jpg",
+      "source_sha256": "7073e9a3ff2d4f165c3bfb66b6d859d76fbc27ab9d5bbcd847c5ce49170ef302",
+      "final_sha256": "7073e9a3ff2d4f165c3bfb66b6d859d76fbc27ab9d5bbcd847c5ce49170ef302",
+      "sources": [
+        "https://campinas.com.br/agenda/nando-reis-apresenta-show-intimista-voz-e-violao-com-seu-filho-sebastiao-no-multi-arena-em-campinas/",
+        "https://campinascafe.com.br/2026/12/02/nando-reis-apresenta-em-dezembro-show-voz-e-violao-no-multi-arena-em-campinas/"
+      ],
+      "checked_at": "2026-12-10T20:36:44-03:00",
+      "rights": {
+        "license": "OFFICIAL PRESS RELEASE",
+        "evidence_url": "https://campinas.com.br/agenda/nando-reis-apresenta-show-intimista-voz-e-violao-com-seu-filho-sebastiao-no-multi-arena-em-campinas/",
+        "source_image_url": "https://campinas.com.br/wp-content/uploads/2026/12/nando-reis-800x480.jpg",
+        "channels": [
+          "revista"
+        ],
+        "distributor": "Assessoria ERA / divulgação do espetáculo",
+        "release_id": "nando-reis / 2026-12-02",
+        "source_credit": "Jorge Bispo / divulgação",
+        "credit": "Jorge Bispo / divulgação",
+        "published_on": "2026-12-02",
+        "checked_at": "2026-12-10T20:36:44-03:00",
+        "distribution_evidence": "A matéria de serviço contém a fotografia creditada ao fotógrafo e à divulgação. A divulgação de 02/12 no Campinas Café atribui o material a Jorge Bispo, via Assessoria ERA.",
+        "asset_link_evidence": "Foto publicada na fonte de divulgação https://campinas.com.br/agenda/nando-reis-apresenta-show-intimista-voz-e-violao-com-seu-filho-sebastiao-no-multi-arena-em-campinas/; URL https://campinas.com.br/wp-content/uploads/2026/12/nando-reis-800x480.jpg; SHA-256 7073e9a3ff2d4f165c3bfb66b6d859d76fbc27ab9d5bbcd847c5ce49170ef302.",
+        "basis_note": "Material de divulgação de evento para cobertura editorial, sem autorização expressa presumida. Arquivo disponibilizado pela fonte preservado sem edição; contexto e crédito mantidos.",
+        "source_is_official_press_material": true,
+        "editorial_dissemination_supported": true,
+        "express_permission": false,
+        "editorial_only": true,
+        "restriction_conflict": false,
+        "photo_transform": "proportional resize only; no crop or overlays"
+      },
+      "class": "event",
+      "service": "11/12/2026 · 20h abertura; 22h show · Multi Arena Campinas, Sousas · Ingressos anunciados a partir de R$ 120; confirme setor, taxa e disponibilidade. Av. Dr. Antônio Carlos Couto de Barros, 2156.",
+      "page": "materias/nando-reis/index.html"
+    },
+    {
+      "id": "sinfonica-natal",
+      "kind": "photo",
+      "subject": "Concerto de Natal — NÓS Fazemos Juntos",
+      "subject_specific": true,
+      "depicts": "Fotografia de divulgação da Orquestra Sinfônica; não é registro do concerto futuro.",
+      "context": "Fotografia de divulgação da Orquestra Sinfônica; não é registro do concerto futuro.",
+      "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/OSMC-Unimed-Orquestra-Sinfonica-foto-Firmino-Piton-scaled-e1796829333815-800x480.jpg",
+      "source_key": "https://campinas.com.br/wp-content/uploads/2026/12/OSMC-Unimed-Orquestra-Sinfonica-foto-Firmino-Piton-scaled-e1796829333815-800x480.jpg",
+      "source_file": "assets/sinfonica-natal.jpg",
+      "final_file": "assets/sinfonica-natal.jpg",
+      "source_sha256": "a4e1bd5ec1f8e9252c4cd76187ec067f9d0d51224099644388a9f688090ba723",
+      "final_sha256": "a4e1bd5ec1f8e9252c4cd76187ec067f9d0d51224099644388a9f688090ba723",
+      "sources": [
+        "https://campinas.com.br/agenda/concerto-de-natal-da-sinfonica-de-campinas-no-teatro-de-arena-do-convivencia-reune-solistas-coro-e-danca/",
+        "https://campinas.sp.gov.br/noticias/concerto-de-natal-da-sinfonica-de-campinas-celebra-a-uniao-com-grandes-vozes-musica-e-danca-156124"
+      ],
+      "checked_at": "2026-12-10T20:36:44-03:00",
+      "rights": {
+        "license": "OFFICIAL PRESS RELEASE",
+        "evidence_url": "https://campinas.com.br/agenda/concerto-de-natal-da-sinfonica-de-campinas-no-teatro-de-arena-do-convivencia-reune-solistas-coro-e-danca/",
+        "source_image_url": "https://campinas.com.br/wp-content/uploads/2026/12/OSMC-Unimed-Orquestra-Sinfonica-foto-Firmino-Piton-scaled-e1796829333815-800x480.jpg",
+        "channels": [
+          "revista"
+        ],
+        "distributor": "Divulgação da Orquestra Sinfônica Municipal de Campinas",
+        "release_id": "sinfonica-natal / 2026-12-09",
+        "source_credit": "Firmino Piton / divulgação",
+        "credit": "Firmino Piton / divulgação",
+        "published_on": "2026-12-09",
+        "checked_at": "2026-12-10T20:36:44-03:00",
+        "distribution_evidence": "A matéria de agenda associa a imagem creditada a Firmino Piton à divulgação do concerto, corroborada pela comunicação municipal de 09/12.",
+        "asset_link_evidence": "Foto publicada na fonte de divulgação https://campinas.com.br/agenda/concerto-de-natal-da-sinfonica-de-campinas-no-teatro-de-arena-do-convivencia-reune-solistas-coro-e-danca/; URL https://campinas.com.br/wp-content/uploads/2026/12/OSMC-Unimed-Orquestra-Sinfonica-foto-Firmino-Piton-scaled-e1796829333815-800x480.jpg; SHA-256 a4e1bd5ec1f8e9252c4cd76187ec067f9d0d51224099644388a9f688090ba723.",
+        "basis_note": "Material de divulgação de evento para cobertura editorial, sem autorização expressa presumida. Arquivo disponibilizado pela fonte preservado sem edição; contexto e crédito mantidos.",
+        "source_is_official_press_material": true,
+        "editorial_dissemination_supported": true,
+        "express_permission": false,
+        "editorial_only": true,
+        "restriction_conflict": false,
+        "photo_transform": "proportional resize only; no crop or overlays"
+      },
+      "class": "event",
+      "service": "12/12/2026 · 19h · Teatro de Arena Teresa Aguiar, Centro de Convivência · Entrada gratuita; doação voluntária de 1 kg de alimento. Ao ar livre; confirme condições climáticas.",
+      "page": "materias/sinfonica-natal/index.html"
+    },
+    {
+      "id": "plastico",
+      "kind": "photo",
+      "subject": "Plástico, um mito contemporâneo",
+      "subject_specific": true,
+      "depicts": "Fotografia de divulgação da montagem teatral; não é registro da sessão futura.",
+      "context": "Fotografia de divulgação da montagem teatral; não é registro da sessão futura.",
+      "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/Plastico-Foto-Dalton-Yatabe-Chun-scaled-e1796831651548-800x480.jpg",
+      "source_key": "https://campinas.com.br/wp-content/uploads/2026/12/Plastico-Foto-Dalton-Yatabe-Chun-scaled-e1796831651548-800x480.jpg",
+      "source_file": "assets/plastico.jpg",
+      "final_file": "assets/plastico.jpg",
+      "source_sha256": "2d30c7e04e47ade3ad2314f43336072413f7e08f961f96e4eceb90eb77fd096f",
+      "final_sha256": "2d30c7e04e47ade3ad2314f43336072413f7e08f961f96e4eceb90eb77fd096f",
+      "sources": [
+        "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/",
+        "https://oregional.net/espetaculo-sobre-crise-climatica-retorna-a-campinas-apos-circular-por-8-estados-e-4-paises-208288"
+      ],
+      "checked_at": "2026-12-10T20:36:44-03:00",
+      "rights": {
+        "license": "OFFICIAL PRESS RELEASE",
+        "evidence_url": "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/",
+        "source_image_url": "https://campinas.com.br/wp-content/uploads/2026/12/Plastico-Foto-Dalton-Yatabe-Chun-scaled-e1796831651548-800x480.jpg",
+        "channels": [
+          "revista"
+        ],
+        "distributor": "Divulgação do espetáculo Quintal Garatuja",
+        "release_id": "plastico / 2026-12-07",
+        "source_credit": "Dalton Yatabe (Chun) / divulgação",
+        "credit": "Dalton Yatabe (Chun) / divulgação",
+        "published_on": "2026-12-07",
+        "checked_at": "2026-12-10T20:36:44-03:00",
+        "distribution_evidence": "Data de circulação do release: O Regional, 07/12/2026, reproduz texto da divulgação do Quintal Garatuja. A agenda Campinas.com.br credita a fotografia específica a Dalton Yatabe (Chun) / divulgação, corroborada pela publicação da Carta Campinas https://cartacampinas.com.br/2026/12/plastico-um-mito-contemporaneo-espetaculo-sobre-crise-climatica-retorna-a-campinas/. A data da publicação individual desta fotografia não consta nas páginas; 07/12 refere-se ao release textual corroborado, não à captura ou à publicação da foto.",
+        "asset_link_evidence": "Foto publicada na fonte de divulgação https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/; URL https://campinas.com.br/wp-content/uploads/2026/12/Plastico-Foto-Dalton-Yatabe-Chun-scaled-e1796831651548-800x480.jpg; SHA-256 2d30c7e04e47ade3ad2314f43336072413f7e08f961f96e4eceb90eb77fd096f.",
+        "basis_note": "Material de divulgação de evento para cobertura editorial, sem autorização expressa presumida. Arquivo disponibilizado pela fonte preservado sem edição; contexto e crédito mantidos.",
+        "source_is_official_press_material": true,
+        "editorial_dissemination_supported": true,
+        "express_permission": false,
+        "editorial_only": true,
+        "restriction_conflict": false,
+        "photo_transform": "proportional resize only; no crop or overlays"
+      },
+      "class": "event",
+      "service": "11/12/2026 · 20h · Sesc Campinas, Rua Dom José I, 333, Bonfim · Ingressos R$ 15, R$ 25 e R$ 50; consulte categoria e disponibilidade. Oficina gratuita em 12 e 13/12, 14h30–17h30, inscrições locais 30 min antes. · Classificação: 10 anos; acessibilidade em Libras.",
+      "page": "materias/plastico/index.html"
+    },
+    {
+      "id": "jota-quest",
+      "kind": "photo",
+      "subject": "Jota Quest — 196 anos de Indaiatuba",
+      "subject_specific": true,
+      "depicts": "Fotografia promocional do Jota Quest; não é registro do show futuro.",
+      "context": "Fotografia promocional do Jota Quest; não é registro do show futuro.",
+      "source_url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+      "source_key": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+      "source_file": "assets/jota-quest.jpg",
+      "final_file": "assets/jota-quest.jpg",
+      "source_sha256": "55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67",
+      "final_sha256": "55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67",
+      "sources": [
+        "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/"
+      ],
+      "checked_at": "2026-12-05T23:43:33-03:00",
+      "rights": {
+        "license": "OFFICIAL PRESS RELEASE",
+        "evidence_url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+        "source_image_url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg",
+        "channels": [
+          "revista"
+        ],
+        "distributor": "Prefeitura de Indaiatuba, release 1282",
+        "release_id": "jota-quest / 2026-11-30",
+        "source_credit": "Divulgação / Prefeitura de Indaiatuba",
+        "credit": "Divulgação / Prefeitura de Indaiatuba",
+        "published_on": "2026-11-30",
+        "checked_at": "2026-12-05T23:43:33-03:00",
+        "distribution_evidence": "Release 1282 da assessoria municipal com fotografia da banda e crédito Divulgação no próprio comunicado.",
+        "asset_link_evidence": "Arquivo exato https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/mini_copia-de-stg_7844-%281%29.jpg-copia.jpeg recuperado de https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/; SHA-256 55d3a9d5a5ee28fcacc9566ca4388c554b20f935147b57a5e6de6e483bf2ee67; inspeção visual da fotografia correspondente.",
+        "basis_note": "Base de distribuição editorial de imprensa documentada, não licença geral ou autorização expressa. Uso editorial contextualizado e arquivo integral, sem recorte, sobreposição ou alteração; crédito preservado. Nenhuma restrição específica contraditória identificada na evidência examinada.",
+        "source_is_official_press_material": true,
+        "editorial_dissemination_supported": true,
+        "express_permission": false,
+        "editorial_only": true,
+        "restriction_conflict": false,
+        "photo_transform": "proportional resize only; no crop or overlays"
+      },
+      "service": "13/12/2026 · 19h30 · Palco externo em frente à Prefeitura · Entrada gratuita. Av. Eng. Fábio Roberto Barnabé, 2800.",
+      "class": "event",
+      "page": "materias/jota-quest/index.html"
+    },
+    {
+      "id": "vila-papai-noel",
+      "kind": "photo",
+      "subject": "Vila do Papai Noel no Centro de Campinas",
+      "subject_specific": true,
+      "depicts": "Fotografia de divulgação da Vila do Papai Noel no centro de Campinas.",
+      "context": "Fotografia de divulgação da Vila do Papai Noel no centro de Campinas.",
+      "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg",
+      "source_key": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg",
+      "source_file": "assets/vila-papai-noel.jpg",
+      "final_file": "assets/vila-papai-noel.jpg",
+      "source_sha256": "0ac1d4e8c2056345b45ef2099d0f78de75c90241d9758457efe3091a8334d4cf",
+      "final_sha256": "0ac1d4e8c2056345b45ef2099d0f78de75c90241d9758457efe3091a8334d4cf",
+      "sources": [
+        "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+        "https://campinas.sp.gov.br/noticia/156064"
+      ],
+      "checked_at": "2026-12-10T20:36:44-03:00",
+      "rights": {
+        "license": "OFFICIAL PRESS RELEASE",
+        "evidence_url": "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+        "source_image_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg",
+        "channels": [
+          "revista"
+        ],
+        "distributor": "Prefeitura de Campinas / comunicação municipal",
+        "release_id": "vila-papai-noel / 2026-12-04",
+        "source_credit": "Rogério Capela / divulgação",
+        "credit": "Rogério Capela / divulgação",
+        "published_on": "2026-12-04",
+        "checked_at": "2026-12-10T20:36:44-03:00",
+        "distribution_evidence": "Foto creditada à divulgação municipal, associada à cobertura da vila e da sua programação; a notícia municipal registra a abertura em 04/12.",
+        "asset_link_evidence": "Foto publicada na fonte de divulgação https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/; URL https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg; SHA-256 0ac1d4e8c2056345b45ef2099d0f78de75c90241d9758457efe3091a8334d4cf.",
+        "basis_note": "Material de divulgação de evento para cobertura editorial, sem autorização expressa presumida. Arquivo disponibilizado pela fonte preservado sem edição; contexto e crédito mantidos.",
+        "source_is_official_press_material": true,
+        "editorial_dissemination_supported": true,
+        "express_permission": false,
+        "editorial_only": true,
+        "restriction_conflict": false,
+        "photo_transform": "proportional resize only; no crop or overlays"
+      },
+      "class": "news",
+      "service": "04/12 inauguração; programação até 23/12/2026 · Horários conforme a atração · Praça Guilherme de Almeida, Centro de Campinas · Entrada gratuita. Em 11/12, Projeto Musical Primeira Nota às 20h; outras atividades em 12 e 13/12. Consulte o calendário completo.",
+      "page": "materias/vila-papai-noel/index.html"
+    }
+  ],
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT",
+    "checked_at": "2026-12-10T20:48:18-03:00",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/48674780762/artifacts/16468297879",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/48674780762",
+    "browser_commit": "7537f7f87c5190736bb8ec4a8c1f41f71033dd63",
+    "findings": {
+      "facts": "Pesquisa e conferência de fontes de programação da edição; pauta cancelada do Pico das Cabras excluída e itens sem confirmação suficiente retirados do radar.",
+      "rights": "Materiais de divulgação com evidência de distribuição, fonte e crédito documentados; reaproveitamento de imagens dos eventos em continuidade, não licença irrestrita.",
+      "subject": "As fotos da capa, matérias e destaques correspondem aos artistas, espetáculos ou locais pautados; legendas de divulgação contextualizam imagens.",
+      "visual": "Inspeção dos screenshots A01 em 390 e 1440 e das duas capturas de e-mail; identidade da referência de 06/12 preservada.",
+      "service": "Datas, horários disponíveis, locais, preços ou gratuidade e links de origem publicados; informações sujeitas a alterações indicadas.",
+      "dedupe": "ID e URL da edição únicos, checagem prévia de Drive e Gmail, imagens reaproveitadas somente quando pertinentes a eventos ainda em programação."
+    },
+    "package_sha256": "2b0d175a7363ab7a10176d746705f48133693b2caa0801bfbf66230ba559b39f",
+    "metadata_sha256": "6ff98f251bd13fe90da3306345b2f825859c318d54d1f17924e01c1d61b10d23"
+  }
+}
