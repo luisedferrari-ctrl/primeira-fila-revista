@@ -1,0 +1,131 @@
+test_public_special_and_regular_origin (test_bridge_contract.ActualSourceTests.test_public_special_and_regular_origin) ... skipped 'pinned historical source test runs only in isolated QA'
+test_access_block_requires_reason_and_not_success (test_bridge_contract.BridgeTests.test_access_block_requires_reason_and_not_success) ... ok
+test_alternative_after_expired_primary_and_no_alert (test_bridge_contract.BridgeTests.test_alternative_after_expired_primary_and_no_alert) ... ok
+test_blocked_access_then_next_slot_recovers (test_bridge_contract.BridgeTests.test_blocked_access_then_next_slot_recovers) ... ok
+test_blocked_editorial_cannot_leave_alternative_unexplored (test_bridge_contract.BridgeTests.test_blocked_editorial_cannot_leave_alternative_unexplored) ... ok
+test_canonical_source_must_be_retained_in_evaluation (test_bridge_contract.BridgeTests.test_canonical_source_must_be_retained_in_evaluation) ... ok
+test_correctly_blocked_editorial (test_bridge_contract.BridgeTests.test_correctly_blocked_editorial) ... ok
+test_duplicate_candidate_rejected (test_bridge_contract.BridgeTests.test_duplicate_candidate_rejected) ... ok
+test_duplicate_inventory (test_bridge_contract.BridgeTests.test_duplicate_inventory) ... ok
+test_missing_all_items (test_bridge_contract.BridgeTests.test_missing_all_items) ... ok
+test_one_rights_attempt_not_enough (test_bridge_contract.BridgeTests.test_one_rights_attempt_not_enough) ... ok
+test_premature_termination_fails_gate (test_bridge_contract.BridgeTests.test_premature_termination_fails_gate) ... ok
+test_press_photo_still_accepted_by_original_validator (test_bridge_contract.BridgeTests.test_press_photo_still_accepted_by_original_validator) ... ok
+test_readback_and_idempotence (test_bridge_contract.BridgeTests.test_readback_and_idempotence) ... ok
+test_wrong_source_or_unknown_slot (test_bridge_contract.BridgeTests.test_wrong_source_or_unknown_slot) ... ok
+test_cc0 (test_editorial_origin.PermalinkTest.test_cc0) ... ok
+test_changed_bytes (test_editorial_origin.PermalinkTest.test_changed_bytes) ... ok
+test_draft (test_editorial_origin.PermalinkTest.test_draft) ... ok
+test_fake_slug (test_editorial_origin.PermalinkTest.test_fake_slug) ... ok
+test_fragment (test_editorial_origin.PermalinkTest.test_fragment) ... ok
+test_future_links (test_editorial_origin.PermalinkTest.test_future_links) ... ok
+test_missing (test_editorial_origin.PermalinkTest.test_missing) ... ok
+test_no_card (test_editorial_origin.PermalinkTest.test_no_card) ... ok
+test_other_edition (test_editorial_origin.PermalinkTest.test_other_edition) ... ok
+test_pd (test_editorial_origin.PermalinkTest.test_pd) ... ok
+test_press_terms (test_editorial_origin.PermalinkTest.test_press_terms) ... ok
+test_reserved_slug (test_editorial_origin.PermalinkTest.test_reserved_slug) ... ok
+test_source_missing (test_editorial_origin.PermalinkTest.test_source_missing) ... ok
+test_unlicensed (test_editorial_origin.PermalinkTest.test_unlicensed) ... ok
+test_valid (test_editorial_origin.PermalinkTest.test_valid) ... ok
+test_authorized_photo_allowed_with_permission (test_image_policy.EditorialImagePolicyTest.test_authorized_photo_allowed_with_permission) ... ok
+test_authorized_poster_requires_documented_permission (test_image_policy.EditorialImagePolicyTest.test_authorized_poster_requires_documented_permission) ... ok
+test_future_cannot_repeat_image_inside_carousel (test_image_policy.EditorialImagePolicyTest.test_future_cannot_repeat_image_inside_carousel) ... ok
+test_future_cannot_reuse_historical_photo (test_image_policy.EditorialImagePolicyTest.test_future_cannot_reuse_historical_photo) ... ok
+test_future_may_use_two_distinct_photos_same_artist (test_image_policy.EditorialImagePolicyTest.test_future_may_use_two_distinct_photos_same_artist) ... ok
+test_generic_photo_blocks_new_post (test_image_policy.EditorialImagePolicyTest.test_generic_photo_blocks_new_post) ... ok
+test_historical_duplicate_remains_readable_without_new_permission (test_image_policy.EditorialImagePolicyTest.test_historical_duplicate_remains_readable_without_new_permission) ... ok
+test_historical_posts_do_not_require_new_source_fields (test_image_policy.EditorialImagePolicyTest.test_historical_posts_do_not_require_new_source_fields) ... ok
+test_image_service_fields_do_not_apply_retroactively (test_image_policy.EditorialImagePolicyTest.test_image_service_fields_do_not_apply_retroactively) ... ok
+test_missing_date_or_city_blocks_new_post (test_image_policy.EditorialImagePolicyTest.test_missing_date_or_city_blocks_new_post) ... ok
+test_missing_event_service_blocks_new_post (test_image_policy.EditorialImagePolicyTest.test_missing_event_service_blocks_new_post) ... ok
+test_missing_follow_cta_in_caption_blocks_new_post (test_image_policy.EditorialImagePolicyTest.test_missing_follow_cta_in_caption_blocks_new_post) ... ok
+test_missing_follow_cta_in_final_slide_blocks_new_post (test_image_policy.EditorialImagePolicyTest.test_missing_follow_cta_in_final_slide_blocks_new_post) ... ok
+test_missing_ticket_or_official_link_in_caption_blocks_new_post (test_image_policy.EditorialImagePolicyTest.test_missing_ticket_or_official_link_in_caption_blocks_new_post) ... ok
+test_missing_ticket_or_official_site_in_visual_blocks_new_post (test_image_policy.EditorialImagePolicyTest.test_missing_ticket_or_official_site_in_visual_blocks_new_post) ... ok
+test_missing_venue_in_image_blocks_new_post (test_image_policy.EditorialImagePolicyTest.test_missing_venue_in_image_blocks_new_post) ... ok
+test_new_card_renders_real_service_and_cta_overlay (test_image_policy.EditorialImagePolicyTest.test_new_card_renders_real_service_and_cta_overlay) ... ok
+test_new_post_without_source_article_is_blocked (test_image_policy.EditorialImagePolicyTest.test_new_post_without_source_article_is_blocked) ... ok
+test_news_and_event_mix_requires_explicit_service_reference (test_image_policy.EditorialImagePolicyTest.test_news_and_event_mix_requires_explicit_service_reference) ... ok
+test_news_card_requires_subject_and_deck_not_venue_or_tickets (test_image_policy.EditorialImagePolicyTest.test_news_card_requires_subject_and_deck_not_venue_or_tickets) ... ok
+test_news_missing_source_in_caption_is_blocked (test_image_policy.EditorialImagePolicyTest.test_news_missing_source_in_caption_is_blocked) ... ok
+test_news_uses_matching_verified_source_domain_on_art (test_image_policy.EditorialImagePolicyTest.test_news_uses_matching_verified_source_domain_on_art) ... ok
+test_news_without_documented_credible_source_is_blocked (test_image_policy.EditorialImagePolicyTest.test_news_without_documented_credible_source_is_blocked) ... ok
+test_newsfirst_visual_card_renders_without_synthetic_photo (test_image_policy.EditorialImagePolicyTest.test_newsfirst_visual_card_renders_without_synthetic_photo) ... ok
+test_option_b_international_entertainment_news_is_allowed (test_image_policy.EditorialImagePolicyTest.test_option_b_international_entertainment_news_is_allowed) ... ok
+test_option_b_keeps_existing_event_requirements (test_image_policy.EditorialImagePolicyTest.test_option_b_keeps_existing_event_requirements) ... ok
+test_option_b_national_news_without_fake_tickets_is_valid (test_image_policy.EditorialImagePolicyTest.test_option_b_national_news_without_fake_tickets_is_valid) ... ok
+test_option_b_requires_journalistic_angle_and_scope (test_image_policy.EditorialImagePolicyTest.test_option_b_requires_journalistic_angle_and_scope) ... ok
+test_own_registry_entry_does_not_break_idempotent_rerender (test_image_policy.EditorialImagePolicyTest.test_own_registry_entry_does_not_break_idempotent_rerender) ... ok
+test_radar_image_cannot_omit_unknown_ticket_status (test_image_policy.EditorialImagePolicyTest.test_radar_image_cannot_omit_unknown_ticket_status) ... ok
+test_secondary_at_end_only (test_image_policy.EditorialImagePolicyTest.test_secondary_at_end_only) ... ok
+test_two_approved_posts_for_same_local_date_are_blocked (test_image_policy.EditorialImagePolicyTest.test_two_approved_posts_for_same_local_date_are_blocked) ... ok
+test_undated_radar_must_say_dates_and_tickets_unannounced (test_image_policy.EditorialImagePolicyTest.test_undated_radar_must_say_dates_and_tickets_unannounced) ... ok
+test_unrelated_venue_photo_blocks_new_post (test_image_policy.EditorialImagePolicyTest.test_unrelated_venue_photo_blocks_new_post) ... ok
+test_url_query_variation_cannot_bypass_duplicate_detection (test_image_policy.EditorialImagePolicyTest.test_url_query_variation_cannot_bypass_duplicate_detection) ... ok
+test_visual_duplicate_with_changed_filename_blocks (test_image_policy.EditorialImagePolicyTest.test_visual_duplicate_with_changed_filename_blocks) ... ok
+test_weekend_regular_post_is_blocked (test_image_policy.EditorialImagePolicyTest.test_weekend_regular_post_is_blocked) ... ok
+test_ai_event_cover_blocked (test_metricool_gate.GateTests.test_ai_event_cover_blocked) ... ok
+test_artwork_exception_requires_reason (test_metricool_gate.GateTests.test_artwork_exception_requires_reason) ... ok
+test_changed_image_after_approval_blocked (test_metricool_gate.GateTests.test_changed_image_after_approval_blocked) ... ok
+test_duplicate_source_blocked (test_metricool_gate.GateTests.test_duplicate_source_blocked) ... ok
+test_generic_venue_cover_blocked (test_metricool_gate.GateTests.test_generic_venue_cover_blocked) ... ok
+test_legacy_human_only_blocked (test_metricool_gate.GateTests.test_legacy_human_only_blocked) ... ok
+test_legacy_policy_blocked_for_new_submission (test_metricool_gate.GateTests.test_legacy_policy_blocked_for_new_submission) ... ok
+test_missing_editorial_evidence_blocked (test_metricool_gate.GateTests.test_missing_editorial_evidence_blocked) ... ok
+test_missing_service_in_caption_blocked (test_metricool_gate.GateTests.test_missing_service_in_caption_blocked) ... ok
+test_missing_visual_cta_blocked (test_metricool_gate.GateTests.test_missing_visual_cta_blocked) ... ok
+test_negative_assistant_decision_blocked (test_metricool_gate.GateTests.test_negative_assistant_decision_blocked) ... ok
+test_no_remote_duplicate_check_blocked (test_metricool_gate.GateTests.test_no_remote_duplicate_check_blocked) ... ok
+test_no_user_approval_required (test_metricool_gate.GateTests.test_no_user_approval_required) ... ok
+test_review_caption_hash_mismatch_blocked (test_metricool_gate.GateTests.test_review_caption_hash_mismatch_blocked) ... ok
+test_review_media_hash_mismatch_blocked (test_metricool_gate.GateTests.test_review_media_hash_mismatch_blocked) ... ok
+test_scheduled_in_past_blocked (test_metricool_gate.GateTests.test_scheduled_in_past_blocked) ... ok
+test_stale_editorial_review_blocked (test_metricool_gate.GateTests.test_stale_editorial_review_blocked) ... ok
+test_synthetic_baseline_approved (test_metricool_gate.GateTests.test_synthetic_baseline_approved) ... ok
+test_unidentified_reviewer_blocked (test_metricool_gate.GateTests.test_unidentified_reviewer_blocked) ... ok
+test_unknown_brand_blocked (test_metricool_gate.GateTests.test_unknown_brand_blocked) ... ok
+test_unlicensed_photo_blocked (test_metricool_gate.GateTests.test_unlicensed_photo_blocked) ... ok
+test_future_and_draft_do_not_replace_published (test_pipeline_preflight.PipelinePreflightTest.test_future_and_draft_do_not_replace_published) ... ok
+test_missing_article_blocks_source (test_pipeline_preflight.PipelinePreflightTest.test_missing_article_blocks_source) ... ok
+test_no_candidate_is_not_green_render (test_pipeline_preflight.PipelinePreflightTest.test_no_candidate_is_not_green_render) ... ok
+test_nonexistent_article_is_rejected (test_pipeline_preflight.PipelinePreflightTest.test_nonexistent_article_is_rejected) ... ok
+test_old_factcheck_is_rejected (test_pipeline_preflight.PipelinePreflightTest.test_old_factcheck_is_rejected) ... ok
+test_one_photo_is_valid_not_four_photo_minimum (test_pipeline_preflight.PipelinePreflightTest.test_one_photo_is_valid_not_four_photo_minimum) ... ok
+test_resolves_main_without_social_queue (test_pipeline_preflight.PipelinePreflightTest.test_resolves_main_without_social_queue) ... ok
+test_unavailable_source_is_explicit_failure (test_pipeline_preflight.PipelinePreflightTest.test_unavailable_source_is_explicit_failure) ... ok
+test_wrong_edition_is_rejected (test_pipeline_preflight.PipelinePreflightTest.test_wrong_edition_is_rejected) ... ok
+test_evidence_rejects_known_restriction_wrong_channel_missing_release_and_fake_permission (test_press_rights.PressPhotoTest.test_evidence_rejects_known_restriction_wrong_channel_missing_release_and_fake_permission) ... ok
+test_metricool_fake_basis_rejected (test_press_rights.PressPhotoTest.test_metricool_fake_basis_rejected) ... ok
+test_metricool_passes_without_permission (test_press_rights.PressPhotoTest.test_metricool_passes_without_permission) ... ok
+test_metricool_review_hash_still_required (test_press_rights.PressPhotoTest.test_metricool_review_hash_still_required) ... ok
+test_news_integral_photo_pixels (test_press_rights.PressPhotoTest.test_news_integral_photo_pixels) ... ok
+test_regular_integral_photo_pixels (test_press_rights.PressPhotoTest.test_regular_integral_photo_pixels) ... ok
+test_regular_missing_credit_rejected (test_press_rights.PressPhotoTest.test_regular_missing_credit_rejected) ... ok
+test_regular_passes_without_permission (test_press_rights.PressPhotoTest.test_regular_passes_without_permission) ... ok
+test_regular_random_public_post_rejected (test_press_rights.PressPhotoTest.test_regular_random_public_post_rejected) ... ok
+test_regular_same_key_as_prior_official_photo (test_press_rights.PressPhotoTest.test_regular_same_key_as_prior_official_photo) ... ok
+test_cover_and_integer_threshold (test_social_qa.UnifiedSocialQA.test_cover_and_integer_threshold) ... ok
+test_extra_rejects_cross_channel_source_hash (test_social_qa.UnifiedSocialQA.test_extra_rejects_cross_channel_source_hash) ... ok
+test_extra_rejects_synthetic_even_with_valid_art_exception (test_social_qa.UnifiedSocialQA.test_extra_rejects_synthetic_even_with_valid_art_exception) ... ok
+test_grandfathered_old_poster_remains_readable (test_social_qa.UnifiedSocialQA.test_grandfathered_old_poster_remains_readable) ... ok
+test_real_render_two_passes_and_tamper (test_social_qa.UnifiedSocialQA.test_real_render_two_passes_and_tamper) ... SOCIAL_QA ENTRESSALA-IG-20261130-TEST PENDING_REVIEW
+Processed 1 posts with 1 images. Manifest: /tmp/tmpnr548_pl/fila-publicavel.json
+Reusing already credited JPEGs (no Wikimedia download): ENTRESSALA-IG-20261130-TEST
+SOCIAL_QA ENTRESSALA-IG-20261130-TEST APPROVED
+Processed 1 posts with 1 images. Manifest: /tmp/tmpnr548_pl/fila-publicavel.json
+Reusing already credited JPEGs (no Wikimedia download): ENTRESSALA-IG-20261130-TEST
+SOCIAL_QA ENTRESSALA-IG-20261130-TEST BLOCKED_REVIEW
+ok
+test_registry_preserves_previous_hash_and_same_slot_retry (test_social_qa.UnifiedSocialQA.test_registry_preserves_previous_hash_and_same_slot_retry) ... ok
+test_regular_complementary_poster (test_social_qa.UnifiedSocialQA.test_regular_complementary_poster) ... ok
+test_regular_new_poster_cover_rejected (test_social_qa.UnifiedSocialQA.test_regular_new_poster_cover_rejected) ... ok
+test_regular_ratio_rejected (test_social_qa.UnifiedSocialQA.test_regular_ratio_rejected) ... ok
+test_review_caption_changed (test_social_qa.UnifiedSocialQA.test_review_caption_changed) ... ok
+test_review_future_or_missing_timestamp (test_social_qa.UnifiedSocialQA.test_review_future_or_missing_timestamp) ... ok
+
+----------------------------------------------------------------------
+Ran 118 tests in 0.503s
+
+OK (skipped=1)
+Processed 1 posts with 1 images. Manifest: /tmp/tmpnr548_pl/fila-publicavel.json

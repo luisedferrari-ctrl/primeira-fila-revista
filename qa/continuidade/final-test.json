@@ -1,0 +1,11 @@
+{
+  "mode": "ISOLATED_TEST",
+  "outcome": "FIXTURE_ONLY",
+  "published": false,
+  "observedStaleWrite": 409,
+  "localSuite": {
+    "run": 118,
+    "passed": 117,
+    "skipped": 1
+  }
+}
