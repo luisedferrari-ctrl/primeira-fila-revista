@@ -1,23 +1,17 @@
 {
   "id": "EC-2026-12-10",
   "owner": "manual",
-  "attempt": "COR11-EC-2026-12-10-MANUAL-201721",
-  "acquiredAt": "2026-12-10T20:17:21-03:00",
-  "leaseUntil": "2026-12-10T21:47:21-03:00",
-  "state": "RELEASED",
-  "origin": "manual requested in current Chat",
+  "attempt": "COR11-EC-2026-12-10-VERIFY-210300",
+  "acquiredAt": "2026-12-10T21:03:00-03:00",
+  "leaseUntil": "2026-12-10T22:33:00-03:00",
+  "state": "HELD",
+  "origin": "manual verification only after dispatcher receipt",
   "preCheck": {
-    "main": "0035eaaaa9189e21153fc1f80ca7be47eb18f316",
-    "branch": "0035eaaaa9189e21153fc1f80ca7be47eb18f316",
-    "edition": "404",
-    "checkpoint": "404",
-    "lock": "404",
-    "mainProducer": "active; last run completed; no concurrent run observed",
-    "alternateProducer": "paused; last run completed; no concurrent run observed",
-    "driveEdition": "absent 01/02/03",
-    "gmailEdition": "absent",
-    "prepActions": "none"
+    "primary": "completed 20:59:28 BRT",
+    "alternative": "paused, last run completed",
+    "manifest": "02 - Enviadas, one",
+    "gmail": "one sent message, four recipients",
+    "errors": 0
   },
-  "releasedAt": "2026-12-10T21:00:59-03:00",
-  "releaseReason": "Manual production completed, production smoke verified, one validated manifest enqueued; no further productive writes, delivery verification only."
+  "previousAttempt": "COR11-EC-2026-12-10-MANUAL-201721"
 }
