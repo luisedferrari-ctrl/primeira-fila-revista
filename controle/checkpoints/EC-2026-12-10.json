@@ -1,10 +1,10 @@
 {
   "id": "EC-2026-12-10",
-  "status": "MANIFEST_ENQUEUED",
+  "status": "DELIVERED_VERIFIED",
   "attempt": "COR11-EC-2026-12-10-MANUAL-201721",
-  "checkedAt": "2026-12-10T20:58:50-03:00",
+  "checkedAt": "2026-12-10T21:03:00-03:00",
   "scope": "Manual current edition only; no distribution or publishing until QA",
-  "next": "Existing dispatcher: confirm movement to 02 - Enviadas and Gmail Sent (four recipients). Do not upload or send again. Manual recovery does not homologate scheduled production.",
+  "next": "None for EC-2026-12-10. Do not regenerate or resend. Manual recovery is not homologation of scheduled C05/COR11.",
   "evidence": {
     "lockBlob": "7e31d731b30da3f9e3c2cae6a84aed8ee725f87a",
     "sourceCount": 31,
@@ -42,12 +42,12 @@
     },
     "distribution": {
       "fileId": "1KG6qMFv55_dX_yp_RIdQsf1gUwEfaYW7",
-      "folder": "01 - Publicar",
+      "folder": "02 - Enviadas",
       "manifestSha256": "274399361f945e8f49c857e232bc1eccb3ba6b9e42b937a1d8b8b642a962c6f2",
       "enqueuedAt": "2026-12-10T20:56:02-03:00",
       "dedupe": "All three folders and Gmail Sent clear before upload",
       "readback": "6339 bytes, exact approved HTML SHA-256 verified",
-      "state": "QUEUED_NOT_SENT_CONFIRMED",
+      "state": "SENT_VERIFIED",
       "remoteReadback": {
         "bytes": 6339,
         "sha256": "274399361f945e8f49c857e232bc1eccb3ba6b9e42b937a1d8b8b642a962c6f2",
@@ -55,12 +55,19 @@
         "verified": true
       },
       "lastObservation": {
-        "at": "2026-12-10T20:58:50-03:00",
-        "publicar": 1,
-        "enviadas": 0,
+        "at": "2026-12-10T21:03:00-03:00",
+        "publicar": 0,
+        "enviadas": 1,
         "erros": 0,
-        "gmailSent": 0
-      }
+        "gmailSent": 1
+      },
+      "sentAt": "2026-12-10T21:02:26-03:00",
+      "archivedAt": "2026-12-10T21:02:27-03:00",
+      "gmailMessageId": "1a262688811fc584",
+      "gmailUrl": "https://mail.google.com/mail/u/0/#sent/1a262688811fc584",
+      "recipients": 4,
+      "attachments": false,
+      "verificationAttempt": "COR11-EC-2026-12-10-VERIFY-210300"
     }
   }
 }
