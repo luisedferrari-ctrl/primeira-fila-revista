@@ -1,0 +1,13 @@
+{
+  "mode": "ISOLATED_TEST",
+  "id": "QA-1211",
+  "status": "TEST_ONLY",
+  "snapshot": {
+    "mode": "ISOLATED_TEST",
+    "id": "QA-1211",
+    "venue": "Teatro Fictício de Teste",
+    "address": "Rua de Exemplo 000",
+    "admission": "R$ 0",
+    "publish": false
+  }
+}
