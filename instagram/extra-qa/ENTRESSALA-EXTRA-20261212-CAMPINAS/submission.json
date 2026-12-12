@@ -1,0 +1,29 @@
+{
+  "post_id": "ENTRESSALA-EXTRA-20261212-CAMPINAS",
+  "status": "PENDING",
+  "metricool_id": 465225894,
+  "metricool_uuid": "-450690294313891883",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8230360&openWithPostUuid=-450690294313891883",
+  "publish_at": "2026-12-12T12:00:00-03:00",
+  "autoPublish": true,
+  "approved_candidate_commit": "f71af0bf93ec84d3b29f4e0491a25fdfe2aa6592",
+  "asset_commit": "0b9544163c76e633d8434d8a34c805e30431229f",
+  "approval_digest": "b61dbcbb83021873cd189de7258fe84859cc0bbd1a62c7341d74e8d29f5d3a26",
+  "pre_submission_gate_executed": true,
+  "caption_matches": true,
+  "media": [
+    "https://static.metricool.com/planner/202612/8230360-file-7611306071896806313.jpeg",
+    "https://static.metricool.com/planner/202612/8230360-file-5953128660942392887.jpeg"
+  ],
+  "final_sha256": [
+    "5f3cbb2a9f4683f9a8c80285859d4652f14d4b9fce9c6a5b4bd35966f1ef3f51",
+    "2e0e2a00de7d2d0073eb03a2a0b93d3fe8aa43899c31b93bdcd03c0621dcfffd"
+  ],
+  "source_image_sha256": [
+    "a4e1bd5ec1f8e9252c4cd76187ec067f9d0d51224099644388a9f688090ba723",
+    "3c8cd9ef8d41a4bbb0aa62965879392fd7d01156cc4a51cf259bada149a94d1b"
+  ],
+  "checked_at": "2026-12-12T11:11:04-03:00",
+  "paid_promotion": false,
+  "public_url": null
+}
