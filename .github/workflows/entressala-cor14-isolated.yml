@@ -1,10 +1,11 @@
-name: ENTRESSALA - COR14 isolated Buffer preflight
+name: ENTRESSALA - COR14 and COR15 isolated Buffer preflight
 on:
   push:
     branches: ['qa/entressala-continuidade-20261211']
     paths:
       - 'instagram/ENTRESSALA_Publicador_V3.gs'
       - 'instagram/test_publisher_integrity.js'
+      - 'instagram/test_publisher_recovery.js'
       - '.github/workflows/entressala-cor14-isolated.yml'
 permissions:
   contents: read
@@ -18,3 +19,4 @@ jobs:
           persist-credentials: false
       - run: node instagram/test_legacy_publisher_origin.js
       - run: node instagram/test_publisher_integrity.js
+      - run: node instagram/test_publisher_recovery.js

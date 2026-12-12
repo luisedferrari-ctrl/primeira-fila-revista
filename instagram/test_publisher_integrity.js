@@ -23,7 +23,7 @@ function attempt(f,label,update,pass,opts={}) {
   const fixed=Date.parse(day+'T19:06:33-03:00');
   let state=new Map(),calls=0,locked=false,downloads=0;
   const ctx={Date:class extends Date {static now(){return fixed;}},
-    Utilities:{DigestAlgorithm:{SHA_256:'sha256'},Charset:{UTF_8:'utf8'},
+    Utilities:{sleep:()=>{},DigestAlgorithm:{SHA_256:'sha256'},Charset:{UTF_8:'utf8'},
       computeDigest:(alg,x,enc)=>Array.from(new Int8Array(crypto.createHash(alg).update(typeof x==='string'?x:Buffer.from(x),enc).digest()))},
     UrlFetchApp:{fetch(url,options){
       assert.equal(options.method,'get');
