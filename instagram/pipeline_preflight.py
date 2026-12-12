@@ -60,11 +60,10 @@ def main():
     ap.add_argument('--manifest', type=pathlib.Path)
     ap.add_argument('--date', default=datetime.now(ZoneInfo('America/Sao_Paulo')).date().isoformat())
     args = ap.parse_args()
+    date.fromisoformat(args.date)  # Every local calendar date has a regular slot.
     edition = latest_edition(args.source_root, args.date)
     print(json.dumps({'canonical_edition': edition}, ensure_ascii=False))
     if args.manifest:
-        if date.fromisoformat(args.date).weekday() >= 5:
-            raise ValueError('NO_REGULAR_SLOT: weekend; no production output')
         manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
         candidate_id = inspect_queue(manifest, edition, args.date)
         from bridge_contract import EFFECTIVE, require_ready

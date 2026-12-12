@@ -389,10 +389,14 @@ class EditorialImagePolicyTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Visible TICKETS'):
             ed.validate(p)
 
-    def test_weekend_regular_post_is_blocked(self):
-        p = post('NOVO-FDS', date='2026-11-21')
-        with self.assertRaisesRegex(ValueError, 'Monday-Friday'):
-            ed.validate_manifest({'brand': 'ENTRESSALA', 'channel': '@entressala_', 'posts': [p]})
+    def test_one_regular_per_local_date_including_weekends(self):
+        days = ['2026-12-' + str(d) for d in range(13, 20)]
+        posts = [post('NOVO-' + day, date=day) for day in days]
+        manifest = {'brand': 'ENTRESSALA', 'channel': '@entressala_', 'posts': posts}
+        ed.validate_manifest(manifest)
+        for day in (days[0], days[-1]):
+            with self.subTest(day=day), self.assertRaisesRegex(ValueError, 'More than one'):
+                ed.validate_manifest(dict(manifest, posts=posts + [post('DUP', date=day)]))
 
 
 if __name__ == '__main__':

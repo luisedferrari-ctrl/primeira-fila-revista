@@ -18,7 +18,7 @@ def git(*args):
 
 def check(now, changes, signal, queue, queue_sha):
     day = now.date().isoformat()
-    if now.weekday() >= 5 or not (1212 <= now.hour * 100 + now.minute < 1327):
+    if not (1212 <= now.hour * 100 + now.minute < 1327):
         raise ValueError('COR16 outside fallback window')
     if changes != ['A\t' + PREFIX + day + '.json']:
         raise ValueError('COR16 expected a single new signal for today')

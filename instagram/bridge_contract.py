@@ -3,7 +3,7 @@ The agent must research facts and inspect photos; this checks completeness,
 origin, candidate identity and persisted checkpoints, not factual truth.
 """
 import json, re
-from datetime import date, datetime
+from datetime import datetime
 from pathlib import Path
 from editorial_origin import validate_origin_shape, validate_origin_membership
 
@@ -70,7 +70,6 @@ def common(r, day, slot):
     require(isinstance(r,dict),"receipt object required")
     require(r.get("version")==VERSION and r.get("date")==day and r.get("slot")==slot and slot in SLOTS,"date/slot/version mismatch")
     require(r.get("origin")=="AGENDADA" and timestamp(r.get("at"),day,slot),"scheduled origin/timestamp absent")
-    require(date.fromisoformat(day).weekday()<5,"not a regular day")
     require(isinstance(r.get("attempt_id"),str) and re.fullmatch(r"[A-Za-z0-9_-]{8,100}",r["attempt_id"]), "attempt ID invalid")
 
 def validate_start(r, day, slot):

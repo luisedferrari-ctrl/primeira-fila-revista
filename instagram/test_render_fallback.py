@@ -32,9 +32,18 @@ class FallbackTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'outside'):
                 self.check(self.now.replace(hour=h, minute=m))
 
-    def test_weekend(self):
-        with self.assertRaisesRegex(ValueError, 'outside'):
-            self.check(self.now.replace(day=13))
+    def test_weekend_has_same_time_and_date_guards(self):
+        for d in (13, 19):
+            now = self.now.replace(day=d)
+            day = now.date().isoformat()
+            with self.subTest(day=day):
+                self.changes = ['A\t' + gate.PREFIX + day + '.json']
+                self.signal['date'] = self.post['publish_local_date'] = day
+                self.assertEqual(self.check(now), 0)
+                with self.assertRaisesRegex(ValueError, 'outside'):
+                    self.check(now.replace(minute=11))
+                with patch.dict(self.post, publish_local_date=self.day), self.assertRaisesRegex(ValueError, 'missing'):
+                    self.check(now)
 
     def test_holiday_weekday(self):
         self.signal['date'] = self.post['publish_local_date'] = '2026-12-25'

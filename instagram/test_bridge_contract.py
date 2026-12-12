@@ -33,6 +33,32 @@ class BridgeTests(unittest.TestCase):
     def test_alternative_after_expired_primary_and_no_alert(self):
         self.assertEqual(self.check(),"READY")
         self.assertEqual(inspect_queue(self.queue(),self.ed,DAY),"TEST-ONLY")
+    def test_weekend_preflight_requires_matching_ready(self):
+        import pipeline_preflight
+        from unittest.mock import patch
+        from contextlib import redirect_stdout
+        from io import StringIO
+        for day in ('2026-12-13', '2026-12-19'):
+            with self.subTest(day=day):
+                directory = self.root/'ponte'/day
+                directory.mkdir(parents=True)
+                candidate = dict(self.p, publish_local_date=day, verified_at=day, valid_through_local_date=day)
+                manifest = self.root/'fila-editorial.json'
+                manifest.write_text(json.dumps(dict(self.queue(), posts=[candidate])))
+                stamp = day+'T09:00:00-03:00'
+                start = dict(self.start, date=day, at=stamp)
+                final = dict(self.r, date=day, at=stamp, candidate_snapshot=candidate)
+                (directory/'09-start.json').write_text(json.dumps(start))
+                argv = ['pipeline_preflight.py', '--source-root', str(self.root), '--date', day, '--manifest', str(manifest)]
+                with patch('sys.argv', argv), patch.object(pipeline_preflight, 'latest_edition', return_value=self.ed), redirect_stdout(StringIO()) as out:
+                    with self.assertRaisesRegex(ValueError, 'no valid READY'):
+                        pipeline_preflight.main()
+                    (directory/'09-final.json').write_text(json.dumps(final))
+                    pipeline_preflight.main()
+                    self.assertIn('READY_TO_RENDER: TEST-ONLY', out.getvalue())
+                    with self.assertRaisesRegex(ValueError, 'timestamp'):
+                        validate_start(dict(start, at=day+'T02:00:00Z'), day, '09')
+
     def test_missing_all_items(self):
         self.r["evaluations"].pop(0)
         with self.assertRaisesRegex(ValueError,"complete published inventory"):self.check()

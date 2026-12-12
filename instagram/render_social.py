@@ -551,8 +551,6 @@ def validate_manifest(manifest):
         if not (is_new_post(post) and post.get('approved') is True and post.get('eligibleForScheduling') is True):
             continue
         intended = datetime.strptime(post['publish_local_date'], '%Y-%m-%d').date()
-        if intended.weekday() >= 5:
-            raise ValueError('Regular Instagram posts must be Monday-Friday, including holidays: {}'.format(pid))
         if intended in scheduled_dates:
             raise ValueError('More than one approved automatic post for local date {}: {} and {}'.format(
                 intended, scheduled_dates[intended], pid))
