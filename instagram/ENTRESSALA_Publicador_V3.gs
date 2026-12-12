@@ -29,9 +29,59 @@ function eV3Token_() {
   if (!t) throw new Error('BUFFER_API_KEY não encontrado em Propriedades do Script. NUNCA envie o token pelo chat.');
   return t;
 }
+// COR15: orçamento compartilhado por execução, somente para leituras do GitHub.
+const E_V3_COR15 = {retries:0, sleepMs:0};
+function eV3GetSeguro_(url) {
+  const root = E_V3.FEED.slice(0, E_V3.FEED.lastIndexOf('/') + 1);
+  const rel = typeof url === 'string' && url.startsWith(root) ? url.slice(root.length) : '';
+  if (!/^(?:fila-publicavel\.json\?cache=\d+|assets\/[A-Za-z0-9_-]+\/(?:\d\d\.jpg|CREDITOS\.md))$/.test(rel))
+    throw new Error('COR15: origem não permitida.');
+  for (let i=0; i<3; i++) {
+    let res, status = 0;
+    try {
+      res = UrlFetchApp.fetch(url, {method:'get', muteHttpExceptions:true, followRedirects:true});
+      status = res.getResponseCode();
+    } catch (err) {
+      const msg = String(err && err.message || '');
+      if (/permission|auth|access denied|quota|certificate|ssl|permissão|autoriza|acesso negado/i.test(msg) ||
+          !/timed? ?out|timeout|connection (?:reset|aborted)|temporary failure|tempo limite|conexão redefinida/i.test(msg))
+        throw err;
+    }
+    if (res && ![408,429,500,502,503,504].includes(status)) return res;
+    const headers = res ? res.getHeaders() : {};
+    const hint = headers['Retry-After'] || headers['retry-after'];
+    let delay = i === 0 ? 2000 : 5000;
+    if (hint != null) {
+      const requested = /^\d+$/.test(String(hint)) ? Number(hint)*1000 : Date.parse(hint) - Date.now();
+      delay = Math.max(delay, requested);
+    }
+    if (i === 2 || E_V3_COR15.retries >= 4 || !Number.isFinite(delay) || E_V3_COR15.sleepMs + delay > 30000) {
+      if (res) return res;
+      throw new Error('COR15: tempo de leitura esgotado, sem envio.');
+    }
+    E_V3_COR15.retries++;
+    E_V3_COR15.sleepMs += delay;
+    Logger.log('COR15 GET ' + (status || 'TIMEOUT') + ' retry=' + E_V3_COR15.retries + ' wait_ms=' + delay);
+    Utilities.sleep(delay);
+  }
+}
+function eV3ReconciliarLeitura_(post, day) {
+  if (!day || !E_V3_COR15.retries) return;
+  const again = eV3GetSeguro_(E_V3.FEED+'?cache='+Date.now());
+  if (again.getResponseCode() !== 200) throw new Error('COR15: releitura da fila indisponível.');
+  const feed = JSON.parse(again.getContentText('UTF-8'));
+  if (feed.brand !== 'ENTRESSALA' || feed.channel !== '@entressala_' || !Array.isArray(feed.posts))
+    throw new Error('COR15: fila inválida na releitura.');
+  const sameDay = feed.posts.filter(p=>p.publish_local_date===day && p.kind!=='lancamento' &&
+    p.id!==E_V3.SECOND && p.approved===true && p.eligibleForScheduling===true);
+  if (eV3Hoje_() !== day || sameDay.length !== 1 || JSON.stringify(sameDay[0]) !== JSON.stringify(post))
+    throw new Error('COR15: data, candidato ou aprovação mudou durante a recuperação. Envio bloqueado.');
+  Logger.log('COR15 GET reconciliado ' + day + ' retries=' + E_V3_COR15.retries);
+}
+
 function eV3Feed_() {
   const url = E_V3.FEED + '?cache=' + Math.floor(Date.now() / 60000);
-  const r = UrlFetchApp.fetch(url, {muteHttpExceptions:true, followRedirects:true});
+  const r = eV3GetSeguro_(url);
   if (r.getResponseCode() !== 200) throw new Error('Manifesto não disponível (' + r.getResponseCode() + '). Execute antes o renderizador do GitHub Actions.');
   const data = JSON.parse(r.getContentText('UTF-8'));
   if (data.brand !== 'ENTRESSALA' || data.channel !== '@entressala_' || !Array.isArray(data.posts)) throw new Error('Manifesto inesperado; nenhum envio.');
@@ -160,7 +210,7 @@ function eV3ValidarPacote_(post, caption) {
   if (typeof post.id !== 'string' || !/^[A-Za-z0-9_-]+$/.test(post.id)) fail('Identificador inválido.');
   const prefix = 'https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/' + post.id + '/';
   function verify(url, hash, image) {
-    const response = UrlFetchApp.fetch(url, {method:'get', muteHttpExceptions:true, followRedirects:true});
+    const response = eV3GetSeguro_(url);
     if (response.getResponseCode() !== 200) fail('Arquivo integral indisponível.');
     const headers = response.getHeaders();
     if (image && !/^image\/jpeg(?:;|$)/i.test(headers['Content-Type'] || headers['content-type'] || ''))
@@ -179,6 +229,7 @@ function eV3CriarPost_(post, mode, dueAt, automaticLocalDate) {
   eV3VerificarMidias_(post);
   if (post.publish_local_date >= '2026-11-30') eV3ValidarPacote_(post, caption);
   else post.images.forEach(eV3ConferirImagem_);
+  eV3ReconciliarLeitura_(post, automaticLocalDate);
   const lock=LockService.getScriptLock();
   lock.waitLock(30000);
   try {
