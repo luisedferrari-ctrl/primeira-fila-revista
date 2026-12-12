@@ -1,0 +1,20 @@
+name: ENTRESSALA - COR14 isolated Buffer preflight
+on:
+  push:
+    branches: ['qa/entressala-continuidade-20261211']
+    paths:
+      - 'instagram/ENTRESSALA_Publicador_V3.gs'
+      - 'instagram/test_publisher_integrity.js'
+      - '.github/workflows/entressala-cor14-isolated.yml'
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node instagram/test_legacy_publisher_origin.js
+      - run: node instagram/test_publisher_integrity.js
