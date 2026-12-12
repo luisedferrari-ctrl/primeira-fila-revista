@@ -7,6 +7,7 @@ on:
       - '.github/workflows/entressala-imagens.yml'
       - 'instagram/fila-editorial.json'
       - 'instagram/render_social.py'
+      - 'instagram/test_photo_recovery.py'
       - 'instagram/editorial_option_b.py'
       - 'instagram/pipeline_preflight.py'
       - 'instagram/test_pipeline_preflight.py'
@@ -32,6 +33,7 @@ jobs:
         with:
           ref: entressala-piloto-2026-11
           persist-credentials: true
+          fetch-depth: 2
       - name: Ler fonte canonica publicada em main
         uses: actions/checkout@v4
         with:
@@ -60,11 +62,32 @@ jobs:
           python -m json.tool instagram/image-history.json > /dev/null
       - name: Testes de politica e origem sem rede
         run: python -m unittest discover -s instagram -p 'test_*.py' -v
+      - name: Identificar manutencao isolada sem pauta do dia
+        id: scope
+        env:
+          BEFORE: ${{ github.event.before }}
+        shell: bash
+        run: |
+          # A narrowly identified maintenance push is never delivery evidence.
+          if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_NAME" == entressala-piloto-2026-11 &&
+                "$(git rev-parse HEAD)" == "$GITHUB_SHA" && "$(git rev-parse HEAD^)" == "$BEFORE" ]] &&
+             git diff --quiet "$BEFORE" HEAD -- . ':!instagram/*.py' ':!.github/workflows/entressala-imagens.yml' &&
+             python -c 'import json, sys, datetime as dt, zoneinfo
+          today = dt.datetime.now(zoneinfo.ZoneInfo("America/Sao_Paulo")).date().isoformat()
+          posts = json.load(open("instagram/fila-editorial.json", encoding="utf-8"))["posts"]
+          sys.exit(int(any(p.get("publish_local_date") == today for p in posts)))'
+          then
+            echo 'qa_only=true' >> "$GITHUB_OUTPUT"
+            echo 'QA_ONLY - manutencao sem alteracao da fila e sem candidato do dia. Nao houve render de producao.'
+          fi
       - name: Exigir pauta do dia e materia da ultima edicao publicada
+        if: steps.scope.outputs.qa_only != 'true'
         run: python instagram/pipeline_preflight.py --source-root canonical-source --manifest instagram/fila-editorial.json
       - name: Renderizar fotografias autorizadas com protecao antirreuso
+        if: steps.scope.outputs.qa_only != 'true'
         run: python instagram/render_social.py
       - name: Gravar resultado somente se a pauta continua na mesma versao
+        if: steps.scope.outputs.qa_only != 'true'
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'
@@ -84,6 +107,11 @@ jobs:
         if: always()
         env:
           RESULT: ${{ job.status }}
+          QA_ONLY: ${{ steps.scope.outputs.qa_only }}
         run: |
+          if [[ "$QA_ONLY" == true ]]; then
+            echo "## ENTRESSALA QA_ONLY $RESULT - manutencao sem render, sem publicacao e sem credito COR06" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           echo "## ENTRESSALA render: $RESULT" >> "$GITHUB_STEP_SUMMARY"
           echo 'Sucesso de renderizacao nao comprova publicacao no Instagram. Consulte a etapa que falhou; ausencia de pauta e bloqueio editorial.' >> "$GITHUB_STEP_SUMMARY"

@@ -8,6 +8,8 @@ import argparse
 import base64
 import hashlib
 import io
+import math
+from email.utils import parsedate_to_datetime
 import json
 import os
 import pathlib
@@ -195,8 +197,65 @@ def get_font(kind, size):
     raise FileNotFoundError('Missing available font: ' + kind)
 
 
+# COR15. Shared by the single render in this process, never used for writes.
+PHOTO_RETRIES_LEFT = 4
+PHOTO_RETRY_SECONDS_LEFT = 180
+
+
+def _retry_seconds(value, attempt):
+    if value is None:
+        return 30 * attempt
+    value = value.strip()
+    if value.isascii() and value.isdigit():
+        return max(7, int(value))
+    try:
+        retry_date = parsedate_to_datetime(value)
+        if retry_date.tzinfo is None:
+            raise ValueError('missing timezone')
+        return max(7, math.ceil(retry_date.timestamp() - time.time()))
+    except (ValueError, TypeError, OverflowError, OSError) as exc:
+        raise RuntimeError('COR15 invalid Retry-After, no retry') from exc
+
+
+def _download_photo(source):
+    global NEXT_FETCH_EARLIEST, PHOTO_RETRIES_LEFT, PHOTO_RETRY_SECONDS_LEFT
+    for attempt in range(1, 5):
+        wait = NEXT_FETCH_EARLIEST - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        retry_after = None
+        try:
+            response = requests.get(source, headers={'User-Agent': USER_AGENT}, timeout=60)
+        except (requests.exceptions.SSLError, requests.exceptions.ProxyError):
+            raise
+        except (requests.Timeout, requests.exceptions.ChunkedEncodingError) as exc:
+            failure = type(exc).__name__
+        except requests.ConnectionError as exc:
+            if not re.search(r'connection (reset|aborted)|temporary failure in name resolution|read timed out', str(exc), re.I):
+                raise
+            failure = 'ConnectionError'
+        else:
+            if response.status_code not in (408, 429, 500, 502, 503, 504):
+                response.raise_for_status()
+                return response
+            failure = str(response.status_code)
+            retry_after = response.headers.get('Retry-After')
+            response.close()
+        finally:
+            # Keep the original minimum spacing even on a transport error.
+            NEXT_FETCH_EARLIEST = time.monotonic() + 7.0
+        if attempt == 4 or PHOTO_RETRIES_LEFT <= 0:
+            raise RuntimeError('COR15 photo retries exhausted (' + failure + ')')
+        delay = _retry_seconds(retry_after, attempt)
+        if delay > PHOTO_RETRY_SECONDS_LEFT:
+            raise RuntimeError('COR15 photo wait budget exceeded (' + failure + ')')
+        PHOTO_RETRIES_LEFT -= 1
+        PHOTO_RETRY_SECONDS_LEFT -= delay
+        print(f'COR15 photo GET {failure}, retry={attempt} wait_s={delay}', flush=True)
+        time.sleep(delay)
+
+
 def fetch_photo(slide, test_placeholders=False, slide_number=0):
-    global NEXT_FETCH_EARLIEST
     if test_placeholders:
         # Development-only reference texture, NEVER published.
         img = Image.new('RGB', (1080, 1350), (29 + slide_number * 17, 55 + slide_number * 8, 47))
@@ -210,24 +269,7 @@ def fetch_photo(slide, test_placeholders=False, slide_number=0):
     source = image_source_url(slide)
     if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
         safe_https_image_url(source)
-    response = None
-    for attempt in range(1, 5):
-        # Wikimedia rate limits automated requests; do not download in a burst.
-        now = time.monotonic()
-        if now < NEXT_FETCH_EARLIEST:
-            time.sleep(NEXT_FETCH_EARLIEST - now)
-        response = requests.get(source, headers={'User-Agent': USER_AGENT}, timeout=60)
-        NEXT_FETCH_EARLIEST = time.monotonic() + 7.0
-        if response.status_code in (429, 502, 503):
-            suggested = response.headers.get('Retry-After', '')
-            delay = min(180, int(suggested)) if suggested.isdigit() else 30 * attempt
-            print('Rate limited by Wikimedia ({}), retry {} in {}s: {}'.format(response.status_code, attempt, delay, filename), flush=True)
-            time.sleep(delay)
-            continue
-        response.raise_for_status()
-        break
-    else:
-        raise RuntimeError('Wikimedia download blocked after pacing/retries: ' + filename + ' (nothing published)')
+    response = _download_photo(source)
     if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
         safe_https_image_url(response.url)
     if not response.headers.get('Content-Type', '').lower().startswith('image/'):
