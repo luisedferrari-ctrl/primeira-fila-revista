@@ -4,13 +4,15 @@
   "timezone": "America/Sao_Paulo",
   "version": 3,
   "editorial_policy": {
-    "posts_per_week": 5,
+    "posts_per_week": 7,
     "days": [
       "MON",
       "TUE",
       "WED",
       "THU",
-      "FRI"
+      "FRI",
+      "SAT",
+      "SUN"
     ],
     "indefinite": true,
     "real_photographs_only": false,
