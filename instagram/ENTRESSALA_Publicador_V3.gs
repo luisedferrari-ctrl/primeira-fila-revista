@@ -123,10 +123,62 @@ function eV3LegendaComCreditos_(post) {
   if (!caption || caption.length > 2200) throw new Error('Legenda final excede o limite ou está vazia.');
   return caption;
 }
+// COR14: conferir o pacote integral antes de reservar o dia ou chamar o Buffer.
+function eV3ValidarPacote_(post, caption) {
+  const q = post.editorial_qa;
+  const r = post.editorial_review;
+  const fail = function(reason) { throw new Error('COR14: ' + reason); };
+  const hashOK = function(s) { return typeof s === 'string' && /^[0-9a-f]{64}$/.test(s); };
+  function digest(data) {
+    const alg = Utilities.DigestAlgorithm.SHA_256;
+    const bytes = typeof data === 'string'
+      ? Utilities.computeDigest(alg, data, Utilities.Charset.UTF_8)
+      : Utilities.computeDigest(alg, data);
+    return bytes.map(function(b) { return ('0' + (b & 255).toString(16)).slice(-2); }).join('');
+  }
+  if (!q || !r || q.version !== 'entressala-social-qa-v2.0' || q.id !== post.id ||
+      q.test_only !== false || q.status !== 'APPROVED' || !Array.isArray(q.issues) || q.issues.length ||
+      r.decision !== 'APPROVED' || r.reviewer_type !== 'assistant' || !/chatgpt/i.test(r.reviewer || '') ||
+      !/^https:\/\/[^\s/@]+(?:[/?#]|$)/i.test(r.evidence_url || '')) fail('QA ou revisão ausente, bloqueada ou de teste.');
+  const required = ['facts_checked','rights_evidence_checked','subject_match_checked','visual_mobile_checked',
+                    'caption_checked','dedupe_checked','editorial_appeal_checked','authenticity_checked'];
+  if (!r.findings || required.some(function(k) {
+    return r[k] !== true || typeof r.findings[k] !== 'string' || r.findings[k].trim().length < 15;
+  })) fail('Revisão incompleta.');
+  const age = Date.now() - Date.parse(r.checked_at);
+  if (!/(?:Z|[+-]\d\d:\d\d)$/.test(r.checked_at || '') || !Number.isFinite(age) || age < 0 ||
+      age > 48 * 3600000) fail('Revisão fora da janela de 48 horas.');
+  if (!hashOK(q.candidate_sha256) || q.candidate_sha256 !== r.reviewed_candidate_sha256 ||
+      !hashOK(q.credits_sha256) || q.credits_sha256 !== r.reviewed_credits_sha256 ||
+      !hashOK(q.caption_sha256) || q.caption_sha256 !== r.reviewed_caption_sha256 ||
+      digest(caption) !== q.caption_sha256) fail('Pauta, legenda ou créditos divergentes.');
+  const hashes = q.media_sha256;
+  if (!Array.isArray(hashes) || !hashes.length || hashes.length !== post.images.length ||
+      !Array.isArray(r.reviewed_media_sha256) || r.reviewed_media_sha256.length !== hashes.length ||
+      hashes.some(function(h,i) { return !hashOK(h) || h !== r.reviewed_media_sha256[i]; }) ||
+      new Set(hashes).size !== hashes.length) fail('Mídia divergente ou repetida.');
+  if (typeof post.id !== 'string' || !/^[A-Za-z0-9_-]+$/.test(post.id)) fail('Identificador inválido.');
+  const prefix = 'https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/' + post.id + '/';
+  function verify(url, hash, image) {
+    const response = UrlFetchApp.fetch(url, {method:'get', muteHttpExceptions:true, followRedirects:true});
+    if (response.getResponseCode() !== 200) fail('Arquivo integral indisponível.');
+    const headers = response.getHeaders();
+    if (image && !/^image\/jpeg(?:;|$)/i.test(headers['Content-Type'] || headers['content-type'] || ''))
+      fail('Formato de imagem divergente.');
+    if (digest(response.getContent()) !== hash) fail(image ? 'Foto alterada após QA.' : 'Créditos alterados após QA.');
+  }
+  post.images.forEach(function(url, i) {
+    if (url !== prefix + ('0' + (i+1)).slice(-2) + '.jpg') fail('Imagem fora do pacote aprovado.');
+    verify(url, hashes[i], true);
+  });
+  verify(prefix + 'CREDITOS.md', q.credits_sha256, false);
+}
+
 function eV3CriarPost_(post, mode, dueAt, automaticLocalDate) {
   const caption = eV3LegendaComCreditos_(post);
   eV3VerificarMidias_(post);
-  post.images.forEach(eV3ConferirImagem_);
+  if (post.publish_local_date >= '2026-11-30') eV3ValidarPacote_(post, caption);
+  else post.images.forEach(eV3ConferirImagem_);
   const lock=LockService.getScriptLock();
   lock.waitLock(30000);
   try {
