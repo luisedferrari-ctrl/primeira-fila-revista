@@ -6,6 +6,9 @@ on:
     paths:
       - '.github/workflows/entressala-imagens.yml'
       - 'instagram/fila-editorial.json'
+      - 'instagram/contingencia/*.json'
+      - 'instagram/render_fallback.py'
+      - 'instagram/test_render_fallback.py'
       - 'instagram/render_social.py'
       - 'instagram/test_photo_recovery.py'
       - 'instagram/editorial_option_b.py'
@@ -26,7 +29,7 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: ${{ startsWith(github.event.head_commit.message, 'COR16 render ') && 35 || 20 }}
     steps:
       - name: Usar branch editorial sem alterar o site publico
         uses: actions/checkout@v4
@@ -34,6 +37,12 @@ jobs:
           ref: entressala-piloto-2026-11
           persist-credentials: true
           fetch-depth: 2
+      - name: Validar sinal COR16 antes do preflight
+        if: github.event_name == 'push' && github.ref_name == 'entressala-piloto-2026-11'
+        env:
+          BEFORE: ${{ github.event.before }}
+          COR16_MARKED: ${{ startsWith(github.event.head_commit.message, 'COR16 render ') }}
+        run: python3 instagram/render_fallback.py
       - name: Ler fonte canonica publicada em main
         uses: actions/checkout@v4
         with:
