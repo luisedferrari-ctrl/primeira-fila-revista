@@ -1,0 +1,21 @@
+name: ENTRESSALA - Isolated email regression
+on:
+  push:
+    branches: ['qa/entressala-continuidade-20261211']
+    paths:
+      - 'controle/cor05/entressala-email-qa.yml'
+      - 'qa/continuidade/test_email_qa.py'
+      - '.github/workflows/entressala-isolated-email-test.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install playwright==1.51.0 pillow PyYAML
+      - run: python -m playwright install --with-deps chromium
+      - run: python qa/continuidade/test_email_qa.py
