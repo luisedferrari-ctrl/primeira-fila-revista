@@ -1,0 +1,41 @@
+name: ENTRESSALA - COR18 integrated offline regression
+on:
+  push:
+    branches: ['qa/entressala-continuidade-20261211']
+    paths: ['.github/workflows/entressala-integrated-qa.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 87712ca2f7d82a6e0ce96fbeb90d867f5a82de2f
+          path: canonical-source
+          persist-credentials: false
+          sparse-checkout: edicoes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check --retries 4 Pillow requests PyYAML
+      - name: Editorial regression and transient photo failures
+        env:
+          ENTRESSALA_BRIDGE_PINNED_QA: '1'
+        run: python -m unittest discover -s instagram -p 'test_*.py' -v
+      - name: Maintenance classification on disposable Git repositories
+        run: python qa/continuidade/test_photo_scope.py
+      - name: Publisher and independent control
+        run: |
+          node instagram/test_legacy_publisher_origin.js
+          node instagram/test_publisher_integrity.js
+          node instagram/test_publisher_recovery.js
+          node instagram/test_cor18.js
+      - name: Magazine validation
+        run: python -m unittest discover -s controle/cor05 -p 'test_*.py'
+      - name: Assert no tracked changes
+        run: git diff --exit-code HEAD -- instagram
