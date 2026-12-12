@@ -34,9 +34,58 @@ check('duplicate',()=>change(feed,'posts',[post,post],()=>expect('DUPLICIDADE'))
 check('review pending',()=>change(post.editorial_qa,'status','PENDING_REVIEW',()=>expect('QA_PENDENTE')));
 check('wrong reservation',()=>change(props,'ENTRESSALA_V3_DIA_'+day,'POST OTHER',()=>expect('RESERVA_AUSENTE_OU_DIVERGENTE')));
 for(const [v,issue] of [['TENTATIVA','ENVIO_INDETERMINADO'],['ID abc STATUS error DUE x','BUFFER_ERRO'],['ID abc STATUS scheduled DUE x','CONFIRMAR_BUFFER']])check(issue,()=>change(props,'p_TEST',v,()=>expect(issue)));
-day='2026-12-12';check('weekend',()=>assert.equal(env.cor18Audit_().skipped,true));
+day='2026-12-12';check('before transition',()=>assert.equal(env.cor18Audit_().skipped,true));
+for(day of ['2026-12-13','2026-12-19','2026-12-20']){
+  check(day+' missing post',()=>assert.deepEqual(issues(),['SEM_REGULAR']));
+  check(day+' verified receipt',()=>change(post,'publish_local_date',day,()=>
+    change(props,'ENTRESSALA_V3_DIA_'+day,'TENTATIVA test POST TEST',()=>assert.deepEqual(issues(),[]))));
+}
 day='2026-12-11';check('Friday marker confirmed',()=>assert.deepEqual(issues(),['SEM_REGULAR']));
 check('draft',()=>{valid=false;expect('REVISTA_SEM_MARCO_PUBLICADO')});
 check('Friday unavailable',()=>{code=503;expect('REVISTA_NAO_VERIFICADA')});
 check('no secret in logs',()=>assert.ok(!logs.join('').includes('fixture')));
 console.log('COR18_OK '+n);
+
+// Exercise the real daily selection and reservation logic, with no external APIs.
+const publisher={Logger:{log:()=>{}}, LockService:{getScriptLock:()=>({waitLock(){},releaseLock(){}})}};
+vm.runInNewContext(fs.readFileSync('instagram/ENTRESSALA_Publicador_V3.gs','utf8'),publisher);
+const store=new Map([['ENTRESSALA_V3_ENABLED','true']]);
+let calls=0, visits=0, warnings=0, queue=[];
+publisher.eV3Props_=()=>({getProperty:k=>store.get(k),setProperty:(k,v)=>store.set(k,v)});
+publisher.eV3Hoje_=()=>day;
+publisher.eV3Feed_=()=>{visits++;return {posts:queue}};
+publisher.eV3Aviso_=()=>{warnings++};
+publisher.eV3Buffer_=query=>{
+  assert.ok(query.includes('mode: shareNow'));
+  assert.ok(store.has('ENTRESSALA_V3_DIA_'+day));
+  return {id:'offline-'+(++calls),status:'sent'};
+};
+publisher.eV3ValidarPacote_=p=>{if(p.editorial_qa.status!=='APPROVED')throw Error('QA pending')};
+day='2026-12-12';
+publisher.entressalaV3RotinaDiaria();
+assert.equal(visits,0);
+for (day of ['2026-12-13','2026-12-14','2026-12-15','2026-12-16','2026-12-17','2026-12-18','2026-12-19','2026-12-25']){
+  const id='TEST-'+day;
+  const p={...post,id,verified_at:day,publish_local_date:day,valid_through_local_date:day,
+    factual_sources:['https://example.org/'],source_edition_id:'EC-2026-12-10',
+    source_article_url:'https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/example/',
+    date_city_visible:true,image_uniqueness_checked:true,newsfirst_option_b_checked:true,caption:'Test',
+    images:['https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/'+id+'/01.jpg'],
+    credits_document:'https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/'+id+'/CREDITOS.md'};
+  const before=calls;
+  queue=[p,{...p,id:'DUP'}];
+  publisher.entressalaV3RotinaDiaria();
+  queue=[{...p,publish_local_date:'2026-12-11'}];
+  publisher.entressalaV3RotinaDiaria();
+  queue=[{...p,editorial_qa:{status:'PENDING_REVIEW'}}];
+  assert.throws(publisher.entressalaV3RotinaDiaria,/QA pending/);
+  assert.equal(calls,before);
+  assert.equal(store.has('ENTRESSALA_V3_DIA_'+day),false);
+  queue=[p];
+  publisher.entressalaV3RotinaDiaria();
+  publisher.entressalaV3RotinaDiaria();
+  assert.equal(calls,before+1);
+}
+assert.equal(warnings,24);
+assert.equal(calls,8);
+console.log('PUBLISHER_DAILY_OK 7 consecutive days plus holiday, no duplicate sends');

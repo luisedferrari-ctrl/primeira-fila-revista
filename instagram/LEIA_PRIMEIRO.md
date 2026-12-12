@@ -4,10 +4,10 @@ Este pacote usa as ferramentas já conectadas: GitHub (hospedagem das fotos edit
 
 ## O que a automação FAZ
 
-- A rotina editorial alimenta `instagram/fila-editorial.json` com candidatos: **um por dia útil**, sempre com fontes oficiais e fotos reais cuja licença permite republicação. Não substitui notícias por outras não verificadas.
+- A rotina editorial alimenta `instagram/fila-editorial.json` com candidatos: **um por dia**, sempre com fontes oficiais e fotos reais cuja licença permite republicação. Não substitui notícias por outras não verificadas.
 - GitHub Actions executa `instagram/render_social.py` diariamente, obtém as fotos originais de Wikimedia Commons, verifica que são imagens e transforma-as em cards 4:5 com **crédito em cada slide**. Publica os JPEGs somente na branch `entressala-piloto-2026-11`. Se a foto falhar, não gera manifesto pronto.
 - O Google Apps Script lê o manifesto `instagram/fila-publicavel.json` e publica diretamente pelo Buffer apenas posts `approved=true`, `eligibleForScheduling=true`, `assetsReady=true`, com verificação recente, válida e foto alcançável. Há trava contra repetição por ID.
-- A frequência pretendida é de 5 posts/semana e a programação **não tem data de término**; a execução é **condicionada** à disponibilidade de pautas com direitos e fatos checados. Não inventa matéria nem repete evento vencido para preencher 5.
+- A frequência pretendida é de 7 posts/semana e a programação **não tem data de término**; a execução é **condicionada** à disponibilidade de pautas com direitos e fatos checados. Não inventa matéria nem repete evento vencido para preencher a semana.
 
 ## Passo a passo inicial (17/11/2026)
 
@@ -17,12 +17,12 @@ Este pacote usa as ferramentas já conectadas: GitHub (hospedagem das fotos edit
 4. Selecione a função `entressalaV3Diagnostico` e clique **Executar**. Confira o log: `NENHUM POST PUBLICADO NESTE TESTE` e cinco imagens públicas.
 5. Se ainda for **17/11/2026**, selecione `entressalaV3PublicarHoje` e clique **Executar** uma única vez. Confira o `post.id` retornado no log; veja o status em Buffer e a publicação no Instagram. Criar post no Buffer não equivale à publicação comprovada no Instagram.
 6. Para o segundo post, selecione `entressalaV3AgendarSegundo`; ele agenda para **18/11/2026, 19h BRT**. Confira a fila Buffer e posteriormente a publicação.
-7. Selecione `entressalaV3InstalarRotina` uma vez. Ela mantém o gatilho **todos os dias, por volta de 19h BRT, sem data fim**. O script só envia **segunda a sexta** e exige pauta válida. O gatilho não reinstala os triggers do projeto do e-mail e não toca em tarefas antigas do projeto Instagram.
-8. A automação editorial recorrente no ChatGPT deve atualizar a fonte da branch a cada dia útil; a geração de imagens deve rodar antes do horário de publicação. Se nenhum candidato passar na auditoria, o script **não publica** e envia um aviso de exceção, sem preencher a fila com invenções.
+7. Selecione `entressalaV3InstalarRotina` uma vez. Ela mantém o gatilho **todos os dias, por volta de 19h BRT, sem data fim**. A partir de 13/12/2026, o script envia **todos os dias, inclusive fins de semana e feriados**, e exige pauta válida. Para migrar uma instalação ativa, atualize a função no editor sem recriar o gatilho diário. O gatilho não reinstala os triggers do projeto do e-mail e não toca em tarefas antigas do projeto Instagram.
+8. A automação editorial recorrente no ChatGPT deve atualizar a fonte da branch a cada dia; a geração de imagens deve rodar antes do horário de publicação. Se nenhum candidato passar na auditoria, o script **não publica** e envia um aviso de exceção, sem preencher a fila com invenções.
 
 ## Buffer Free
 
-O plano Free aceita **10 posts agendados por canal na fila ao mesmo tempo**, não 10 publicações totais ou mensais. Este script publica diretamente um post aprovado por dia útil e não depende de manter centenas de agendamentos. Eventualmente pode adaptar-se para antecedência de 1-2 dias caso os testes confirmem funcionamento estável. API Free dispõe de limite por período, adequado a 1 post/dia.
+O plano Free aceita **10 posts agendados por canal na fila ao mesmo tempo**, não 10 publicações totais ou mensais. Este script publica diretamente um post aprovado por dia e não depende de manter centenas de agendamentos. Eventualmente pode adaptar-se para antecedência de 1-2 dias caso os testes confirmem funcionamento estável. API Free dispõe de limite por período, adequado a 1 post/dia.
 
 ## Controles de segurança
 

@@ -1,6 +1,6 @@
 # ENTRESSALA — Extraordinários Metricool — Opção B (22/11/2026)
 
-O Metricool é EXCLUSIVAMENTE o publicador de posts extraordinários. Os cinco posts regulares da semana continuam na cadeia GitHub / Apps Script / Buffer / Instagram; nunca contar um extraordinário para homologar a rotina permanente.
+O Metricool é EXCLUSIVAMENTE o publicador de posts extraordinários. Os sete posts regulares da semana continuam na cadeia GitHub / Apps Script / Buffer / Instagram; nunca contar um extraordinário para homologar a rotina permanente.
 
 ## Checklist de publicação
 1. Selecionar notícia verificada de cultura ou entretenimento: eventos, cinema, teatro, música, lançamento, turnê, artistas e tendências culturais. Priorizar São Paulo, Campinas, Indaiatuba e região. Notícias nacionais/internacionais de grande interesse são complementares; evitar fofoca, rumor, vida privada e clickbait.

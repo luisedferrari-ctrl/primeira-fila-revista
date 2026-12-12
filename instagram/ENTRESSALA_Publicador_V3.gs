@@ -281,8 +281,7 @@ function entressalaV3AgendarSegundo() {
 function entressalaV3RotinaDiaria() {
   if (eV3Props_().getProperty(E_V3.ENABLED)!=='true') return;
   const date=eV3Hoje_();
-  const dow=new Date(date+'T12:00:00Z').getUTCDay(); // 1..5 = segunda..sexta
-  if (dow===0 || dow===6) return;
+  if (date<'2026-12-13' && [0,6].includes(new Date(date+'T12:00:00Z').getUTCDay())) return;
   try {
     const p=eV3Feed_().posts.filter(x=>x.publish_local_date===date && x.kind!=='lancamento' && x.id!==E_V3.SECOND && x.approved && x.eligibleForScheduling);
     if (!p.length) { eV3Aviso_(date,'Sem pauta fotográfica verificada para hoje. Nenhum post inventado.'); return; }
@@ -296,7 +295,7 @@ function entressalaV3InstalarRotina() {
   existing.forEach(t=>ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger(E_V3.HANDLER).timeBased().atHour(19).nearMinute(0).everyDays(1).inTimezone(E_V3.TZ).create();
   eV3Props_().setProperty(E_V3.ENABLED,'true');
-  Logger.log('Rotina instalada SEM DATA DE FIM. Executa diariamente por volta de 19h BRT, mas só publica segunda–sexta quando existe pauta aprovada. Gatilhos de outros projetos não foram alterados.');
+  Logger.log('Rotina instalada SEM DATA DE FIM. Executa diariamente por volta de 19h BRT, inclusive sábados, domingos e feriados, com uma única pauta aprovada por data. Gatilhos de outros projetos não foram alterados.');
 }
 function entressalaV3PausarRotina() {
   eV3Props_().setProperty(E_V3.ENABLED,'false');

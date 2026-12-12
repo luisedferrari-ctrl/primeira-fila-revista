@@ -25,7 +25,7 @@ function cor18Issues_(day, props, triggers, feed) {
 function cor18Audit_() {
   const day = eV3Hoje_();
   const date = new Date(day+'T12:00:00Z');
-  if ([0,6].includes(date.getUTCDay())) return {day:day, skipped:true, issues:[]};
+  if (day<'2026-12-13' && [0,6].includes(date.getUTCDay())) return {day:day, skipped:true, issues:[]};
   let feed;
   try { feed = eV3Feed_(); } catch (_) { feed = null; }
   const issues = cor18Issues_(day, eV3Props_(), ScriptApp.getProjectTriggers(), feed);
