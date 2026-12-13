@@ -6,27 +6,52 @@ on:
     paths:
       - '.github/workflows/entressala-imagens.yml'
       - 'instagram/fila-editorial.json'
+      - 'instagram/contingencia/*.json'
+      - 'instagram/render_fallback.py'
+      - 'instagram/test_render_fallback.py'
+      - 'instagram/render_schedule_guard.py'
+      - 'instagram/test_render_schedule_guard.py'
       - 'instagram/render_social.py'
+      - 'instagram/test_photo_recovery.py'
       - 'instagram/editorial_option_b.py'
       - 'instagram/pipeline_preflight.py'
       - 'instagram/test_pipeline_preflight.py'
+      - 'instagram/editorial_origin.py'
+      - 'instagram/test_editorial_origin.py'
+      - 'instagram/press_rights.py'
+      - 'instagram/test_press_rights.py'
   schedule:
     - cron: '27 15 * * *' # fallback existente, 12:27 BRT
 permissions:
   contents: write
+  actions: read # metadata do proprio run; sem permissao de despacho ou rerun
 concurrency:
   group: entressala-instagram-render
   cancel-in-progress: false
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: ${{ startsWith(github.event.head_commit.message, 'COR16 render ') && 35 || 20 }}
     steps:
       - name: Usar branch editorial sem alterar o site publico
         uses: actions/checkout@v4
         with:
           ref: entressala-piloto-2026-11
           persist-credentials: true
+          fetch-depth: 2
+      - name: Validar horario e identidade do agendamento nativo
+        id: schedule_guard
+        if: github.event_name == 'schedule'
+        env:
+          NATIVE_CRON: ${{ github.event.schedule }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 instagram/render_schedule_guard.py
+      - name: Validar sinal COR16 antes do preflight
+        if: github.event_name == 'push' && github.ref_name == 'entressala-piloto-2026-11'
+        env:
+          BEFORE: ${{ github.event.before }}
+          COR16_MARKED: ${{ startsWith(github.event.head_commit.message, 'COR16 render ') }}
+        run: python3 instagram/render_fallback.py
       - name: Ler fonte canonica publicada em main
         uses: actions/checkout@v4
         with:
@@ -50,16 +75,37 @@ jobs:
           done
       - name: Validar sintaxe e manifests editoriais
         run: |
-          python -m py_compile instagram/render_social.py instagram/pipeline_preflight.py
+          python -m py_compile instagram/render_social.py instagram/pipeline_preflight.py instagram/render_schedule_guard.py
           python -m json.tool instagram/fila-editorial.json > /dev/null
           python -m json.tool instagram/image-history.json > /dev/null
       - name: Testes de politica e origem sem rede
         run: python -m unittest discover -s instagram -p 'test_*.py' -v
+      - name: Identificar manutencao isolada sem pauta do dia
+        id: scope
+        env:
+          BEFORE: ${{ github.event.before }}
+        shell: bash
+        run: |
+          # A narrowly identified maintenance push is never delivery evidence.
+          if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_NAME" == entressala-piloto-2026-11 &&
+                "$(git rev-parse HEAD)" == "$GITHUB_SHA" && "$(git rev-parse HEAD^)" == "$BEFORE" ]] &&
+             git diff --quiet "$BEFORE" HEAD -- . ':!instagram/*.py' ':!.github/workflows/entressala-imagens.yml' &&
+             python -c 'import json, sys, datetime as dt, zoneinfo
+          today = dt.datetime.now(zoneinfo.ZoneInfo("America/Sao_Paulo")).date().isoformat()
+          posts = json.load(open("instagram/fila-editorial.json", encoding="utf-8"))["posts"]
+          sys.exit(int(any(p.get("publish_local_date") == today for p in posts)))'
+          then
+            echo 'qa_only=true' >> "$GITHUB_OUTPUT"
+            echo 'QA_ONLY - manutencao sem alteracao da fila e sem candidato do dia. Nao houve render de producao.'
+          fi
       - name: Exigir pauta do dia e materia da ultima edicao publicada
+        if: steps.scope.outputs.qa_only != 'true'
         run: python instagram/pipeline_preflight.py --source-root canonical-source --manifest instagram/fila-editorial.json
       - name: Renderizar fotografias autorizadas com protecao antirreuso
+        if: steps.scope.outputs.qa_only != 'true'
         run: python instagram/render_social.py
       - name: Gravar resultado somente se a pauta continua na mesma versao
+        if: steps.scope.outputs.qa_only != 'true'
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'
@@ -79,6 +125,16 @@ jobs:
         if: always()
         env:
           RESULT: ${{ job.status }}
+          QA_ONLY: ${{ steps.scope.outputs.qa_only }}
+          SCHEDULE_GUARD: ${{ steps.schedule_guard.outcome }}
         run: |
+          if [[ "$SCHEDULE_GUARD" == failure ]]; then
+            echo "## ENTRESSALA SCHEDULE_BLOCKED $RESULT - agendamento invalido ou metadados indisponiveis; sem preflight, render ou publicacao; sem credito COR06" >> "$GITHUB_STEP_SUMMARY"
+            exit 0 # Somente o resumo; a etapa anterior continua com falha.
+          fi
+          if [[ "$QA_ONLY" == true ]]; then
+            echo "## ENTRESSALA QA_ONLY $RESULT - manutencao sem render, sem publicacao e sem credito COR06" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           echo "## ENTRESSALA render: $RESULT" >> "$GITHUB_STEP_SUMMARY"
           echo 'Sucesso de renderizacao nao comprova publicacao no Instagram. Consulte a etapa que falhou; ausencia de pauta e bloqueio editorial.' >> "$GITHUB_STEP_SUMMARY"
