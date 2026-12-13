@@ -714,7 +714,38 @@
             "photo_transform": "proportional resize only; no crop or overlays"
           }
         }
-      ]
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-13T10:04:05-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/7fa6009a00536316ff2ebcb0dce71498edd752ae/instagram/assets/ENTRESSALA-IG-20261213-NATAL-JUNDIAI/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Matéria individual PUBLISHED da edição EC-2026-12-10, recibo READY e serviço coincidem: Natal Encantado até 23/12, brinquedos 18h–22h, Praça da Matriz e contrapartida solidária. Fontes municipais registradas na pauta.",
+          "rights_evidence_checked": "Créditos técnicos conferidos com press_rights e fonte do download oficial da assessoria municipal; Fotógrafos PMJ, abertura de 01/12, sem autorização nominal presumida. Foto integral e redimensionamento proporcional.",
+          "subject_match_checked": "Prévia mostra a praça de Jundiaí com roda-gigante, árvore iluminada e público da abertura, correspondendo à pauta natalina; legenda identifica a data da fotografia.",
+          "visual_mobile_checked": "Prévia JPEG de 390 px efetivamente visualizada: título, data, cidade, local, contrapartida dos brinquedos, domínio e CTA legíveis; fotografia preservada sem texto sobreposto.",
+          "caption_checked": "Legenda final reproduz literalmente data/horário, endereço, entrada e URL oficial, inclui CTA e crédito curto da abertura, com link técnico de créditos; hash da legenda conferido.",
+          "dedupe_checked": "Fila editorial, histórico de imagens e SHA-256 original confrontados: única ocorrência do original no histórico pertence ao mesmo ID; sem outro candidato na data ou evento duplicado na fila.",
+          "editorial_appeal_checked": "Capa destaca experiência familiar acessível e fotografia noturna autêntica da roda-gigante, com prazo até 23/12 e informações práticas de visita.",
+          "authenticity_checked": "Única lâmina apresenta fotografia real específica da abertura, sem imagem sintética ou cartaz; autoria e evidência da assessoria municipal documentadas. SHA-256 do JPEG, pauta, legenda e créditos recalculados e coincidentes com a prévia."
+        },
+        "reviewed_media_sha256": [
+          "0033af3158749450784220ae29594cb8759169b8dff29305846fef97e79905c3"
+        ],
+        "reviewed_caption_sha256": "5e58f61262d1b0fd2905bc3497d30c5c16627e741d5e2b79b932f5f52d86b5b0",
+        "reviewed_candidate_sha256": "6285df2ed326c10a7088d9a3519bc00fb82b568b6be7f90f72d0b64f4e9bdb5d",
+        "reviewed_credits_sha256": "be297b803f9994d982284413ef3c4b95255d640a9d667bcdc830a2b5a290553a"
+      }
     }
   ]
 }
