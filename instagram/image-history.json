@@ -141,6 +141,12 @@
       "metricool_uuid": "-450690294313891883",
       "metricool_id": 465225894,
       "public_url": null
+    },
+    "authorized_photo:https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/abertuta_natal_encantado-51-1.jpg": {
+      "post_id": "ENTRESSALA-IG-20261213-NATAL-JUNDIAI",
+      "publish_local_date": "2026-12-13",
+      "source_image_sha256": "a509089c2c05433c1b2170d449ebdd71460fad6e4f4d6d0c76b318e4020ea8f4",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -179,6 +185,12 @@
       "slide_number": 1,
       "image_key": "commons:apresentação junina da sinfônica de campinas 2.jpg",
       "publish_local_date": "2026-12-03"
+    },
+    "4ec7328f2d3b0c302c292c642c4e2c482c49251925b4b2369b13e8db78dc309e": {
+      "post_id": "ENTRESSALA-IG-20261213-NATAL-JUNDIAI",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/abertuta_natal_encantado-51-1.jpg",
+      "publish_local_date": "2026-12-13"
     }
   }
 }
