@@ -9,6 +9,8 @@ on:
       - 'instagram/contingencia/*.json'
       - 'instagram/render_fallback.py'
       - 'instagram/test_render_fallback.py'
+      - 'instagram/render_schedule_guard.py'
+      - 'instagram/test_render_schedule_guard.py'
       - 'instagram/render_social.py'
       - 'instagram/test_photo_recovery.py'
       - 'instagram/editorial_option_b.py'
@@ -18,11 +20,11 @@ on:
       - 'instagram/test_editorial_origin.py'
       - 'instagram/press_rights.py'
       - 'instagram/test_press_rights.py'
-      - 'instagram/editorial_option_b.py'
   schedule:
     - cron: '27 15 * * *' # fallback existente, 12:27 BRT
 permissions:
   contents: write
+  actions: read # metadata do proprio run; sem permissao de despacho ou rerun
 concurrency:
   group: entressala-instagram-render
   cancel-in-progress: false
@@ -37,6 +39,13 @@ jobs:
           ref: entressala-piloto-2026-11
           persist-credentials: true
           fetch-depth: 2
+      - name: Validar horario e identidade do agendamento nativo
+        id: schedule_guard
+        if: github.event_name == 'schedule'
+        env:
+          NATIVE_CRON: ${{ github.event.schedule }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 instagram/render_schedule_guard.py
       - name: Validar sinal COR16 antes do preflight
         if: github.event_name == 'push' && github.ref_name == 'entressala-piloto-2026-11'
         env:
@@ -66,7 +75,7 @@ jobs:
           done
       - name: Validar sintaxe e manifests editoriais
         run: |
-          python -m py_compile instagram/render_social.py instagram/pipeline_preflight.py
+          python -m py_compile instagram/render_social.py instagram/pipeline_preflight.py instagram/render_schedule_guard.py
           python -m json.tool instagram/fila-editorial.json > /dev/null
           python -m json.tool instagram/image-history.json > /dev/null
       - name: Testes de politica e origem sem rede
@@ -117,7 +126,12 @@ jobs:
         env:
           RESULT: ${{ job.status }}
           QA_ONLY: ${{ steps.scope.outputs.qa_only }}
+          SCHEDULE_GUARD: ${{ steps.schedule_guard.outcome }}
         run: |
+          if [[ "$SCHEDULE_GUARD" == failure ]]; then
+            echo "## ENTRESSALA SCHEDULE_BLOCKED $RESULT - agendamento invalido ou metadados indisponiveis; sem preflight, render ou publicacao; sem credito COR06" >> "$GITHUB_STEP_SUMMARY"
+            exit 0 # Somente o resumo; a etapa anterior continua com falha.
+          fi
           if [[ "$QA_ONLY" == true ]]; then
             echo "## ENTRESSALA QA_ONLY $RESULT - manutencao sem render, sem publicacao e sem credito COR06" >> "$GITHUB_STEP_SUMMARY"
             exit 0
