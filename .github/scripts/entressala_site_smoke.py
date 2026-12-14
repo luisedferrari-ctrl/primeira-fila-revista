@@ -1,4 +1,5 @@
 """Read-only public-site smoke. COR10 checks the approved local edition bytes."""
+from entressala_release import START, SITE, extend
 import hashlib
 import os
 import re
@@ -6,7 +7,7 @@ import time
 from dataclasses import dataclass
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 CUTOFF = "2026-12-10"
 TEMPLATE = 'name="entressala-template" content="entressala-editorial-template-v1"'
@@ -30,7 +31,7 @@ def latest_edition(repo):
         raise ValueError("Nenhuma edicao digital encontrada")
     return dates[-1]
 
-def targets_for(repo, day):
+def targets_for(repo, day, *, strict=False):
     root = repo / "edicoes" / day
     index = root / "index.html"
     content = index.read_text(encoding="utf-8")
@@ -51,6 +52,9 @@ def targets_for(repo, day):
     for p in articles:
         marks = ("ENTRESSALA", TEMPLATE) if cor10 and p in primary else ("ENTRESSALA",)
         targets.append(Target(prefix+"materias/"+p.parent.name+"/", p, marks, cor10))
+    phase = None
+    if day >= START or strict:
+        phase = extend(repo, day, targets)
     # Fail immediately if the checked-out edition itself violates the contract.
     for target in targets:
         if not target.path.is_file():
@@ -58,14 +62,17 @@ def targets_for(repo, day):
         err = validate(target, 200, target.path.read_bytes())
         if err:
             raise ValueError("Contrato local invalido: " + target.route + ": " + err)
-    return ("COR10" if cor10 else "LEGADO"), targets
+    return ("COR10-" + phase if phase else "COR10" if cor10 else "LEGADO"), targets
+
+def limit(target):
+    return 16 * 1024 * 1024 if target.path.suffix.lower() in {".jpg",".jpeg",".png",".webp",".avif"} else MAX_BYTES
 
 def validate(target, status, body):
     if status != 200:
         return "HTTP " + str(status)
-    if len(body) > MAX_BYTES:
+    if len(body) > limit(target):
         return "Resposta acima do limite de verificacao"
-    data = body.decode("utf-8", "replace")
+    data = body.decode("utf-8", "replace") if target.markers or target.route.endswith("/") else ""
     for expected in target.markers:
         if expected.lower() not in data.lower():
             return "texto esperado ausente (" + expected + ")"
@@ -78,34 +85,56 @@ def validate(target, status, body):
             return "SHA-256 remoto difere do arquivo aprovado no commit"
     return None
 
-def main():
-    repo = Path(".")
+def canonical_preview(source, destination):
+    return (re.fullmatch(re.escape(SITE)+r"/edicoes/20\d{2}-\d{2}-\d{2}/email-preview\.html", source)
+            is not None and destination == source.removesuffix(".html"))
+
+
+class SiteRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if canonical_preview(req.full_url, newurl):
+            return super().redirect_request(req, fp, code, msg, headers, newurl)
+        return None
+
+
+def main(repo=Path("."), *, strict=False):
     day = latest_edition(repo)
-    layout, targets = targets_for(repo, day)
+    layout, targets = targets_for(repo, day, strict=strict)
     base = os.environ["BASE_URL"].rstrip("/")
-    failures = []
-    for attempt in range(1, 11):
+    if base != SITE:
+        raise ValueError("Origem de producao incorreta")
+    client = build_opener(SiteRedirect())
+    attempts = 2 if strict else 10
+    for attempt in range(1, attempts + 1):
         failures = []
         for target in targets:
             try:
                 req = Request(base+target.route, headers={
                     "User-Agent": "ENTRESSALA-public-smoke/1.1", "Cache-Control": "no-cache",
                     "Accept-Encoding": "identity"})
-                with urlopen(req, timeout=18) as response:
-                    error = validate(target, response.status, response.read(MAX_BYTES+1))
+                with client.open(req, timeout=18) as response:
+                    error = validate(target, response.status, response.read(limit(target)+1))
+                    if response.geturl() != base+target.route:
+                        if not canonical_preview(base+target.route, response.geturl()):
+                            error = "Redirecionamento inesperado"
+                        elif not error:
+                            print("PREVIEW_CANONICAL", response.geturl(), "SHA256_OK")
+                    if target.route.endswith("/") and "noindex" in response.headers.get("X-Robots-Tag","").lower():
+                        error = "NOINDEX no cabecalho"
                 if error:
                     failures.append(target.route+": "+error)
             except (HTTPError, URLError, TimeoutError, OSError) as exc:
                 failures.append(target.route+": "+type(exc).__name__+": "+str(exc)[:170])
         if not failures:
             break
-        print(f"Tentativa {attempt}/10: {len(failures)} paginas ainda sem confirmacao:", *failures, sep="\n", flush=True)
-        if attempt < 10:
+        print(f"Tentativa {attempt}/{attempts}: {len(failures)} paginas ainda sem confirmacao:", *failures, sep="\n", flush=True)
+        if attempt < attempts:
             time.sleep(20)
+    label = "ISOLATED_TEST" if strict else "PRODUCTION_SMOKE"
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a", encoding="utf-8") as f:
-            f.write(f"## ENTRESSALA — Site publico\nEdicao: **{day}** — {len(targets)} URLs conferidas.\n\n")
+            f.write(f"## ENTRESSALA — Site publico {label}\nEdicao: **{day}** — {len(targets)} URLs conferidas.\n\n")
             f.write(f"Template: **{layout}** · Commit: {os.environ.get('GITHUB_SHA', 'local')}\n\n")
             f.write(("**SUCESSO**" if not failures else "**FALHA**")+"\n\n")
             for target in targets:
@@ -114,7 +143,7 @@ def main():
                 f.write("\n"+"\n".join(failures)+"\n")
     if failures:
         raise SystemExit("Site nao passou no teste publico: "+"; ".join(failures))
-    print("CONFIRMADO: HTTP 200 + marca correta + sem noindex em", len(targets), "rotas para", day,
+    print(label, "CONFIRMADO: HTTP 200 + marca correta + sem noindex em", len(targets), "rotas para", day,
           "| template", layout, "| commit", os.environ.get("GITHUB_SHA", "local"))
 
 if __name__ == "__main__":

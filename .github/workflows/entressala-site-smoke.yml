@@ -9,8 +9,11 @@ on:
       - '.github/workflows/entressala-site-smoke.yml'
       - '.github/scripts/entressala_site_smoke.py'
       - '.github/scripts/test_entressala_site_smoke.py'
+      - '.github/scripts/entressala_release.py'
+      - '.github/scripts/test_entressala_release.py'
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: entressala-site-smoke
   cancel-in-progress: true
@@ -20,7 +23,11 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
       - name: Testar HTTP e conteudo do site de producao apos deploy
         env:
+          GH_TOKEN: ${{ github.token }}
           BASE_URL: https://primeira-fila-revista.pages.dev
         run: python .github/scripts/entressala_site_smoke.py
