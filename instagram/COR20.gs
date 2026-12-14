@@ -1,6 +1,6 @@
 // ENTRESSALA COR20. All times on the wire are UTC. Calendar boundaries use Sao Paulo.
 const COR20 = {
-  version:'3.3-COR20.1', key:'ENTRESSALA_COR20_',
+  version:'3.3-COR20.2', key:'ENTRESSALA_COR20_',
   fields:'id channelId text status dueAt createdAt sentAt externalLink',
   jobs:[['entressalaCor20Recuperar',19,32],['entressalaCor20Conferir',19,53]]
 };
@@ -66,9 +66,16 @@ function cor20Canal_() {
 }
 function cor20Rows_(day) {
   const c=cor20Canal_();
-  // Covers the previous 72 h plus all future dates, including scheduled records.
-  const start=new Date(Date.parse(day+'T00:00:00-03:00')-3*86400000).toISOString();
-  const filter=',filter:{channelIds:['+JSON.stringify(E_V3.CHANNEL)+'],startDate:'+JSON.stringify(start)+'}';
+  // A startDate alone returned zero for a known sent post on 13 Dec. Always set both.
+  // Cross-check against the channel with no date filter. This channel has prior deliveries.
+  const midnight=Date.parse(day+'T00:00:00-03:00');
+  const start=new Date(midnight-3*86400000).toISOString(), end=new Date(midnight+4*86400000).toISOString();
+  const base=',filter:{channelIds:['+JSON.stringify(E_V3.CHANNEL)+']';
+  const filter=base+',startDate:'+JSON.stringify(start)+',endDate:'+JSON.stringify(end)+'}';
+  const channel=cor20Graph_('query {posts(input:{'+c.input+base+'}},first:50){edges{node{'+
+    COR20.fields+'}}pageInfo{hasNextPage endCursor}}}').posts;
+  if (!channel || !Array.isArray(channel.edges) || !channel.edges.length ||
+      typeof channel.pageInfo?.hasNextPage!=='boolean') throw Error('BUFFER_HISTORICO_INDISPONIVEL');
   const rows=[],seen=new Set();
   let after='';
   for (let n=0;n<5;n++) {
@@ -81,7 +88,15 @@ function cor20Rows_(day) {
           !x.status || !cor20Date_(x.createdAt) || seen.has(x.id)) throw Error('BUFFER_LISTA_INVALIDA');
       seen.add(x.id); rows.push(x);
     });
-    if (r.pageInfo.hasNextPage===false) return {rows:rows,paused:c.paused};
+    if (r.pageInfo.hasNextPage===false) {
+      for (const edge of channel.edges) {
+        const x=edge.node;
+        if (!x || !cor20Id_(x.id) || x.channelId!==E_V3.CHANNEL || typeof x.text!=='string' ||
+            !x.status || !cor20Date_(x.createdAt)) throw Error('BUFFER_LISTA_INVALIDA');
+        if (!seen.has(x.id)) { rows.push(x); seen.add(x.id); }
+      }
+      return {rows:rows,paused:c.paused};
+    }
     if (r.pageInfo.hasNextPage!==true || !r.pageInfo.endCursor) break;
     after=',after:'+JSON.stringify(r.pageInfo.endCursor);
   }
@@ -216,8 +231,9 @@ function cor20Fail_(day,p,err,last) {
   try { if (p) buffer=cor20Local_(p,eV3Props_()).id||''; } catch (_) {}
   const info='COR20 '+day+' '+id+' '+code+' Buffer '+(buffer||'sem ID confirmado');
   Logger.log(info);
-  if (last || /AUTENTICACAO|CREDENCIAL|CONFLITO|REJECTED|RECUSADA|DIVERGENTE|PAUSADO|QA_BLOQUEADO|SEM_CANAL/.test(code)) {
-    const advice=/CREDENCIAL|AUTENTICACAO|CANAL|PAUSADO/.test(code)?'Conferir conexão e permissões do canal.':
+  if (last || /VERIFICAR_GATILHOS|AUTENTICACAO|CREDENCIAL|CONFLITO|REJECTED|RECUSADA|DIVERGENTE|PAUSADO|QA_BLOQUEADO|SEM_CANAL/.test(code)) {
+    const advice=/GATILHO/.test(code)?'Verificar os quatro acionadores e o fuso do projeto. Reparar somente o acionador ausente.':
+      /CREDENCIAL|AUTENTICACAO|CANAL|PAUSADO/.test(code)?'Conferir conexão e permissões do canal.':
       /PAUTA|FILA|QA_|CANDIDATO/.test(code)?'Conferir fila, QA e arquivos do candidato.':
       /EMAIL/.test(code)?'Verificar permissão e cota do MailApp.':
       'Conferir Enviados, Fila, falhas do registro original e o link do Instagram.';
@@ -231,8 +247,14 @@ function cor20Run_(e,handler) {
   if (!e || !e.triggerUid) return entressalaCor20Diagnostico();
   if (!cor20Schedule_(e,handler)) return cor20Fail_(d,null,Error('GATILHO_NAO_IDENTIFICADO'),true);
   cor20Origin_='CLOCK/'+handler;
-  let p;
+  let p, degraded=false;
   try {
+    // A live authenticated tick can repair missing siblings. Never unpause or delete a trigger.
+    try {
+      const jobs=cor20Triggers_();
+      if (jobs.some(t=>t.n>1)) throw Error('GATILHO_DUPLICADO');
+      if (jobs.some(t=>!t.n) && pr.getProperty(E_V3.ENABLED)==='true') entressalaCor20Instalar();
+    } catch (_) { degraded=true; Logger.log('COR20 VERIFICAR_GATILHOS'); }
     p=cor20Candidate_(eV3Feed_(),d);
     const l=cor20Local_(p,pr);
     if (!l.v && !l.reserved && !l.slot && cor20Window_(d)) {
@@ -253,8 +275,8 @@ function cor20Run_(e,handler) {
       Utilities.sleep(ms);
       v=cor20Reconcile_(p);
     }
-    if (last && cor20Triggers_().some(j=>j.n!==1)) throw Error('VERIFICAR_GATILHOS');
     if (v.state==='REJECTED' || (last && v.state!=='CONFIRMED')) throw Error(v.state);
+    if (degraded || (last && cor20Triggers_().some(j=>j.n!==1))) throw Error('VERIFICAR_GATILHOS');
     return v;
   } catch (err) { return cor20Fail_(d,p,err,last); }
   finally { cor20Origin_='SEM_ORIGEM'; }
