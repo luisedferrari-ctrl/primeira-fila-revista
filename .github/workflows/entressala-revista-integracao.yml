@@ -1,0 +1,62 @@
+name: ENTRESSALA - Revista integracao isolada
+on:
+  push:
+    branches: ['qa/entressala-continuidade-20261211']
+    paths:
+      - '.github/workflows/entressala-revista-integracao.yml'
+      - '.github/scripts/*.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: a022f3af655cf339e4ad3f74d74dabbb77b96907
+          path: readonly
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          ref: 2c6050d33191b1e9416e8161f4cfacc530dd4a41
+          path: a01
+          persist-credentials: false
+          sparse-checkout: .github/workflows
+      - run: python -m pip install playwright==1.51.0 pillow PyYAML
+      - name: Regressao e leitura da edicao arquivada
+        env:
+          PYTHONPATH: .github/scripts:controle/cor05
+        run: |
+          python -m unittest discover -s controle/cor05 -q
+          (cd readonly && PYTHONPATH=../.github/scripts:../controle/cor05 python -m unittest discover -s ../.github/scripts -q)
+      - name: Prova completa no site, sem deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_URL: https://primeira-fila-revista.pages.dev
+        run: |
+          PYTHONPATH=.github/scripts python -c 'from entressala_site_smoke import main, Path; main(Path("readonly"), strict=True)'
+      - run: python -m playwright install --with-deps chromium
+        if: ${{ !cancelled() }}
+      - name: Sete casos sinteticos de email
+        if: ${{ !cancelled() }}
+        run: python qa/continuidade/test_email_qa.py
+      - name: Leitura visual A01 em copia local
+        if: ${{ !cancelled() }}
+        run: |
+          python - <<'PY'
+          import json, pathlib, subprocess, yaml
+          p = pathlib.Path("a01/.github/workflows/entressala-visual-qa.yml")
+          steps = yaml.safe_load(p.read_text())["jobs"]["browser"]["steps"]
+          block, = [s["run"] for s in steps if s.get("name") == "Render and verify"]
+          d = pathlib.Path("readonly")
+          run = subprocess.run(["bash","-eo","pipefail","-c",block],cwd=d,stdout=subprocess.DEVNULL)
+          data = json.loads((d/"qa-results/report.json").read_bytes())
+          print("A01 ISOLATED",data["edition"],data["verdict"],len(data["checks"]),data["failures"][:8])
+          run.check_returncode()
+          PY
