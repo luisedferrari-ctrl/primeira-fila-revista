@@ -7,7 +7,7 @@ conditions = [s['name'].split()[0] for s in steps if s.get('if')=="steps.scope.o
 assert conditions == ['Exigir','Renderizar','Gravar']
 today=datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo')).date().isoformat()
 pilot='entressala-piloto-2026-11'
-def check(event='push', changed='code', day=False, wrong=False, branch=pilot, expected=False):
+def check(event='push', changed='code', day=False, wrong=False, branch=pilot, expected=False, blocked=False):
     with tempfile.TemporaryDirectory() as td:
         d=pathlib.Path(td)
         def git(*args):
@@ -34,7 +34,13 @@ def check(event='push', changed='code', day=False, wrong=False, branch=pilot, ex
         out.touch()
         env=dict(os.environ,BEFORE=before if not wrong else '0'*40,GITHUB_EVENT_NAME=event,
                  GITHUB_REF_NAME=branch,GITHUB_SHA=git('rev-parse','HEAD'),GITHUB_OUTPUT=str(out))
-        subprocess.run(['bash','-e','-o','pipefail','-c',script],cwd=td,env=env,check=True)
+        if branch=='main':
+            subprocess.run(['git','clone','-q','--local',td,str(d/'canonical-source')],check=True)
+        result=subprocess.run(['bash','-e','-o','pipefail','-c',script],cwd=td,env=env,capture_output=True,text=True)
+        if blocked:
+            assert result.returncode != 0 and "MAIN_SYNC_BLOCKED" in result.stdout
+        else:
+            result.check_returncode()
         assert out.read_text()==('qa_only=true\n' if expected else '')
 check(expected=True)
 check(day=True)
@@ -43,5 +49,5 @@ check(changed='both')
 check(event='schedule')
 check(event='workflow_dispatch')
 check(wrong=True)
-check(branch='main')
+check(branch='main',blocked=True)  # mixed code and workflow, never a sync-only pass
 print('PASS 8/8 maintenance scope cases')

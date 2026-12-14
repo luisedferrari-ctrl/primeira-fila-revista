@@ -57,8 +57,38 @@ class Triggers(unittest.TestCase):
             out=Path(tmp)/"output"
             env={"GITHUB_EVENT_NAME":"push","GITHUB_REF_NAME":"main",
                  "GITHUB_OUTPUT":str(out),"PATH":os.environ["PATH"]}
-            subprocess.run(["bash","-eo","pipefail","-c",scope],check=True,cwd=tmp,env=env)
+            checkout=Path(tmp)/"canonical-source"
+            checkout.mkdir()
+            def local(*args):
+                return subprocess.check_output(["git",*args],cwd=checkout,text=True,stderr=subprocess.STDOUT).strip()
+            local("init","-b","main")
+            local("config","user.name","Isolated QA")
+            local("config","user.email","qa@example.invalid")
+            local("commit","--allow-empty","-m","ISOLATED_TEST baseline")
+            env["BEFORE"]=local("rev-parse","HEAD")
+            wf=checkout/".github/workflows/entressala-imagens.yml"
+            wf.parent.mkdir(parents=True)
+            shutil.copyfile(WORKFLOW,wf)
+            local("add",".")
+            local("commit","-m","ISOLATED_TEST sync")
+            env["GITHUB_SHA"]=local("rev-parse","HEAD")
+            def run():
+                return subprocess.run(["bash","-eo","pipefail","-c",scope],cwd=tmp,env=env,capture_output=True,text=True)
+            self.assertEqual(run().returncode,0)
             self.assertEqual(out.read_text().strip(),"qa_only=true")
+            out.unlink()
+            current=env["GITHUB_SHA"]
+            env["GITHUB_SHA"]="a"*40
+            self.assertNotEqual(run().returncode,0)
+            self.assertFalse(out.exists())
+            env["BEFORE"]=current
+            wf.write_text("changed")
+            (checkout/"other").write_text("mixed")
+            local("add",".")
+            local("commit","-m","ISOLATED_TEST mixed")
+            env["GITHUB_SHA"]=local("rev-parse","HEAD")
+            self.assertNotEqual(run().returncode,0)
+            self.assertFalse(out.exists())
         for proc in ("python instagram/pipeline_preflight.py","python instagram/render_social.py","git push origin HEAD:"):
             step,=[s for s in STEPS if proc in s.get("run","")]
             self.assertEqual(step["if"],"steps.scope.outputs.qa_only != 'true'")

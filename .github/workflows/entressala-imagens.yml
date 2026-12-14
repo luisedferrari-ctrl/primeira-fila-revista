@@ -59,6 +59,7 @@ jobs:
         with:
           ref: main
           path: canonical-source
+          fetch-depth: 2
           persist-credentials: false
           sparse-checkout: edicoes
       - name: Python
@@ -90,6 +91,19 @@ jobs:
         run: |
           # main carries the workflow only. Its sync must not render the pilot queue.
           if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_NAME" == main ]]; then
+            # Require the exact one-file sync at the expected commit. Never treat a
+            # mixed push, a stale checkout or an incomplete diff as a maintenance pass.
+            current=$(git -C canonical-source rev-parse HEAD)
+            previous=$(git -C canonical-source rev-parse HEAD^)
+            if [[ "$current" != "$GITHUB_SHA" || "$previous" != "$BEFORE" ]]; then
+              echo '::error::MAIN_SYNC_BLOCKED - revisao inesperada'
+              exit 1
+            fi
+            files=$(git -C canonical-source diff --name-only --no-renames "$BEFORE" HEAD)
+            if [[ "$files" != .github/workflows/entressala-imagens.yml ]]; then
+              echo '::error::MAIN_SYNC_BLOCKED - alteracoes fora do workflow'
+              exit 1
+            fi
             echo 'qa_only=true' >> "$GITHUB_OUTPUT"
             echo 'QA_ONLY - sincronizacao da main sem render ou publicacao.'
             exit 0
