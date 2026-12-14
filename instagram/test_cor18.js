@@ -5,7 +5,8 @@ const feed={brand:'ENTRESSALA',channel:'@entressala_',posts:[post]};
 const triggers=['publisher'];
 const props={enabled:'true',BUFFER_API_KEY:'fixture',ENTRESSALA_V3_DIA_20261214:'unused','ENTRESSALA_V3_DIA_2026-12-14':'TENTATIVA test POST TEST',p_TEST:'ID abc STATUS sent DUE none'};
 const logs=[];
-const env={E_V3:{ENABLED:'enabled',KEY_PREFIX:'p_',HANDLER:'publisher'},Logger:{log:x=>logs.push(x)},
+// Isolate legacy checks. The integrated observer runs in test_cor20.js.
+const env={cor20Observar_:()=>{},E_V3:{ENABLED:'enabled',KEY_PREFIX:'p_',HANDLER:'publisher'},Logger:{log:x=>logs.push(x)},
   eV3Hoje_:()=>day,eV3Props_:()=>({getProperty:k=>props[k]}),eV3Feed_:()=>{if(!online)throw Error();return feed},
   ScriptApp:{getProjectTriggers:()=>triggers.map(n=>({getHandlerFunction:()=>n})),newTrigger:n=>({
     timeBased(){return this},atHour(h){assert.equal(h,20);return this},nearMinute(m){assert.equal(m,45);return this},
@@ -47,7 +48,7 @@ check('no secret in logs',()=>assert.ok(!logs.join('').includes('fixture')));
 console.log('COR18_OK '+n);
 
 // Exercise the real daily selection and reservation logic, with no external APIs.
-const publisher={Logger:{log:()=>{}}, LockService:{getScriptLock:()=>({waitLock(){},releaseLock(){}})}};
+const publisher={cor20Antes_:()=>null,Logger:{log:()=>{}}, LockService:{getScriptLock:()=>({waitLock(){},releaseLock(){}})}};
 vm.runInNewContext(fs.readFileSync('instagram/ENTRESSALA_Publicador_V3.gs','utf8'),publisher);
 const store=new Map([['ENTRESSALA_V3_ENABLED','true']]);
 let calls=0, visits=0, warnings=0, queue=[];
@@ -62,7 +63,7 @@ publisher.eV3Buffer_=query=>{
 };
 publisher.eV3ValidarPacote_=p=>{if(p.editorial_qa.status!=='APPROVED')throw Error('QA pending')};
 day='2026-12-12';
-publisher.entressalaV3RotinaDiaria();
+publisher.eV3Ciclo_();
 assert.equal(visits,0);
 for (day of ['2026-12-13','2026-12-14','2026-12-15','2026-12-16','2026-12-17','2026-12-18','2026-12-19','2026-12-25']){
   const id='TEST-'+day;
@@ -74,16 +75,16 @@ for (day of ['2026-12-13','2026-12-14','2026-12-15','2026-12-16','2026-12-17','2
     credits_document:'https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/'+id+'/CREDITOS.md'};
   const before=calls;
   queue=[p,{...p,id:'DUP'}];
-  publisher.entressalaV3RotinaDiaria();
+  publisher.eV3Ciclo_();
   queue=[{...p,publish_local_date:'2026-12-11'}];
-  publisher.entressalaV3RotinaDiaria();
+  publisher.eV3Ciclo_();
   queue=[{...p,editorial_qa:{status:'PENDING_REVIEW'}}];
-  assert.throws(publisher.entressalaV3RotinaDiaria,/QA pending/);
+  assert.throws(publisher.eV3Ciclo_,/QA pending/);
   assert.equal(calls,before);
   assert.equal(store.has('ENTRESSALA_V3_DIA_'+day),false);
   queue=[p];
-  publisher.entressalaV3RotinaDiaria();
-  publisher.entressalaV3RotinaDiaria();
+  publisher.eV3Ciclo_();
+  publisher.eV3Ciclo_();
   assert.equal(calls,before+1);
 }
 assert.equal(warnings,24);

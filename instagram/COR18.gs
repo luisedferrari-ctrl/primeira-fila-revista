@@ -40,13 +40,16 @@ function cor18Audit_() {
           ed.publicUrl!=='https://primeira-fila-revista.pages.dev/edicoes/'+d+'/') issues.push('REVISTA_SEM_MARCO_PUBLICADO');
     } catch (_) { issues.push('REVISTA_NAO_VERIFICADA'); }
   }
+  // COR20: observador independente, somente leituras do Buffer. Sem criação ou reparo.
+  try { cor20Observar_(day,feed,issues); }
+  catch (e) { issues.push('PROVA_REMOTA_INDISPONIVEL'); }
   return {day:day,issues:issues};
 }
 
 function entressalaCor18Vigiar() {
   const result = cor18Audit_();
   Logger.log('COR18 '+JSON.stringify(result));
-  if (result.issues.length) throw new Error('COR18 '+result.day+' '+result.issues.join(',')+' - conferir registros, nunca reenviar automaticamente.');
+  if (result.issues.length) throw new Error('COR18 '+result.day+' '+result.issues.join(',')+' - verificar o registro original e o link no Buffer. Não recriar.');
 }
 
 function entressalaCor18Diagnostico() {
