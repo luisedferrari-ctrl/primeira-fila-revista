@@ -146,7 +146,17 @@ class ScheduleTests(unittest.TestCase):
 class WorkflowWiringTests(unittest.TestCase):
     def test_workflow_keeps_gate_order_and_failure_semantics(self):
         yml = (Path(__file__).resolve().parents[1] / '.github/workflows/entressala-imagens.yml').read_text()
-        self.assertIn("cron: '27 15 * * *'", yml)
+        self.assertNotRegex(yml, r"(?m)^\s*(?:-\s*)?(schedule|cron)\s*:")
+        self.assertIn("  workflow_dispatch:", yml)
+        self.assertIn("  push:", yml)
+        self.assertIn("'instagram/fila-editorial.json'", yml)
+        self.assertIn("'instagram/contingencia/*.json'", yml)
+        self.assertIn("python3 instagram/render_schedule_guard.py", yml)
+        guard = yml.split("id: schedule_guard", 1)[1].split("      - name:", 1)[0]
+        self.assertIn("SCHEDULE_BLOCKED", guard)
+        self.assertIn("exit 1", guard)
+        self.assertIn('if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_NAME" == main ]]; then', yml)
+        self.assertEqual(yml.count("if: steps.scope.outputs.qa_only != 'true'"), 3)
         self.assertIn("if: github.event_name == 'schedule'", yml)
         self.assertIn('actions: read', yml)
         self.assertNotIn('continue-on-error:', yml)

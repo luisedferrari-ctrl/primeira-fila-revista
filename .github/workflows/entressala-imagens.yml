@@ -20,8 +20,7 @@ on:
       - 'instagram/test_editorial_origin.py'
       - 'instagram/press_rights.py'
       - 'instagram/test_press_rights.py'
-  schedule:
-    - cron: '27 15 * * *' # fallback existente, 12:27 BRT
+  # A ponte de 12h27 BRT solicita COR16 por push somente se necessario.
 permissions:
   contents: write
   actions: read # metadata do proprio run; sem permissao de despacho ou rerun
@@ -39,13 +38,16 @@ jobs:
           ref: entressala-piloto-2026-11
           persist-credentials: true
           fetch-depth: 2
-      - name: Validar horario e identidade do agendamento nativo
+      - name: Bloquear agendamento nativo residual (COR19)
         id: schedule_guard
         if: github.event_name == 'schedule'
         env:
           NATIVE_CRON: ${{ github.event.schedule }}
           GH_TOKEN: ${{ github.token }}
-        run: python3 instagram/render_schedule_guard.py
+        run: |
+          python3 instagram/render_schedule_guard.py
+          echo '::error::SCHEDULE_BLOCKED - relogio nativo desativado. Usar o push da fila ou COR16.'
+          exit 1
       - name: Validar sinal COR16 antes do preflight
         if: github.event_name == 'push' && github.ref_name == 'entressala-piloto-2026-11'
         env:
@@ -57,6 +59,7 @@ jobs:
         with:
           ref: main
           path: canonical-source
+          fetch-depth: 2
           persist-credentials: false
           sparse-checkout: edicoes
       - name: Python
@@ -86,6 +89,25 @@ jobs:
           BEFORE: ${{ github.event.before }}
         shell: bash
         run: |
+          # main carries the workflow only. Its sync must not render the pilot queue.
+          if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_NAME" == main ]]; then
+            # Require the exact one-file sync at the expected commit. Never treat a
+            # mixed push, a stale checkout or an incomplete diff as a maintenance pass.
+            current=$(git -C canonical-source rev-parse HEAD)
+            previous=$(git -C canonical-source rev-parse HEAD^)
+            if [[ "$current" != "$GITHUB_SHA" || "$previous" != "$BEFORE" ]]; then
+              echo '::error::MAIN_SYNC_BLOCKED - revisao inesperada'
+              exit 1
+            fi
+            files=$(git -C canonical-source diff --name-only --no-renames "$BEFORE" HEAD)
+            if [[ "$files" != .github/workflows/entressala-imagens.yml ]]; then
+              echo '::error::MAIN_SYNC_BLOCKED - alteracoes fora do workflow'
+              exit 1
+            fi
+            echo 'qa_only=true' >> "$GITHUB_OUTPUT"
+            echo 'QA_ONLY - sincronizacao da main sem render ou publicacao.'
+            exit 0
+          fi
           # A narrowly identified maintenance push is never delivery evidence.
           if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_NAME" == entressala-piloto-2026-11 &&
                 "$(git rev-parse HEAD)" == "$GITHUB_SHA" && "$(git rev-parse HEAD^)" == "$BEFORE" ]] &&
@@ -129,7 +151,7 @@ jobs:
           SCHEDULE_GUARD: ${{ steps.schedule_guard.outcome }}
         run: |
           if [[ "$SCHEDULE_GUARD" == failure ]]; then
-            echo "## ENTRESSALA SCHEDULE_BLOCKED $RESULT - agendamento invalido ou metadados indisponiveis; sem preflight, render ou publicacao; sem credito COR06" >> "$GITHUB_STEP_SUMMARY"
+            echo "## ENTRESSALA SCHEDULE_BLOCKED $RESULT - agendamento desativado ou metadados indisponiveis; sem preflight, render ou publicacao; sem credito COR06" >> "$GITHUB_STEP_SUMMARY"
             exit 0 # Somente o resumo; a etapa anterior continua com falha.
           fi
           if [[ "$QA_ONLY" == true ]]; then
