@@ -1,0 +1,58 @@
+name: ENTRESSALA - COR16 recuperacao isolada
+on:
+  push:
+    branches: ['qa/entressala-continuidade-20261211']
+    paths:
+      - '.github/workflows/entressala-cor16-recovery-qa.yml'
+      - 'qa/continuidade/test_cor16_recovery.py'
+      - 'instagram/test_render_schedule_guard.py'
+      - '.github/workflows/entressala-imagens.yml'
+permissions:
+  contents: read
+jobs:
+  isolated:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: f83253a255cda0ed0bd3e302c418762f68e96fba
+          path: pilot
+          persist-credentials: false
+          sparse-checkout: |
+            instagram
+            .github/workflows
+      - uses: actions/checkout@v4
+        with:
+          ref: 5ac40a0c7ab241134af2b04126c0c8e75309b4bb
+          path: history
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /instagram/fila-editorial.json
+            /instagram/image-history.json
+      - uses: actions/checkout@v4
+        with:
+          ref: 672036e93f99c7524dcb7016b21f050ba91a05b2
+          path: pilot/canonical-source
+          persist-credentials: false
+          sparse-checkout: edicoes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check pillow requests PyYAML
+      - name: Sobrepor os dois arquivos candidatos na copia isolada
+        run: |
+          cp .github/workflows/entressala-imagens.yml pilot/.github/workflows/entressala-imagens.yml
+          cp instagram/test_render_schedule_guard.py pilot/instagram/test_render_schedule_guard.py
+          sha256sum pilot/.github/workflows/entressala-imagens.yml pilot/instagram/test_render_schedule_guard.py
+      - name: Regressao completa com origem historica fixa
+        working-directory: pilot
+        env:
+          ENTRESSALA_BRIDGE_PINNED_QA: '1'
+        run: python -m unittest discover -s instagram -p 'test_*.py' -q
+      - name: Falha de rede, sinal COR16, render, concorrencia e idempotencia sem envio
+        run: python qa/continuidade/test_cor16_recovery.py pilot history pilot/canonical-source
