@@ -37,6 +37,7 @@ function attempt(f,label,update,pass,opts={}) {
     LockService:{getScriptLock:()=>({waitLock(){assert(!locked);locked=true;},releaseLock(){locked=false;}})},
     Logger:{log(){}}
   };
+  ctx.cor20Antes_=()=>null; // Fake only the new remote preflight. See test_cor20.js.
   vm.createContext(ctx);
   vm.runInContext(source,ctx);
   ctx.eV3Hoje_=()=>day;

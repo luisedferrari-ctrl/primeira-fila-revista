@@ -30,6 +30,7 @@ function test(name, opts={}, expected=1){
       return {getResponseCode:()=>status,getHeaders:()=>({'Content-Type':k==='image'?'image/jpeg':'text/plain','Retry-After':opts.hint}),
         getContent:()=>Array.from(new Int8Array(k==='image'?im:md)),getContentText:()=>JSON.stringify(pkg)};
     }}};
+  ctx.cor20Antes_=()=>null; // Fake only the new remote preflight. See test_cor20.js.
   vm.createContext(ctx);vm.runInContext(code,ctx);
   const enabled=vm.runInContext('E_V3.ENABLED',ctx);props.set(enabled,'true');
   ctx.eV3Hoje_=()=>opts.rollover&&hits.queue>1?'2026-12-04':day;
@@ -39,7 +40,7 @@ function test(name, opts={}, expected=1){
   if (opts.url) {
     assert.throws(()=>ctx.eV3GetSeguro_(opts.url),/origem/);
   } else {
-    const action=()=>ctx.entressalaV3RotinaDiaria();
+    const action=()=>ctx.eV3Ciclo_();
     if(opts.ambiguous){assert.throws(action,/timeout/);action();}
     else if(opts.none||opts.busy||opts.reserved){
       if(opts.reserved)props.set('ENTRESSALA_V3_DIA_'+day,'RESERVED');

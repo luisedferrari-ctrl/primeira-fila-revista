@@ -1,14 +1,5 @@
-/**
- * ENTRESSALA — Publicador Instagram V3 (projeto separado do distribuidor de e-mail)
- * 1) Primeiro execute entressalaV3Diagnostico.
- * 2) Execute entressalaV3PublicarHoje UMA VEZ, ainda em 17/11/2026.
- * 3) Execute entressalaV3AgendarSegundo UMA VEZ (para 18/11/2026, 19h BRT).
- * 4) Execute entressalaV3InstalarRotina SEM DATA DE FIM.
- *
- * Imagens e legendas: manifesto auditável no GitHub, somente fotos reais com direitos.
- * Secret BUFFER_API_KEY deve continuar em Script Properties. Não o cole no código.
- * Nunca execute este arquivo no projeto de distribuição da revista por e-mail.
- */
+// ENTRESSALA V3.3. Instalar com COR18.gs e COR20.gs apenas no Publicador Instagram.
+// A chave do Buffer fica nas propriedades. As duas rotinas de lançamento são históricas.
 const E_V3 = {
   TZ: 'America/Sao_Paulo',
   BUFFER: 'https://api.buffer.com',
@@ -79,8 +70,8 @@ function eV3ReconciliarLeitura_(post, day) {
   Logger.log('COR15 GET reconciliado ' + day + ' retries=' + E_V3_COR15.retries);
 }
 
-function eV3Feed_() {
-  const url = E_V3.FEED + '?cache=' + Math.floor(Date.now() / 60000);
+function eV3Feed_(fresh) {
+  const url = E_V3.FEED + '?cache=' + (fresh===true ? Date.now() : Math.floor(Date.now() / 60000));
   const r = eV3GetSeguro_(url);
   if (r.getResponseCode() !== 200) throw new Error('Manifesto não disponível (' + r.getResponseCode() + '). Execute antes o renderizador do GitHub Actions.');
   const data = JSON.parse(r.getContentText('UTF-8'));
@@ -93,7 +84,7 @@ function eV3Encontrar_(id) {
   return p;
 }
 function eV3VerificarMidias_(post) {
-  if (!post.approved || !post.eligibleForScheduling || post.assetsReady!==true) throw new Error('Post não autorizado ou imagens não renderizadas: ' + post.id);
+  if (post.approved!==true || post.eligibleForScheduling!==true || post.assetsReady!==true) throw new Error('Post não autorizado ou imagens não renderizadas: ' + post.id);
   if (!post.verified_at || !post.publish_local_date || !post.valid_through_local_date || !post.factual_sources?.length) throw new Error('Sem fontes, prazo ou revisão: ' + post.id);
   if (post.publish_local_date >= '2026-11-19') {
     const edition=String(post.source_edition_id || '');
@@ -136,30 +127,13 @@ function eV3ConferirImagem_(url) {
     throw new Error('A URL não retornou uma imagem (Content-Type: ' + contentType + '): ' + url);
   }
 }
-function entressalaV3Diagnostico() {
-  eV3Token_();
-  const data=eV3Feed_();
-  const launch=data.posts.filter(p=>p.id===E_V3.LAUNCH)[0];
-  if (!launch) throw new Error('O primeiro post ainda não foi renderizado.');
-  eV3VerificarMidias_(launch);
-  launch.images.forEach(eV3ConferirImagem_);
-  Logger.log('OK: BUFFER_API_KEY presente, canal '+E_V3.CHANNEL+', '+launch.images.length+' fotos reais publicamente disponíveis. NENHUM POST PUBLICADO NESTE TESTE.');
-  return {postId:launch.id, images:launch.images.length, note:'DIAGNOSTICO APENAS — não publica'};
-}
+function entressalaV3Diagnostico() { return entressalaCor20Diagnostico(); }
 function eV3Buffer_(q) {
-  const resp=UrlFetchApp.fetch(E_V3.BUFFER, {
-    method:'post',
-    contentType:'application/json',
-    payload:JSON.stringify({query:q}),
-    headers:{Authorization:'Bearer '+eV3Token_()},
-    muteHttpExceptions:true
-  });
-  const raw=resp.getContentText('UTF-8');
-  if (resp.getResponseCode()!==200) throw new Error('Buffer HTTP '+resp.getResponseCode()+': '+raw.slice(0,380));
-  const j=JSON.parse(raw);
-  if (j.errors?.length) throw new Error('Buffer GraphQL: '+JSON.stringify(j.errors).slice(0,700));
-  const action=j.data?.createPost;
-  if (!action?.post?.id) throw new Error('Buffer recusou post: '+(action?.message||raw.slice(0,380)));
+  // Uma única mutação. Nunca registrar o corpo de erro, que pode conter dados privados.
+  const result=cor20Graph_(q, true);
+  const action=result.createPost;
+  if (!action || !action.post || !cor20Id_(action.post.id))
+    throw Error(action && action.message ? 'MUTACAO_RECUSADA' : 'ENVIO_INDETERMINADO');
   return action.post;
 }
 function eV3LegendaComCreditos_(post) {
@@ -245,6 +219,10 @@ function eV3CriarPost_(post, mode, dueAt, automaticLocalDate) {
       Logger.log('BLOQUEADO: já houve tentativa de envio deste post, verifique Buffer. '+props.getProperty(key));
       return {skipped:true, previous:props.getProperty(key)};
     }
+    if (dayKey) {
+      const existing=cor20Antes_(post,automaticLocalDate,props);
+      if (existing) return existing;
+    }
     // Marcar tentativas por ID e DATA ANTES da chamada: resposta incerta jamais causa envio duplicado.
     const attempt='TENTATIVA '+new Date().toISOString();
     props.setProperty(key,attempt);
@@ -261,7 +239,7 @@ function eV3CriarPost_(post, mode, dueAt, automaticLocalDate) {
       '}) { ... on PostActionSuccess { post { id status dueAt } } ... on MutationError { message } } }';
     const result=eV3Buffer_(query);
     eV3Props_().setProperty(key,'ID '+result.id+' STATUS '+(result.status||'indefinido')+' DUE '+(result.dueAt||'sem-horario'));
-    if (result.status === 'error') throw new Error('Buffer criou o registro, mas rejeitou a publicação. ID '+result.id+'. Verificar conexão do canal e recuperar o MESMO post no Buffer; não criar duplicata.');
+    if (/^(error|failed|rejected|canceled|cancelled)$/i.test(result.status)) throw new Error('Buffer criou o registro, mas rejeitou a publicação. ID '+result.id+'. Verificar conexão do canal e recuperar o MESMO post no Buffer; não criar duplicata.');
     Logger.log('BUFFER CONFIRMOU CRIACAO: '+JSON.stringify(result)+'; PUBLICACAO NO INSTAGRAM AINDA PRECISA SER VERIFICADA.');
     return result;
   } catch(e) {
@@ -278,25 +256,35 @@ function entressalaV3AgendarSegundo() {
   if (dia > '2026-11-18') throw new Error('Não agendar post sobre 20–22/11 depois da data planejada sem revalidar.');
   return eV3CriarPost_(eV3Encontrar_(E_V3.SECOND),'customScheduled','2026-11-18T22:00:00.000Z'); // 19h BRT
 }
-function entressalaV3RotinaDiaria() {
+function entressalaV3RotinaDiaria(e) { return cor20Run_(e,E_V3.HANDLER); }
+function eV3Ciclo_(expectedDay,expectedPost) {
   if (eV3Props_().getProperty(E_V3.ENABLED)!=='true') return;
   const date=eV3Hoje_();
-  const dow=new Date(date+'T12:00:00Z').getUTCDay(); // 1..5 = segunda..sexta
-  if (dow===0 || dow===6) return;
+  if (date==='2026-11-18' || (expectedDay && date!==expectedDay)) return;
+  if (date<'2026-12-13' && [0,6].includes(new Date(date+'T12:00:00Z').getUTCDay())) return;
   try {
-    const p=eV3Feed_().posts.filter(x=>x.publish_local_date===date && x.kind!=='lancamento' && x.id!==E_V3.SECOND && x.approved && x.eligibleForScheduling);
+    const p=eV3Feed_().posts.filter(x=>x.publish_local_date===date && x.kind!=='lancamento' && x.id!==E_V3.SECOND && x.approved===true && x.eligibleForScheduling===true);
     if (!p.length) { eV3Aviso_(date,'Sem pauta fotográfica verificada para hoje. Nenhum post inventado.'); return; }
     if (p.length > 1) { eV3Aviso_(date,'Mais de um candidato aprovado para a mesma data. Envio bloqueado.'); return; }
-    eV3CriarPost_(p[0],'shareNow',null,date);
-  } catch(e) { eV3Aviso_(date,e.message); throw e; }
+    if (expectedPost && JSON.stringify(p[0])!==JSON.stringify(expectedPost)) throw Error("CANDIDATO_OU_ROTINA_MUDOU");
+    return eV3CriarPost_(p[0],'shareNow',null,date);
+  } catch(e) { if (!expectedDay) eV3Aviso_(date,e.message); throw e; }
 }
 function entressalaV3InstalarRotina() {
   eV3Token_(); // evita instalar sem token
   const existing=ScriptApp.getProjectTriggers().filter(x=>x.getHandlerFunction()===E_V3.HANDLER);
-  existing.forEach(t=>ScriptApp.deleteTrigger(t));
-  ScriptApp.newTrigger(E_V3.HANDLER).timeBased().atHour(19).nearMinute(0).everyDays(1).inTimezone(E_V3.TZ).create();
+  if (existing.length>1) throw Error('GATILHO_PUBLICADOR');
+  if (!existing.length) ScriptApp.newTrigger(E_V3.HANDLER).timeBased().atHour(19).nearMinute(0).everyDays(1).inTimezone(E_V3.TZ).create();
   eV3Props_().setProperty(E_V3.ENABLED,'true');
-  Logger.log('Rotina instalada SEM DATA DE FIM. Executa diariamente por volta de 19h BRT, mas só publica segunda–sexta quando existe pauta aprovada. Gatilhos de outros projetos não foram alterados.');
+  Logger.log('Rotina instalada SEM DATA DE FIM. Executa diariamente por volta de 19h BRT, inclusive sábados, domingos e feriados, com uma única pauta aprovada por data. Gatilhos de outros projetos não foram alterados.');
+}
+function entressalaV3VerificarRotina() {
+  const info={ativo:eV3Props_().getProperty(E_V3.ENABLED)==='true',
+    quantidadeDeGatilhos:ScriptApp.getProjectTriggers().filter(t=>t.getHandlerFunction()===E_V3.HANDLER).length,
+    funcao:E_V3.HANDLER,fuso:E_V3.TZ,horarioAproximado:'19h',
+    diasDePublicacao:'segunda a domingo, inclusive feriados',dataDeEncerramento:'nenhuma'};
+  Logger.log(JSON.stringify(info));
+  return info;
 }
 function entressalaV3PausarRotina() {
   eV3Props_().setProperty(E_V3.ENABLED,'false');
@@ -317,7 +305,7 @@ function eV3Aviso_(date,message) {
 
 function entressalaV3AuditoriaSomenteLeitura() {
   const props=eV3Props_(), hoje=eV3Hoje_();
-  const r={versao:'3.2-2026-11-23',dataLocal:hoje,
+  const r={versao:'3.3-COR20',dataLocal:hoje,
     rotinaHabilitada:props.getProperty(E_V3.ENABLED)==='true',
     tokenBufferPresente:Boolean(props.getProperty('BUFFER_API_KEY')),
     quantidadeGatilhos:ScriptApp.getProjectTriggers().filter(t=>t.getHandlerFunction()===E_V3.HANDLER).length,
