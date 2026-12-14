@@ -40,6 +40,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BASE_URL: https://primeira-fila-revista.pages.dev
         run: |
+          echo "QA ISOLADO no checkout $(git -C readonly rev-parse HEAD)"
           PYTHONPATH=.github/scripts python -c 'from entressala_site_smoke import main, Path; main(Path("readonly"), strict=True)'
       - run: python -m playwright install --with-deps chromium
         if: ${{ !cancelled() }}

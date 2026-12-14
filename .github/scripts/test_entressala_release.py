@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 import entressala_release as rel
-from entressala_site_smoke import targets_for, validate
+from entressala_site_smoke import targets_for, validate, canonical_preview
 
 
 class ReleaseTest(unittest.TestCase):
@@ -23,7 +23,7 @@ class ReleaseTest(unittest.TestCase):
         self.visual = dict(id=self.uid, template_version=rel.TEMPLATE, email_units=dict(a=1,b=2,c=3))
         self.packet = dict(id=self.uid, channel="revista", cover_id="a")
         self.home = self.repo/"index.html"
-        self.home.write_text("ENTRESSALA /edicoes/"+self.day+"/")
+        self.home.write_text(f'<a href="/edicoes/{self.day}/">ENTRESSALA</a>')
         self.save(self.name, self.meta)
         self.save("email-preview.html", "preview")
         self.save("assets/x.jpg", "image")
@@ -74,6 +74,10 @@ class ReleaseTest(unittest.TestCase):
         self.assertEqual(len(targets),len(list(p for p in self.root.rglob("*") if p.is_file()))+1)
         self.assertTrue(all(validate(t,200,b"stale") for t in targets))
 
+    def test_comment_is_not_a_link(self):
+        self.home.write_text(f"ENTRESSALA <!-- /edicoes/{self.day}/ -->")
+        with self.assertRaisesRegex(ValueError,"HOME_LINK"): targets_for(self.repo,self.day)
+
     def test_old_home(self):
         self.home.write_text("ENTRESSALA /edicoes/2026-12-10/")
         with self.assertRaises(ValueError): targets_for(self.repo,self.day)
@@ -101,6 +105,15 @@ class ReleaseTest(unittest.TestCase):
     def test_wrong_id(self):
         self.save(self.name,dict(self.meta,id="EC-2026-12-10"))
         with self.assertRaisesRegex(ValueError,"EDITION"): self.check()
+
+    def test_preview_canonical(self):
+        url = self.meta["publicUrl"]+"email-preview"
+        self.assertTrue(canonical_preview(url+".html",url))
+        for wrong in [url+"?x",url+"/",url.replace("17","10"),url.replace("https:","http:"),
+                      url.replace(".dev/",".dev.invalid/"),self.meta["publicUrl"]]:
+            with self.subTest(wrong=wrong):
+                self.assertFalse(canonical_preview(url+".html",wrong))
+        self.assertFalse(canonical_preview(rel.SITE+"/index.html",rel.SITE+"/index"))
 
     def test_duplicate_key(self):
         with self.assertRaises(ValueError): rel.load(b'{"id":"A","id":"B"}')

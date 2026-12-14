@@ -1,6 +1,7 @@
 """Verify immutable editorial bytes and the separate production receipt. Read only."""
 import datetime as dt
 import hashlib
+from html.parser import HTMLParser
 import json
 import os
 import re
@@ -139,9 +140,22 @@ def inspect(repo, day, resolver=resolve):
     return phase, files
 
 
+class HomeLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs = set()
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.hrefs.add(dict(attrs).get("href"))
+
+
 def extend(repo, day, targets, resolver=resolve):
     phase, files = inspect(repo, day, resolver)
     prefix = "/edicoes/" + day + "/"
+    home = HomeLinks()
+    home.feed((repo/"index.html").read_text(encoding="utf-8"))
+    require(prefix in home.hrefs or SITE + prefix in home.hrefs, "HOME_LINK")
     target = type(targets[0])
     targets[0] = target("/", repo/"index.html", ("ENTRESSALA", prefix), True)
     known = {t.path for t in targets}

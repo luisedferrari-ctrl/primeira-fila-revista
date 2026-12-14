@@ -7,7 +7,7 @@ import time
 from dataclasses import dataclass
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 CUTOFF = "2026-12-10"
 TEMPLATE = 'name="entressala-template" content="entressala-editorial-template-v1"'
@@ -85,24 +85,40 @@ def validate(target, status, body):
             return "SHA-256 remoto difere do arquivo aprovado no commit"
     return None
 
+def canonical_preview(source, destination):
+    return (re.fullmatch(re.escape(SITE)+r"/edicoes/20\d{2}-\d{2}-\d{2}/email-preview\.html", source)
+            is not None and destination == source.removesuffix(".html"))
+
+
+class SiteRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if canonical_preview(req.full_url, newurl):
+            return super().redirect_request(req, fp, code, msg, headers, newurl)
+        return None
+
+
 def main(repo=Path("."), *, strict=False):
     day = latest_edition(repo)
     layout, targets = targets_for(repo, day, strict=strict)
     base = os.environ["BASE_URL"].rstrip("/")
     if base != SITE:
         raise ValueError("Origem de producao incorreta")
-    failures = []
-    for attempt in range(1, 11):
+    client = build_opener(SiteRedirect())
+    attempts = 2 if strict else 10
+    for attempt in range(1, attempts + 1):
         failures = []
         for target in targets:
             try:
                 req = Request(base+target.route, headers={
                     "User-Agent": "ENTRESSALA-public-smoke/1.1", "Cache-Control": "no-cache",
                     "Accept-Encoding": "identity"})
-                with urlopen(req, timeout=18) as response:
+                with client.open(req, timeout=18) as response:
                     error = validate(target, response.status, response.read(limit(target)+1))
                     if response.geturl() != base+target.route:
-                        error = "Redirecionamento inesperado"
+                        if not canonical_preview(base+target.route, response.geturl()):
+                            error = "Redirecionamento inesperado"
+                        elif not error:
+                            print("PREVIEW_CANONICAL", response.geturl(), "SHA256_OK")
                     if target.route.endswith("/") and "noindex" in response.headers.get("X-Robots-Tag","").lower():
                         error = "NOINDEX no cabecalho"
                 if error:
@@ -111,13 +127,14 @@ def main(repo=Path("."), *, strict=False):
                 failures.append(target.route+": "+type(exc).__name__+": "+str(exc)[:170])
         if not failures:
             break
-        print(f"Tentativa {attempt}/10: {len(failures)} paginas ainda sem confirmacao:", *failures, sep="\n", flush=True)
-        if attempt < 10:
+        print(f"Tentativa {attempt}/{attempts}: {len(failures)} paginas ainda sem confirmacao:", *failures, sep="\n", flush=True)
+        if attempt < attempts:
             time.sleep(20)
+    label = "ISOLATED_TEST" if strict else "PRODUCTION_SMOKE"
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a", encoding="utf-8") as f:
-            f.write(f"## ENTRESSALA — Site publico\nEdicao: **{day}** — {len(targets)} URLs conferidas.\n\n")
+            f.write(f"## ENTRESSALA — Site publico {label}\nEdicao: **{day}** — {len(targets)} URLs conferidas.\n\n")
             f.write(f"Template: **{layout}** · Commit: {os.environ.get('GITHUB_SHA', 'local')}\n\n")
             f.write(("**SUCESSO**" if not failures else "**FALHA**")+"\n\n")
             for target in targets:
@@ -126,7 +143,7 @@ def main(repo=Path("."), *, strict=False):
                 f.write("\n"+"\n".join(failures)+"\n")
     if failures:
         raise SystemExit("Site nao passou no teste publico: "+"; ".join(failures))
-    print("CONFIRMADO: HTTP 200 + marca correta + sem noindex em", len(targets), "rotas para", day,
+    print(label, "CONFIRMADO: HTTP 200 + marca correta + sem noindex em", len(targets), "rotas para", day,
           "| template", layout, "| commit", os.environ.get("GITHUB_SHA", "local"))
 
 if __name__ == "__main__":
