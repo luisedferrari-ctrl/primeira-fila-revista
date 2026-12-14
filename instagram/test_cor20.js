@@ -68,6 +68,12 @@ function make(d=day) {
       if(query.includes('channels('))return response({channels:[{id:channel,name:'entressala_',service:'instagram',timezone:zone,isQueuePaused:!!s.paused}]});
       if(query.includes('posts(')) {
         if(s.onList)s.onList();
+        if(!query.includes('startDate:')) {
+          const prev=s.item({text:'previous',id:'OLD',sentAt:'2026-11-10T22:00:00Z',dueAt:'2026-11-10T22:00:00Z'});
+          const history=s.history||[prev];
+          return response({posts:{edges:history.map(node=>({node})),pageInfo:{hasNextPage:false}}});
+        }
+        if(!query.includes('endDate:'))return response({posts:{edges:[],pageInfo:{hasNextPage:false}}});
         const more=!!s.paged&&!query.includes('after:');
         const edges=more?[]:s.rows.map(node=>({node}));
         return response({posts:{edges,pageInfo:s.partial?{}:{hasNextPage:more,endCursor:'cursor'}}});
@@ -75,7 +81,7 @@ function make(d=day) {
       assert(query.includes('post(input:'));
       if(s.lookupDown)return response(null,503);
       if(s.onId)s.onId();
-      return response({post:s.rows[0]||null});
+      return response({post:s.rows[0]||s.history?.find(x=>query.includes(x.id))||null});
     }}};
   vm.createContext(ctx);vm.runInContext(code,ctx);s.ctx=ctx;s.receipt=()=>JSON.parse(s.store[key]||'null');
   s.run=(name=publisher)=>ctx[name]({triggerUid:name+'-uid'});s.audit=()=>Array.from(ctx.entressalaCor18Diagnostico().issues);
@@ -96,7 +102,7 @@ check('receipt verified and watchdog observes without writes',s=>{ok(s);const b=
 check('coalesced duplicate invocations',s=>{ok(s);ok(s);s.run(rescue);s.run(final);assert.equal(s.mail.length,1)});
 check('concurrent lock contention',s=>{s.concurrent=()=>assert.throws(()=>s.run(rescue),/BUSY/);ok(s);assert.equal(s.write,1)});
 check('missing primary recovered, observed, and restored once',s=>{
-  s.jobs.shift();s.stamp=day+'T19:32:00-03:00';assert.equal(s.run(rescue).state,'CONFIRMED');assert(s.audit().includes('GATILHO_PUBLICADOR'));
+  s.jobs.shift();assert(s.audit().includes('GATILHO_PUBLICADOR'));s.stamp=day+'T19:32:00-03:00';assert.equal(s.run(rescue).state,'CONFIRMED');assert.equal(s.jobs.length,4);
   s.ctx.entressalaCor20Instalar();s.ctx.entressalaCor20Instalar();assert.equal(s.jobs.length,4);assert.deepEqual(s.audit(),[])});
 check('clock registration',s=>assert.deepEqual(s.jobs.map(t=>[t.hour,t.minute]),[[19,0],[19,32],[19,53],[20,45]]));
 check('duplicate job refused',s=>{s.jobs.push(s.jobs[1]);assert.throws(s.ctx.entressalaCor20Instalar,/DUPLICADO/)});
@@ -150,4 +156,10 @@ check('reservation held by another ID',s=>{s.store[s.reserved]='TENTATIVA x POST
 check('partial marker only after crash',s=>{s.store[s.slot]='TENTATIVA unknown';noWrite(s,/INDETERMINADO/)});
 check('interrupted before legacy markers',s=>{s.store[s.key]=JSON.stringify(s.ctx.cor20Base_(s.p,'CLOCK'));noWrite(s,/INDETERMINADO/)});
 check('Friday and edition failure stay independent',s=>{ok(s);assert(s.audit().includes('REVISTA_NAO_VERIFICADA'))},'2026-12-18');
+check('date filter misses delivery, unfiltered channel finds it',s=>{s.history=[s.item()];assert.equal(s.run().state,'CONFIRMED');assert.equal(s.write,0)});
+check('empty channel must not authorize creation',s=>{s.history=[];noWrite(s,/HISTORICO_INDISPONIVEL/)});
+check('scheduled conflict excluded by date filter',s=>{s.history=[s.item({text:'other',sentAt:null,status:'scheduled'})];noWrite(s,/CONFLITO_DIA/)});
+check('primary reinstalls missing recovery only',s=>{s.jobs.splice(1,1);ok(s);assert.equal(s.jobs.filter(j=>j.getHandlerFunction()===rescue).length,1)});
+check('paused system does not reinstall',s=>{s.jobs.shift();s.store.ENTRESSALA_V3_ENABLED='false';s.run(rescue);assert.equal(s.jobs.length,3);assert.equal(s.write,0)});
+check('clock repair failure does not cancel confirmed publication',s=>{s.jobs.splice(1,1);s.ctx.ScriptApp.newTrigger=()=>{throw Error('quota')};assert.throws(s.run,/VERIFICAR_GATILHOS/);assert.equal(s.receipt().state,'CONFIRMED');assert.equal(s.write,1)});
 console.log('COR20_OK',passed);
