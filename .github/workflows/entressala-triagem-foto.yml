@@ -1,0 +1,33 @@
+name: ENTRESSALA - COR21 triagem de fotografia
+on:
+  push:
+    branches: [entressala-piloto-2026-11]
+    paths:
+      - 'instagram/ponte/*/*-start.json'
+      - 'instagram/triagem/*/*.json'
+permissions:
+  contents: read
+jobs:
+  fotos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout: instagram
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: canonical-source
+          persist-credentials: false
+          sparse-checkout: edicoes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check --retries 4 --timeout 25 pillow requests
+      - name: Conferir as fotografias sem alterar a fila
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: python instagram/photo_scout.py

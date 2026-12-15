@@ -2,7 +2,7 @@
 The agent must research facts and inspect photos; this checks completeness,
 origin, candidate identity and persisted checkpoints, not factual truth.
 """
-import json, re
+import hashlib, json, re
 from datetime import datetime
 from pathlib import Path
 from editorial_origin import validate_origin_shape, validate_origin_membership
@@ -128,6 +128,58 @@ def validate_final(r, start, day, slot, edition, items, candidate=None):
     require(isinstance(snapshot,dict) and snapshot==actual,"candidate differs from atomically persisted snapshot")
     return status
 
+def git_blob(path):
+    raw = path.read_bytes()
+    return hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+
+
+def photo_revision(candidate, previous, final, day):
+    """A later real slot can repair an unrendered original. Never rewrite earlier receipts."""
+    from render_social import image_source_url
+    from photo_check import FROM, proof
+    fix = final.get("supersedes")
+    require(day >= FROM and previous and isinstance(fix,dict), "orphan photo correction")
+    old_path, old = previous
+    prior = old["candidate_snapshot"]
+    require(fix.get("final_blob")==git_blob(old_path) and fix.get("code")=="PHOTO_TECHNICAL"
+            and re.fullmatch(r"[1-9][0-9]{5,19}",str(fix.get("failed_run_id",""))),
+            "invalid photo correction evidence")
+    require(old["candidate_id"]==candidate["id"] and validate_origin_shape(prior)==validate_origin_shape(candidate)
+            and old["attempt_id"]!=final["attempt_id"] and old["slot"]<final["slot"]
+            and datetime.fromisoformat(final["at"])>datetime.fromisoformat(old["at"]),
+            "photo correction changed ID, subject or order")
+    # Only image evidence and related credits can change in a technical correction.
+    for key in set(prior) | set(candidate):
+        if key not in {"slides", "factual_sources", "caption"}:
+            require(prior.get(key)==candidate.get(key), "photo correction changed editorial fields")
+    require(prior.get("slides") and candidate.get("slides"), "missing slides for photo correction")
+    for slide in candidate["slides"]:
+        proof(slide)
+    def fingerprint(p):
+        return [(image_source_url(s),{k:v for k,v in (s.get('photo_check') or {}).items() if k!='run_id'})
+                for s in p['slides']]
+    require(fingerprint(prior)!=fingerprint(candidate), "photo correction did not change file or proof")
+
+
+def check_current_media(root, candidate, day):
+    from render_social import candidate_signature
+    # First pass must have no media for the old candidate. On QA and retries only
+    # media made from the current signature are admissible.
+    base=Path(root).parent
+    sig=candidate_signature(candidate)
+    require(re.fullmatch('[A-Za-z0-9_-]{1,100}',candidate['id']), 'unsafe ID')
+    folder=base/'assets'/candidate['id']
+    if folder.exists():
+        require((folder/'_source_hash.txt').is_file() and
+                (folder/'_source_hash.txt').read_text().strip()==sig, "already rendered previous candidate")
+    feed=base/'fila-publicavel.json'
+    if feed.exists():
+        for p in json.loads(feed.read_text())["posts"]:
+            if p.get('publish_local_date')==day:
+                require(p.get('id')==candidate['id'] and p.get('editorial_qa',{}).get('candidate_sha256')==sig,
+                        "existing publication package conflicts with revision")
+
+
 def require_ready(root, source_root, edition, manifest, day):
     """Called only after existing inspect_queue, in real preflight from 08/12.
     Fail closed on no receipt or snapshot mismatch. Never writes or publishes."""
@@ -136,7 +188,7 @@ def require_ready(root, source_root, edition, manifest, day):
     require(len(candidates)==1,"exactly one existing approved candidate required")
     candidate=candidates[0]
     receipt_dir=Path(root)/day
-    passed=[]; errors=[]
+    passed=[]; errors=[]; previous=None; revised=False
     for slot in SLOTS:
         path=receipt_dir/(slot+"-final.json")
         if not path.exists():
@@ -146,10 +198,24 @@ def require_ready(root, source_root, edition, manifest, day):
             if final.get("status")!="READY":
                 continue
             start=json.loads((receipt_dir/(slot+"-start.json")).read_text(encoding="utf-8"))
-            validate_final(final,start,day,slot,edition,items,candidate)
+            # Validate the full chain of immutable receipts. Only an explicit,
+            # hash-linked technical successor may retire a previous READY.
+            snapshot = final.get("candidate_snapshot")
+            validate_final(final,start,day,slot,edition,items,snapshot)
+            if "supersedes" in final:
+                photo_revision(snapshot,previous,final,day)
+                revised=True
+                passed=[]
+            elif previous:
+                require(previous[1]["candidate_snapshot"]==snapshot, "conflicting READY snapshot")
+            previous=(path,final)
             passed.append(slot)
         except (ValueError, OSError, KeyError, TypeError) as e:
             errors.append(str(e))
     require(bool(passed),"no valid READY receipt: "+("; ".join(errors) or "missing"))
     require(not errors,"conflicting/invalid READY receipt: "+"; ".join(errors))
+    require(previous[1]["candidate_snapshot"]=={k:v for k,v in candidate.items() if k!="editorial_review"},
+            "candidate differs from atomically persisted snapshot")
+    if revised:
+        check_current_media(root,candidate,day)
     return candidate["id"],passed

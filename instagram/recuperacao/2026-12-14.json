@@ -89,5 +89,26 @@
     "Imagem integral de 1200 × 720 da mesma página, mesmo crédito e mesma política COR08.",
     "Abertura da legenda e chamada para salvar o programa."
   ],
-  "autonomous": false
+  "autonomous": false,
+  "result": {
+    "state": "CONFIRMED",
+    "origin": "ASSISTED_RECOVERY/20261214",
+    "regular_cycle": "FAILED",
+    "autonomous": false,
+    "render_run": 49444599263,
+    "review_run": 49444739651,
+    "approved_commit": "2c60c2d8a7affd42bb714db621ca360e3ed37db4",
+    "publisher_version": "3.3-COR20.2",
+    "publisher_restored": true,
+    "buffer_id": "6b20a30ecc96372284437aad",
+    "status": "sent",
+    "sent_at": "2026-12-14T23:16:59.508-03:00",
+    "checked_at": "2026-12-14T23:17:40.051-03:00",
+    "permalink": "https://www.instagram.com/p/Dg87261jsoD/",
+    "public_check": "Perfil @entressala_, fotografia identificada em 14 de dezembro e legenda de Campinas conferidos diretamente.",
+    "media_sha256": [
+      "b27f74879c27f7c359e5fc4bd4b36c0bbb615418f23316b81b3042151135b63f"
+    ],
+    "caption_sha256": "076ba4dfca4a97f76341f48d0ac33831bb9e9b3685ab8ecc78ea0f256e4a5145"
+  }
 }

@@ -25,6 +25,7 @@ from urllib.parse import quote, urlsplit, urlunsplit
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from editorial_origin import validate_origin_shape
+import photo_check
 from press_rights import BASIS, valid_press_basis
 from editorial_option_b import (
     is_option_b_post, validate_option_b_post, validate_option_b_slide,
@@ -274,12 +275,7 @@ def fetch_photo(slide, test_placeholders=False, slide_number=0):
         safe_https_image_url(response.url)
     if not response.headers.get('Content-Type', '').lower().startswith('image/'):
         raise ValueError('Commons did not return image: ' + source)
-    if len(response.content) < 18000:
-        raise ValueError('Image unexpectedly small: ' + filename)
-    img = Image.open(io.BytesIO(response.content)).convert('RGB')
-    if min(img.size) < 700:
-        raise ValueError('Image insufficiently resolved: {} {}'.format(filename, img.size))
-    img.info['entressala_source_sha256'] = sha(response.content)
+    img, _ = photo_check.measure(response.content, filename)
     PHOTO_CACHE[key] = img.copy()
     return img
 
@@ -462,6 +458,8 @@ def validate(post):
             validate_option_b_post(post)
     secondary_seen = False
     for idx, slide in enumerate(slides, start=1):
+        if post.get('publish_local_date','') >= photo_check.FROM:
+            photo_check.proof(slide)
         if not slide.get('photographer') or not slide.get('rights_checked_at'):
             raise ValueError('Incomplete attribution/rights: ' + post['id'])
         asset_type = slide.get('asset_type', 'photo')
@@ -635,6 +633,12 @@ def render(manifest_path, test_placeholders=False):
     processed = []
     local_today = datetime.now(ZoneInfo('America/Sao_Paulo')).date()
     for post in manifest['posts']:
+        # An unrendered prior-day candidate must not poison the next daily run.
+        day = post.get('publish_local_date', '')
+        if (not test_placeholders and photo_check.FROM <= day < local_today.isoformat()
+                and not (ASSET_DIR / post['id'] / '_source_hash.txt').exists()):
+            print('COR21_UNRENDERED_PAST_DAY_SKIP ' + post['id'], flush=True)
+            continue
         if not validate(post):
             continue
         # Fila curta: apenas posts recentes e proximos 10 dias; nunca reusar pauta vencida.
@@ -662,7 +666,14 @@ def render(manifest_path, test_placeholders=False):
         for index, slide in enumerate(post['slides'], start=1):
             filename = '{:02d}.jpg'.format(index)
             if not cached:
-                img = fetch_photo(slide, test_placeholders, index)
+                measured = not test_placeholders and post['publish_local_date'] >= photo_check.FROM
+                img = None
+                if measured:
+                    img = photo_check.from_edition(ROOT.parent/'canonical-source', post, slide, image_source_url(slide))
+                if img is None:
+                    img = fetch_photo(slide, test_placeholders, index)
+                if measured:
+                    photo_check.verify(slide, img)
                 if is_new_post(post) and not test_placeholders:
                     register_visual_hash(img, slide, post, index, history)
                 composed = (draw_news_first_card(img, post, slide, index, len(post['slides']), get_font)
@@ -672,6 +683,8 @@ def render(manifest_path, test_placeholders=False):
             if unified and not test_placeholders:
                 key = image_key(slide)
                 digest = known_sources.get(key,{}).get('source_image_sha256') if cached else img.info.get('entressala_source_sha256')
+                if post['publish_local_date'] >= photo_check.FROM and digest != photo_check.proof(slide)['sha256']:
+                    raise ValueError('COR21_CACHE_MISMATCH')
                 conflict=prior_source_hash(known_sources,digest,key,post['id'])
                 if conflict is not None:
                     raise ValueError('Original source SHA-256 already used across channels: ' + conflict)
