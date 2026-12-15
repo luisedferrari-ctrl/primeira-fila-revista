@@ -1,0 +1,41 @@
+name: ENTRESSALA - Inspecao editorial isolada 1412
+on:
+  push:
+    branches: ['qa/entressala-continuidade-20261211']
+    paths: ['.github/workflows/entressala-foto-qa-1412.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - run: pip install pillow requests beautifulsoup4
+      - name: Conferir material publico da divulgacao
+        run: |
+          python - <<'PY'
+          import io, requests, hashlib, base64
+          from PIL import Image
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin
+          urls=["https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg","https://campinas.com.br/wp-content/uploads/2026/12/dsc1829.jpg","https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/","https://campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292"]
+          for url in urls:
+              try:
+                  r=requests.get(url,timeout=15)
+                  print('RESULT',r.status_code,r.url)
+                  if r.status_code!=200: continue
+                  if 'image/' in r.headers.get('Content-Type',''):
+                      img=Image.open(io.BytesIO(r.content))
+                      print('PHOTO',img.size,len(r.content),hashlib.sha256(r.content).hexdigest())
+                      img.thumbnail((360,360))
+                      buf=io.BytesIO()
+                      img.convert('RGB').save(buf,'JPEG',quality=75)
+                      print('PREVIEW',base64.b64encode(buf.getvalue()).decode())
+                  else:
+                      soup=BeautifulSoup(r.content,'html.parser')
+                      for tag in soup.select('meta[property="og:image"],img'):
+                          u=tag.get('content') or tag.get('src','')
+                          if '1829' in u.lower() or 'campinas.sp.gov' in url and ('noticias' in u or tag.name=='meta' or 'Nata' in str(tag)):
+                              print('SOURCE',urljoin(url,u)[:270],str(tag.get('srcset',''))[:350])
+              except Exception as exc: print('UNAVAILABLE',type(exc).__name__)
+          PY
