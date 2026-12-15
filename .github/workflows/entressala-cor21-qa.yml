@@ -41,7 +41,7 @@ jobs:
       - run: python -m pip install --disable-pip-version-check --retries 4 --timeout 30 requests pillow
       - name: Regressao offline e repeticao real de Campinas sem publicar
         run: |
-          cp qa/cor21/{render_social,photo_check,photo_scout,test_photo_scout,test_bridge_contract}.py pilot/instagram/
+          cp qa/cor21/{render_social,photo_check,photo_scout,test_photo_scout,bridge_contract,test_bridge_contract}.py pilot/instagram/
           cp qa/cor21/entressala-triagem-foto.yml pilot/.github/workflows/
           cp history/instagram/image-history.json pilot/before.json
           cd pilot

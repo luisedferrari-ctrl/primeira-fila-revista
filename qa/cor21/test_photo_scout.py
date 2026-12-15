@@ -167,3 +167,49 @@ class Qualification(unittest.TestCase):
         self.assertEqual(yml.count('persist-credentials: false'),2)
         for token in ('schedule:', 'workflow_dispatch:', 'contents: write','git push','secrets.','render_social.py'):
             self.assertNotIn(token,yml)
+
+    def test_missing_yesterday_cannot_block_today_and_cache_is_bound(self):
+        from datetime import datetime
+        class Clock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return cls(2026,12,15,10,0,tzinfo=tz)
+        root=self.root/'instagram'
+        root.mkdir()
+        older=fixtures.post('OLD','2026-12-14')
+        older.update(publish_local_date='2026-12-15',valid_through_local_date='2026-12-22')
+        older['slides'][0]['file']='SmallAndUnrendered.jpg'
+        current=copy.deepcopy(self.post)
+        current.update(publish_local_date='2026-12-16',valid_through_local_date='2026-12-22')
+        mf=root/'fila-editorial.json'
+        mf.write_text(json.dumps(dict(brand="ENTRESSALA",channel="@entressala_",posts=[older,current])))
+        class NextDay(Clock):
+            @classmethod
+            def now(cls,tz=None):return cls(2026,12,16,9,0,tzinfo=tz)
+        hist=root/'image-history.json'
+        with patch.object(render,'datetime',NextDay),patch.object(render,'ROOT',root),patch.object(render,'IMAGE_HISTORY_FILE',hist),patch.object(render,'ASSET_DIR',root/'assets'),patch.object(render,'fetch_photo',return_value=self.pic.copy()) as download:
+            render.render(mf)
+            row=json.loads((root/'fila-publicavel.json').read_text())['posts']
+            self.assertEqual(len(row),1)
+            self.assertFalse(row[0]['assetsReady'])
+            self.assertEqual(row[0]['editorial_qa']['status'],'PENDING_REVIEW')
+            render.render(mf)
+            self.assertEqual(download.call_count,1)
+            state=json.loads(hist.read_text())
+            state['used_sources'][render.image_key(current['slides'][0])]['source_image_sha256']='0'*64
+            hist.write_text(json.dumps(state))
+            with self.assertRaisesRegex(ValueError,'COR21_CACHE_MISMATCH'):
+                render.render(mf)
+
+    def test_changed_file_cannot_save_queue(self):
+        from datetime import datetime
+        class Clock(datetime):
+            @classmethod
+            def now(cls,tz=None):return cls(2026,12,15,10,0,tzinfo=tz)
+        mf=self.root/'fila-editorial.json'
+        mf.write_text(json.dumps(dict(brand="ENTRESSALA",channel="@entressala_",posts=[self.post])))
+        broken=pc.measure(self.other,ORIG)[0]
+        with patch.object(render,'datetime',Clock),patch.object(render,'ROOT',self.root),patch.object(render,'ASSET_DIR',self.root/'assets'),patch.object(render,'IMAGE_HISTORY_FILE',self.root/'history.json'),patch.object(render,'fetch_photo',return_value=broken):
+            with self.assertRaisesRegex(ValueError,'COR21_SOURCE_CHANGED'):render.render(mf)
+        self.assertFalse((self.root/'fila-publicavel.json').exists())
+        self.assertFalse((self.root/'history.json').exists())

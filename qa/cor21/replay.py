@@ -1,5 +1,5 @@
 """Read live public sources for the archived 14 Dec failure. Local QA only."""
-import json,sys
+import json,sys,os
 from pathlib import Path
 sys.path.insert(0,'instagram')
 import photo_scout as scout
@@ -14,7 +14,7 @@ small=next(i for i in inputs if i['key']=='article:vila-papai-noel')
 prior=json.loads(Path('before.json').read_text())
 live=scout.load_image_history()
 def scan(items, history):
-    return scout.shortlist(items,scout.inventory(root,ed),history,'12345678')
+    return scout.shortlist(items,scout.inventory(root,ed),history,os.environ["GITHUB_RUN_ID"])
 result=scan([small],prior)[0]
 print('COR21_REAL',result,flush=True)
 assert result['method']=='linked_full_size'
@@ -33,3 +33,14 @@ assert 'photo_check' in r
 alt={'source_edition_id':ed['id'],'source_item_id':'presepios','source_item_kind':'highlight','source_article_url':ed['highlights']['presepios']['url']}
 assert pc.from_edition(root,alt,r,r['url']) is not None
 print('COR21_OK real thumbnail, full original, hash, dedupe, unused alternative',r['key'],r['photo_check']['width'],r['photo_check']['height'])
+# Whole production scout on the actual historical receipt in a temp checkout.
+# Frozen historical clock exists only in this test process. No STARTED or FINAL is created.
+from unittest.mock import patch
+from datetime import datetime
+class Archive(datetime):
+    @classmethod
+    def now(cls,tz=None):
+        return cls(2026,12,14,9,0,tzinfo=tz)
+with patch.object(scout,'datetime',Archive),patch.object(scout.subprocess,'check_output',return_value='instagram/ponte/2026-12-14/09-start.json'),patch.object(scout,'load_image_history',return_value=prior):
+    print('ISOLATED_HISTORY_READ_ONLY')
+    scout.main()

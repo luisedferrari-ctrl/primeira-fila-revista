@@ -128,6 +128,72 @@ class BridgeTests(unittest.TestCase):
         self.r["evaluations"][0]["sources"]=["https://example.org/unrelated"]
         with self.assertRaisesRegex(ValueError,"canonical factual source"):self.check()
 
+    def revision(self, slots=('09','10')):
+        from bridge_contract import git_blob
+        day="2026-12-15"
+        base=self.root/"receipts"/day
+        base.mkdir(parents=True)
+        self.p.update(publish_local_date=day,valid_through_local_date=day,verified_at=day)
+        prev=None
+        for slot in slots:
+            start=dict(self.start,date=day,slot=slot,at=day+"T"+slot+":00:00-03:00",attempt_id="fixture-"+slot)
+            (base/(slot+"-start.json")).write_text(json.dumps(start))
+            slide=self.p["slides"][0]
+            slide["file"]="fixture-"+slot+".jpg"
+            slide["photo_check"]=dict(width=1200,height=720,bytes=68000,sha256=str(int(slot)-8)*64,run_id='1234567')
+            final=dict(self.r,**start)
+            final.update(status="READY",candidate_snapshot=self.p)
+            if prev:
+                final["supersedes"]=dict(code="PHOTO_TECHNICAL",failed_run_id="9876543",final_blob=git_blob(prev))
+            prev=base/(slot+"-final.json")
+            prev.write_text(json.dumps(final))
+        return base,lambda:require_ready(self.root/"receipts",self.root,self.ed,self.queue(),day)
+    def test_technical_revision_preserves_prior_receipt(self):
+        base,check=self.revision()
+        before=(base/"09-final.json").read_bytes()
+        self.assertEqual(check(),("TEST-ONLY",["10"]))
+        self.assertEqual((base/"09-final.json").read_bytes(),before)
+        self.assertEqual(check(),("TEST-ONLY",["10"]))
+    def test_unlinked_or_tampered_revision_rejected(self):
+        base,check=self.revision()
+        final=json.loads((base/"10-final.json").read_text())
+        blob=final.pop('supersedes')
+        (base/"10-final.json").write_text(json.dumps(final))
+        with self.assertRaisesRegex(ValueError,"conflicting"):check()
+        final['supersedes']=blob
+        (base/"10-final.json").write_text(json.dumps(final))
+        (base/"09-final.json").write_bytes((base/"09-final.json").read_bytes()+b' ')
+        with self.assertRaisesRegex(ValueError,"correction evidence"):check()
+    def test_technical_revision_refuses_second_id(self):
+        base,check=self.revision()
+        p=base/"10-final.json"
+        f=json.loads(p.read_text())
+        f['candidate_id']=f['candidate_snapshot']['id']=self.p['id']='ANOTHER-ID'
+        p.write_text(json.dumps(f))
+        with self.assertRaisesRegex(ValueError,"changed ID"):check()
+    def test_technical_revision_refuses_existing_media_or_package(self):
+        base,check=self.revision()
+        folder=self.root/'assets'/self.p['id']
+        folder.mkdir(parents=True)
+        (folder/'_source_hash.txt').write_text('0'*64)
+        with self.assertRaisesRegex(ValueError,'already rendered'):check()
+        (folder/'_source_hash.txt').unlink()
+        folder.rmdir()
+        (self.root/'fila-publicavel.json').write_text(json.dumps(self.queue()))
+        with self.assertRaisesRegex(ValueError,'publication package'):check()
+    def test_two_recoveries_and_qa_replay(self):
+        from render_social import candidate_signature
+        base,check=self.revision(('09','10','11'))
+        self.assertEqual(check(),("TEST-ONLY",["11"]))
+        sig=candidate_signature(self.p)
+        folder=self.root/'assets'/self.p['id']
+        folder.mkdir(parents=True)
+        (folder/'_source_hash.txt').write_text(sig)
+        row=dict(self.p,editorial_qa=dict(candidate_sha256=sig))
+        (self.root/'fila-publicavel.json').write_text(json.dumps(dict(posts=[row])))
+        self.p["editorial_review"]={"decision":"APPROVED"}
+        self.assertEqual(check(),("TEST-ONLY",["11"]))
+
 class ActualSourceTests(unittest.TestCase):
     def test_public_special_and_regular_origin(self):
         root=Path("canonical-source")

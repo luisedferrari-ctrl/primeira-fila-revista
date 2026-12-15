@@ -633,6 +633,12 @@ def render(manifest_path, test_placeholders=False):
     processed = []
     local_today = datetime.now(ZoneInfo('America/Sao_Paulo')).date()
     for post in manifest['posts']:
+        # An unrendered prior-day candidate must not poison the next daily run.
+        day = post.get('publish_local_date', '')
+        if (not test_placeholders and photo_check.FROM <= day < local_today.isoformat()
+                and not (ASSET_DIR / post['id'] / '_source_hash.txt').exists()):
+            print('COR21_UNRENDERED_PAST_DAY_SKIP ' + post['id'], flush=True)
+            continue
         if not validate(post):
             continue
         # Fila curta: apenas posts recentes e proximos 10 dias; nunca reusar pauta vencida.

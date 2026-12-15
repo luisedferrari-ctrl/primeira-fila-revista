@@ -1,5 +1,6 @@
 """Read-only photo qualification for the existing editorial bridge. No publishing."""
 import html
+import io
 import ipaddress
 import json
 import os
@@ -19,7 +20,6 @@ from photo_check import catalog, measure, MAX_BYTES, MAX_PIXELS
 from pipeline_preflight import latest_edition
 from render_social import (safe_https_image_url, image_key, register_visual_hash,
                            prior_source_hash, load_image_history, USER_AGENT)
-import io
 
 
 def public(url):
