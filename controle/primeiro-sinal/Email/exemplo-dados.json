@@ -1,0 +1,36 @@
+{
+  "assunto": "Alanis Morissette em SP, pré-venda hoje às 10h",
+  "resumo": "Itaú Private e Personnalité têm acesso em 14/12. A venda geral abre em 16/12, às 10h, na Eventim.",
+  "editoria": "Música",
+  "cidade": "São Paulo",
+  "emissao": "14 dez 2026",
+  "atracao": "Alanis Morissette",
+  "chamada": "Pré-venda hoje às 10h",
+  "contexto": "Hoje, a pré-venda online é só para clientes Itaú Private e Personnalité. A venda geral abre na quarta, dia 16.",
+  "cta": "Ver ingressos na Eventim",
+  "url": "https://www.eventim.com.br/event/alanis-morissette-nubank-parque-22505608/",
+  "dia": "18",
+  "mes_ano": "NOV 2027",
+  "local": "Nubank Parque",
+  "servico": "São Paulo · Show às 20h30",
+  "aberturas": {
+    "titulo_etapas": "Próximas aberturas",
+    "etapas": [
+      {
+        "data": "15 dez",
+        "hora": "10h",
+        "etapa": "Demais clientes Itaú"
+      },
+      {
+        "data": "16 dez",
+        "hora": "10h",
+        "etapa": "Venda geral online"
+      },
+      {
+        "data": "16 dez",
+        "hora": "11h",
+        "etapa": "Venda na bilheteria"
+      }
+    ]
+  }
+}

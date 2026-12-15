@@ -1,0 +1,44 @@
+name: ENTRESSALA COR22 Primeiro Sinal
+on:
+  push:
+    branches: [qa/entressala-continuidade-20261211, entressala-piloto-2026-11]
+    paths: ['controle/primeiro-sinal/**', '.github/workflows/entressala-cor22-qa.yml']
+permissions:
+  contents: read
+jobs:
+  selo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verificar módulo e modelos
+        run: |
+          node controle/primeiro-sinal/build.js --check
+          node controle/primeiro-sinal/test.js
+          sha256sum controle/primeiro-sinal/PrimeiroSinal.gs
+      - name: Instalar navegador isolado
+        run: |
+          python -m pip install playwright==1.51.0 pillow pyyaml
+          python -m playwright install --with-deps chromium
+      - name: Conferir layouts e ausência de requisições
+        env:
+          SAVE_PREVIEW: '1'
+        run: python controle/primeiro-sinal/visual.py
+      - name: Conferir o fluxo semanal com dados fictícios
+        if: github.ref_name == 'qa/entressala-continuidade-20261211'
+        run: python qa/continuidade/test_email_qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: primeiro-sinal-qa
+          path: test-*.png
+          retention-days: 7
+          if-no-files-found: warn
