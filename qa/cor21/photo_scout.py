@@ -170,7 +170,9 @@ def main():
     for entry in rows:
         print('COR21_PHOTO',json.dumps(entry,ensure_ascii=True,separators=(',',':')))
     # Only a technical recommendation. Editorial facts, attribution and QA still mandatory.
-    print('COR21_FIRST_USABLE',next((r['key'] for r in rows if r.get('photo_check')), 'NONE'))
+    if items is not None:
+        print('COR21_FIRST_TECHNICAL_MATCH',next((r['key'] for r in rows if r.get('photo_check')), 'NONE'))
+    print('COR21_MEASURED',sum('photo_check' in row for row in rows),'TECHNICAL_ONLY')
 
 
 if __name__=='__main__':
