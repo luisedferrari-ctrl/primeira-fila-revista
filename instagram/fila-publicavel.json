@@ -338,12 +338,43 @@
         }
       ],
       "caption": "Na sexta, a praça do Fórum vira palco de dança. No domingo, é a vez das crianças. 🎄\n\nEm Campinas, a Vila do Papai Noel recebe “Conto de Fadas” na sexta (18), às 19h, e “As Princesas e o Lago dos Cisnes” no domingo (20), às 18h. Os dois espetáculos são gratuitos. Prefere sertanejo? Tem show na terça (15) e na quinta (17), a partir das 17h.\n\nSalve a agenda e mande para quem vai com você.\n\nQUANDO: 15–23 DEZ 2026 · 15, 16, 17 E 21: 17h; 18: 19h; 20, 22 E 23: 18h\nONDE: Praça Guilherme de Almeida (praça do Fórum), s/n, Centro, Campinas, SP\nENTRADA: Entrada gratuita; classificação livre.\nLINK OFICIAL: https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292\n\nSiga @entressala_ para descobrir programas culturais e passeios em família na região.\n\nFoto de divulgação: Rogério Capela/Prefeitura de Campinas, divulgação · https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-14T23:11:58-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/9bcd2fd5514a6fc8f689cd557e4e4d6041497491/instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Prefeitura de Campinas e Campinas.com.br confirmam os shows de 15 e 17, a dança do dia 18 e o espetáculo do dia 20. Serviço até 23/12 na praça do Fórum e origem na EC-2026-12-10 conferidos.",
+          "rights_evidence_checked": "Divulgação da Prefeitura de Campinas com crédito de Rogério Capela. A página de imprensa vincula o original 1200 × 720. Conferido CREDITOS.md sob COR08, sem presumir autorização expressa.",
+          "subject_match_checked": "Na foto do palco aparecem Papai Noel, personagens com microfone e o público. A legenda não atribui a imagem a um dos eventos futuros.",
+          "visual_mobile_checked": "Prévia de 390 px inspecionada. Foto integral acima do título, datas, Campinas, praça, gratuidade, site e chamada de perfil legíveis, sem sobreposição.",
+          "caption_checked": "Legenda final conferida com a programação e locais, CTA para salvar e seguir, crédito e link técnico incluídos. Hash da legenda recalculado.",
+          "dedupe_checked": "Histórico de fonte e imagem remete apenas ao mesmo ID, único na fila de 14/12. Buffer sem postagem do dia ou item em fila na conferência.",
+          "editorial_appeal_checked": "A abertura contrapõe duas opções gratuitas de fim de semana em Campinas e oferece datas de sertanejo para quem prefere música.",
+          "authenticity_checked": "Mesma fotografia vista em duas resoluções na fonte, sem ampliação artificial. Hash da fonte integral igual ao do download isolado. Pauta e créditos conferidos."
+        },
+        "reviewed_media_sha256": [
+          "b27f74879c27f7c359e5fc4bd4b36c0bbb615418f23316b81b3042151135b63f"
+        ],
+        "reviewed_caption_sha256": "076ba4dfca4a97f76341f48d0ac33831bb9e9b3685ab8ecc78ea0f256e4a5145",
+        "reviewed_candidate_sha256": "f154a16290142e45f1b95cccd5acc098647aae633e10ee77ba87bc7f248ad616",
+        "reviewed_credits_sha256": "db8459f98fed23a807b8f20de9987e1b7c7afe9b1ab2f03333bf327c4278c947"
+      },
       "images": [
         "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/01.jpg"
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/CREDITOS.md",
       "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/CREDITOS.md",
-      "assetsReady": false,
+      "assetsReady": true,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS",
@@ -357,29 +388,8 @@
         ],
         "caption_sha256": "076ba4dfca4a97f76341f48d0ac33831bb9e9b3685ab8ecc78ea0f256e4a5145",
         "credits_sha256": "db8459f98fed23a807b8f20de9987e1b7c7afe9b1ab2f03333bf327c4278c947",
-        "status": "PENDING_REVIEW",
-        "issues": [
-          {
-            "code": "REVIEW_MISSING",
-            "field": "editorial_review",
-            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
-          },
-          {
-            "code": "REVIEW_STALE",
-            "field": "editorial_review.checked_at",
-            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
-          },
-          {
-            "code": "REVIEW_CONTENT_MISMATCH",
-            "field": "editorial_review",
-            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
-          },
-          {
-            "code": "REVIEW_CONTENT_MISMATCH",
-            "field": "editorial_review",
-            "finding": "Pauta ou creditos mudaram depois da revisao."
-          }
-        ],
+        "status": "APPROVED",
+        "issues": [],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/QA-PREVIEW.json"
       },
       "date_city_visible": true,
