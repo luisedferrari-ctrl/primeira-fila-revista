@@ -153,6 +153,12 @@
       "publish_local_date": "2026-12-14",
       "source_image_sha256": "df1869b0fd159132e9a4af58c37ee1ad99a60ed813ad4db9dd89cc5ff6b08fad",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/exposicao-de-presepio.jpg": {
+      "post_id": "ENTRESSALA-IG-20261215-PRESEPIOS-JUNDIAI",
+      "publish_local_date": "2026-12-15",
+      "source_image_sha256": "c79777daeec78a8fdfccf0860ed89590f78864e22d6d6865716ad4188171e736",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -203,6 +209,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://campinas.com.br/wp-content/uploads/2026/12/dsc1829.jpg",
       "publish_local_date": "2026-12-14"
+    },
+    "f9f279e079f829ec79ee6b7d686df25bee66c9cf892fe45ec816b004a70c9f18": {
+      "post_id": "ENTRESSALA-IG-20261215-PRESEPIOS-JUNDIAI",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/exposicao-de-presepio.jpg",
+      "publish_local_date": "2026-12-15"
     }
   }
 }
