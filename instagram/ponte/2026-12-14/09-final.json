@@ -188,14 +188,14 @@
         "official_url": "https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292"
       }
     ],
-    "caption": "O centro de Campinas tem uma programação artística gratuita para os próximos dias. Na Vila do Papai Noel, o palco da Praça Guilherme de Almeida recebe música sertaneja, dança e atrações infantis. Entre os destaques: Conto de Fadas (18/12) e As Princesas e o Lago dos Cisnes (20/12). A agenda termina dia 23 com Igor Faria.\n\nQUANDO: 15–23 DEZ 2026 · 15, 16, 17 E 21: 17h; 18: 19h; 20, 22 E 23: 18h\nONDE: Praça Guilherme de Almeida (praça do Fórum), s/n, Centro, Campinas, SP\nENTRADA: Entrada gratuita; classificação livre.\nLINK OFICIAL: https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292\n\nSiga @entressala_ para descobrir programas culturais e passeios em família na região.\n\nFoto de divulgação: Rogério Capela/Prefeitura de Campinas, divulgação · https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+    "caption": "Na sexta, a praça do Fórum vira palco de dança. No domingo, é a vez das crianças. 🎄\n\nEm Campinas, a Vila do Papai Noel recebe “Conto de Fadas” na sexta (18), às 19h, e “As Princesas e o Lago dos Cisnes” no domingo (20), às 18h. Os dois espetáculos são gratuitos. Prefere sertanejo? Tem show na terça (15) e na quinta (17), a partir das 17h.\n\nSalve a agenda e mande para quem vai com você.\n\nQUANDO: 15–23 DEZ 2026 · 15, 16, 17 E 21: 17h; 18: 19h; 20, 22 E 23: 18h\nONDE: Praça Guilherme de Almeida (praça do Fórum), s/n, Centro, Campinas, SP\nENTRADA: Entrada gratuita; classificação livre.\nLINK OFICIAL: https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292\n\nSiga @entressala_ para descobrir programas culturais e passeios em família na região.\n\nFoto de divulgação: Rogério Capela/Prefeitura de Campinas, divulgação · https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
     "slides": [
       {
         "title": "MÚSICA E DANÇA NA VILA DO PAPAI NOEL",
         "eyebrow": "NATAL · AGENDA CULTURAL",
         "subtitle": "Atrações gratuitas no centro de Campinas até 23 de dezembro.",
         "asset_type": "press_photo",
-        "image_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg",
+        "image_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829.jpg",
         "source_page_url": "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
         "photographer": "Rogério Capela/Prefeitura de Campinas, divulgação",
         "license": "OFFICIAL PRESS RELEASE",
@@ -223,11 +223,11 @@
           "source_credit": "Rogério Capela/Prefeitura de Campinas, divulgação",
           "credit": "Rogério Capela/Prefeitura de Campinas, divulgação",
           "published_on": "2026-12-10",
-          "checked_at": "2026-12-14T08:56:21-03:00",
+          "checked_at": "2026-12-14T23:10:50-03:00",
           "distribution_evidence": "Campinas.com.br publica a programação correspondente ao comunicado municipal de 10/12, com crédito explícito Rogério Capela/Prefeitura de Campinas, divulgação, na fotografia de abertura.",
-          "asset_link_evidence": "A fotografia da matéria está vinculada diretamente ao arquivo dsc1829-800x480.jpg, aberto e visualizado: Papai Noel, personagens e público diante do palco.",
+          "asset_link_evidence": "A matéria de divulgação referencia dsc1829.jpg e a miniatura de 800 × 480. Conferência visual lado a lado e download do original de 1200 × 720 no run 49444027410. Mesma foto de Rogério Capela.",
           "basis_note": "Base editorial COR08 documentada por publicação de fotografia municipal de divulgação em veículo de imprensa, com autoria explícita e contexto de programação cultural. Não se presume licença geral; uso editorial com crédito e imagem integral, sem recorte ou sobreposição.",
-          "source_image_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg",
+          "source_image_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829.jpg",
           "source_is_official_press_material": true,
           "editorial_dissemination_supported": true,
           "express_permission": false,
@@ -237,5 +237,11 @@
         }
       }
     ]
+  },
+  "correction": {
+    "mode": "ASSISTED_RECOVERY",
+    "at": "2026-12-14T23:10:50-03:00",
+    "original_final_blob": "91730569ce023ea78c65aec3e17a8f990d007957",
+    "record": "instagram/recuperacao/2026-12-14.json"
   }
 }
