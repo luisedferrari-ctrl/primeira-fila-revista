@@ -5,43 +5,6 @@
   "editorial_policy": "entressala-newsfirst-option-b-2026-11-23",
   "posts": [
     {
-      "id": "ENTRESSALA-IG-20261125-FOLEGO",
-      "publish_local_date": "2026-11-25",
-      "valid_through_local_date": "2026-12-13",
-      "kind": "event",
-      "editorial_scope": "regional",
-      "editorial_angle": "Nathália Timberg sustenta Fôlego em uma temporada que segue no Sesc Santo Amaro até 13 de dezembro.",
-      "verified_at": "2026-11-25",
-      "approved": true,
-      "eligibleForScheduling": true,
-      "source_edition_id": "EC-2026-11-19",
-      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-19/materias/folego/",
-      "factual_sources": [
-        "https://www.sescsp.org.br/programacao/folego/",
-        "https://www.sescsp.org.br/editorial/a-partir-do-dia-23-de-outubro-natalia-timberg-protagoniza-folego/",
-        "https://commons.wikimedia.org/wiki/File:Nat%C3%A1lia_Timberg.jpg"
-      ],
-      "service_items": [
-        {
-          "kind": "event",
-          "when": "27–29 NOV e 5–6, 11–13 DEZ 2026 · SEX/SÁB 20H · DOM 18H; 4 DEZ · 15H",
-          "where": "Sesc Santo Amaro, Rua Amador Bueno, 505 — Santo Amaro, São Paulo, SP",
-          "admission": "R$ 21 a R$ 70",
-          "official_url": "https://www.sescsp.org.br/programacao/folego/"
-        }
-      ],
-      "caption": "Nathália Timberg está em cena em Fôlego, peça escrita para ela e atravessada por uma pergunta que o teatro conhece bem: como continuar quando tudo parece pedir recolhimento? Com Carla Marins e Rita Elmôr, a temporada segue no Sesc Santo Amaro até dezembro.\n\nQUANDO: 27–29 NOV e 5–6, 11–13 DEZ 2026 · SEX/SÁB 20H · DOM 18H; 4 DEZ · 15H\nONDE: Sesc Santo Amaro, Rua Amador Bueno, 505 — Santo Amaro, São Paulo, SP\nINGRESSOS: R$ 21 a R$ 70\nLINK OFICIAL: https://www.sescsp.org.br/programacao/folego/\n\nSiga @entressala_ para descobrir histórias e programas que merecem uma noite fora de casa.\n\nFoto de arquivo: Lindomar Cruz / Agência Brasil (2003) · CC BY 3.0 BR.",
-      "images": [
-        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261125-FOLEGO/01.jpg"
-      ],
-      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261125-FOLEGO/CREDITOS.md",
-      "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261125-FOLEGO/CREDITOS.md",
-      "assetsReady": true,
-      "date_city_visible": true,
-      "image_uniqueness_checked": true,
-      "newsfirst_option_b_checked": true
-    },
-    {
       "id": "ENTRESSALA-IG-20261126-VIA-SATELITE",
       "publish_local_date": "2026-11-26",
       "valid_through_local_date": "2027-04-18",
@@ -341,6 +304,83 @@
         "status": "APPROVED",
         "issues": [],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261213-NATAL-JUNDIAI/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS",
+      "publish_local_date": "2026-12-14",
+      "valid_through_local_date": "2026-12-23",
+      "verified_at": "2026-12-14",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Programação artística gratuita da Vila do Papai Noel em Campinas, com dança, música e espetáculo infantil até 23 de dezembro.",
+      "source_edition_id": "EC-2026-12-10",
+      "source_item_kind": "article",
+      "source_item_id": "vila-papai-noel",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/vila-papai-noel/",
+      "factual_sources": [
+        "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+        "https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292",
+        "https://campinas.sp.gov.br/noticia/156064"
+      ],
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "15–23 DEZ 2026 · 15, 16, 17 E 21: 17h; 18: 19h; 20, 22 E 23: 18h",
+          "where": "Praça Guilherme de Almeida (praça do Fórum), s/n, Centro, Campinas, SP",
+          "admission": "Entrada gratuita; classificação livre.",
+          "official_url": "https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292"
+        }
+      ],
+      "caption": "Na sexta, a praça do Fórum vira palco de dança. No domingo, é a vez das crianças. 🎄\n\nEm Campinas, a Vila do Papai Noel recebe “Conto de Fadas” na sexta (18), às 19h, e “As Princesas e o Lago dos Cisnes” no domingo (20), às 18h. Os dois espetáculos são gratuitos. Prefere sertanejo? Tem show na terça (15) e na quinta (17), a partir das 17h.\n\nSalve a agenda e mande para quem vai com você.\n\nQUANDO: 15–23 DEZ 2026 · 15, 16, 17 E 21: 17h; 18: 19h; 20, 22 E 23: 18h\nONDE: Praça Guilherme de Almeida (praça do Fórum), s/n, Centro, Campinas, SP\nENTRADA: Entrada gratuita; classificação livre.\nLINK OFICIAL: https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292\n\nSiga @entressala_ para descobrir programas culturais e passeios em família na região.\n\nFoto de divulgação: Rogério Capela/Prefeitura de Campinas, divulgação · https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/CREDITOS.md",
+      "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS",
+        "test_only": false,
+        "candidate_sha256": "f154a16290142e45f1b95cccd5acc098647aae633e10ee77ba87bc7f248ad616",
+        "media_sha256": [
+          "b27f74879c27f7c359e5fc4bd4b36c0bbb615418f23316b81b3042151135b63f"
+        ],
+        "source_sha256": [
+          "df1869b0fd159132e9a4af58c37ee1ad99a60ed813ad4db9dd89cc5ff6b08fad"
+        ],
+        "caption_sha256": "076ba4dfca4a97f76341f48d0ac33831bb9e9b3685ab8ecc78ea0f256e4a5145",
+        "credits_sha256": "db8459f98fed23a807b8f20de9987e1b7c7afe9b1ab2f03333bf327c4278c947",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,

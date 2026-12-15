@@ -147,6 +147,12 @@
       "publish_local_date": "2026-12-13",
       "source_image_sha256": "a509089c2c05433c1b2170d449ebdd71460fad6e4f4d6d0c76b318e4020ea8f4",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://campinas.com.br/wp-content/uploads/2026/12/dsc1829.jpg": {
+      "post_id": "ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS",
+      "publish_local_date": "2026-12-14",
+      "source_image_sha256": "df1869b0fd159132e9a4af58c37ee1ad99a60ed813ad4db9dd89cc5ff6b08fad",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -191,6 +197,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/abertuta_natal_encantado-51-1.jpg",
       "publish_local_date": "2026-12-13"
+    },
+    "32cf76676447246e142e156b34cb16cd964c166e8666066624b6b93399a70c8f": {
+      "post_id": "ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://campinas.com.br/wp-content/uploads/2026/12/dsc1829.jpg",
+      "publish_local_date": "2026-12-14"
     }
   }
 }
