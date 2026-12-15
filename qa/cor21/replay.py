@@ -41,6 +41,6 @@ class Archive(datetime):
     @classmethod
     def now(cls,tz=None):
         return cls(2026,12,14,9,0,tzinfo=tz)
-with patch.object(scout,'datetime',Archive),patch.object(scout.subprocess,'check_output',return_value='instagram/ponte/2026-12-14/09-start.json'),patch.object(scout,'load_image_history',return_value=prior):
+with patch.object(scout,'datetime',Archive),patch.dict(os.environ,BEFORE='1bfd4ad047c9e7fbe52c42a2df16a51acc51f938',GIT_DIR=str(Path('../history/.git').resolve())),patch.object(scout,'load_image_history',return_value=prior):
     print('ISOLATED_HISTORY_READ_ONLY')
     scout.main()

@@ -30,7 +30,8 @@ jobs:
           sparse-checkout: edicoes
       - uses: actions/checkout@v4
         with:
-          ref: 133d032e0f710a3950377bc883aa62c771798caf
+          ref: d3aca6e6684094efeeed859a60b530c8939e596c
+          fetch-depth: 2
           persist-credentials: false
           path: history
           sparse-checkout-cone-mode: false
