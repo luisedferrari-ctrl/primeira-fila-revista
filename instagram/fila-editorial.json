@@ -855,6 +855,91 @@
         "reviewed_candidate_sha256": "f154a16290142e45f1b95cccd5acc098647aae633e10ee77ba87bc7f248ad616",
         "reviewed_credits_sha256": "db8459f98fed23a807b8f20de9987e1b7c7afe9b1ab2f03333bf327c4278c947"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261215-PRESEPIOS-JUNDIAI",
+      "publish_local_date": "2026-12-15",
+      "valid_through_local_date": "2026-12-23",
+      "verified_at": "2026-12-15",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A mostra de mais de 300 presépios valoriza a tradição artesanal de Jundiaí e o presépio mecânico preservado pela família de Laércio Tetto.",
+      "source_edition_id": "EC-2026-12-10",
+      "source_item_kind": "highlight",
+      "source_item_id": "presepios",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-presepios/",
+      "factual_sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+        "https://cultura.jundiai.sp.gov.br/espacos-culturais/museu-historico-e-cultural-de-jundiai/",
+        "https://cultura.jundiai.sp.gov.br/exposicoes/"
+      ],
+      "caption": "Uma tradição que começou em 1978 na Festa da Uva hoje reúne mais de 300 presépios feitos por moradores de Jundiaí. No Solar do Barão, o presépio mecânico de Laércio Tetto está presente na mostra há quatro décadas e continua sendo cuidado pela família.\n\nQUANDO: ATÉ 23 DEZ 2026 E DE 4 A 6 JAN 2027 · horário regular: ter–sex 10h–17h, sáb 10h–14h, dom 9h–14h; confirme horários especiais de Natal e janeiro\nONDE: Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/\nHorários regulares do museu: https://cultura.jundiai.sp.gov.br/espacos-culturais/museu-historico-e-cultural-de-jundiai/\n\nSiga @entressala_ para descobrir histórias e passeios culturais na região.\n\nFoto de divulgação: SMCULT / Prefeitura de Jundiaí.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "ATÉ 23 DEZ 2026 E DE 4 A 6 JAN 2027 · horário regular: ter–sex 10h–17h, sáb 10h–14h, dom 9h–14h; confirme horários especiais de Natal e janeiro",
+          "where": "Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP",
+          "admission": "Entrada gratuita",
+          "official_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "300 PRESÉPIOS, UMA TRADIÇÃO",
+          "eyebrow": "ARTE POPULAR · NATAL",
+          "subtitle": "A mostra gratuita no Solar do Barão reúne criações de moradores de Jundiaí.",
+          "asset_type": "press_photo",
+          "image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/exposicao-de-presepio.jpg",
+          "source_page_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+          "photographer": "SMCULT / Prefeitura de Jundiaí",
+          "license": "OFFICIAL PRESS RELEASE",
+          "year": "2026",
+          "context": "FOTO DE DIVULGAÇÃO · PUBLICADA EM 30/11/2026",
+          "rights_checked_at": "2026-12-15",
+          "depicts": "Presépio artesanal em exposição no Solar do Barão, com miniaturas de casas, figuras, vegetação e roda de moinho; fotografia do comunicado municipal.",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "ATÉ 23 DEZ 2026 · 4–6 JAN 2027",
+          "city": "JUNDIAÍ",
+          "venue_label": "SOLAR DO BARÃO",
+          "ticket_label": "ENTRADA GRATUITA",
+          "link_label": "jundiai.sp.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+          "photo_check": {
+            "width": 1900,
+            "height": 1425,
+            "bytes": 541127,
+            "sha256": "c79777daeec78a8fdfccf0860ed89590f78864e22d6d6865716ad4188171e736",
+            "run_id": "49535946464"
+          },
+          "press_rights": {
+            "license": "OFFICIAL PRESS RELEASE",
+            "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+            "channels": [
+              "regular"
+            ],
+            "distributor": "Assessoria de Imprensa da Prefeitura de Jundiaí",
+            "release_id": "jundiai-2026-11-30-exposicoes-presepios-papais-noeis",
+            "source_credit": "SMCULT",
+            "credit": "SMCULT / Prefeitura de Jundiaí",
+            "published_on": "2026-11-30",
+            "checked_at": "2026-12-15T09:06:00-03:00",
+            "distribution_evidence": "Comunicado da Assessoria de Imprensa municipal de 30/11/2026 identifica as duas exposições e informa Fotos: SMCULT.",
+            "asset_link_evidence": "A foto dos presépios aparece no comunicado com legenda específica; a versão integral da edição foi visualizada e o URL original foi medido no run COR21 49535946464, com SHA-256 igual ao manifesto publicado.",
+            "basis_note": "Distribuição editorial oficial documentada na notícia da assessoria municipal com crédito SMCULT. Uso exclusivamente editorial, atribuição e reprodução proporcional integral; não se presume licença geral nem autorização nominal. A versão integral arquivada na revista corresponde à URL e ao hash medidos hoje.",
+            "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/exposicao-de-presepio.jpg",
+            "source_is_official_press_material": true,
+            "editorial_dissemination_supported": true,
+            "express_permission": false,
+            "editorial_only": true,
+            "restriction_conflict": false,
+            "photo_transform": "proportional resize only; no crop or overlays"
+          }
+        }
+      ]
     }
   ]
 }
