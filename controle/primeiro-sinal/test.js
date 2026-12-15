@@ -41,3 +41,45 @@ for(const o of cases){
 }
 if(process.argv[2])fs.writeFileSync(process.argv[2],JSON.stringify(cases.map(render)));
 console.log('COR22_RENDER_OK',count,crypto.createHash('sha256').update(a.html).digest('hex'));
+
+// Exercise the BRT boundaries in the installed module. The file lock and reservation
+// are exercised separately by the Apps Script in-memory queue integration test.
+const fixture=structuredClone(minimal);
+fixture.primeiro_sinal.mes_ano='DEZ 2032';
+let boundaries=0;
+let stable=true;
+ctx.ecFilaEstavel_=()=>stable;
+ctx.ecQuarentena_=(file,name,io,summary,why)=>{summary.reason=why;};
+ctx.ecSha_=s=>crypto.createHash('sha256').update(s).digest('hex');
+function verifyWindow(m,t,expected,active=true){
+  const summary={bloqueados:0};
+  const io={agora:()=>new Date(t).toISOString(),ativo:()=>active,log:msg=>{summary.reason=msg;}};
+  assert.equal(ctx.ecSinalConferir_(io,{},m.id+'.json',JSON.stringify(m),render(m),summary),expected);
+  if(expected) assert.match(summary.reason,/^COR22_VALIDADO EC-.* SHA256 [0-9a-f]{64}$/);
+  else if(active&&stable) assert.equal(summary.reason,'COR22_FORA_DO_PRAZO');
+  else assert.equal(summary.bloqueados,1);
+  boundaries++;
+}
+for(let i=0;i<365;i++){
+  const t=Date.parse('2026-12-15T03:00:00Z')+i*86400000, day=new Date(t).toISOString().slice(0,10);
+  const m={...fixture,id:'EC-'+day+'-A0900',valido_ate:day+'T10:00:00-03:00'};
+  verifyWindow(m,t+36000000-1,true);
+  verifyWindow(m,t+36000000,false);
+  verifyWindow(m,t+35000000,false,false);
+  stable=false;
+  verifyWindow(m,t+35000000,false);
+  stable=true;
+  delete m.valido_ate;
+  verifyWindow(m,t-1,false);
+  verifyWindow(m,t+86400000-1,true);
+  verifyWindow(m,t+86400000,false);
+}
+assert.equal(boundaries,2555);
+fixture.primeiro_sinal.aberturas={titulo_etapas:'Calendário',etapas:Array.from({length:8},(_,i)=>
+  ({data:'16 dez',hora:'1'+i+'h',etapa:'Esporte & Cultura · '+i}))};
+const eight=render(fixture);
+assert.equal(eight.html.match(/Esporte &amp; Cultura ·/g).length,8);
+assert.equal(eight.texto.match(/Esporte & Cultura ·/g).length,8);
+fixture.primeiro_sinal.aberturas.etapas.push(fixture.primeiro_sinal.aberturas.etapas[0]);
+assert.throws(()=>render(fixture),/COR22_ETAPAS/);
+console.log('COR22_BRT_OK',boundaries,'OPTIONAL_LIMIT_OK');
