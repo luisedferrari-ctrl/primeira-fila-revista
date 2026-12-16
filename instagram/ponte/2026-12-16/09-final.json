@@ -1,0 +1,250 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-16",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-16T08:57:46-03:00",
+  "attempt_id": "IG-20261216-09-085746",
+  "status": "READY",
+  "edition_id": "EC-2026-12-10",
+  "evaluations": [
+    {
+      "key": "article:nando-reis",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Nando Reis — Voz e Violão: data anunciada na edição e fonte de referência (11/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://campinas.com.br/agenda/nando-reis-apresenta-show-intimista-voz-e-violao-com-seu-filho-sebastiao-no-multi-arena-em-campinas/",
+        "https://campinascafe.com.br/2026/12/02/nando-reis-apresenta-em-dezembro-show-voz-e-violao-no-multi-arena-em-campinas/"
+      ]
+    },
+    {
+      "key": "article:sinfonica-natal",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Concerto de Natal — NÓS Fazemos Juntos: data anunciada na edição e fonte de referência (12/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://campinas.com.br/agenda/concerto-de-natal-da-sinfonica-de-campinas-no-teatro-de-arena-do-convivencia-reune-solistas-coro-e-danca/",
+        "https://campinas.sp.gov.br/noticias/concerto-de-natal-da-sinfonica-de-campinas-celebra-a-uniao-com-grandes-vozes-musica-e-danca-156124"
+      ]
+    },
+    {
+      "key": "article:plastico",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Plástico, um mito contemporâneo: data anunciada na edição e fonte de referência (11/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/",
+        "https://oregional.net/espetaculo-sobre-crise-climatica-retorna-a-campinas-apos-circular-por-8-estados-e-4-paises-208288"
+      ]
+    },
+    {
+      "key": "article:jota-quest",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Jota Quest — 196 anos de Indaiatuba: data anunciada na edição e fonte de referência (13/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/"
+      ]
+    },
+    {
+      "key": "article:vila-papai-noel",
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "Mesmo evento e programação artística da pauta reservada em 14/12, ID ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS; foto registrada no histórico e recusada na triagem de hoje. A atualização de patrocínio não oferece ângulo cultural inédito suficiente.",
+      "sources": [
+        "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+        "https://campinas.sp.gov.br/noticia/156064",
+        "https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292",
+        "https://campinas.sp.gov.br/noticias/natal-caminhos-dos-sonhos-2026-conta-com-apoio-e-patrocinio-de-mais-de-40-empresas-156558"
+      ]
+    },
+    {
+      "key": "highlight:rock-concha",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Rock na Concha — encerramento 2026: data anunciada na edição e fonte de referência (13/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/rock-na-concha-encerra-programacao-de-2026-com-cinco-atracoes-gratuitas-em-campinas-156023",
+        "https://campinas.com.br/agenda/rock-na-concha-encerra-programacao-de-2026-com-cinco-shows-gratuitos-neste-domingo-veja-as-atracoes/"
+      ]
+    },
+    {
+      "key": "highlight:bibi",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "O Céu de Bibi Ferreira: data anunciada na edição e fonte de referência (11 a 13/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://campinasamoreiras.sesisp.org.br/noticia/o-ceu-de-bibi-ferreira-chega-ao-centro-cultural-sesi-campinas"
+      ]
+    },
+    {
+      "key": "highlight:tarsila",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Tarsila, a brasileira: data anunciada na edição e fonte de referência (11 a 13/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
+        "https://alphavilleearredores.com.br/artigo/theatro-municipal-concertos/"
+      ]
+    },
+    {
+      "key": "highlight:sousas",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Vila Natalina Sonho Encantado: data anunciada na edição e fonte de referência (11 a 13/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/distrito-de-sousas-recebe-vila-natalina-com-shows-gratuitos-gastronomia-e-chegada-do-papai-noel-155878",
+        "https://campinas.com.br/agenda/vila-natalina-em-sousas-tem-shows-gratuitos-feira-criativa-e-chegada-do-papai-noel-na-praca-beira-rio/"
+      ]
+    },
+    {
+      "key": "highlight:danca",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Dança à Deriva: data anunciada na edição e fonte de referência (11 e 12/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-danca-a-deriva-reune-artistas-latino-americanos-em-sao-paulo"
+      ]
+    },
+    {
+      "key": "highlight:bondosas",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "As Bondosas: data anunciada na edição e fonte de referência (11 a 13/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-espetaculo-201cas-bondosas201d-entra-em-cartaz-no-teatro-de-arena-eugenio-kusne/"
+      ]
+    },
+    {
+      "key": "highlight:orquestra-jundiai",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Orquestra Municipal de Jundiaí — Especial de Natal: data anunciada na edição e fonte de referência (12 e 13/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/9o-concerto-da-orquestra-municipal-de-jundiai-temporada-2026/",
+        "https://jundiai.sp.gov.br/noticias/2026/11/16/orquestra-municipal-de-jundiai-recebe-o-renomado-violinista-claudio-cruz-para-concerto-gratuito-no-polytheama/"
+      ]
+    },
+    {
+      "key": "highlight:trilhos",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Trilhos da Memória — Cia Jovem de Dança: data anunciada na edição e fonte de referência (13/12/2026) encerrada antes de 16/12/2026; não há sessão vigente na programação publicada deste item.",
+      "sources": [
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/estreia-trilhos-da-memoria-cia-jovem-de-danca/",
+        "https://buscadanca.com.br/noticias/trilhos-da-memoria-cia-jovem-danca-jundiai/"
+      ]
+    },
+    {
+      "key": "highlight:natal-jundiai",
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "A cobertura geral de roda-gigante, carrossel e Natal Encantado já foi selecionada em 13/12. O comunicado de 15/12 sobre a escultura reciclável foi avaliado, mas sua fotografia exibe marca comercial destacada e o comunicado enfatiza o patrocinador; preferiu-se a exposição autônoma, sem publicidade disfarçada.",
+      "sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+        "https://jundiai.sp.gov.br/noticias/2026/12/15/coca-cola-femsa-leva-papai-noel-sustentavel-ao-natal-encantado-de-jundiai/",
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/natal-encantado-smcult/"
+      ]
+    },
+    {
+      "key": "highlight:presepios",
+      "decision": "SELECTED",
+      "reason": "O destaque reúne duas exposições distintas. A de Papais Noéis na Pinacoteca permanece aberta até 23/12; tem novos exemplares, curadoria renovada, 52 artistas e endereço próprio. A pauta de 15/12 foi exclusivamente sobre presépios no Solar do Barão. Fotografia inédita específica medida e visualizada no COR21 adicional.",
+      "sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+        "https://cultura.jundiai.sp.gov.br/espacos-culturais/centro-jundiaiense-de-cultura-jorosil/pinacoteca-diogenes-duarte-paes/",
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/abertura-5a-exposicao-de-papais-noeis-2026/",
+        "https://cultura.jundiai.sp.gov.br/exposicoes/",
+        "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/5-exposicao-papais-noeis-1280x960.jpg"
+      ]
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA",
+    "publish_local_date": "2026-12-16",
+    "valid_through_local_date": "2026-12-23",
+    "verified_at": "2026-12-16",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Uma exposição distinta da mostra de presépios: a quinta edição de Papais Noéis reúne mais de 300 peças na Pinacoteca de Jundiaí, com novos exemplares e renovação curatorial.",
+    "source_edition_id": "EC-2026-12-10",
+    "source_item_kind": "highlight",
+    "source_item_id": "presepios",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-presepios/",
+    "factual_sources": [
+      "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+      "https://cultura.jundiai.sp.gov.br/espacos-culturais/centro-jundiaiense-de-cultura-jorosil/pinacoteca-diogenes-duarte-paes/",
+      "https://cultura.jundiai.sp.gov.br/agenda-cultural/abertura-5a-exposicao-de-papais-noeis-2026/",
+      "https://cultura.jundiai.sp.gov.br/exposicoes/"
+    ],
+    "caption": "Mais de 300 peças ocupam a Pinacoteca de Jundiaí na quinta Exposição de Papais Noéis. A edição de 2026 traz novos exemplares e uma concepção curatorial renovada, assinada por Alex Roch e Maria Inês Bernardi em parceria com a Secretaria de Cultura. A agenda municipal registra obras e coleções de 52 artistas. É uma exposição própria, em outro espaço cultural, distinta da mostra de presépios do Solar do Barão.\n\nQUANDO: ATÉ 23 DEZ 2026 · horário regular: ter–sex 10h–17h, sáb 10h–14h; confirme horários especiais\nONDE: Pinacoteca Municipal Diógenes Duarte Paes, Rua Barão de Jundiaí, 109, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/\nHorários regulares da Pinacoteca: https://cultura.jundiai.sp.gov.br/espacos-culturais/centro-jundiaiense-de-cultura-jorosil/pinacoteca-diogenes-duarte-paes/\n\nSiga @entressala_ para descobrir exposições e passeios culturais na região.\n\nFoto de divulgação: SMCULT / Prefeitura de Jundiaí.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "ATÉ 23 DEZ 2026 · horário regular: ter–sex 10h–17h, sáb 10h–14h; confirme horários especiais",
+        "where": "Pinacoteca Municipal Diógenes Duarte Paes, Rua Barão de Jundiaí, 109, Centro, Jundiaí, SP",
+        "admission": "Entrada gratuita",
+        "official_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/"
+      }
+    ],
+    "slides": [
+      {
+        "title": "PAPAIS NOÉIS NA PINACOTECA",
+        "eyebrow": "ARTES VISUAIS · NATAL",
+        "subtitle": "Mais de 300 peças, novos exemplares e uma curadoria renovada.",
+        "asset_type": "press_photo",
+        "image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/5-exposicao-papais-noeis-1280x960.jpg",
+        "source_page_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+        "photographer": "SMCULT / Prefeitura de Jundiaí",
+        "license": "OFFICIAL PRESS RELEASE",
+        "year": "2026",
+        "context": "FOTO DE DIVULGAÇÃO · PUBLICADA EM 30/11/2026",
+        "rights_checked_at": "2026-12-16",
+        "depicts": "Dois bonecos natalinos em trajes preto e branco na frente de uma sala expositiva, com árvore e peças de Papai Noel nas paredes; fotografia da mostra na Pinacoteca identificada na legenda municipal.",
+        "specific_to_subject": true,
+        "venue_is_subject": false,
+        "date_label": "ATÉ 23 DEZ 2026",
+        "city": "JUNDIAÍ",
+        "venue_label": "PINACOTECA DIÓGENES DUARTE PAES",
+        "ticket_label": "ENTRADA GRATUITA",
+        "link_label": "jundiai.sp.gov.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+        "photo_check": {
+          "width": 1280,
+          "height": 960,
+          "bytes": 172083,
+          "sha256": "b6a415172eea10f091a7a1965e38f144791f77c627bb9b2116d4a7af43af894d",
+          "run_id": "49791397769"
+        },
+        "press_rights": {
+          "license": "OFFICIAL PRESS RELEASE",
+          "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+          "channels": [
+            "regular"
+          ],
+          "distributor": "Assessoria de Imprensa da Prefeitura de Jundiaí",
+          "release_id": "jundiai-2026-11-30-exposicoes-presepios-papais-noeis",
+          "source_credit": "SMCULT",
+          "credit": "SMCULT / Prefeitura de Jundiaí",
+          "published_on": "2026-11-30",
+          "checked_at": "2026-12-16T08:59:49-03:00",
+          "distribution_evidence": "Comunicado oficial de 30/11 da Assessoria de Imprensa da Prefeitura descreve ambas as exposições e atribui as fotografias à SMCULT.",
+          "asset_link_evidence": "O link direto da terceira fotografia do comunicado tem legenda específica da quinta Exposição de Papais Noéis na Pinacoteca; a imagem foi aberta visualmente e a URL exata medida no run COR21 49791397769.",
+          "basis_note": "Divulgação editorial oficial documentada, com atribuição SMCULT; uso editorial de fotografia específica da exposição, reprodução proporcional integral, sem sobreposição. Não se presume licença ampla nem autorização nominal.",
+          "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/5-exposicao-papais-noeis-1280x960.jpg",
+          "source_is_official_press_material": true,
+          "editorial_dissemination_supported": true,
+          "express_permission": false,
+          "editorial_only": true,
+          "restriction_conflict": false,
+          "photo_transform": "proportional resize only; no crop or overlays"
+        }
+      }
+    ]
+  }
+}
