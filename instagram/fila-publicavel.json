@@ -287,7 +287,7 @@
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261213-NATAL-JUNDIAI/CREDITOS.md",
       "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261213-NATAL-JUNDIAI/CREDITOS.md",
-      "assetsReady": true,
+      "assetsReady": false,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261213-NATAL-JUNDIAI",
@@ -301,8 +301,14 @@
         ],
         "caption_sha256": "5e58f61262d1b0fd2905bc3497d30c5c16627e741d5e2b79b932f5f52d86b5b0",
         "credits_sha256": "be297b803f9994d982284413ef3c4b95255d640a9d667bcdc830a2b5a290553a",
-        "status": "APPROVED",
-        "issues": [],
+        "status": "BLOCKED_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          }
+        ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261213-NATAL-JUNDIAI/QA-PREVIEW.json"
       },
       "date_city_visible": true,
@@ -478,6 +484,84 @@
         "status": "APPROVED",
         "issues": [],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261215-PRESEPIOS-JUNDIAI/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA",
+      "publish_local_date": "2026-12-16",
+      "valid_through_local_date": "2026-12-23",
+      "verified_at": "2026-12-16",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Uma exposição distinta da mostra de presépios: a quinta edição de Papais Noéis reúne mais de 300 peças na Pinacoteca de Jundiaí, com novos exemplares e renovação curatorial.",
+      "source_edition_id": "EC-2026-12-10",
+      "source_item_kind": "highlight",
+      "source_item_id": "presepios",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-presepios/",
+      "factual_sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+        "https://cultura.jundiai.sp.gov.br/espacos-culturais/centro-jundiaiense-de-cultura-jorosil/pinacoteca-diogenes-duarte-paes/",
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/abertura-5a-exposicao-de-papais-noeis-2026/",
+        "https://cultura.jundiai.sp.gov.br/exposicoes/"
+      ],
+      "caption": "Mais de 300 peças ocupam a Pinacoteca de Jundiaí na quinta Exposição de Papais Noéis. A edição de 2026 traz novos exemplares e uma concepção curatorial renovada, assinada por Alex Roch e Maria Inês Bernardi em parceria com a Secretaria de Cultura. A agenda municipal registra obras e coleções de 52 artistas. É uma exposição própria, em outro espaço cultural, distinta da mostra de presépios do Solar do Barão.\n\nQUANDO: ATÉ 23 DEZ 2026 · horário regular: ter–sex 10h–17h, sáb 10h–14h; confirme horários especiais\nONDE: Pinacoteca Municipal Diógenes Duarte Paes, Rua Barão de Jundiaí, 109, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/\nHorários regulares da Pinacoteca: https://cultura.jundiai.sp.gov.br/espacos-culturais/centro-jundiaiense-de-cultura-jorosil/pinacoteca-diogenes-duarte-paes/\n\nSiga @entressala_ para descobrir exposições e passeios culturais na região.\n\nFoto de divulgação: SMCULT / Prefeitura de Jundiaí.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "ATÉ 23 DEZ 2026 · horário regular: ter–sex 10h–17h, sáb 10h–14h; confirme horários especiais",
+          "where": "Pinacoteca Municipal Diógenes Duarte Paes, Rua Barão de Jundiaí, 109, Centro, Jundiaí, SP",
+          "admission": "Entrada gratuita",
+          "official_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA/CREDITOS.md",
+      "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA",
+        "test_only": false,
+        "candidate_sha256": "a9c9496294b1e079d5ada12c1c630f79d5405281c68af20a1e9e48d337730e6e",
+        "media_sha256": [
+          "97a62eac5e21c87a835edbc52607f7cd6de2ecae65c0a2c04b74f35096a9e62e"
+        ],
+        "source_sha256": [
+          "b6a415172eea10f091a7a1965e38f144791f77c627bb9b2116d4a7af43af894d"
+        ],
+        "caption_sha256": "8b42598df58819f579da33294a1548dc3f35cd1f67a647128e712aec335367f2",
+        "credits_sha256": "083e0951759c89e58a74368c9d65c70d6873eab1c751a7001ea2c7d83df1c05b",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,

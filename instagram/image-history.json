@@ -159,6 +159,12 @@
       "publish_local_date": "2026-12-15",
       "source_image_sha256": "c79777daeec78a8fdfccf0860ed89590f78864e22d6d6865716ad4188171e736",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/5-exposicao-papais-noeis-1280x960.jpg": {
+      "post_id": "ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA",
+      "publish_local_date": "2026-12-16",
+      "source_image_sha256": "b6a415172eea10f091a7a1965e38f144791f77c627bb9b2116d4a7af43af894d",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -215,6 +221,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/exposicao-de-presepio.jpg",
       "publish_local_date": "2026-12-15"
+    },
+    "22708a51925392134a136b323932353139301939993198323693e7876b22f963": {
+      "post_id": "ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/5-exposicao-papais-noeis-1280x960.jpg",
+      "publish_local_date": "2026-12-16"
     }
   }
 }
