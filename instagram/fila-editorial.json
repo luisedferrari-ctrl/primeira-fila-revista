@@ -1056,7 +1056,38 @@
             "photo_transform": "proportional resize only; no crop or overlays"
           }
         }
-      ]
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-16T09:59:03-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/d4d1aa4e613e81bd52826746c00b7c3f5a1a6fdb/instagram/assets/ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Manifesto PUBLISHED EC-2026-12-10 e destaque presepios conferidos; release municipal de 30/11 e agenda oficial confirmam quinta mostra, mais de 300 peças, 52 artistas, entrada gratuita, endereço e encerramento em 23/12. Horário regular confirmado na página da Pinacoteca; ressalva de horários especiais preservada.",
+          "rights_evidence_checked": "Release oficial municipal, atribuição SMCULT, URL direta e evidência COR08 constam no slide e CREDITOS.md; photo_check mede 1280 x 960, 172083 bytes e SHA original coincide com QA. Não há autorização nominal presumida.",
+          "subject_match_checked": "Prévia efetivamente aberta mostra dois bonecos natalinos em preto e branco, árvore e outras peças em sala expositiva, consistente com a fotografia específica da Pinacoteca descrita no release; distinta da exposição de presépios.",
+          "visual_mobile_checked": "JPEG de prévia mobile efetivamente visualizado: título, data, cidade, local, entrada gratuita, domínio e CTA legíveis; foto integral em área própria, sem texto sobreposto. Crédito discreto no rodapé.",
+          "caption_checked": "Legenda final da prévia lida integralmente; data, endereço, gratuidade, horários regulares com ressalva, URL oficial, CTA, crédito breve e link técnico presentes. SHA-256 da legenda recalculado e coincidente.",
+          "dedupe_checked": "Fila editorial contém exatamente um candidato de 16/12; histórico registra o SHA da foto original somente para este ID. Mostra autônoma na Pinacoteca, distinta da mostra do Solar do Barão selecionada em 15/12; snapshot READY coincide integralmente.",
+          "editorial_appeal_checked": "Capa apresenta exposição natalina gratuita e específica, com fotografia de peças reais, prazo e serviço prático; abordagem de descoberta cultural regional.",
+          "authenticity_checked": "Único slide com fotografia real de divulgação específica, sem cartaz ou imagem sintética; origem e autoria documentadas. JPEG final (228970 bytes), candidato, legenda e créditos tiveram SHA-256 recalculado e coincidente com a prévia."
+        },
+        "reviewed_media_sha256": [
+          "97a62eac5e21c87a835edbc52607f7cd6de2ecae65c0a2c04b74f35096a9e62e"
+        ],
+        "reviewed_caption_sha256": "8b42598df58819f579da33294a1548dc3f35cd1f67a647128e712aec335367f2",
+        "reviewed_candidate_sha256": "a9c9496294b1e079d5ada12c1c630f79d5405281c68af20a1e9e48d337730e6e",
+        "reviewed_credits_sha256": "083e0951759c89e58a74368c9d65c70d6873eab1c751a7001ea2c7d83df1c05b"
+      }
     }
   ]
 }
