@@ -133,5 +133,23 @@
       "archive_reason": "Fotografia publicada na divulgação da atração, anterior à sessão futura ou com data de captação não informada; contexto de arquivo explicitado.",
       "page": "materias/sesc-inauguracao/index.html"
     }
-  ]
+  ],
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT - revisao editorial independente",
+    "checked_at": "2026-12-17T16:10:16-03:00",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50134324193",
+    "browser_commit": "fa9fcc36f6d6efb7776508a6fb7598a205449f43",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50134324193/artifacts/17154450474",
+    "package_sha256": "7872e129118853ad227f7996c84339928f6dd9b4abde369af39f9728d7316cb4",
+    "metadata_sha256": "88f4c35cad907c0017d0702de30d8130a8a4f10e8c485149244c2431e46a6bba",
+    "findings": {
+      "facts": "Revisão factual com fontes oficiais, bilheterias e fontes editoriais alternativas; Noelverso corroborado por divulgação da produção e agendas, classificação de Duna conferida e duração divergente não fixada.",
+      "subject": "15 fotos reais específicas conferidas visualmente, hashes originais preservados, créditos disponíveis e arquivos identificados.",
+      "visual": "A01 PASS de 288 verificações sem falhas e revisão das capturas em 390 e 1440 px; QA do e-mail PASS com quatro imagens distintas.",
+      "service": "Datas, horários, local e fontes de compra conferidos; estoque não confirmado indicado expressamente, sessão de cinema de 18/12 verificada.",
+      "dedupe": "Confronto com acervo e pauta anterior: removido radar Capital Inicial repetido; sessões continuadas rechecadas e identificadas como atualizações, sem duplicidade interna."
+    }
+  }
 }

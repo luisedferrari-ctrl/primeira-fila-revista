@@ -259,5 +259,29 @@
     "roupa-nova": true,
     "grafrica": true,
     "sesc-inauguracao": true
+  },
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT - revisao editorial independente",
+    "checked_at": "2026-12-17T16:10:16-03:00",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50134324193",
+    "browser_commit": "fa9fcc36f6d6efb7776508a6fb7598a205449f43",
+    "mobile_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50134324193/artifacts/17154450474",
+    "desktop_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50134324193/artifacts/17154450474",
+    "email_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50134324230/artifacts/17153906125",
+    "package_sha256": "c3afd703fc089d203533067411883fdaeb65373d153eb9cb06bb4a043213448e",
+    "metadata_sha256": "9e0bc5758bc7c003db2a19774bd5a200d87f1a56001c70f32e0ab052b192737e",
+    "email_sha256": "72a2da32b847489f57f183bf53001cdd53bb8b5b5fbe2ef46c521fc35a1d3f17",
+    "findings": {
+      "cover": "Capa singular de O Quebra-Nozes, fotografia de arquivo identificada, serviço e chamada legíveis; fotografia preservada integralmente.",
+      "density_rhythm": "Cinco matérias e dez destaques com 15 fotografias distintas; mosaico alterna formatos, agenda compacta e cadernos separados.",
+      "hierarchy": "Masthead, chamada principal, manchetes, serviço, créditos concisos e links de leitura mantêm hierarquia clara.",
+      "image_quality": "15 originais inspecionados em mosaico, pertinentes aos respectivos temas, com arquivo ou divulgação identificados e sem imagem genérica substituta.",
+      "mobile": "Screenshots reais 390-0.png a 390-15.png inspecionados; navegação, fotos, serviço e seções legíveis, sem rolagem horizontal comprovada no A01.",
+      "desktop": "Screenshots reais 1440-0.png a 1440-15.png inspecionados; mosaico, matérias e notas de serviço renderizados sem cortes ou páginas vazias.",
+      "email": "Screenshots email-390.png e email-1440.png inspecionados após correção de legendas; quatro fotos distintas, chamadas e CTA, sem overflow.",
+      "template_fidelity": "Comparação com código aceito em 57cf56e8de75d3d4baba748b6eb867928825223e: STYLE e SCRIPT idênticos. Capturas confirmam masthead verde/vermelho/dourado, capa bipartida, mosaico editorial, agenda e e-mail canônicos."
+    }
   }
 }
