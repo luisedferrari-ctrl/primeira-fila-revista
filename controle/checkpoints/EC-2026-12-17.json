@@ -3,7 +3,7 @@
   "date": "2026-12-17",
   "status": "RESEARCH_RIGHTS_INCOMPLETE",
   "attempt": "448de509-6fac-8325-9b33-7c97c29d8b5c",
-  "checkedAt": "2026-12-17T11:06:35.755Z",
+  "checkedAt": "2026-12-17T11:08:12.756Z",
   "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
   "policy": {
     "ref": "entressala-piloto-2026-11",
@@ -31,6 +31,18 @@
       "sha": "63c793fe8f5d890606ef2c6ce875e341d835ed49",
       "commit": "7f14bea8cd97961ab0d59f7200ea807af37afaf2",
       "attempt": "448de509-6fac-8325-9b33-7c97c29d8b5c"
+    },
+    "last": {
+      "main": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
+      "counts": [
+        0,
+        38,
+        2
+      ],
+      "manifestMatches": 0,
+      "gmailMatches": 0,
+      "otherCurrentRun": false,
+      "checkedAt": "2026-12-17T11:08:12.756Z"
     }
   },
   "prova": {
@@ -253,7 +265,7 @@
       ],
       "verifiedImages": 0,
       "localFailure": "curl host www.hortolandia.sp.gov.br DNS failure HTTP 000; no image bytes obtained. Not Cloudflare failure.",
-      "status": "DISCOVERY_CI_SUCCESS_METADATA_ONLY",
+      "status": "ORIGINALS_PARTIAL_RIGHTS_PENDING",
       "note": "Research-only CI extracts public release HTML metadata and exact image candidate links, no image approval or publication. Two source leads per candidate; verify actual attempts and rights before selection.",
       "discovery": {
         "run": 50038062115,
@@ -291,7 +303,61 @@
           "basis": "Archive January 2026 not current Christmas; seek specific current imagery first."
         }
       ],
-      "acquisition": "REQUESTED_READ_ONLY_CI; four identified institutional press photos only, pending validation; not edition assets"
+      "acquisition": {
+        "status": "SUCCESS_RETRIEVAL_PARTIAL_NOT_EDITORIAL_APPROVAL",
+        "run": 50038475879,
+        "commit": "1c669fc2f946b0d5cd125395d623553eb59de6c5",
+        "artifact": 17107519873,
+        "artifactDigest": "sha256:d4d673fdb59e383463dbec8f429a7c499e3742071a3e65328c7eded03e33674e",
+        "artifactUrl": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50038475879/artifacts/17107519873",
+        "artifactRead": true,
+        "originalHashesRecomputed": true,
+        "originals": [
+          {
+            "id": "roupa-nova",
+            "filename": "roupa-nova.jpg",
+            "sha256": "24e472e23f26b9b37bfa75f5cf26ce671bbadd9e2b35288625f843cbf6da63e1",
+            "bytes": 395284,
+            "dimensions": [
+              2560,
+              1704
+            ],
+            "visual": "Studio promotional portrait of six musicians; authentic photo appearance, not a live record of the 17/12 show. Caption source and capture date cannot be inferred. Credit and channel rights pending."
+          },
+          {
+            "id": "hortolandia-natal",
+            "filename": "hortolandia-natal.jpg",
+            "sha256": "4976ec66c0359237e7868edc3e912620b9805e0d659c7f0dcd3127e2e7aeacd3",
+            "bytes": 209499,
+            "dimensions": [
+              1280,
+              853
+            ],
+            "visual": "Actual stage photograph with performers/participants dressed for Christmas; not a generic decorative image. Verify exact date/subject/credit and channel rights."
+          },
+          {
+            "id": "lucas-mamede",
+            "filename": "lucas-mamede.jpg",
+            "sha256": "e18922e3e63a4ddeb1a3e747c7978420d1555dde7989cd29a04c1cef24430c22",
+            "bytes": 57911,
+            "dimensions": [
+              970,
+              874
+            ],
+            "visual": "Promotional portrait of a musician holding a guitar; compare exact press photograph and credit @bellaccarneiro before assigning. Not a record of upcoming performance."
+          }
+        ],
+        "failed": [
+          {
+            "id": "bale",
+            "error": "Pillow UnidentifiedImageError; response not identified as image. Official municipal press release dated 14/12 with credit Rafael Salvador/Divulgação is a verified alternative for further acquisition.",
+            "alternative": "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo"
+          }
+        ],
+        "finalRightsApproved": 0,
+        "visualInspection": "Contact sheet of the three exact original files inspected; hashes recomputed individually. No publication clearance or final layout QA. CI success proves execution and artifact, not approval."
+      },
+      "originalsRetrieved": 3
     },
     "additionalFindings": [
       {
@@ -331,10 +397,30 @@
           "https://www.uol.com.br/splash/noticias/estadao-conteudo/2026/12/16/alanis-morissette-anuncia-show-extra-em-sao-paulo-apos-esgotar-ingressos-saiba-como-comprar.htm"
         ],
         "result": "Alanis segunda data 19/11/27 20h30 Nubank Parque confirmada no evento Eventim. Calendário de venda divergente entre plataforma (dados antigos 14–16/12) e imprensa (17/12 pré-venda; 20 ou 21/12 geral). Não publicar datas de venda até confirmar organizador. Não acionar alerta/Instagram por esta tarefa."
+      },
+      {
+        "category": "radar ciência e família",
+        "urls": [
+          "https://www.sympla.com.br/evento/uma-noite-no-museu-7a-edicao/3663367",
+          "https://www.sympla.com.br/evento/uma-noite-no-museu-9a-edicao/3663397",
+          "https://agenda.campinas.br/organizador/parque-pico-das-cabras"
+        ],
+        "result": "Uma Noite no Museu 8 e 22/01 19h30–23h30 no Pico das Cabras; 8/1 R$190 + R$19 taxa, jantar e atividades inclusos; 15/1 pista no agregador, confirmar bilheteria. Sem inventar estoque."
+      },
+      {
+        "category": "alternativas fotográficas",
+        "urls": [
+          "https://cartacampinas.com.br/2026/12/luccas-martins-e-quarteto-karanda-unem-handpan-e-cordas-em-musica-ancestral-de-camara/amp/",
+          "https://viva.campinas.br/evento/luccas-martins-e-quarteto-karanda-2026-12-17",
+          "https://campinas.com.br/agenda/lucas-mamede-encerra-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas/",
+          "https://www.band.com.br/nacional/sp/bale-o-quebra-nozes-tera-apresentacoes-gratuitas-em-campinas"
+        ],
+        "result": "Carta Campinas confirma Giulyanna Cipriano – divulgação, Sesc 403 contornável por fonte legítima alternativa; recuperar original exato, não presumir permissão. Campinas.com.br confirma crédito @bellaccarneiro para foto de Lucas; comparar original. Band confirma Quebra-Nozes, foto da fonte de 16/12 ainda indisponível em bytes."
       }
     ]
   },
-  "next": "Obter os originais das imagens identificadas, comprovar distribuição editorial e escopo de e-mail, concluir alternativas (Sesc 403 e Campinas Angular), pesquisar demais fontes e fechar cobertura. Depois preparar edição completa pelo template COR10 e controles fixados, sem flags fictícias. A01, email QA, COR05 final e dupla validação de produção não executados. Não publicar ou enviar sem aprovação.",
+  "next": "Retomar a partir dos dois artefatos CI já existentes; 3 originais recuperados, nenhum com revisão integral de direitos concluída, 1 arquivo inválido. Buscar alternativas legítimas para fotos Campinas/Sesc, confirmar escopo de e-mail, completar demais fontes e seleção editorial; executar COR10/COR07, COR05 preview, A01 e email QA sobre mesmos bytes, revisão efetiva e COR05 final. Somente então promoção e dupla smoke. Nenhuma edição final, e-mail ou manifesto nesta execução. Trava será liberada por SHA esperado.",
   "publication": "NOT_STARTED",
-  "distribution": "NOT_STARTED"
+  "distribution": "NOT_STARTED",
+  "lastVerifiedHead": "1c669fc2f946b0d5cd125395d623553eb59de6c5"
 }
