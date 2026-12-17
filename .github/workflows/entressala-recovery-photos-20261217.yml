@@ -1,0 +1,77 @@
+name: ENTRESSALA - EC17 recuperacao fotografica (somente leitura)
+on:
+  push:
+    branches: [entressala-edicao-2026-12-17]
+    paths: ['.github/workflows/entressala-recovery-photos-20261217.yml']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests pillow beautifulsoup4
+      - name: Retrieve original public photo candidates for editorial inspection
+        run: |
+          python - <<'PY'
+          import concurrent.futures as cf, hashlib, io, json, pathlib, requests
+          from bs4 import BeautifulSoup
+          from PIL import Image,ImageOps,ImageDraw
+          from urllib.parse import urljoin
+          root=pathlib.Path('photo-evidence')
+          root.mkdir(exist_ok=True)
+          rows=json.loads("[[\"roupa-nova\",\"https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/\",\"https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/07A8146-scaled.jpg\"],[\"hortolandia-natal\",\"https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/\",\"https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/NATAL-1_Easy-Resize.com_.jpg\"],[\"lucas-mamede\",\"https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas\",\"https://cronos-media.sesisenaisp.org.br//api/media/1-0/files?img=img_3_261215_4784d5fb-1993-49cc-87df-5c69bc2fc22a_o.jpg&tipo=m\"],[\"quebra-nozes\",\"https://portalhortolandia.com.br/noticias/campinas/o-quebra-nozes-tem-duas-sessoes-gratuitas-em-campinas-250045/\",\"https://portalhortolandia.com.br/wp-content/uploads/2026/12/O-Quebra-Nozes-20261216-113017-750x536.jpg\"],[\"karanda\",\"https://cartacampinas.com.br/2026/12/luccas-martins-e-quarteto-karanda-unem-handpan-e-cordas-em-musica-ancestral-de-camara/\",\"https://i0.wp.com/cartacampinas.com.br/wp-content/uploads/2026/12/Luccas-Martins-foto-Giulyanna-Cipriano-divulgacao.webp?resize=641%2C423&ssl=1\"],[\"petisco\",\"https://campinas.com.br/agenda/petisco-musical-chega-ao-mercadao-com-musica-de-joe-welch-e-gastronomia/\",\"https://campinas.com.br/wp-content/uploads/2026/12/171025-mesanino-mercadao-bares-foto-rogerio-capela-3-800x480.jpg\"],[\"presepio\",\"https://campinas.com.br/agenda/patrimonio-imaterial-de-campinas-presepio-da-familia-curcio-recebe-visitacao-nos-fins-de-semana-de-dezembro/\",\"\"],[\"bale\",\"https://vivaacidadenews.com.br/events/adeus-deus-bale-da-cidade-sp/\",\"https://vivaacidadenews.com.br/wp-content/uploads/2026/12/AdeusDeus-BaleDaCidadeSP_RafaelSalvador-1200x650.webp\"],[\"santana\",\"https://www.bigrockandroll.com/2026/12/santana-anuncia-shows-em-sao-paulo-e-no.html\",\"\"],[\"campanha\",\"https://campinas.sp.gov.br/noticias/campanha-de-popularizacao-das-artes-da-cena-tera-39-espetaculos-em-campinas-no-mes-de-janeiro-de-2027-156448\",\"\"],[\"natal-sp\",\"https://prefeitura.sp.gov.br/web/cultura/w/natal-iluminado-da-prefeitura-no-centro-hist%C3%B3rico-recebe-mais-de-30-apresenta%C3%A7%C3%B5es-natalinas-gratuitas-nesta-semana\",\"\"],[\"ceu-natal\",\"https://www.sympla.com.br/evento/o-ceu-do-natal-sessao-planetario-3a-edicao/3679879\",\"\"],[\"luedji\",\"https://www.sescsp.org.br/programacao/luedji-luna-19/\",\"\"],[\"mesa\",\"https://www.sescsp.org.br/programacao/mesa/\",\"\"],[\"alanis\",\"https://www.omelete.com.br/musica/alanis-morissette-esgota-ingressos-e-anuncia-segunda-data-na-capital-paulista\",\"\"]]")
+          def fetch(url):
+              if not url.startswith('https://'): raise ValueError('not HTTPS')
+              r=requests.get(url,timeout=18,headers={'User-Agent':'Mozilla/5.0'},stream=True)
+              r.raise_for_status()
+              data=bytearray()
+              for chunk in r.iter_content(65536):
+                  data.extend(chunk)
+                  if len(data)>18000000: raise ValueError('too large')
+              return bytes(data),r.url
+          def work(row):
+              ident,page,direct=row
+              result={'id':ident,'source_page_url':page,'attempts':[]}
+              urls=[direct] if direct else []
+              try:
+                  data,final=fetch(page)
+                  soup=BeautifulSoup(data,'html.parser')
+                  for tag in soup.select('meta[property="og:image"],meta[name="twitter:image"],meta[property="og:image:secure_url"]'):
+                      if tag.get('content'): urls.append(urljoin(final,tag['content']))
+                  for tag in soup.select('article img,.entry-content img,main img'):
+                      for a in ['data-src','data-lazy-src','src']:
+                          if tag.get(a): urls.append(urljoin(final,tag[a]))
+              except Exception as e: result['attempts'].append({'url':page,'error':str(e)})
+              for url in list(dict.fromkeys(urls))[:10]:
+                  try:
+                      data,final=fetch(url)
+                      im=Image.open(io.BytesIO(data)); im.load()
+                      if min(im.size)<300 or max(im.size)<600: raise ValueError('dimensions below candidate floor')
+                      ext={'JPEG':'jpg','PNG':'png','WEBP':'webp'}.get(im.format)
+                      if not ext: raise ValueError('unsupported actual image format')
+                      name=ident+'.'+ext
+                      (root/name).write_bytes(data)
+                      result.update({'file':name,'source_url':url,'final_url':final,'sha256':hashlib.sha256(data).hexdigest(),'size':im.size,'format':im.format})
+                      break
+                  except Exception as e: result['attempts'].append({'url':url,'error':str(e)})
+              return result
+          with cf.ThreadPoolExecutor(max_workers=7) as e: report=list(e.map(work,rows))
+          (root/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          sheet=Image.new('RGB',(1000,((len(report)+3)//4)*210),'white');draw=ImageDraw.Draw(sheet)
+          for i,row in enumerate(report):
+              x,y=(i%4)*250,(i//4)*210
+              if 'file' in row:
+                  im=Image.open(root/row['file']).convert('RGB'); im.thumbnail((242,180));sheet.paste(im,(x,y))
+              draw.text((x+3,y+182),row['id']+('' if 'file' in row else ' / MISSING'),fill='black')
+          sheet.save(root/'contact.jpg')
+          print(json.dumps(report,ensure_ascii=False))
+          
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ec17-photo-recovery
+          path: photo-evidence/
+          retention-days: 30
