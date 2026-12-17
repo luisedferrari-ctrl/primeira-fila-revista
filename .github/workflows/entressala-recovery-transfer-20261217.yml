@@ -1,0 +1,99 @@
+name: ENTRESSALA EC17 - transferir originais revisados (leitura)
+on:
+  push:
+    branches: [entressala-edicao-2026-12-17]
+    paths: ['.github/workflows/entressala-recovery-transfer-20261217.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  original:
+    name: original-${{ matrix.id }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - id: roupa-nova
+            file: roupa-nova.jpg
+            run: 50071002255
+            sha: 24e472e23f26b9b37bfa75f5cf26ce671bbadd9e2b35288625f843cbf6da63e1
+          - id: hortolandia-natal
+            file: hortolandia-natal.jpg
+            run: 50071002255
+            sha: 4976ec66c0359237e7868edc3e912620b9805e0d659c7f0dcd3127e2e7aeacd3
+          - id: lucas-mamede
+            file: lucas-mamede.jpg
+            run: 50071002255
+            sha: e18922e3e63a4ddeb1a3e747c7978420d1555dde7989cd29a04c1cef24430c22
+          - id: karanda
+            file: karanda.jpg
+            run: 50071002255
+            sha: 4f1447fe0fda0212baa8b0fa3d7e488aa9f1104264e1dbbc942509ad265bcd54
+          - id: presepio
+            file: presepio.jpg
+            run: 50071002255
+            sha: 20eb648dbddec748908b14766b8b3fa4a44610a39ce552d2a0c6f2e4bcf31f6a
+          - id: quebra-nozes
+            file: quebra-nozes.jpg
+            run: 50071371437
+            sha: 5249bd3f70745bd559f33b894b87cdaa7e03d77b831a95cd57a3341e305bda22
+          - id: bale
+            file: bale.jpg
+            run: 50071371437
+            sha: d5a9791d679220b10a84d2bcf9dfc6ae38f0613b92be3a88858c6c0c9b1dd3f4
+          - id: grafrica
+            file: grafrica.jpg
+            run: 50071371437
+            sha: 96310806bc550428f805d4f7fcd4fb92533070f5540b8acc308cffe5f28a9d32
+          - id: noelverso
+            file: noelverso.jpg
+            run: 50071371437
+            sha: 88f0ad84ca4b4011f1c22c81ed74435d786b45b147f201ca3db2508682350bbb
+          - id: epgames
+            file: epgames.jpg
+            run: 50071371437
+            sha: ee5f3281a3a31fb3e6b56340997e58d4a6810c2e305c93842d9e10856218afc5
+          - id: parada
+            file: parada.jpg
+            run: 50071371437
+            sha: 0bb1d7db577a818797ab12c2363e73df0f47d61d9d5b65e21e42a0c7621dae42
+          - id: vira-lata
+            file: vira-lata.jpg
+            run: 50071371437
+            sha: 7b43bb70f7740297ee10063c93a2ffe6e89a0012672b1abcdb4ee5ef74eacefb
+          - id: trem-natal
+            file: trem-natal.jpg
+            run: 50071371437
+            sha: 2b80fd469ad8da00fbc06337db0f4ceebc4e53b8f68dc27dc5743e3dacada4fb
+          - id: sesc-inauguracao
+            file: sesc-inauguracao.webp
+            run: 50071371437
+            sha: cd0b27fb1dd6447a0baa891e6c124b66d04113a1a6c5241aff9b79910dca282a
+          - id: petisco-joe
+            file: petisco-joe.jpg
+            run: 50071371437
+            sha: 4b46b4ed10f48ecaf32fccde575f72019072706a762f62ebc5144e3f3241a7c7
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ec17-photo-recovery
+          path: photos
+          run-id: ${{ matrix.run }}
+          github-token: ${{ github.token }}
+      - name: Export checked public original for authorized Git blob creation
+        env:
+          FILE: ${{ matrix.file }}
+          SHA: ${{ matrix.sha }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,os,pathlib
+          b=(pathlib.Path('photos')/os.environ['FILE']).read_bytes()
+          assert hashlib.sha256(b).hexdigest()==os.environ['SHA']
+          s=base64.b64encode(b).decode()
+          print('EC17_ORIGINAL_BEGIN '+os.environ['FILE']+' '+os.environ['SHA'])
+          for i in range(0,len(s),2048):
+              print('EC17_B64 '+s[i:i+2048])
+          print('EC17_ORIGINAL_END '+str(len(b)))
+          PY
