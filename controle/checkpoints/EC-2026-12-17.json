@@ -1,9 +1,9 @@
 {
   "id": "EC-2026-12-17",
   "date": "2026-12-17",
-  "status": "RESEARCH_PHOTOS_SELECTED_ASSETS_PENDING",
+  "status": "EDITORIAL_DRAFT_ASSETS_COMMITTED",
   "attempt": "independente-EC-2026-12-17-105831-BRT",
-  "checkedAt": "2026-12-17T11:08:00-03:00",
+  "checkedAt": "2026-12-17T11:15:55-03:00",
   "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
   "policy": {
     "ref": "entressala-piloto-2026-11",
@@ -1052,11 +1052,47 @@
         "exactManifestMatches": 0,
         "gmailMatches": 0,
         "ciWriting": false
+      },
+      "assetsCommitted": {
+        "commit": "645985877c191d148535b2d24408df6002411786",
+        "count": 15,
+        "verification": "15 blobs exatos relidos na árvore de preparação; SHA-256 dos originais verificados",
+        "transferRun": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50071913636"
+      },
+      "editorialDraft": {
+        "commit": "48d6b2d3727f6e4eff22519b371735b4e9840938",
+        "title": "O Natal ganha novos palcos",
+        "status": "DRAFT",
+        "features": 4,
+        "news": 1,
+        "highlights": 10,
+        "agenda": 16,
+        "cinema": 5,
+        "sports": 3,
+        "radar": 5,
+        "emailPhotoUnits": 4,
+        "sha": {
+          "data": "7a3265847e30130ded8dc6c05ed06d91aad61d26",
+          "editorial": "618d7ab1845e0a7225cf1c9b097f22bafd1a7e52",
+          "visual": "122b2542d286d1907835b11f4aab7b0139014fe3"
+        },
+        "review": "PENDENTE"
+      },
+      "recheck": {
+        "main": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
+        "principal": "448de509-6fac-8325-9b33-7c97c29d8b5c completed",
+        "driveCounts": [
+          0,
+          39,
+          2
+        ],
+        "exactManifestMatches": 0,
+        "gmailMatches": 0
       }
     }
   },
-  "next": "Transferir para a preparação os bytes exatos selecionados dos dois artefatos, conferindo SHA-256 e contexto; confirmar serviço, fechar dados editoriais, agenda e radar, gerar COR10/COR07, copiar A01 e QA e-mail fixados, executar preview e revisão real 390/1440, gates finais, promoção e dupla smoke antes de manifesto. Não há pendência autoral para fotografias.",
+  "next": "Fechar verificação factual e deduplicação editorial, especialmente serviço e fontes primárias de notas pendentes, fichas/sinopses de cinema; fixar status PUBLISHED e qaPending vazio apenas após fechamento. Render COR10, gerar COR07, copiar A01 e QA e-mail fixados, preview e revisão visual real 390/1440, gates finais, publicação atômica, dupla smoke e manifesto único. Fotografias já incorporadas; não repetir pesquisa paga nem exigir prova autoral. Nenhuma revisão final emitida.",
   "publication": "NOT_STARTED",
   "distribution": "NOT_STARTED",
-  "lastVerifiedHead": "2125be62d7da0d5231c8387da0b0306173d28b59"
+  "lastVerifiedHead": "48d6b2d3727f6e4eff22519b371735b4e9840938"
 }
