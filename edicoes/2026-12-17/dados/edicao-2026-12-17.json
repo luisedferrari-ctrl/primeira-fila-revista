@@ -627,7 +627,7 @@
       "city": "Campinas",
       "venue": "Sesc Campinas, Jardim do Galpão",
       "service": "Atividade aberta, classificação livre; confirme data específica na agenda oficial.",
-      "source": "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-15-a-20-12/",
+      "source": "https://viva.campinas.br/evento/para-brincar-em-todo-lugar-2026-12-19",
       "section": "agenda",
       "period": "Esta semana"
     },
@@ -796,7 +796,7 @@
       "time": "16h e 20h (sala 3, dublado)",
       "city": "Campinas",
       "venue": "Cine Uniplex Campinas",
-      "service": "14 anos, 140 min; consulte preços e outras sessões.",
+      "service": "14 anos segundo a programação do cinema; duração divergente entre exibidores, confira ficha local, preços e outras sessões.",
       "source": "https://www.cineuniplex.com.br/campinas/programacao",
       "section": "cinema",
       "period": "Esta semana"
@@ -814,7 +814,29 @@
       "period": "Esta semana"
     }
   ],
-  "movies": [],
+  "movies": [
+    {
+      "key": "avengers-top",
+      "title": "Vingadores: Doutor Destino",
+      "ficha": "Ação e aventura · 14 anos · 165 min · direção Joe e Anthony Russo",
+      "synopsis": "Os heróis do universo Marvel voltam a se reunir em uma nova ameaça ligada ao multiverso, com Doutor Destino no centro da trama.",
+      "source": "https://www.topaziocinemas.com.br/detalhes/3930/vingadores-doutor-destino"
+    },
+    {
+      "key": "duna-top",
+      "title": "Duna: Parte Três",
+      "ficha": "Ficção científica · 14 anos · direção Denis Villeneuve · Timothée Chalamet e Zendaya",
+      "synopsis": "Já no comando do Império, Paul Atreides enfrenta as consequências políticas e pessoais de suas decisões, enquanto uma conspiração ameaça seu reinado.",
+      "source": "https://mail.topaziocinemas.com.br/detalhes/3936/duna-parte-tres"
+    },
+    {
+      "key": "hex-top",
+      "title": "Enfeitiçadas: Bem-vindos a Hexe",
+      "ficha": "Animação e fantasia · 10 anos",
+      "synopsis": "Billie descobre poderes mágicos e chega a um reino desconhecido. Com a mãe e um gato mágico, precisa aprender a controlar seus dons.",
+      "source": "https://mail.topaziocinemas.com.br/detalhes/3962/estreia-26-11-enfeiticadas-bem-vindos-a-hexe"
+    }
+  ],
   "sports": [
     {
       "id": "renata-mundial",
@@ -913,6 +935,18 @@
       "source": "https://www.eventim.com.br/event/alanis-morissette-nubank-parque-22530238/",
       "section": "radar",
       "period": "3–12 meses"
+    },
+    {
+      "id": "laroc-reveillon",
+      "title": "Réveillon Laroc",
+      "date": "30 e 31/12/2026; 02/01/2027",
+      "time": "Horários por sessão na bilheteria",
+      "city": "Valinhos",
+      "venue": "Laroc, Rod. Dom Pedro I, km 118",
+      "service": "18+. Consulte atrações, horários, ingressos e disponibilidade no site oficial.",
+      "source": "https://www.laroc.club/valinhos/agenda/reveillon/",
+      "section": "radar",
+      "period": "Próximos 14 dias"
     }
   ],
   "routes": [
@@ -930,7 +964,7 @@
     }
   ],
   "qaPending": [
-    "Revisão de fechamento factual, primárias para itens pendentes e deduplicação histórica",
+    "Revisão de fechamento factual, fonte primária independente para Noelverso e deduplicação histórica das atrações continuadas; conferir classificação e duração divergente de Duna na ficha local.",
     "Render COR10, permalinks COR07, A01 e QA e-mail, revisão visual e gates finais"
   ],
   "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/"
