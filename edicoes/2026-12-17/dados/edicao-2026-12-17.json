@@ -1021,5 +1021,8 @@
     }
   ],
   "qaPending": [],
-  "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/"
+  "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/",
+  "publishedVerifiedAt": "2026-12-17T16:14:05.650933-03:00",
+  "publicationEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50135421537",
+  "publicationVerification": "VERIFIED_PRODUCTION_SMOKE"
 }
