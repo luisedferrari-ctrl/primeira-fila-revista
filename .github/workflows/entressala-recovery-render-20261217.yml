@@ -13,6 +13,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - run: python -m pip install pillow
       - name: Render canonico COR10 e COR07
         run: |
           set -eu
