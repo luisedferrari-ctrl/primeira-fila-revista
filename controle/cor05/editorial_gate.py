@@ -9,11 +9,12 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from html.parser import HTMLParser
 from PIL import Image
-from revista_rights import valid_editorial_rights
+from html import unescape
+from revista_rights import valid_editorial_rights, current_photos, attribution, PHOTO_KINDS
 from editorial_origin import verified_permalinks
 
 VERSION = "entressala-cor05-v1"
-PHOTO = {"photo", "authorized_photo"}
+PHOTO = PHOTO_KINDS
 ART = "authentic_artwork"
 REVIEW_KEYS = ("facts", "rights", "subject", "visual", "service", "dedupe")
 ALLOWED_LICENSE = re.compile(r"^(CC BY(?:-SA)?(?: [234]\.0)?|CC0(?: 1\.0)?|PUBLIC DOMAIN|DOMINIO PUBLICO|WRITTEN PERMISSION|PERMISSAO EDITORIAL)$", re.I)
@@ -135,6 +136,7 @@ def check(packet, root, history=None, require_review=True):
         if path not in page_cache:
             page_cache[path]=page_images(root,path)
         return page_cache[path]
+    meta={}
     if channel=="revista":
         try:
             meta=json.loads(local(root,packet.get("edition_manifest")).read_text(encoding="utf-8"))
@@ -176,6 +178,7 @@ def check(packet, root, history=None, require_review=True):
                 bad("HISTORY_MISSING","history")
         except Exception:
             bad("POST_INPUT_INVALID","post_manifest")
+    current=current_photos(packet,meta)
     for u in units:
         label=str(u.get("id"))
         kind=u.get("kind")
@@ -199,8 +202,9 @@ def check(packet, root, history=None, require_review=True):
         if kind==ART and not is_photo:
             bad("ARTWORK_EXCEPTION",label)
         rights=u.get("rights") if isinstance(u.get("rights"),dict) else {}
-        valid_rights = valid_editorial_rights(rights, channel, u, legacy_validator=legacy_rights_ok)
-        if not valid_rights:
+        needs_rights = not (current and kind in PHOTO)
+        media_ok = not needs_rights or valid_editorial_rights(rights, channel, u, legacy_validator=legacy_rights_ok)
+        if not media_ok:
             bad("RIGHTS_MISSING",label)
         if not (url_ok(u.get("source_url")) and nonblank(u.get("source_key"),5) and nonblank(u.get("depicts"),10) and u.get("subject_specific") is True and nonblank(u.get("context"),8)):
             bad("SUBJECT_OR_ORIGIN",label)
@@ -238,10 +242,10 @@ def check(packet, root, history=None, require_review=True):
                     p,parser=pages(packet.get("index"))
                     if not appears(p,parser,root,u["final_file"],True):
                         bad("COVER_NOT_IN_HTML",label)
-                if rights.get("credit") and rights["credit"] not in p.read_text(encoding="utf-8"):
-                    # Actual visual credit can be HTML-escaped; HTML text is checked separately by editorial review.
+                credit = attribution(u)[0] if current and kind in PHOTO else rights.get("credit")
+                if credit and credit not in unescape(p.read_text(encoding="utf-8")):
                     bad("CREDIT_NOT_IN_HTML",label)
-            if is_photo and valid_rights:
+            if is_photo and media_ok:
                 actual+=1
         except Exception:
             bad("LOCAL_MEDIA_INVALID",label)
@@ -274,13 +278,16 @@ def check(packet, root, history=None, require_review=True):
     if require_review:
         review=packet.get("review") if isinstance(packet.get("review"),dict) else {}
         findings=review.get("findings") if isinstance(review.get("findings"),dict) else {}
-        if not (review.get("decision")=="APPROVED" and review.get("reviewer_type")=="assistant" and "chatgpt" in str(review.get("reviewer","")).lower() and url_ok(review.get("evidence_url")) and nonblank(review.get("checked_at")) and all(nonblank(findings.get(k),15) for k in REVIEW_KEYS)):
+        keys = REVIEW_KEYS
+        if current and all(u.get("kind") in PHOTO | {"typography"} for u in units):
+            keys = tuple(k for k in keys if k != "rights")
+        if not (review.get("decision")=="APPROVED" and review.get("reviewer_type")=="assistant" and "chatgpt" in str(review.get("reviewer","")).lower() and url_ok(review.get("evidence_url")) and nonblank(review.get("checked_at")) and all(nonblank(findings.get(k),15) for k in keys)):
             bad("REVIEW_MISSING","review")
         if review.get("package_sha256")!=package or review.get("metadata_sha256")!=metadata:
             bad("REVIEW_HASH_MISMATCH","review")
         if channel=="revista" and not (url_ok(review.get("browser_run_url")) and re.fullmatch(r"[a-f0-9]{40}",str(review.get("browser_commit","")))):
             bad("BROWSER_EVIDENCE_MISSING","review")
-    return {"version":VERSION,"verdict":"BLOCKED" if errors else ("PASS_EVIDENCE_STRUCTURE" if require_review else "PASS_PREVIEW_STRUCTURE"),"id":packet.get("id"),"channel":channel,"photo_count":actual,"denominator":len(units),"minimum":minimum,"package_sha256":package,"metadata_sha256":metadata,"errors":errors,"limitation":"Structural gate only; check original sources, rights, visual review and actual browser run independently. Never a publishing authorization."}
+    return {"version":VERSION,"verdict":"BLOCKED" if errors else ("PASS_EVIDENCE_STRUCTURE" if require_review else "PASS_PREVIEW_STRUCTURE"),"id":packet.get("id"),"channel":channel,"photo_count":actual,"denominator":len(units),"minimum":minimum,"package_sha256":package,"metadata_sha256":metadata,"errors":errors,"limitation":"Structural gate only; check original sources, applicable non-photo permissions, visual review and actual browser run independently. Never a publishing authorization."}
 
 def main():
     ap=argparse.ArgumentParser()

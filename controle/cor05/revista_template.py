@@ -7,6 +7,7 @@ import html
 import json
 import re
 from pathlib import Path
+from revista_rights import attribution
 from urllib.parse import urlsplit
 
 VERSION="entressala-editorial-template-v1"
@@ -69,9 +70,9 @@ def photo(row,u,up="",cover=False):
     if u.get("kind") not in ("photo","authorized_photo","authentic_artwork"):
         if cover:raise ValueError("cover photo required")
         return '<div class="typecard"><small>EM PAUTA · EXCEÇÃO EDITORIAL</small>'+esc(title(row))+'</div>'
-    rights=u["rights"]
+    credit, origin = attribution(u)
     context=need(u.get("context"),"photo context")
-    return '<figure><img '+('data-entressala-cover ' if cover else '')+'src="'+up+esc(local_asset(u["final_file"]))+'" alt="'+esc(need(u.get("depicts"),"photo alt"))+'"><figcaption>'+esc(need(rights.get("credit"),"credit"))+' · '+esc(context)+' · <a href="'+esc(https(rights["evidence_url"]))+'">Origem da foto</a></figcaption></figure>'
+    return '<figure><img '+('data-entressala-cover ' if cover else '')+'src="'+up+esc(local_asset(u["final_file"]))+'" alt="'+esc(need(u.get("depicts"),"photo alt"))+'"><figcaption>'+esc(need(credit,"credit"))+' · '+esc(context)+' · <a href="'+esc(https(origin))+'">Origem da foto</a></figcaption></figure>'
 
 def service(row):
     parts=[esc(row.get(k)) for k in ("date","time") if row.get(k)]
@@ -175,7 +176,7 @@ def email_html(meta,packet,visual):
         sid=row["id"];u=by[sid]
         if u.get("kind") not in ("photo","authorized_photo","authentic_artwork"):raise ValueError("email image missing")
         link=site+article_path(row,sid not in main_ids)
-        cards.append('<tr><td data-entressala-email-unit="'+sid+'" style="padding:14px 16px;border-bottom:3px solid #e8b84a;background:'+("#fff4d8" if i%2==0 else "#f2e0ad")+'"><a href="'+esc(link)+'"><img src="'+site+esc(local_asset(u["final_file"]))+'" alt="'+esc(u["depicts"])+'" width="608" style="display:block;width:100%;height:auto;border:0"></a><p style="font:11px/1.45 Arial;color:#352e20;margin:6px 0">'+esc(u["rights"]["credit"])+' · '+esc(u["context"])+'</p><h2 style="font:bold italic 26px/1.1 Georgia;color:#742116;margin:8px 0">'+esc(title(row))+'</h2><p style="font:16px/1.4 Georgia">'+esc(row["deck"])+'</p><a href="'+esc(link)+'" style="font:bold 13px Arial;color:#073e2d">LER NA REVISTA ↗</a></td></tr>')
+        cards.append('<tr><td data-entressala-email-unit="'+sid+'" style="padding:14px 16px;border-bottom:3px solid #e8b84a;background:'+("#fff4d8" if i%2==0 else "#f2e0ad")+'"><a href="'+esc(link)+'"><img src="'+site+esc(local_asset(u["final_file"]))+'" alt="'+esc(u["depicts"])+'" width="608" style="display:block;width:100%;height:auto;border:0"></a><p style="font:11px/1.45 Arial;color:#352e20;margin:6px 0">'+esc(attribution(u)[0])+' · '+esc(u["context"])+'</p><h2 style="font:bold italic 26px/1.1 Georgia;color:#742116;margin:8px 0">'+esc(title(row))+'</h2><p style="font:16px/1.4 Georgia">'+esc(row["deck"])+'</p><a href="'+esc(link)+'" style="font:bold 13px Arial;color:#073e2d">LER NA REVISTA ↗</a></td></tr>')
     return '<!doctype html>'+head+''.join(cards)+'<tr><td style="background:#073e2d;color:#fff4d8;padding:16px;border-bottom:5px solid #e8b84a"><a href="'+site+'" style="color:#ffdf81">Ler toda a edição</a><br><a href="https://www.instagram.com/entressala_/" style="color:#fff4d8">Siga @entressala_</a></td></tr></table></td></tr></table></body></html>\n'
 
 def render_files(meta,packet,visual):

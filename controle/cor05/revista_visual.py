@@ -5,6 +5,7 @@ import json
 import math
 import re
 from pathlib import Path
+from revista_rights import current_photos, attribution, PHOTO_KINDS
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 
@@ -102,6 +103,7 @@ def check_visual(root, meta, packet, require_review, rights_validator, legacy_va
     cards=Cards("data-entressala-unit")
     cards.feed(file(root,packet["index"]).read_text(encoding="utf-8"))
     if cards.duplicates or set(cards.cards)!=set(ids): bad("CARD_MAPPING","index")
+    current = current_photos(packet)
     count=0
     approved={}
     hashes=set()
@@ -115,8 +117,9 @@ def check_visual(root, meta, packet, require_review, rights_validator, legacy_va
         if kind=="authentic_artwork" and not text(u.get("artwork_reason"),20):
             bad("ARTWORK_EXCEPTION",ident); continue
         r=u.get("rights",{})
-        valid=rights_validator(r,"revista",u,legacy_validator=legacy_validator)
-        if not valid: bad("RIGHTS",ident); continue
+        if not (current and kind in PHOTO_KINDS):
+            if not rights_validator(r,"revista",u,legacy_validator=legacy_validator):
+                bad("RIGHTS",ident); continue
         if not (url(u.get("source_url")) and text(u.get("source_key"),5) and text(u.get("depicts"),10) and u.get("subject_specific") is True and text(u.get("context"),8)) or u.get("venue_photo") is True and u.get("venue_is_subject") is not True:
             bad("ORIGIN",ident); continue
         if ident in extra and not (isinstance(u.get("sources"),list) and u["sources"] and all(url(s) for s in u["sources"]) and text(u.get("checked_at")) and next(a["source"] for a in highlight_rows if a["id"]==ident) in u["sources"]):
@@ -136,7 +139,7 @@ def check_visual(root, meta, packet, require_review, rights_validator, legacy_va
         matches=[a for a in card.get("images",[]) if same_local(root,a.get("src",""),u["final_file"]) and not ("hidden" in a or a.get("aria-hidden")=="true") and text(a.get("alt"),4)]
         if len(matches)!=1 or (ident==packet.get("cover_id") and "data-entressala-cover" not in matches[0]):
             bad("CARD_IMAGE",ident); continue
-        if r.get("credit","") not in " ".join(card.get("text",[])):
+        if attribution(u)[0] not in " ".join(card.get("text",[])):
             bad("CARD_CREDIT",ident); continue
         approved[ident]=u
         count+=1
@@ -161,13 +164,16 @@ def check_visual(root, meta, packet, require_review, rights_validator, legacy_va
         bad("EMAIL_STRUCTURE","cover + 2 secondary cards and edition link")
     email_units=v.get("email_units",{})
     if set(mail.cards)!=set(email_units) or len(mail.all_images)!=len(mail.cards): bad("EMAIL_MAPPING","email_units")
+    require_email_rights = not current
     for ident,card in mail.cards.items():
         u=approved.get(ident)
         if not u:
             bad("EMAIL_UNAPPROVED_IMAGE",ident); continue
-        if not text(email_units.get(ident),30): bad("EMAIL_RIGHTS_BASIS",ident)
+        if not current or u.get("kind") not in PHOTO_KINDS:
+            require_email_rights = True
+            if not text(email_units.get(ident),30): bad("EMAIL_RIGHTS_BASIS",ident)
         src=edition+u["final_file"]
-        if len(card["images"])!=1 or card["images"][0].get("src")!=src or not text(card["images"][0].get("alt"),4) or u["rights"]["credit"] not in " ".join(card["text"]):
+        if len(card["images"])!=1 or card["images"][0].get("src")!=src or not text(card["images"][0].get("alt"),4) or attribution(u)[0] not in " ".join(card["text"]):
             bad("EMAIL_IMAGE_OR_CREDIT",ident)
     # No self-referential review digest; COR05 review is emitted after COR09 review.
     files={p.relative_to(root).as_posix():sha(p) for p in sorted(root.rglob("*")) if p.is_file() and not p.is_symlink() and p.name not in {"editorial_gate.json","visual_gate.json"}}
@@ -175,7 +181,8 @@ def check_visual(root, meta, packet, require_review, rights_validator, legacy_va
     metadata=digest({"cor09":{k:x for k,x in v.items() if k!="review"},"cor05":{k:x for k,x in packet.items() if k!="review"}})
     if require_review:
         review=v.get("review",{})
-        if not (review.get("decision")=="APPROVED" and review.get("reviewer_type")=="assistant" and "chatgpt" in str(review.get("reviewer","")).lower() and text(review.get("checked_at")) and url(review.get("browser_run_url")) and re.fullmatch(r"[a-f0-9]{40}",str(review.get("browser_commit",""))) and all(url(review.get(k)) for k in ("mobile_screenshot_url","desktop_screenshot_url","email_screenshot_url")) and all(text(review.get("findings",{}).get(k),30) for k in FINDINGS)):
+        fields = FINDINGS if require_email_rights else tuple(k for k in FINDINGS if k != "email_rights")
+        if not (review.get("decision")=="APPROVED" and review.get("reviewer_type")=="assistant" and "chatgpt" in str(review.get("reviewer","")).lower() and text(review.get("checked_at")) and url(review.get("browser_run_url")) and re.fullmatch(r"[a-f0-9]{40}",str(review.get("browser_commit",""))) and all(url(review.get(k)) for k in ("mobile_screenshot_url","desktop_screenshot_url","email_screenshot_url")) and all(text(review.get("findings",{}).get(k),30) for k in fields)):
             bad("AESTHETIC_REVIEW","actual screenshot review required")
         if review.get("package_sha256")!=package or review.get("metadata_sha256")!=metadata or review.get("email_sha256")!=sha(email): bad("REVIEW_HASH","package, metadata, email")
     return {"version":VERSION,"errors":errors,"verdict":"BLOCKED" if errors else "PASS_STRUCTURE_ONLY","photo_count":count,"denominator":len(ids),"minimum":minimum,"main_photo_count":main_count,"main_denominator":len(expected_main),"main_minimum":main_minimum,"highlight_photo_count":highlight_count,"highlight_denominator":len(expected_highlights),"highlight_minimum":highlight_minimum,"planning_photo_target":13,"email_photo_count":len(mail.cards),"email_photo_target":4,"package_sha256":package,"metadata_sha256":metadata,"email_sha256":sha(email)}

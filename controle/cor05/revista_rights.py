@@ -1,4 +1,4 @@
-"""COR-05: termos gerais de imprensa para revista; evidencia estrutural, nao prova de licenca."""
+"""Photo attribution and the legacy contract for archives and other media."""
 import re
 from datetime import datetime
 from urllib.parse import urlsplit
@@ -16,6 +16,40 @@ def url_ok(v):
         return isinstance(v, str) and p.scheme == 'https' and bool(p.hostname) and not p.username and not p.password and not re.search(r'\s', v)
     except (TypeError, ValueError, AttributeError):
         return False
+
+PHOTO_KINDS = frozenset(("photo", "authorized_photo"))
+PHOTO_POLICY_DAY = "2026-12-17"
+
+
+def current_photos(packet, meta=None):
+    """Use the issue or post date, never the runtime clock when replaying archives."""
+    ident = str(packet.get("id", ""))
+    if re.fullmatch(r"EC-20[0-9]{2}-[0-9]{2}-[0-9]{2}", ident):
+        return ident[3:] >= PHOTO_POLICY_DAY
+    if packet.get("channel") == "regular":
+        day = (meta or {}).get("publish_local_date", "")
+        if day:
+            return day >= PHOTO_POLICY_DAY
+        match = re.match(r"ENTRESSALA-IG-([0-9]{8})-", ident)
+        return bool(match and match[1] >= PHOTO_POLICY_DAY.replace("-", ""))
+    return False
+
+
+def attribution(unit):
+    """Prefer the supplied byline. A source label never identifies a guessed author."""
+    legacy = unit.get("rights")
+    legacy = legacy if isinstance(legacy, dict) else {}
+    if unit.get("kind") not in PHOTO_KINDS:
+        return legacy.get("credit"), legacy.get("evidence_url")
+    source = unit.get("source_page_url") or unit.get("source_url")
+    byline = unit.get("credit") or legacy.get("credit")
+    if not nonblank(byline, 1):
+        byline = "Fonte: " + (urlsplit(source).hostname if url_ok(source) else "origem da foto")
+    # Older packages used evidence_url as the public link. Keep their exact HTML.
+    if not unit.get("source_page_url") and url_ok(legacy.get("evidence_url")):
+        source = legacy["evidence_url"]
+    return byline, source
+
 
 def valid_editorial_rights(rights, channel, unit, *, legacy_validator):
     if not isinstance(rights, dict):
