@@ -3,7 +3,7 @@
   "date": "2026-12-17",
   "status": "RESEARCH_RIGHTS_INCOMPLETE",
   "attempt": "448de509-6fac-8325-9b33-7c97c29d8b5c",
-  "checkedAt": "2026-12-17T11:04:25.944Z",
+  "checkedAt": "2026-12-17T11:06:35.755Z",
   "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
   "policy": {
     "ref": "entressala-piloto-2026-11",
@@ -253,11 +253,88 @@
       ],
       "verifiedImages": 0,
       "localFailure": "curl host www.hortolandia.sp.gov.br DNS failure HTTP 000; no image bytes obtained. Not Cloudflare failure.",
-      "status": "DISCOVERY_CI_REQUESTED_NOT_APPROVED",
-      "note": "Research-only CI extracts public release HTML metadata and exact image candidate links, no image approval or publication. Two source leads per candidate; verify actual attempts and rights before selection."
-    }
+      "status": "DISCOVERY_CI_SUCCESS_METADATA_ONLY",
+      "note": "Research-only CI extracts public release HTML metadata and exact image candidate links, no image approval or publication. Two source leads per candidate; verify actual attempts and rights before selection.",
+      "discovery": {
+        "run": 50038062115,
+        "commit": "3ee6767753ad6be3756b1e749093f35c12554674",
+        "artifact": 17108081253,
+        "url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50038062115",
+        "artifactDigest": "sha256:1b19095548b0e91464749e5af7e254f19d87d48d5064bc623c26d7f111a80787",
+        "artifactRead": true,
+        "findings": "23/30 HTTP success; 6 Sesc URLs HTTP 403; MAAS HTTP 406; Campinas municipal pages returned generic Angular shell, no event image. Exact candidates below; not photo approvals."
+      },
+      "exactCandidates": [
+        {
+          "id": "roupa-nova",
+          "url": "https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/07A8146-scaled.jpg",
+          "basis": "Official 16/12 event release embeds exact image; secondary Campinas.com.br distributes the same named photo. Review credit and capture date, inspect exact bytes; no assumption of license."
+        },
+        {
+          "id": "hortolandia-natal",
+          "url": "https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/NATAL-1_Easy-Resize.com_.jpg",
+          "basis": "Exact official 14/12 municipal report URL; actual event image, verify credit and rights."
+        },
+        {
+          "id": "lucas-mamede",
+          "url": "https://cronos-media.sesisenaisp.org.br//api/media/1-0/files?img=img_3_261215_4784d5fb-1993-49cc-87df-5c69bc2fc22a_o.jpg&tipo=m",
+          "basis": "Institutional press release signed Comunicação Regional 15/12; corroborating press https://campinas.com.br/agenda/lucas-mamede-encerra-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas/ credit @bellaccarneiro; inspect actual image, compare source."
+        },
+        {
+          "id": "bale",
+          "url": "https://theatromunicipal.org.br/wp-content/uploads/2026/11/mg_6331-scaled.jpeg",
+          "basis": "Official event original og:image; corroborating municipal press release https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo with Rafael Salvador/Divulgação; compare exact photograph."
+        },
+        {
+          "id": "valinhos",
+          "url": "https://www.valinhos.sp.gov.br/fotos/7aac1dc80c0b988e71d84f2b1271c80a.jpg",
+          "basis": "Archive January 2026 not current Christmas; seek specific current imagery first."
+        }
+      ],
+      "acquisition": "REQUESTED_READ_ONLY_CI; four identified institutional press photos only, pending validation; not edition assets"
+    },
+    "additionalFindings": [
+      {
+        "category": "agenda local",
+        "urls": [
+          "https://agenda.campinas.br/",
+          "https://hojeali.com/campinas-sp/infantil/",
+          "https://www.indaiatuba.sp.gov.br/agenda/2026-12/",
+          "https://cultura.indaiatuba.sp.gov.br/",
+          "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/cultura/"
+        ],
+        "result": "Municipal Indaiatuba calendar and culture news no new event 17–24/12 in reviewed pages; official Natal ended 13/12; do not infer no events citywide. Agenda Campinas shows Vozes da Floresta municipal listing, 18/12 20h, 19/12 11h/16h; Hoje Ali Clássicos Encantados 19/12 16h, source organizer still to verify."
+      },
+      {
+        "category": "família/natureza",
+        "urls": [
+          "https://viva.campinas.br/agenda?categoria=exposicoes%2Cinfantil%2Ccursos%2Cpalestras%2Cpasseios&periodo=fim-de-semana"
+        ],
+        "result": "Noites observação Jean Nicolini through 20/12; specific 18/12 target still not confirmed. Museu de História Natural, Espaço de Brincar Sesc até 30/12, MACC Errância das Formas até 16/1, SESI Uma História Fóssil até 20/12; leads need primary confirmation."
+      },
+      {
+        "category": "radar",
+        "urls": [
+          "https://campinas.sp.gov.br/noticias/campanha-de-popularizacao-das-artes-da-cena-tera-39-espetaculos-em-campinas-no-mes-de-janeiro-de-2027-156448",
+          "https://campinas.sp.gov.br/eventos",
+          "https://www.eventim.com.br/city/sao-paulo-943/",
+          "https://www.livenation.com.br/",
+          "https://help.ticketmaster.com.br/hc/pt-br/articles/52839498109457-Capital-Inicial-Informa%C3%A7%C3%B5es-Gerais"
+        ],
+        "result": "Campanha municipal 8–31/1/27, 39 atrações, 14 infantis, 21 adulto, 3 dança, 1 circo; Castro Mendes e Centro de Convivência; horários/ingressos específicos a anunciar no calendário. Radar SP: Lauryn Hill/Wyclef Jean 16/1; Foo Fighters 20/2; Jão 27/3; Capital Inicial 5/6; Santana 31/8; verificar fontes individuais e histórico."
+      },
+      {
+        "category": "notícia/radar",
+        "urls": [
+          "https://www.eventim.com.br/event/alanis-morissette-nubank-parque-22530238/",
+          "https://www.omelete.com.br/musica/alanis-morissette-esgota-ingressos-e-anuncia-segunda-data-na-capital-paulista",
+          "https://www.uol.com.br/splash/noticias/estadao-conteudo/2026/12/16/alanis-morissette-anuncia-show-extra-em-sao-paulo-apos-esgotar-ingressos-saiba-como-comprar.htm"
+        ],
+        "result": "Alanis segunda data 19/11/27 20h30 Nubank Parque confirmada no evento Eventim. Calendário de venda divergente entre plataforma (dados antigos 14–16/12) e imprensa (17/12 pré-venda; 20 ou 21/12 geral). Não publicar datas de venda até confirmar organizador. Não acionar alerta/Instagram por esta tarefa."
+      }
+    ]
   },
-  "next": "Complete source/service/coverage and photograph evidence; inspect CI discovery artifact, obtain verified original photos, validate rights including email separately, build canonical candidate using pinned renderer and gates, A01 and email QA. No publish until final review and dual smoke.",
+  "next": "Obter os originais das imagens identificadas, comprovar distribuição editorial e escopo de e-mail, concluir alternativas (Sesc 403 e Campinas Angular), pesquisar demais fontes e fechar cobertura. Depois preparar edição completa pelo template COR10 e controles fixados, sem flags fictícias. A01, email QA, COR05 final e dupla validação de produção não executados. Não publicar ou enviar sem aprovação.",
   "publication": "NOT_STARTED",
   "distribution": "NOT_STARTED"
 }

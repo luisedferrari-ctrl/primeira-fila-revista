@@ -1,4 +1,4 @@
-name: ENTRESSALA EC-2026-12-17 pesquisa de fontes
+name: ENTRESSALA EC-2026-12-17 originais de imprensa
 on:
   push:
     branches: [entressala-edicao-2026-12-17]
@@ -6,9 +6,9 @@ on:
 permissions:
   contents: read
 jobs:
-  discover:
+  acquire:
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
@@ -16,46 +16,41 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests beautifulsoup4
-      - name: Discover public release image references only (no rights approval)
+      - run: pip install requests pillow
+      - name: Obtain originals linked by documented institutional press release for internal editorial review
         run: |
-          mkdir -p research-output
+          mkdir -p research-originals
           python - <<'PY'
-          import json, requests, concurrent.futures
+          import json,hashlib,requests,io,concurrent.futures
+          from PIL import Image
           from pathlib import Path
-          from bs4 import BeautifulSoup
-          from urllib.parse import urljoin
           cp=json.loads(Path('controle/checkpoints/EC-2026-12-17.json').read_text())
-          def discover(item):
-              ident,kind,url=item
+          allowed={'roupa-nova','hortolandia-natal','lucas-mamede','bale'}
+          def acquire(x):
+              ident=x['id']
               try:
-                  r=requests.get(url,timeout=15,headers={'User-Agent':'Mozilla/5.0'},stream=True)
+                  r=requests.get(x['url'],timeout=20,stream=True,headers={'User-Agent':'Mozilla/5.0'})
                   r.raise_for_status()
-                  raw=b''
+                  b=bytearray()
                   for chunk in r.iter_content(65536):
-                      raw+=chunk
-                      if len(raw)>3000000: break
-                  s=BeautifulSoup(raw,'html.parser')
-                  meta=[dict(x.attrs) for x in s.find_all('meta') if any(k in str(x.attrs.get('property','')).lower()+' '+str(x.attrs.get('name','')).lower() for k in ('image','publish','author','date','title','description'))][:30]
-                  imgs=[]
-                  for im in s.find_all('img'):
-                      u=im.get('data-src') or im.get('src')
-                      if not u: continue
-                      parent=im.find_parent('figure')
-                      cap=parent.get_text(' ',strip=True)[:500] if parent else ''
-                      imgs.append(dict(url=urljoin(r.url,u),alt=im.get('alt','')[:300],caption=cap))
-                  body=s.get_text(' ',strip=True)
-                  return dict(id=ident,kind=kind,url=url,final_url=r.url,status=r.status_code,title=s.title.get_text(' ',strip=True) if s.title else '',metadata=meta,images=imgs[:60],excerpt=body[:13000])
-              except Exception as e:
-                  return dict(id=ident,kind=kind,url=url,error=repr(e))
-          tasks=[(x['id'],k,x[k]) for x in cp['prova']['photoResearch']['candidates'] for k in ('primary','alternative')]
-          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: rows=list(pool.map(discover,tasks))
-          Path('research-output/discovery.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
-          print(json.dumps([dict(id=x['id'],kind=x['kind'],status=x.get('status'),error=x.get('error'),images=len(x.get('images',[]))) for x in rows],ensure_ascii=False))
+                      b.extend(chunk)
+                      if len(b)>12000000: raise ValueError('image too large')
+                  im=Image.open(io.BytesIO(b))
+                  fmt=im.format
+                  size=im.size
+                  im.verify()
+                  if fmt not in ('JPEG','PNG','WEBP'): raise ValueError('not supported photo')
+                  path=Path('research-originals')/(ident+'.'+{'JPEG':'jpg','PNG':'png','WEBP':'webp'}[fmt])
+                  path.write_bytes(b)
+                  return dict(id=ident,url=x['url'],final_url=r.url,sha256=hashlib.sha256(b).hexdigest(),bytes=len(b),size=size,filename=path.name,review='PENDING_RIGHTS_AND_SUBJECT_REVIEW')
+              except Exception as e: return dict(id=ident,url=x['url'],error=repr(e))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex: rows=list(ex.map(acquire,[x for x in cp['prova']['photoResearch']['exactCandidates'] if x['id'] in allowed]))
+          Path('research-originals/report.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+          print(json.dumps(rows,ensure_ascii=False))
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: research-20261217-${{ github.sha }}
-          path: research-output/
+          name: research-originals-20261217-${{ github.sha }}
+          path: research-originals/
           retention-days: 7
