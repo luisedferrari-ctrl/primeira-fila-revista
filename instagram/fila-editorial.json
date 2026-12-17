@@ -1174,7 +1174,38 @@
             "photo_transform": "proportional resize only; no crop or overlays"
           }
         }
-      ]
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-17T09:58:57-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/38f263a55ddbcd6aa81aacdd2c80eebdeb5bee52/instagram/assets/ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Release municipal de 13/12 e agenda atual confirmam sessoes restantes, 19h30 e 20h30, 15 minutos, endereco e gratuidade.",
+          "rights_evidence_checked": "Release da assessoria credita SMCULT; foto de arquivo identificada na arte e legenda, base editorial COR08 sem permissao nominal; CREDITOS.md confere.",
+          "subject_match_checked": "Previa mostra atores caracterizados em cena natalina ao ar livre, da montagem anunciada, nao foto generica ou de exposicao de pecas.",
+          "visual_mobile_checked": "Previa JPEG aberta visualmente: titulo, cidade, datas, horario, gratuidade e CTA legiveis; foto integral, sem texto sobreposto.",
+          "caption_checked": "Legenda final preserva servico, fonte oficial, aviso de alteracoes ao ar livre, CTA, credito breve e link de creditos.",
+          "dedupe_checked": "Hash original e URL no image-history correspondem somente a este ID; montagem teatral distinta das exposicoes anteriores, sem segundo candidato do dia.",
+          "editorial_appeal_checked": "Atracao teatral interativa gratuita, com sessoes vigentes e interesse regional; vinculada ao destaque Natal Encantado da edicao publicada.",
+          "authenticity_checked": "Foto real de arquivo da propria montagem, creditada pela Prefeitura; sem imagem sintetica ou cartaz generico; triagem COR21 e hash original coincidentes."
+        },
+        "reviewed_media_sha256": [
+          "b2b6dd4e8201e39c264284f9118d191450664c37a09f96d1ddc7dda573d68363"
+        ],
+        "reviewed_caption_sha256": "73ce50b4cfe8868770afdd5032f8c301198833504861f0beb9b97297c5bb8c54",
+        "reviewed_candidate_sha256": "dfc1cda0db9d030d782f7c861a4c00c3ae014970bd5ed29cfe7c3e7adb2ea94a",
+        "reviewed_credits_sha256": "9e615d4e365d96c71ff56c0b57c4e8aefd7e9eca32eacc6d029f5d5fd3265bfa"
+      }
     }
   ]
 }
