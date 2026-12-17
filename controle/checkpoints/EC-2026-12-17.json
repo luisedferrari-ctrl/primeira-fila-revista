@@ -1,9 +1,9 @@
 {
   "id": "EC-2026-12-17",
   "date": "2026-12-17",
-  "status": "QA_APPROVED_PENDING_PRODUCTION_SMOKE",
+  "status": "PROMOTED_PENDING_BASE_SMOKE",
   "attempt": "independente-EC-2026-12-17-1600-BRT",
-  "checkedAt": "2026-12-17T16:11:43-03:00",
+  "checkedAt": "2026-12-17T16:13:26-03:00",
   "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
   "policy": {
     "ref": "entressala-piloto-2026-11",
@@ -1188,12 +1188,19 @@
           "packageSha256": "7872e129118853ad227f7996c84339928f6dd9b4abde369af39f9728d7316cb4",
           "visualReviewBlob": "084ec97a799de07ca652923d519ed15176d550fd",
           "compare": "Somente dois gates alterados entre browserCommit e reviewCommit. Capturas reais abertas e inspecionadas, código STYLE/SCRIPT idêntico à referência aceita."
+        },
+        "publication": {
+          "A": "9cdf8b808a3fdb531024caa1887e513a44656953",
+          "packageTree": "3fc7de233ba3d6dbfd71c11a47056a2829ad6d1d",
+          "baseRun": 50135421537,
+          "baseStatus": "in_progress",
+          "scope": "38 arquivos: home e pasta integral, sem controles/CI"
         }
       }
     }
   },
-  "next": "Promover atomicamente home atualizada e pasta integral aprovada ao main; exigir smoke COR10-BASE vinculado ao SHA A, inserir somente os três campos operacionais de prova e exigir COR10-VERIFIED para SHA B. Distribuição não iniciada; revalidar lock e deduplicação antes do manifesto único.",
-  "publication": "NOT_STARTED",
+  "next": "Conferir run 50135421537 e log COR10-BASE vinculado ao SHA A. Não distribuir até COR10-VERIFIED do SHA B.",
+  "publication": "PROMOTED_PENDING_BASE_SMOKE",
   "distribution": "NOT_STARTED",
   "lastVerifiedHead": "a2bb38a082da6d88d0e12d2af5de0d04302a2d52"
 }
