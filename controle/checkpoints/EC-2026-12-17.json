@@ -3,7 +3,7 @@
   "date": "2026-12-17",
   "status": "EDITORIAL_DRAFT_ASSETS_COMMITTED",
   "attempt": "independente-EC-2026-12-17-105831-BRT",
-  "checkedAt": "2026-12-17T11:15:55-03:00",
+  "checkedAt": "2026-12-17T11:17:12-03:00",
   "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
   "policy": {
     "ref": "entressala-piloto-2026-11",
@@ -1069,14 +1069,29 @@
         "agenda": 16,
         "cinema": 5,
         "sports": 3,
-        "radar": 5,
+        "radar": 6,
         "emailPhotoUnits": 4,
         "sha": {
-          "data": "7a3265847e30130ded8dc6c05ed06d91aad61d26",
+          "data": "0f74a3fe58d1ca1b979b28c1015ba1a8b29a1e56",
           "editorial": "618d7ab1845e0a7225cf1c9b097f22bafd1a7e52",
           "visual": "122b2542d286d1907835b11f4aab7b0139014fe3"
         },
-        "review": "PENDENTE"
+        "review": "PENDENTE; não há aprovação final, render nem A01/QA de e-mail nesta execução",
+        "latestCommit": "fd8b52f5b6fdb3cd8e680038704197dbd47adf68",
+        "movies": 3,
+        "qaPending": [
+          "Revisão de fechamento factual, fonte primária independente para Noelverso e deduplicação histórica das atrações continuadas; conferir classificação e duração divergente de Duna na ficha local.",
+          "Render COR10, permalinks COR07, A01 e QA e-mail, revisão visual e gates finais"
+        ],
+        "additionalSources": [
+          "https://agenda.campinas.br/evento/noelverso-mercado-geek-de-natal",
+          "https://viva.campinas.br/evento/para-brincar-em-todo-lugar-2026-12-19",
+          "https://www.topaziocinemas.com.br/detalhes/3930/vingadores-doutor-destino",
+          "https://mail.topaziocinemas.com.br/detalhes/3936/duna-parte-tres",
+          "https://mail.topaziocinemas.com.br/detalhes/3962/estreia-26-11-enfeiticadas-bem-vindos-a-hexe",
+          "https://www.laroc.club/valinhos/agenda/reveillon/",
+          "https://correiopopular.rac.com.br/entretenimento/danca-e-circo-se-encontram-em-vira-lata-do-lixo-1.1889822"
+        ]
       },
       "recheck": {
         "main": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
@@ -1087,12 +1102,13 @@
           2
         ],
         "exactManifestMatches": 0,
-        "gmailMatches": 0
+        "gmailMatches": 0,
+        "checkedAt": "2026-12-17T11:17:12-03:00"
       }
     }
   },
-  "next": "Fechar verificação factual e deduplicação editorial, especialmente serviço e fontes primárias de notas pendentes, fichas/sinopses de cinema; fixar status PUBLISHED e qaPending vazio apenas após fechamento. Render COR10, gerar COR07, copiar A01 e QA e-mail fixados, preview e revisão visual real 390/1440, gates finais, publicação atômica, dupla smoke e manifesto único. Fotografias já incorporadas; não repetir pesquisa paga nem exigir prova autoral. Nenhuma revisão final emitida.",
+  "next": "Revisar fonte primária de Noelverso (Agenda Campinas reproduz anúncio; consultar link do organizador) e dedupe histórico de atrações continuadas, conferir ficha divergente de Duna sem inventar duração, fechar serviço e ajustar inventários se necessário. Completar revisão factual; fixar status PUBLISHED e qaPending vazio somente após sanar pendências editoriais. Render COR10, permalinks COR07, A01 e QA e-mail fixados, revisão real 390/1440 e gates finais, promoção, dupla smoke e manifesto único. Os 15 originais já foram incorporados e conferidos. Não repetir pesquisa paga nem exigir comprovação autoral. Retomada não precisa refazer fotos ou rascunho válidos.",
   "publication": "NOT_STARTED",
   "distribution": "NOT_STARTED",
-  "lastVerifiedHead": "48d6b2d3727f6e4eff22519b371735b4e9840938"
+  "lastVerifiedHead": "fd8b52f5b6fdb3cd8e680038704197dbd47adf68"
 }
