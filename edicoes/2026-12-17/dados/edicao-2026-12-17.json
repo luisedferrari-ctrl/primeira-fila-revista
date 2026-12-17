@@ -35,7 +35,7 @@
         "https://campinas.com.br/agenda/espetaculo-o-quebra-nozes-tem-apresentacoes-gratuitas-no-centro-de-convivencia/",
         "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
       ],
-      "visualNote": "Arquivo / divulgação: Foto de apresentação da montagem; data de captação não informada, identificar arquivo e não representar sessão futura.",
+      "visualNote": "Arquivo: cena da montagem de O Quebra-Nozes.",
       "image": {
         "file": "assets/quebra-nozes.jpg",
         "sourceUrl": "https://campinas.com.br/wp-content/uploads/2026/12/3544292244428646094-n-800x480.jpg",
@@ -45,7 +45,7 @@
         "credit": "Isabela Senatore/Instagram, reprodução",
         "sourcePageUrl": "https://campinas.com.br/agenda/espetaculo-o-quebra-nozes-tem-apresentacoes-gratuitas-no-centro-de-convivencia/",
         "archive": true,
-        "caption": "Arquivo / divulgação: Foto de apresentação da montagem; data de captação não informada, identificar arquivo e não representar sessão futura."
+        "caption": "Arquivo: cena da montagem de O Quebra-Nozes."
       },
       "relativeUrl": "materias/quebra-nozes/",
       "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/quebra-nozes/"
@@ -76,7 +76,7 @@
         "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/",
         "https://www.hortolandia.sp.gov.br/2026/12/11/show-gratuito-do-roupa-nova-tem-nova-data-quinta-feira-17-12/"
       ],
-      "visualNote": "Divulgação: Retrato de divulgação dos integrantes; não representa show de 17/12.",
+      "visualNote": "Divulgação: retrato dos integrantes do Roupa Nova.",
       "image": {
         "file": "assets/roupa-nova.jpg",
         "sourceUrl": "https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/07A8146-scaled.jpg",
@@ -86,7 +86,7 @@
         "credit": "Fonte: Prefeitura de Hortolândia",
         "sourcePageUrl": "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/",
         "archive": false,
-        "caption": "Divulgação: Retrato de divulgação dos integrantes; não representa show de 17/12."
+        "caption": "Divulgação: retrato dos integrantes do Roupa Nova."
       },
       "relativeUrl": "materias/roupa-nova/",
       "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/roupa-nova/"
@@ -118,7 +118,7 @@
         "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas",
         "https://www.sesisp.org.br/cultura"
       ],
-      "visualNote": "Divulgação: Retrato promocional do músico com violão; não representa show futuro.",
+      "visualNote": "Divulgação: Lucas Mamede com violão.",
       "image": {
         "file": "assets/lucas-mamede.jpg",
         "sourceUrl": "https://cronos-media.sesisenaisp.org.br//api/media/1-0/files?img=img_3_261215_4784d5fb-1993-49cc-87df-5c69bc2fc22a_o.jpg&tipo=m",
@@ -128,7 +128,7 @@
         "credit": "Fonte: SESI Campinas Amoreiras",
         "sourcePageUrl": "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas",
         "archive": false,
-        "caption": "Divulgação: Retrato promocional do músico com violão; não representa show futuro."
+        "caption": "Divulgação: Lucas Mamede com violão."
       },
       "relativeUrl": "materias/lucas-mamede/",
       "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/lucas-mamede/"
@@ -159,7 +159,7 @@
         "https://www.campinas.sp.gov.br/noticias/feira-grafrica-latina-reune-51-expositores-em-campinas-em-dezembro-155411",
         "https://campinas.com.br/agenda/feira-grafrica-latina-reune-51-expositores-na-bilblioteca-zink-em-campinas/"
       ],
-      "visualNote": "Arquivo / divulgação: Performance associada à feira na matéria; contextualizar, sem indicar data de captação.",
+      "visualNote": "Arquivo: performance artística associada à Feira Gráfrica Latina.",
       "image": {
         "file": "assets/grafrica.jpg",
         "sourceUrl": "https://campinas.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-11-18-at-15-35-02-1.jpg",
@@ -169,7 +169,7 @@
         "credit": "Jacques Videla/Divulgação",
         "sourcePageUrl": "https://campinas.com.br/agenda/feira-grafrica-latina-reune-51-expositores-na-bilblioteca-zink-em-campinas/",
         "archive": true,
-        "caption": "Arquivo / divulgação: Performance associada à feira na matéria; contextualizar, sem indicar data de captação."
+        "caption": "Arquivo: performance artística associada à Feira Gráfrica Latina."
       },
       "relativeUrl": "materias/grafrica/",
       "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/grafrica/"
@@ -202,7 +202,7 @@
         "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/",
         "https://avidanocentro.com.br/noticia/programacao-inaugural-do-sesc-parque-dom-pedro-ii"
       ],
-      "visualNote": "Arquivo / divulgação: Retrato de Nathalia Timberg, uma das atrações inaugurais.",
+      "visualNote": "Arquivo: Nathalia Timberg, atração da programação inaugural.",
       "image": {
         "file": "assets/sesc-inauguracao.webp",
         "sourceUrl": "https://avidanocentro.com.br/apidata/imgcache/a5c442dc8ab45adf985f0ba62cf8a75f.webp",
@@ -212,7 +212,7 @@
         "credit": "Matheus José Maria",
         "sourcePageUrl": "https://avidanocentro.com.br/noticia/programacao-inaugural-do-sesc-parque-dom-pedro-ii",
         "archive": true,
-        "caption": "Arquivo / divulgação: Retrato de Nathalia Timberg, uma das atrações inaugurais."
+        "caption": "Arquivo: Nathalia Timberg, atração da programação inaugural."
       },
       "relativeUrl": "materias/sesc-inauguracao/",
       "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/sesc-inauguracao/"
@@ -241,7 +241,7 @@
         "https://cartacampinas.com.br/2026/12/luccas-martins-e-quarteto-karanda-unem-handpan-e-cordas-em-musica-ancestral-de-camara/",
         "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/"
       ],
-      "visualNote": "Divulgação: Luccas Martins com handpan, não registro de show com quarteto.",
+      "visualNote": "Divulgação: Luccas Martins com handpan.",
       "image": {
         "file": "assets/karanda.jpg",
         "sourceUrl": "https://i0.wp.com/cartacampinas.com.br/wp-content/uploads/2026/12/Luccas-Martins-foto-Giulyanna-Cipriano-divulgacao.webp?resize=641%2C423&ssl=1",
@@ -251,7 +251,7 @@
         "credit": "Giulyanna Cipriano",
         "sourcePageUrl": "https://cartacampinas.com.br/2026/12/luccas-martins-e-quarteto-karanda-unem-handpan-e-cordas-em-musica-ancestral-de-camara/",
         "archive": false,
-        "caption": "Divulgação: Luccas Martins com handpan, não registro de show com quarteto."
+        "caption": "Divulgação: Luccas Martins com handpan."
       }
     },
     {
@@ -275,7 +275,7 @@
         "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405",
         "https://cartacampinas.com.br/2026/12/petisco-musical-chega-ao-centro-de-campinas-com-show-de-joe-welch-e-gastronomia-no-mercadao/"
       ],
-      "visualNote": "Arquivo / divulgação: Retrato de Joe Welch ao microfone, não registro do Petisco futuro.",
+      "visualNote": "Arquivo: Joe Welch em retrato de divulgação.",
       "image": {
         "file": "assets/petisco-joe.jpg",
         "sourceUrl": "https://i0.wp.com/cartacampinas.com.br/wp-content/uploads/2026/12/Joe-Welch-foto-divulgacao.webp?fit=1200%2C673&ssl=1",
@@ -285,7 +285,7 @@
         "credit": "Fonte: Carta Campinas",
         "sourcePageUrl": "https://cartacampinas.com.br/2026/12/petisco-musical-chega-ao-centro-de-campinas-com-show-de-joe-welch-e-gastronomia-no-mercadao/",
         "archive": true,
-        "caption": "Arquivo / divulgação: Retrato de Joe Welch ao microfone, não registro do Petisco futuro."
+        "caption": "Arquivo: Joe Welch em retrato de divulgação."
       }
     },
     {
@@ -309,7 +309,7 @@
         "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo",
         "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-adeus-deus/"
       ],
-      "visualNote": "Arquivo / divulgação: Cena de Adeus, deus; não representa sessão futura.",
+      "visualNote": "Arquivo: cena de Adeus, deus.",
       "image": {
         "file": "assets/bale.jpg",
         "sourceUrl": "https://prefeitura.sp.gov.br/documents/11419056/0/Adeus%2BAdeus.jpg/927cf39f-2c80-f7ea-e64a-d7ef93c92e92?t=1797262905875",
@@ -319,7 +319,7 @@
         "credit": "Rafael Salvador/Divulgação",
         "sourcePageUrl": "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo",
         "archive": true,
-        "caption": "Arquivo / divulgação: Cena de Adeus, deus; não representa sessão futura."
+        "caption": "Arquivo: cena de Adeus, deus."
       }
     },
     {
@@ -343,7 +343,7 @@
         "https://campinas.sp.gov.br/noticia/156018",
         "https://campinas.com.br/agenda/patrimonio-imaterial-de-campinas-presepio-da-familia-curcio-recebe-visitacao-nos-fins-de-semana-de-dezembro/"
       ],
-      "visualNote": "Arquivo / divulgação: Arquivo 2024: presépio Curcio na Sanasa, não registro de 2026.",
+      "visualNote": "Arquivo de 2024: presépio Curcio na Sanasa.",
       "image": {
         "file": "assets/presepio.jpg",
         "sourceUrl": "https://campinas.com.br/wp-content/uploads/2026/12/presepio-curcio-sanasa-2024-foto-adriano-rosa-36.jpg",
@@ -353,7 +353,7 @@
         "credit": "Adriano Rosa",
         "sourcePageUrl": "https://campinas.com.br/agenda/patrimonio-imaterial-de-campinas-presepio-da-familia-curcio-recebe-visitacao-nos-fins-de-semana-de-dezembro/",
         "archive": true,
-        "caption": "Arquivo / divulgação: Arquivo 2024: presépio Curcio na Sanasa, não registro de 2026."
+        "caption": "Arquivo de 2024: presépio Curcio na Sanasa."
       }
     },
     {
@@ -376,7 +376,7 @@
       "references": [
         "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/"
       ],
-      "visualNote": "Divulgação: Registro da Vila de Natal, notícia municipal de 14/12.",
+      "visualNote": "Registro da Vila de Natal divulgado pela Prefeitura em 14/12.",
       "image": {
         "file": "assets/hortolandia-natal.jpg",
         "sourceUrl": "https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/NATAL-1_Easy-Resize.com_.jpg",
@@ -386,7 +386,7 @@
         "credit": "Fonte: Prefeitura de Hortolândia",
         "sourcePageUrl": "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/",
         "archive": false,
-        "caption": "Divulgação: Registro da Vila de Natal, notícia municipal de 14/12."
+        "caption": "Registro da Vila de Natal divulgado pela Prefeitura em 14/12."
       }
     },
     {
@@ -411,7 +411,7 @@
         "https://campinas.com.br/agenda/parada-de-natal-de-campinas-celebra-as-quatro-estacoes-do-ano-na-glicerio/",
         "https://campinas.sp.gov.br/noticias/carros-alegoricos-da-parada-de-natal-de-campinas-entram-na-fase-final-de-montagem-156367"
       ],
-      "visualNote": "Arquivo / divulgação: Arquivo de parada anterior, não registro do desfile de 19/12/2026.",
+      "visualNote": "Arquivo: Parada de Natal de Campinas em edição anterior.",
       "image": {
         "file": "assets/parada.jpg",
         "sourceUrl": "https://campinas.com.br/wp-content/uploads/2026/12/071224-parada-de-natal-na-avenida-francisco-glicerio-foto-carlos-bassandsc-4719.jpg",
@@ -421,7 +421,7 @@
         "credit": "Carlos Bassan/Arquivo PMC",
         "sourcePageUrl": "https://campinas.com.br/agenda/parada-de-natal-de-campinas-celebra-as-quatro-estacoes-do-ano-na-glicerio/",
         "archive": true,
-        "caption": "Arquivo / divulgação: Arquivo de parada anterior, não registro do desfile de 19/12/2026."
+        "caption": "Arquivo: Parada de Natal de Campinas em edição anterior."
       }
     },
     {
@@ -446,7 +446,7 @@
         "https://www.epgames.com.br/",
         "https://campinas.com.br/agenda/ep-games-2027-ocupa-iguatemi-campinas-com-campeonatos-cosplay-e-diversos-tipos-de-jogos/"
       ],
-      "visualNote": "Arquivo / divulgação: Arquivo de evento EP Games, não registro de janeiro de 2027.",
+      "visualNote": "Arquivo: público do EP Games em edição anterior.",
       "image": {
         "file": "assets/epgames.jpg",
         "sourceUrl": "https://campinas.com.br/wp-content/uploads/2026/12/ep-games-2027-ocupa-iguatemi-campinas-com-campeonatos-e-diversos-tipos-de-jogos.jpg",
@@ -456,7 +456,7 @@
         "credit": "Grupo EP/Divulgação",
         "sourcePageUrl": "https://campinas.com.br/agenda/ep-games-2027-ocupa-iguatemi-campinas-com-campeonatos-cosplay-e-diversos-tipos-de-jogos/",
         "archive": true,
-        "caption": "Arquivo / divulgação: Arquivo de evento EP Games, não registro de janeiro de 2027."
+        "caption": "Arquivo: público do EP Games em edição anterior."
       }
     },
     {
@@ -480,7 +480,7 @@
         "https://www.agendadedanca.com.br/centro-cultural-casarao-recebe-o-espetaculo-vira-lata-do-lixo/",
         "https://campinas.com.br/agenda/espetaculo-de-danca-vira-lata-do-lixo-tem-apresentacao-gratuita-no-centro-cultural-casarao/"
       ],
-      "visualNote": "Arquivo / divulgação: Cena da montagem, não registro de sessão futura.",
+      "visualNote": "Arquivo: cena de Vira Lata do Lixo.",
       "image": {
         "file": "assets/vira-lata.jpg",
         "sourceUrl": "https://campinas.com.br/wp-content/uploads/2026/12/web-vira-lata-do-lixo-por-marcelo-braga-4.jpg",
@@ -490,7 +490,7 @@
         "credit": "Marcelo Braga",
         "sourcePageUrl": "https://campinas.com.br/agenda/espetaculo-de-danca-vira-lata-do-lixo-tem-apresentacao-gratuita-no-centro-cultural-casarao/",
         "archive": true,
-        "caption": "Arquivo / divulgação: Cena da montagem, não registro de sessão futura."
+        "caption": "Arquivo: cena de Vira Lata do Lixo."
       }
     },
     {
@@ -516,7 +516,7 @@
         "https://campinas.com.br/agenda/trem-de-natal-maria-fumaca-tera-passeios-noturnos-entre-campinas-e-jaguariuna/",
         "https://campinas.sp.gov.br/noticias/apos-sucesso-de-publico-trem-de-natal-da-maria-fumaca-tera-sessao-extra-155890"
       ],
-      "visualNote": "Arquivo / divulgação: Foto de passeio noturno anterior, não representa sessão futura.",
+      "visualNote": "Arquivo: passeio noturno da Maria Fumaça.",
       "image": {
         "file": "assets/trem-natal.jpg",
         "sourceUrl": "https://campinas.com.br/wp-content/uploads/2026/11/maria-fumaca-passeio-noturno-vanderlei-zago-e1795459770355.jpeg",
@@ -526,7 +526,7 @@
         "credit": "Vanderlei Zago",
         "sourcePageUrl": "https://campinas.com.br/agenda/trem-de-natal-maria-fumaca-tera-passeios-noturnos-entre-campinas-e-jaguariuna/",
         "archive": true,
-        "caption": "Arquivo / divulgação: Foto de passeio noturno anterior, não representa sessão futura."
+        "caption": "Arquivo: passeio noturno da Maria Fumaça."
       }
     },
     {
@@ -552,7 +552,7 @@
         "https://calendarionerd.com.br/evento/noelverso-mercado-geek-de-natal",
         "https://otakunoie.com.br/"
       ],
-      "visualNote": "Arquivo / divulgação: Registro promocional de cosplayers; não é a edição futura.",
+      "visualNote": "Arquivo: cosplayers em divulgação da Otaku no Ie.",
       "image": {
         "file": "assets/noelverso.jpg",
         "sourceUrl": "https://campinas.com.br/wp-content/uploads/2026/12/Captura-de-tela-de-2026-12-16-18-02-31.jpg",
@@ -562,7 +562,7 @@
         "credit": "Otaku no Ie/Divulgação",
         "sourcePageUrl": "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/",
         "archive": true,
-        "caption": "Arquivo / divulgação: Registro promocional de cosplayers; não é a edição futura."
+        "caption": "Arquivo: cosplayers em divulgação da Otaku no Ie."
       },
       "ticketUrl": "https://otakunoie.com.br/"
     }
