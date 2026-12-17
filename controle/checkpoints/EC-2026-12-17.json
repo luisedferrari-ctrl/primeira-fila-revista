@@ -1,20 +1,23 @@
 {
   "id": "EC-2026-12-17",
   "date": "2026-12-17",
-  "status": "RESEARCH_RIGHTS_INCOMPLETE",
-  "attempt": "448de509-6fac-8325-9b33-7c97c29d8b5c",
-  "checkedAt": "2026-12-17T11:08:12.756Z",
+  "status": "RESEARCH_PHOTOS_SELECTED_ASSETS_PENDING",
+  "attempt": "independente-EC-2026-12-17-105831-BRT",
+  "checkedAt": "2026-12-17T11:08:00-03:00",
   "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
   "policy": {
     "ref": "entressala-piloto-2026-11",
     "sha": "f71ea71fe6ee3a51495f620f96332acff6d7afbe"
   },
   "controls": {
-    "pin": "33083b7f1755b0dcfebaea8dd30a8e9bbae3cf8b",
+    "pin": "140f6556a3d6670d11e8e5c697ccd57a650c6f6e",
     "a01": "2c6050d33191b1e9416e8161f4cfacc530dd4a41",
     "email": "7f8ba353adc545beb59eccf17c32cfc83a6bf18c",
     "read": true,
-    "copied": false
+    "copied": true,
+    "copyCommit": "318f0a3e847ed13dfb3ba75ffdef038c978104f2",
+    "a01Copied": false,
+    "emailCopied": false
   },
   "priorCheck": {
     "mainEdition": "404",
@@ -417,10 +420,643 @@
         ],
         "result": "Carta Campinas confirma Giulyanna Cipriano – divulgação, Sesc 403 contornável por fonte legítima alternativa; recuperar original exato, não presumir permissão. Campinas.com.br confirma crédito @bellaccarneiro para foto de Lucas; comparar original. Band confirma Quebra-Nozes, foto da fonte de 16/12 ainda indisponível em bytes."
       }
-    ]
+    ],
+    "recovery20261217": {
+      "policy": "Fotografias públicas: verificação autoral superada; origem e crédito disponível preservados; nenhum direito presumido.",
+      "originalsVerified": [
+        "roupa-nova",
+        "hortolandia-natal",
+        "lucas-mamede"
+      ],
+      "originalArtifact": 17107519873,
+      "paidResearchRepeated": false,
+      "lockAcquisitionCommit": "71a361b5b940044570a14a31631d95e515a05da3",
+      "runs": [
+        {
+          "id": 50071002255,
+          "commit": "e95c8ffc6a403463e655cd79986e4e872812d226",
+          "artifact": 17125280398,
+          "sha256": "f9d32cf46e25fc84b9481683c3158ddd26e7e2e34fd43c8ec83ccb4ad5604f35"
+        },
+        {
+          "id": 50071371437,
+          "commit": "2125be62d7da0d5231c8387da0b0306173d28b59",
+          "artifact": 17125210954,
+          "sha256": "944390d7cfd47ed256af78a8d85322f3220615fe01eebdca579ce6cbf65020f1"
+        }
+      ],
+      "reports": [
+        [
+          {
+            "id": "roupa-nova",
+            "source_page_url": "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/",
+            "attempts": [],
+            "file": "roupa-nova.jpg",
+            "source_url": "https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/07A8146-scaled.jpg",
+            "final_url": "https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/07A8146-scaled.jpg",
+            "sha256": "24e472e23f26b9b37bfa75f5cf26ce671bbadd9e2b35288625f843cbf6da63e1",
+            "size": [
+              2560,
+              1704
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Fonte: Prefeitura de Hortolândia",
+              "context": "Retrato de divulgação dos integrantes; não representa show de 17/12."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "hortolandia-natal",
+            "source_page_url": "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/",
+            "attempts": [],
+            "file": "hortolandia-natal.jpg",
+            "source_url": "https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/NATAL-1_Easy-Resize.com_.jpg",
+            "final_url": "https://www.hortolandia.sp.gov.br/wp-content/uploads/2026/12/NATAL-1_Easy-Resize.com_.jpg",
+            "sha256": "4976ec66c0359237e7868edc3e912620b9805e0d659c7f0dcd3127e2e7aeacd3",
+            "size": [
+              1280,
+              853
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Fonte: Prefeitura de Hortolândia",
+              "context": "Registro da Vila de Natal, notícia municipal de 14/12."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "lucas-mamede",
+            "source_page_url": "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas",
+            "attempts": [],
+            "file": "lucas-mamede.jpg",
+            "source_url": "https://cronos-media.sesisenaisp.org.br//api/media/1-0/files?img=img_3_261215_4784d5fb-1993-49cc-87df-5c69bc2fc22a_o.jpg&tipo=m",
+            "final_url": "https://cronos-media.sesisenaisp.org.br//api/media/1-0/files?img=img_3_261215_4784d5fb-1993-49cc-87df-5c69bc2fc22a_o.jpg&tipo=m",
+            "sha256": "e18922e3e63a4ddeb1a3e747c7978420d1555dde7989cd29a04c1cef24430c22",
+            "size": [
+              970,
+              874
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Fonte: SESI Campinas Amoreiras",
+              "context": "Retrato promocional do músico com violão; não representa show futuro."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "quebra-nozes",
+            "source_page_url": "https://portalhortolandia.com.br/noticias/campinas/o-quebra-nozes-tem-duas-sessoes-gratuitas-em-campinas-250045/",
+            "attempts": [
+              {
+                "url": "https://portalhortolandia.com.br/noticias/campinas/o-quebra-nozes-tem-duas-sessoes-gratuitas-em-campinas-250045/",
+                "error": "403 Client Error: Forbidden for url: https://portalhortolandia.com.br/noticias/campinas/o-quebra-nozes-tem-duas-sessoes-gratuitas-em-campinas-250045/"
+              },
+              {
+                "url": "https://portalhortolandia.com.br/wp-content/uploads/2026/12/O-Quebra-Nozes-20261216-113017-750x536.jpg",
+                "error": "403 Client Error: Forbidden for url: https://portalhortolandia.com.br/wp-content/uploads/2026/12/O-Quebra-Nozes-20261216-113017-750x536.jpg"
+              }
+            ],
+            "inspection": {
+              "decision": "MISSING"
+            },
+            "originalBytesVerified": false
+          },
+          {
+            "id": "karanda",
+            "source_page_url": "https://cartacampinas.com.br/2026/12/luccas-martins-e-quarteto-karanda-unem-handpan-e-cordas-em-musica-ancestral-de-camara/",
+            "attempts": [],
+            "file": "karanda.jpg",
+            "source_url": "https://i0.wp.com/cartacampinas.com.br/wp-content/uploads/2026/12/Luccas-Martins-foto-Giulyanna-Cipriano-divulgacao.webp?resize=641%2C423&ssl=1",
+            "final_url": "https://i0.wp.com/cartacampinas.com.br/wp-content/uploads/2026/12/Luccas-Martins-foto-Giulyanna-Cipriano-divulgacao.webp?resize=641%2C423&ssl=1",
+            "sha256": "4f1447fe0fda0212baa8b0fa3d7e488aa9f1104264e1dbbc942509ad265bcd54",
+            "size": [
+              641,
+              423
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Giulyanna Cipriano",
+              "context": "Luccas Martins com handpan, não registro de show com quarteto."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "petisco",
+            "source_page_url": "https://campinas.com.br/agenda/petisco-musical-chega-ao-mercadao-com-musica-de-joe-welch-e-gastronomia/",
+            "attempts": [],
+            "file": "petisco.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/171025-mesanino-mercadao-bares-foto-rogerio-capela-3-800x480.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/171025-mesanino-mercadao-bares-foto-rogerio-capela-3-800x480.jpg",
+            "sha256": "caec1284104859b0c0a78483c783f8dbc1d34562224375f6d377d57f1c6d7d82",
+            "size": [
+              800,
+              480
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "ALTERNATIVE",
+              "credit": "Rogério Capela/Arquivo PMC",
+              "context": "Mercadão, não show de Joe Welch; preferir retrato da cantora."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "presepio",
+            "source_page_url": "https://campinas.com.br/agenda/patrimonio-imaterial-de-campinas-presepio-da-familia-curcio-recebe-visitacao-nos-fins-de-semana-de-dezembro/",
+            "attempts": [],
+            "file": "presepio.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/presepio-curcio-sanasa-2024-foto-adriano-rosa-36.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/presepio-curcio-sanasa-2024-foto-adriano-rosa-36.jpg",
+            "sha256": "20eb648dbddec748908b14766b8b3fa4a44610a39ce552d2a0c6f2e4bcf31f6a",
+            "size": [
+              1200,
+              720
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Adriano Rosa",
+              "context": "Arquivo 2024: presépio Curcio na Sanasa, não registro de 2026."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "bale",
+            "source_page_url": "https://vivaacidadenews.com.br/events/adeus-deus-bale-da-cidade-sp/",
+            "attempts": [
+              {
+                "url": "https://vivaacidadenews.com.br/events/adeus-deus-bale-da-cidade-sp/",
+                "error": "406 Client Error: Not Acceptable for url: https://vivaacidadenews.com.br/events/adeus-deus-bale-da-cidade-sp/"
+              },
+              {
+                "url": "https://vivaacidadenews.com.br/wp-content/uploads/2026/12/AdeusDeus-BaleDaCidadeSP_RafaelSalvador-1200x650.webp",
+                "error": "406 Client Error: Not Acceptable for url: https://vivaacidadenews.com.br/wp-content/uploads/2026/12/AdeusDeus-BaleDaCidadeSP_RafaelSalvador-1200x650.webp"
+              }
+            ],
+            "inspection": {
+              "decision": "MISSING"
+            },
+            "originalBytesVerified": false
+          },
+          {
+            "id": "santana",
+            "source_page_url": "https://www.bigrockandroll.com/2026/12/santana-anuncia-shows-em-sao-paulo-e-no.html",
+            "attempts": [],
+            "file": "santana.jpg",
+            "source_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFABSm95Auu8qBR1RLFYCHmcTuMaM6Tez9IHKwDELjmi-XjZCHnje_88jbjWL1uCTZ3sGE6v78yN88hwbQTaPAqeMchE8mjwnpA3OUyfaTM05jObxdGuKGFlhhMdbhZtuJL5QhXx5H5_FHHLMt09Txpl53NU9S4QsBV8jSEJpmX4L2Xb9rEiPEt1KrLlYB/w1200-h630-p-k-no-nu/SANTANA-KVGeral-4x5-.jpg",
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFABSm95Auu8qBR1RLFYCHmcTuMaM6Tez9IHKwDELjmi-XjZCHnje_88jbjWL1uCTZ3sGE6v78yN88hwbQTaPAqeMchE8mjwnpA3OUyfaTM05jObxdGuKGFlhhMdbhZtuJL5QhXx5H5_FHHLMt09Txpl53NU9S4QsBV8jSEJpmX4L2Xb9rEiPEt1KrLlYB/w1200-h630-p-k-no-nu/SANTANA-KVGeral-4x5-.jpg",
+            "sha256": "e320467958e36725cfbde66faabceb00b133251e2de2a5ed57c9b8d746e273f2",
+            "size": [
+              1080,
+              630
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "REJECT",
+              "reason": "Cartaz ilustrado na primeira busca e logo genérico na segunda; não usar como fotografia."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "campanha",
+            "source_page_url": "https://campinas.sp.gov.br/noticias/campanha-de-popularizacao-das-artes-da-cena-tera-39-espetaculos-em-campinas-no-mes-de-janeiro-de-2027-156448",
+            "attempts": [],
+            "inspection": {
+              "decision": "MISSING"
+            },
+            "originalBytesVerified": false
+          },
+          {
+            "id": "natal-sp",
+            "source_page_url": "https://prefeitura.sp.gov.br/web/cultura/w/natal-iluminado-da-prefeitura-no-centro-hist%C3%B3rico-recebe-mais-de-30-apresenta%C3%A7%C3%B5es-natalinas-gratuitas-nesta-semana",
+            "attempts": [],
+            "inspection": {
+              "decision": "MISSING"
+            },
+            "originalBytesVerified": false
+          },
+          {
+            "id": "ceu-natal",
+            "source_page_url": "https://www.sympla.com.br/evento/o-ceu-do-natal-sessao-planetario-3a-edicao/3679879",
+            "attempts": [],
+            "file": "ceu-natal.jpg",
+            "source_url": "https://images.sympla.com.br/6b1971ee88955-lg.jpg",
+            "final_url": "https://images.sympla.com.br/6b1971ee88955-lg.jpg",
+            "sha256": "e45c636e3bfd92671261a7eb5de3c98f6a9efe2d185f20f282c0a2979ef6db6c",
+            "size": [
+              1080,
+              1350
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "REJECT",
+              "reason": "Cartaz com texto; não conta como fotografia."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "luedji",
+            "source_page_url": "https://www.sescsp.org.br/programacao/luedji-luna-19/",
+            "attempts": [
+              {
+                "url": "https://www.sescsp.org.br/programacao/luedji-luna-19/",
+                "error": "403 Client Error: Forbidden for url: https://www.sescsp.org.br/programacao/luedji-luna-19/"
+              }
+            ],
+            "inspection": {
+              "decision": "MISSING"
+            },
+            "originalBytesVerified": false
+          },
+          {
+            "id": "mesa",
+            "source_page_url": "https://www.sescsp.org.br/programacao/mesa/",
+            "attempts": [
+              {
+                "url": "https://www.sescsp.org.br/programacao/mesa/",
+                "error": "403 Client Error: Forbidden for url: https://www.sescsp.org.br/programacao/mesa/"
+              }
+            ],
+            "inspection": {
+              "decision": "MISSING"
+            },
+            "originalBytesVerified": false
+          },
+          {
+            "id": "alanis",
+            "source_page_url": "https://www.omelete.com.br/musica/alanis-morissette-esgota-ingressos-e-anuncia-segunda-data-na-capital-paulista",
+            "attempts": [],
+            "file": "alanis.webp",
+            "source_url": "https://cdn.ome.lt/cf9F6YQRr92a2VzPgJ_LAuG9RDM=/1200x630/smart/filters:format(webp)/extras/conteudos/alanis-morissette.webp",
+            "final_url": "https://cdn.ome.lt/cf9F6YQRr92a2VzPgJ_LAuG9RDM=/1200x630/smart/filters:format(webp)/extras/conteudos/alanis-morissette.webp",
+            "sha256": "7994c6e209c2206e7bdc1933c7b361f645598339ca212ff65152d4bb573ec8b4",
+            "size": [
+              1200,
+              630
+            ],
+            "format": "WEBP",
+            "inspection": {
+              "decision": "HOLD",
+              "credit": "Fonte: Omelete",
+              "context": "Imagem da artista; confirmar contexto e data de venda; notícia poderá entrar sem datas comerciais conflitantes."
+            },
+            "originalBytesVerified": true
+          }
+        ],
+        [
+          {
+            "id": "quebra-nozes",
+            "source_page_url": "https://campinas.com.br/agenda/espetaculo-o-quebra-nozes-tem-apresentacoes-gratuitas-no-centro-de-convivencia/",
+            "attempts": [],
+            "file": "quebra-nozes.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/3544292244428646094-n-800x480.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/3544292244428646094-n-800x480.jpg",
+            "sha256": "5249bd3f70745bd559f33b894b87cdaa7e03d77b831a95cd57a3341e305bda22",
+            "size": [
+              800,
+              480
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Isabela Senatore/Instagram, reprodução",
+              "context": "Foto de apresentação da montagem; data de captação não informada, identificar arquivo e não representar sessão futura."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "bale",
+            "source_page_url": "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo",
+            "attempts": [],
+            "file": "bale.jpg",
+            "source_url": "https://prefeitura.sp.gov.br/documents/11419056/0/Adeus%2BAdeus.jpg/927cf39f-2c80-f7ea-e64a-d7ef93c92e92?t=1797262905875",
+            "final_url": "https://prefeitura.sp.gov.br/documents/11419056/0/Adeus%2BAdeus.jpg/927cf39f-2c80-f7ea-e64a-d7ef93c92e92?t=1797262905875",
+            "sha256": "d5a9791d679220b10a84d2bcf9dfc6ae38f0613b92be3a88858c6c0c9b1dd3f4",
+            "size": [
+              1200,
+              650
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Rafael Salvador/Divulgação",
+              "context": "Cena de Adeus, deus; não representa sessão futura."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "santana",
+            "source_page_url": "https://www.deubombrasilia.com.br/post/santana-anuncia-shows-em-sao-paulo-e-no-rio-de-janeiro-com-a-planet-of-free-will-global-to",
+            "attempts": [],
+            "file": "santana.png",
+            "source_url": "https://www.deubombrasilia.com.br/img/compartilhar.png",
+            "final_url": "https://www.deubombrasilia.com.br/img/compartilhar.png",
+            "sha256": "41618855914f6ea6a69023af425ec8b2286a4b312e5e5e4cde9c83ec1a39fafa",
+            "size": [
+              1200,
+              630
+            ],
+            "format": "PNG",
+            "inspection": {
+              "decision": "REJECT",
+              "reason": "Cartaz ilustrado na primeira busca e logo genérico na segunda; não usar como fotografia."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "grafrica",
+            "source_page_url": "https://campinas.com.br/agenda/feira-grafrica-latina-reune-51-expositores-na-bilblioteca-zink-em-campinas/",
+            "attempts": [],
+            "file": "grafrica.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-11-18-at-15-35-02-1.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-11-18-at-15-35-02-1.jpg",
+            "sha256": "96310806bc550428f805d4f7fcd4fb92533070f5540b8acc308cffe5f28a9d32",
+            "size": [
+              1200,
+              720
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Jacques Videla/Divulgação",
+              "context": "Performance associada à feira na matéria; contextualizar, sem indicar data de captação."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "noelverso",
+            "source_page_url": "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/",
+            "attempts": [],
+            "file": "noelverso.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/Captura-de-tela-de-2026-12-16-18-02-31.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/Captura-de-tela-de-2026-12-16-18-02-31.jpg",
+            "sha256": "88f0ad84ca4b4011f1c22c81ed74435d786b45b147f201ca3db2508682350bbb",
+            "size": [
+              1200,
+              721
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Otaku no Ie/Divulgação",
+              "context": "Registro promocional de cosplayers; não é a edição futura."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "epgames",
+            "source_page_url": "https://campinas.com.br/agenda/ep-games-2027-ocupa-iguatemi-campinas-com-campeonatos-cosplay-e-diversos-tipos-de-jogos/",
+            "attempts": [],
+            "file": "epgames.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/ep-games-2027-ocupa-iguatemi-campinas-com-campeonatos-e-diversos-tipos-de-jogos.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/ep-games-2027-ocupa-iguatemi-campinas-com-campeonatos-e-diversos-tipos-de-jogos.jpg",
+            "sha256": "ee5f3281a3a31fb3e6b56340997e58d4a6810c2e305c93842d9e10856218afc5",
+            "size": [
+              1200,
+              720
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Grupo EP/Divulgação",
+              "context": "Arquivo de evento EP Games, não registro de janeiro de 2027."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "charlotte",
+            "source_page_url": "https://campinas.com.br/agenda/numero-1-do-mundo-dj-charlotte-de-witte-se-apresenta-no-laroc-club-em-valinhos/",
+            "attempts": [],
+            "file": "charlotte.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/igortuzuki-lrc-w-3-jpg.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/igortuzuki-lrc-w-3-jpg.jpg",
+            "sha256": "c04799660ca000014a6ff132fc4f39d695128eb939abd2fc001a29e1295f9c47",
+            "size": [
+              1200,
+              720
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "HOLD",
+              "credit": "Fonte: Campinas.com.br",
+              "context": "Foto da casa lotada, sem identificação visual inequívoca da artista."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "parada",
+            "source_page_url": "https://campinas.com.br/agenda/parada-de-natal-de-campinas-celebra-as-quatro-estacoes-do-ano-na-glicerio/",
+            "attempts": [],
+            "file": "parada.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/071224-parada-de-natal-na-avenida-francisco-glicerio-foto-carlos-bassandsc-4719.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/071224-parada-de-natal-na-avenida-francisco-glicerio-foto-carlos-bassandsc-4719.jpg",
+            "sha256": "0bb1d7db577a818797ab12c2363e73df0f47d61d9d5b65e21e42a0c7621dae42",
+            "size": [
+              1200,
+              720
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Carlos Bassan/Arquivo PMC",
+              "context": "Arquivo de parada anterior, não registro do desfile de 19/12/2026."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "casuarina",
+            "source_page_url": "https://campinas.com.br/agenda/grupo-casuarina-traz-o-samba-carioca-ao-piraja-galleria-em-dezembro/",
+            "attempts": [],
+            "file": "casuarina.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/grupo-casuarina-faz-roda-de-samba-no-piraja-galleria-em-dezembro.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/grupo-casuarina-faz-roda-de-samba-no-piraja-galleria-em-dezembro.jpg",
+            "sha256": "f66aa15e45da71517f98ba97fd893ae2f114f608d6e85f260d3fa757ae5158e9",
+            "size": [
+              1200,
+              720
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "HOLD",
+              "credit": "Fonte: Campinas.com.br",
+              "context": "Retrato da banda em fundo com marca comercial; verificar serviço."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "vira-lata",
+            "source_page_url": "https://campinas.com.br/agenda/espetaculo-de-danca-vira-lata-do-lixo-tem-apresentacao-gratuita-no-centro-cultural-casarao/",
+            "attempts": [],
+            "file": "vira-lata.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/web-vira-lata-do-lixo-por-marcelo-braga-4.jpg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/12/web-vira-lata-do-lixo-por-marcelo-braga-4.jpg",
+            "sha256": "7b43bb70f7740297ee10063c93a2ffe6e89a0012672b1abcdb4ee5ef74eacefb",
+            "size": [
+              1200,
+              720
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Marcelo Braga",
+              "context": "Cena da montagem, não registro de sessão futura."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "trem-natal",
+            "source_page_url": "https://campinas.com.br/agenda/trem-de-natal-maria-fumaca-tera-passeios-noturnos-entre-campinas-e-jaguariuna/",
+            "attempts": [],
+            "file": "trem-natal.jpg",
+            "source_url": "https://campinas.com.br/wp-content/uploads/2026/11/maria-fumaca-passeio-noturno-vanderlei-zago-e1795459770355.jpeg",
+            "final_url": "https://campinas.com.br/wp-content/uploads/2026/11/maria-fumaca-passeio-noturno-vanderlei-zago-e1795459770355.jpeg",
+            "sha256": "2b80fd469ad8da00fbc06337db0f4ceebc4e53b8f68dc27dc5743e3dacada4fb",
+            "size": [
+              1600,
+              960
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Vanderlei Zago",
+              "context": "Foto de passeio noturno anterior, não representa sessão futura."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "sesc-inauguracao",
+            "source_page_url": "https://avidanocentro.com.br/noticia/programacao-inaugural-do-sesc-parque-dom-pedro-ii",
+            "attempts": [],
+            "file": "sesc-inauguracao.webp",
+            "source_url": "https://avidanocentro.com.br/apidata/imgcache/a5c442dc8ab45adf985f0ba62cf8a75f.webp",
+            "final_url": "https://avidanocentro.com.br/apidata/imgcache/a5c442dc8ab45adf985f0ba62cf8a75f.webp",
+            "sha256": "cd0b27fb1dd6447a0baa891e6c124b66d04113a1a6c5241aff9b79910dca282a",
+            "size": [
+              1920,
+              1280
+            ],
+            "format": "WEBP",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Matheus José Maria",
+              "context": "Retrato de Nathalia Timberg, uma das atrações inaugurais."
+            },
+            "originalBytesVerified": true
+          },
+          {
+            "id": "petisco-joe",
+            "source_page_url": "https://cartacampinas.com.br/2026/12/petisco-musical-chega-ao-centro-de-campinas-com-show-de-joe-welch-e-gastronomia-no-mercadao/",
+            "attempts": [],
+            "file": "petisco-joe.jpg",
+            "source_url": "https://i0.wp.com/cartacampinas.com.br/wp-content/uploads/2026/12/Joe-Welch-foto-divulgacao.webp?fit=1200%2C673&ssl=1",
+            "final_url": "https://i0.wp.com/cartacampinas.com.br/wp-content/uploads/2026/12/Joe-Welch-foto-divulgacao.webp?fit=1200%2C673&ssl=1",
+            "sha256": "4b46b4ed10f48ecaf32fccde575f72019072706a762f62ebc5144e3f3241a7c7",
+            "size": [
+              1200,
+              673
+            ],
+            "format": "JPEG",
+            "inspection": {
+              "decision": "SELECTED",
+              "credit": "Fonte: Carta Campinas",
+              "context": "Retrato de Joe Welch ao microfone, não registro do Petisco futuro."
+            },
+            "originalBytesVerified": true
+          }
+        ]
+      ],
+      "selectedCandidateIds": [
+        "roupa-nova",
+        "hortolandia-natal",
+        "lucas-mamede",
+        "karanda",
+        "presepio",
+        "quebra-nozes",
+        "bale",
+        "grafrica",
+        "noelverso",
+        "epgames",
+        "parada",
+        "vira-lata",
+        "trem-natal",
+        "sesc-inauguracao",
+        "petisco-joe"
+      ],
+      "editorialSelection": {
+        "features": [
+          "quebra-nozes",
+          "roupa-nova",
+          "lucas-mamede",
+          "grafrica"
+        ],
+        "news": [
+          "sesc-inauguracao"
+        ],
+        "highlights": [
+          "karanda",
+          "presepio",
+          "hortolandia-natal",
+          "petisco-joe",
+          "bale",
+          "noelverso",
+          "epgames",
+          "parada",
+          "trem-natal",
+          "vira-lata"
+        ],
+        "notes": "Seleção preliminar com 15 fotografias pertinentes distintas; manter horários e disponibilidades, fontes primárias, arquivo identificado, checar serviço final e deduplicação antes de render. Santana e MAAS em radar/agenda se foto ainda indisponível, por classe editorial própria; não usar logo/cartaz."
+      },
+      "additionalSources": [
+        {
+          "subject": "Quebra-Nozes",
+          "source": "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597",
+          "service": "19/12 20h e 20/12 18h; Astro 18/12 12h, até 2 CPF, validação 15 min antes; Libras."
+        },
+        {
+          "subject": "Feira Gráfrica Latina",
+          "source": "https://www.campinas.sp.gov.br/noticias/feira-grafrica-latina-reune-51-expositores-em-campinas-em-dezembro-155411",
+          "service": "19–20/12 10–19h Biblioteca Zink, 51 expositores, oficinas e música; gratuita."
+        },
+        {
+          "subject": "Inauguração Sesc Parque Dom Pedro II",
+          "source": "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/",
+          "service": "19–20/12, gratuita, Fôlego 20/12 14h30, ingressos 1h antes; Luedji 19/12 13h."
+        },
+        {
+          "subject": "Parada Natal Campinas",
+          "source": "https://campinas.sp.gov.br/noticias/tradicional-parada-de-natal-sera-neste-sabado-19-no-centro-de-campinas-156591",
+          "service": "19/12 19h Glicério, 1500 participantes, seis carros alegóricos."
+        },
+        {
+          "subject": "Cantata Itaici",
+          "source": "https://www.sympla.com.br/evento/natal-de-luz-e-esperanca-2026/3653162",
+          "service": "18/12 19–22h (apresentação 20h conforme Campinas.com.br), preço/estoque a verificar."
+        }
+      ],
+      "precheck": {
+        "principalRun": "448de509-6fac-8325-9b33-7c97c29d8b5c",
+        "principalStatus": "completed",
+        "main": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
+        "prepHead": "2125be62d7da0d5231c8387da0b0306173d28b59",
+        "driveCounts": [
+          0,
+          39,
+          2,
+          27
+        ],
+        "exactManifestMatches": 0,
+        "gmailMatches": 0,
+        "ciWriting": false
+      }
+    }
   },
-  "next": "Retomar a partir dos dois artefatos CI já existentes; 3 originais recuperados, nenhum com revisão integral de direitos concluída, 1 arquivo inválido. Buscar alternativas legítimas para fotos Campinas/Sesc, confirmar escopo de e-mail, completar demais fontes e seleção editorial; executar COR10/COR07, COR05 preview, A01 e email QA sobre mesmos bytes, revisão efetiva e COR05 final. Somente então promoção e dupla smoke. Nenhuma edição final, e-mail ou manifesto nesta execução. Trava será liberada por SHA esperado.",
+  "next": "Transferir para a preparação os bytes exatos selecionados dos dois artefatos, conferindo SHA-256 e contexto; confirmar serviço, fechar dados editoriais, agenda e radar, gerar COR10/COR07, copiar A01 e QA e-mail fixados, executar preview e revisão real 390/1440, gates finais, promoção e dupla smoke antes de manifesto. Não há pendência autoral para fotografias.",
   "publication": "NOT_STARTED",
   "distribution": "NOT_STARTED",
-  "lastVerifiedHead": "1c669fc2f946b0d5cd125395d623553eb59de6c5"
+  "lastVerifiedHead": "2125be62d7da0d5231c8387da0b0306173d28b59"
 }
