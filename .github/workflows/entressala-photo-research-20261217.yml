@@ -1,0 +1,61 @@
+name: ENTRESSALA EC-2026-12-17 pesquisa de fontes
+on:
+  push:
+    branches: [entressala-edicao-2026-12-17]
+    paths: ['.github/workflows/entressala-photo-research-20261217.yml']
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - name: Discover public release image references only (no rights approval)
+        run: |
+          mkdir -p research-output
+          python - <<'PY'
+          import json, requests, concurrent.futures
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin
+          cp=json.loads(Path('controle/checkpoints/EC-2026-12-17.json').read_text())
+          def discover(item):
+              ident,kind,url=item
+              try:
+                  r=requests.get(url,timeout=15,headers={'User-Agent':'Mozilla/5.0'},stream=True)
+                  r.raise_for_status()
+                  raw=b''
+                  for chunk in r.iter_content(65536):
+                      raw+=chunk
+                      if len(raw)>3000000: break
+                  s=BeautifulSoup(raw,'html.parser')
+                  meta=[dict(x.attrs) for x in s.find_all('meta') if any(k in str(x.attrs.get('property','')).lower()+' '+str(x.attrs.get('name','')).lower() for k in ('image','publish','author','date','title','description'))][:30]
+                  imgs=[]
+                  for im in s.find_all('img'):
+                      u=im.get('data-src') or im.get('src')
+                      if not u: continue
+                      parent=im.find_parent('figure')
+                      cap=parent.get_text(' ',strip=True)[:500] if parent else ''
+                      imgs.append(dict(url=urljoin(r.url,u),alt=im.get('alt','')[:300],caption=cap))
+                  body=s.get_text(' ',strip=True)
+                  return dict(id=ident,kind=kind,url=url,final_url=r.url,status=r.status_code,title=s.title.get_text(' ',strip=True) if s.title else '',metadata=meta,images=imgs[:60],excerpt=body[:13000])
+              except Exception as e:
+                  return dict(id=ident,kind=kind,url=url,error=repr(e))
+          tasks=[(x['id'],k,x[k]) for x in cp['prova']['photoResearch']['candidates'] for k in ('primary','alternative')]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: rows=list(pool.map(discover,tasks))
+          Path('research-output/discovery.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+          print(json.dumps([dict(id=x['id'],kind=x['kind'],status=x.get('status'),error=x.get('error'),images=len(x.get('images',[]))) for x in rows],ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-20261217-${{ github.sha }}
+          path: research-output/
+          retention-days: 7

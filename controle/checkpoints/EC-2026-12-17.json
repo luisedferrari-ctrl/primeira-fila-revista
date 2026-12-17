@@ -1,0 +1,263 @@
+{
+  "id": "EC-2026-12-17",
+  "date": "2026-12-17",
+  "status": "RESEARCH_RIGHTS_INCOMPLETE",
+  "attempt": "448de509-6fac-8325-9b33-7c97c29d8b5c",
+  "checkedAt": "2026-12-17T11:04:25.944Z",
+  "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
+  "policy": {
+    "ref": "entressala-piloto-2026-11",
+    "sha": "f71ea71fe6ee3a51495f620f96332acff6d7afbe"
+  },
+  "controls": {
+    "pin": "33083b7f1755b0dcfebaea8dd30a8e9bbae3cf8b",
+    "a01": "2c6050d33191b1e9416e8161f4cfacc530dd4a41",
+    "email": "7f8ba353adc545beb59eccf17c32cfc83a6bf18c",
+    "read": true,
+    "copied": false
+  },
+  "priorCheck": {
+    "mainEdition": "404",
+    "driveCounts": [
+      0,
+      38,
+      2
+    ],
+    "matchingManifest": 0,
+    "gmailMatches": 0,
+    "dispatcherMarker": true,
+    "otherCurrentRun": false,
+    "lock": {
+      "sha": "63c793fe8f5d890606ef2c6ce875e341d835ed49",
+      "commit": "7f14bea8cd97961ab0d59f7200ea807af37afaf2",
+      "attempt": "448de509-6fac-8325-9b33-7c97c29d8b5c"
+    }
+  },
+  "prova": {
+    "coverage": "17–24/12; 30 dias e radar até 12 meses ainda parciais",
+    "categories": [
+      {
+        "categoria": "ciência/astronomia/tecnologia",
+        "status": "CONSULTADA COM ACHADOS; cobertura parcial",
+        "cidades": "Campinas, Joaquim Egídio, SP",
+        "urls": [
+          "https://museuabertodeastronomia.com.br/",
+          "https://picodascabras.com.br/",
+          "https://www.sympla.com.br/evento/o-ceu-do-natal-sessao-planetario-3a-edicao/3679879",
+          "https://www.campinas.sp.gov.br/noticias/de-eclipses-a-superluas-veja-os-fenomenos-que-iluminaram-o-ceu-de-campinas-em-2026-156311",
+          "https://www.museucatavento.org.br/horarios-e-precos"
+        ],
+        "achados": "MAAS sessão O Céu do Natal 20/12 17–18h, 6+, R$45 + taxa indicada R$4,50, estoque não confirmado. Observatório Jean Nicolini: tema de 18/12 não confirmado, não inferir. Pico site inacessível, alternativa Sympla do organizador e MAAS. Catavento horário regular, verificar feriados. Faltam calendários específicos dos demais equipamentos."
+      },
+      {
+        "categoria": "família/educação/cultura",
+        "status": "CONSULTADA COM ACHADOS",
+        "cidades": "Campinas, Hortolândia, Valinhos, SP",
+        "urls": [
+          "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-15-a-20-12/",
+          "https://campinas.sp.gov.br/noticia/156018",
+          "https://campinas.sp.gov.br/noticias/chegada-do-papai-noel-abre-programacao-de-natal-no-mercado-de-flores-da-ceasa-campinas-155750",
+          "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/"
+        ],
+        "achados": "Presépio mecânico Curcio 19/20 e 26/27 8–11, gratuito; CEASA 19/12 9–13; Sesc Mesa 20/12 16h; Vila Natal Hortolândia 17–20 19h. Verificar serviço e disponibilidade final."
+      },
+      {
+        "categoria": "agenda local",
+        "status": "CONSULTADA COM ACHADOS; cobertura parcial",
+        "cidades": "Indaiatuba, Campinas, Hortolândia, Valinhos",
+        "urls": [
+          "https://campinas.com.br/agenda/",
+          "https://viva.campinas.br/evento/vozes-da-floresta-2026-12-17",
+          "https://www.indaiatubafacil.com.br/agenda/",
+          "https://campinas.sp.gov.br/noticia/156064",
+          "https://campinas.com.br/agenda/mosteiro-de-itaici-em-indaiatuba-recebe-cantata-beneficente-natal-de-luz-e-esperanca/"
+        ],
+        "achados": "Parada Campinas 19/12 19h Av Francisco Glicério; cantata Itaici 18/12 pista requer confirmação primária. Vozes da Floresta 17–20 pista, falta fonte produtor. Agenda Campinas, Hoje Ali e prefeituras adicionais ainda por consultar."
+      },
+      {
+        "categoria": "bilheterias",
+        "status": "CONSULTADA COM ACHADOS; cobertura parcial",
+        "cidades": "Campinas, SP",
+        "urls": [
+          "https://www.eventim.com.br/Santana-2027",
+          "https://www.eventim.com.br/event/santana-planet-of-free-will-global-tour-nubank-parque-22498574/",
+          "https://www.sympla.com.br/evento/o-ceu-do-natal-sessao-planetario-3a-edicao/3679879",
+          "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597"
+        ],
+        "achados": "Santana 31/08/27; pré-venda 17/12 12h, geral 18/12 14h online. Quebra-Nozes ingressos 18/12 12h, dois CPF, validar até 15 min antes, Astro link oficial. Estoque não confirmado. Faltam Ticketmaster e Ingresse; pesquisar radar."
+      },
+      {
+        "categoria": "cultura/entretenimento",
+        "status": "CONSULTADA COM ACHADOS; cobertura parcial",
+        "cidades": "Campinas, Hortolândia, SP",
+        "urls": [
+          "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597",
+          "https://campinas.sp.gov.br/noticia/156428",
+          "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/",
+          "https://campinas.com.br/agenda/show-gratuito-do-grupo-roupa-nova-na-programacao-do-natal-da-cidade-em-hortolandia-tem-nova-data/",
+          "https://www.deubombrasilia.com.br/post/santana-anuncia-shows-em-sao-paulo-e-no-rio-de-janeiro-com-a-planet-of-free-will-global-to/",
+          "https://www.bigrockandroll.com/2026/12/santana-anuncia-shows-em-sao-paulo-e-no.html",
+          "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas",
+          "https://www.sesisp.org.br/cultura",
+          "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/",
+          "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-15-a-20-12/",
+          "https://www.sescsp.org.br/programacao/mesa/",
+          "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-15-a-20-12/",
+          "https://www.sescsp.org.br/programacao/luedji-luna-19/",
+          "https://www.sescsp.org.br/programacao/luedji-luna-18/",
+          "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-adeus-deus/",
+          "https://theatromunicipal.org.br/",
+          "https://salasaopaulo.com.br/osesp/concerto/orquestra/musico/concertos-ingressos",
+          "https://salasaopaulo.com.br/osesp/pt/concerto/1767?date=2026-12-17T13%3A00%3A00.000Z",
+          "https://campinas.sp.gov.br/noticia/156018",
+          "https://campinas.com.br/agenda/",
+          "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405",
+          "https://campinas.com.br/agenda/",
+          "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/",
+          "https://www.hortolandia.sp.gov.br/"
+        ],
+        "achados": "Roupa Nova 17/12 programa a partir 19h gratuito; Quebra-Nozes 19/12 20h e 20/12 18h gratuito; Lucas Mamede 19/12 20h SESI Amoreiras; Luccas Martins e Quarteto 17/12 20h Sesc Campinas; Luedji Luna 19/12 13h Sesc Pq Dom Pedro II; Mahler Osesp 17/18 20h,19 16h30; Adeus deus CCSP 17/18 20h30,19 17h. Ainda não selecionados definitivamente; direitos e dedupe editorial pendentes."
+      },
+      {
+        "categoria": "natureza/experiências",
+        "status": "CONSULTADA COM ACHADOS; cobertura parcial",
+        "cidades": "Campinas, Hortolândia, Valinhos",
+        "urls": [
+          "https://museuabertodeastronomia.com.br/",
+          "https://picodascabras.com.br/",
+          "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/",
+          "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405"
+        ],
+        "achados": "Pico das Cabras experiência científica e trilhas, calendário específico parcial; Petisco Musical Mercadão 19/12 17–21h; demais parques e reservas não consultados individualmente."
+      },
+      {
+        "categoria": "cinema/esportes",
+        "status": "CONSULTADA COM ACHADOS; cobertura parcial",
+        "cidades": "Indaiatuba, Campinas; transmissão/agenda futura",
+        "urls": [
+          "https://www.topaziocinemas.com.br/programacao",
+          "https://www.cineuniplex.com.br/campinas/programacao",
+          "https://voleirenata.com.br/campeonatos?l=m"
+        ],
+        "achados": "Topázio 17–23/12, abas de data exigem conferir cada sessão; Uniplex 17/12 sessões indicadas para Vingadores e Duna, revalidar ficha; Vôlei Renata Mundial 17/12 vs Zawiercie (fuso não verificado), 11/01/27 18h30 Taquaral vs Norde. NBB, futebol, IMAX e demais cinemas pendentes."
+      }
+    ],
+    "claude": {
+      "w": "2026-12-16",
+      "run_id": "4ef92c90-0133-48c3-a619-2a10ee03119d",
+      "status": "PARCIAL",
+      "calls": 1,
+      "searches": 1,
+      "stop": "end_turn",
+      "lacunas": 1,
+      "concluidas": 0,
+      "reason": "FORMATO_INVALIDO_OU_DUPLICADO",
+      "pauta": "1Wzt_22XFk1PTcqYyA36cy8uECJEx5G-b",
+      "report": "1P4nSKhF0emkmsefM3wbiwPVTH5W7_eTq",
+      "reserved": "1vpvK8rFxap_sd7aPIx-zfgksIcfSMcWQ",
+      "final": "1_UlTk_XsM4qbvxE2tFpkk8nveHgV2usd",
+      "paidRetry": false
+    },
+    "photoResearch": {
+      "candidates": [
+        {
+          "id": "quebra-nozes",
+          "primary": "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597",
+          "alternative": "https://campinas.sp.gov.br/noticia/156428",
+          "notes": "Firmino Piton; ensaio da companhia em foto publicada 16/12; alternativa anterior mostra prédio, não adequada"
+        },
+        {
+          "id": "roupa-nova",
+          "primary": "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/",
+          "alternative": "https://campinas.com.br/agenda/show-gratuito-do-grupo-roupa-nova-na-programacao-do-natal-da-cidade-em-hortolandia-tem-nova-data/",
+          "notes": "Foto da divulgação municipal; link original identificado mas acesso local DNS falhou"
+        },
+        {
+          "id": "santana",
+          "primary": "https://www.deubombrasilia.com.br/post/santana-anuncia-shows-em-sao-paulo-e-no-rio-de-janeiro-com-a-planet-of-free-will-global-to/",
+          "alternative": "https://www.bigrockandroll.com/2026/12/santana-anuncia-shows-em-sao-paulo-e-no.html",
+          "notes": "Crédito assessoria 30E; comprovar arquivo e vínculo; ilustração IA Itaú descartada"
+        },
+        {
+          "id": "lucas-mamede",
+          "primary": "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas",
+          "alternative": "https://www.sesisp.org.br/cultura",
+          "notes": "release Comunicação Regional; crédito e arquivo a confirmar"
+        },
+        {
+          "id": "quarteto",
+          "primary": "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/",
+          "alternative": "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-15-a-20-12/",
+          "notes": "crédito Giulyanna Cipriano, arquivo a confirmar"
+        },
+        {
+          "id": "mesa",
+          "primary": "https://www.sescsp.org.br/programacao/mesa/",
+          "alternative": "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-15-a-20-12/",
+          "notes": "crédito Artur Faleiros; conferir imagem"
+        },
+        {
+          "id": "luedji",
+          "primary": "https://www.sescsp.org.br/programacao/luedji-luna-19/",
+          "alternative": "https://www.sescsp.org.br/programacao/luedji-luna-18/",
+          "notes": "segunda data Santos fora da região; apenas alternativa fotográfica a verificar"
+        },
+        {
+          "id": "bale",
+          "primary": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-adeus-deus/",
+          "alternative": "https://theatromunicipal.org.br/",
+          "notes": "confirmar imagem da montagem"
+        },
+        {
+          "id": "mahler",
+          "primary": "https://salasaopaulo.com.br/osesp/concerto/orquestra/musico/concertos-ingressos",
+          "alternative": "https://salasaopaulo.com.br/osesp/pt/concerto/1767?date=2026-12-17T13%3A00%3A00.000Z",
+          "notes": "foto Fischer específica ainda não verificada"
+        },
+        {
+          "id": "presepio",
+          "primary": "https://campinas.sp.gov.br/noticia/156018",
+          "alternative": "https://campinas.com.br/agenda/",
+          "notes": "Adriano Rosa, presépio Curcio; confirmar arquivo"
+        },
+        {
+          "id": "petisco",
+          "primary": "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405",
+          "alternative": "https://campinas.com.br/agenda/",
+          "notes": "Rogério Capela/arquivo PMC; procurar foto atual antes de usar"
+        },
+        {
+          "id": "hortolandia-natal",
+          "primary": "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/",
+          "alternative": "https://www.hortolandia.sp.gov.br/",
+          "notes": "imagem atual indicada na notícia, crédito/bytes a confirmar"
+        },
+        {
+          "id": "valinhos",
+          "primary": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60329/projecao-mapeada-estreia-nesta-sexta-feira-11-na-fachada-da-igreja-matriz-sao-sebastiao-em-programacao-natalina-de-valinhos",
+          "alternative": "https://www.valinhos.sp.gov.br/",
+          "notes": "foto janeiro 2026 Mayra Merlyn; buscar foto natal atual"
+        },
+        {
+          "id": "ceu-natal",
+          "primary": "https://www.sympla.com.br/evento/o-ceu-do-natal-sessao-planetario-3a-edicao/3679879",
+          "alternative": "https://museuabertodeastronomia.com.br/",
+          "notes": "verificar fotografia real da atividade, não cartaz"
+        },
+        {
+          "id": "natal-sp",
+          "primary": "https://prefeitura.sp.gov.br/web/cultura/w/natal-iluminado-da-prefeitura-no-centro-hist%C3%B3rico-recebe-mais-de-30-apresenta%C3%A7%C3%B5es-natalinas-gratuitas-nesta-semana",
+          "alternative": "https://prefeitura.sp.gov.br/web/cultura/w/espa%C3%A7os-culturais-da-prefeitura-celebram-o-natal-com-programa%C3%A7%C3%A3o-especial-em-dezembro",
+          "notes": "foto Divulgação; conferir relação com pauta"
+        }
+      ],
+      "verifiedImages": 0,
+      "localFailure": "curl host www.hortolandia.sp.gov.br DNS failure HTTP 000; no image bytes obtained. Not Cloudflare failure.",
+      "status": "DISCOVERY_CI_REQUESTED_NOT_APPROVED",
+      "note": "Research-only CI extracts public release HTML metadata and exact image candidate links, no image approval or publication. Two source leads per candidate; verify actual attempts and rights before selection."
+    }
+  },
+  "next": "Complete source/service/coverage and photograph evidence; inspect CI discovery artifact, obtain verified original photos, validate rights including email separately, build canonical candidate using pinned renderer and gates, A01 and email QA. No publish until final review and dual smoke.",
+  "publication": "NOT_STARTED",
+  "distribution": "NOT_STARTED"
+}
