@@ -1,9 +1,7 @@
 {
-  "owner": "principal",
-  "attempt": "448de509-6fac-8325-9b33-7c97c29d8b5c",
-  "acquiredAt": "2026-12-17T07:58:36.215-03:00",
-  "leaseUntil": "2026-12-17T09:28:36.215-03:00",
-  "state": "RELEASED",
-  "releasedAt": "2026-12-17T08:08:22.758-03:00",
-  "reason": "RESEARCH_RIGHTS_INCOMPLETE; checkpoint saved and CI artifacts preserved; no promotion or distribution"
+  "owner": "independente",
+  "attempt": "independente-EC-2026-12-17-105831-BRT",
+  "acquiredAt": "2026-12-17T10:58:31-03:00",
+  "leaseUntil": "2026-12-17T12:28:31-03:00",
+  "state": "HELD"
 }
