@@ -3,5 +3,7 @@
   "attempt": "manual-EC-2026-12-17-2026-12-17T20:24:13.238Z",
   "acquiredAt": "2026-12-17T17:24:13.238-03:00",
   "leaseUntil": "2026-12-17T18:54:13.238-03:00",
-  "state": "HELD"
+  "state": "RELEASED",
+  "releasedAt": "2026-12-17T17:32:56.089-03:00",
+  "reason": "DELIVERY_CONFIRMED; manifesto único arquivado e e-mail enviado aos quatro destinatários."
 }
