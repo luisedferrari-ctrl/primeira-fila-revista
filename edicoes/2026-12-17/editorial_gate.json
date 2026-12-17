@@ -26,7 +26,7 @@
         "https://campinas.com.br/agenda/espetaculo-o-quebra-nozes-tem-apresentacoes-gratuitas-no-centro-de-convivencia/",
         "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
       "service": "19 e 20/12/2026 · Sáb 20h; dom 18h · Centro de Convivência Cultural Carlos Gomes, Cambuí · Grátis. Retirada on-line em 18/12 às 12h, até dois ingressos por CPF. Valide até 15 minutos antes; Libras.",
       "archive": true,
@@ -49,9 +49,10 @@
       "source_sha256": "24e472e23f26b9b37bfa75f5cf26ce671bbadd9e2b35288625f843cbf6da63e1",
       "final_sha256": "24e472e23f26b9b37bfa75f5cf26ce671bbadd9e2b35288625f843cbf6da63e1",
       "sources": [
-        "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/"
+        "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/",
+        "https://www.hortolandia.sp.gov.br/2026/12/11/show-gratuito-do-roupa-nova-tem-nova-data-quinta-feira-17-12/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
       "service": "17/12/2026 · Programação a partir das 19h · Praça A Poderosa · Grátis. A Prefeitura informa arrecadação voluntária de 1 kg de alimento não perecível; confirme orientações locais.",
       "page": "materias/roupa-nova/index.html"
@@ -75,9 +76,9 @@
         "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas",
         "https://www.sesisp.org.br/cultura"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
-      "service": "19/12/2026 · 20h · Centro Cultural SESI Campinas, Av. das Amoreiras, 450 · Grátis. Consulte disponibilidade e reserva pelo Meu SESI; não há estoque confirmado.",
+      "service": "19/12/2026 · 20h · Centro Cultural SESI Campinas, Av. das Amoreiras, 450 · Grátis, classificação livre. Reserva pelo Meu SESI; não há estoque confirmado.",
       "page": "materias/lucas-mamede/index.html"
     },
     {
@@ -99,7 +100,7 @@
         "https://www.campinas.sp.gov.br/noticias/feira-grafrica-latina-reune-51-expositores-em-campinas-em-dezembro-155411",
         "https://campinas.com.br/agenda/feira-grafrica-latina-reune-51-expositores-na-bilblioteca-zink-em-campinas/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
       "service": "19 e 20/12/2026 · 10h às 19h · Biblioteca Municipal Ernesto Manoel Zink, Av. Benjamin Constant, 1633 · Grátis. Programação de oficinas e apresentações na divulgação oficial; confirme vagas e horários específicos.",
       "archive": true,
@@ -125,7 +126,7 @@
         "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/",
         "https://avidanocentro.com.br/noticia/programacao-inaugural-do-sesc-parque-dom-pedro-ii"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "news",
       "service": "19 e 20/12/2026 · Horários por atividade · Sesc Parque Dom Pedro II, Praça São Vito, Centro · Programação gratuita. Luedji Luna 19/12 13h; Fôlego com Nathalia Timberg 20/12 14h30, ingressos presenciais uma hora antes. Outras atividades têm regras próprias.",
       "archive": true,

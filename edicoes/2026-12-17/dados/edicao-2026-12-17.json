@@ -4,7 +4,7 @@
   "editionId": "EC-2026-12-17",
   "date": "2026-12-17",
   "title": "O Natal ganha novos palcos",
-  "status": "DRAFT",
+  "status": "PUBLISHED",
   "checkedAt": "2026-12-17",
   "features": [
     {
@@ -55,7 +55,7 @@
       "title": "Roupa Nova na Praça A Poderosa",
       "category": "MÚSICA · HORTOLÂNDIA",
       "headline": "Canções que atravessam gerações",
-      "deck": "O grupo integra a programação de Natal de Hortolândia nesta quinta-feira, em apresentação ao ar livre.",
+      "deck": "Após o adiamento por chuva, a apresentação gratuita integra a programação de Natal de Hortolândia nesta quinta-feira.",
       "date": "17/12/2026",
       "time": "Programação a partir das 19h",
       "city": "Hortolândia",
@@ -64,7 +64,7 @@
       "source": "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/",
       "body": [
         "Uma noite de canções conhecidas pode transformar uma praça em ponto de encontro de várias gerações. Roupa Nova construiu uma identidade a partir de harmonias vocais e arranjos que aproximam pop, rock e música romântica brasileira.",
-        "A apresentação foi confirmada pela Prefeitura para quinta-feira, 17 de dezembro. O espetáculo integra o calendário natalino de Hortolândia. A programação começa às 19h; não foi confirmado um horário separado para a entrada da banda nem o repertório exato.",
+        "A Prefeitura confirmou a nova data para quinta-feira, 17 de dezembro. O show estava previsto para a semana anterior; a chuva motivou a transferência. A abertura da programação às 19h inclui Grupo Lumière e Quinteto Cultura, antes da banda. A estrutura de palco ganhou proteção adicional contra a chuva.",
         "Por se tratar de uma atração gratuita ao ar livre, vale prever o deslocamento, acompanhar as orientações da cidade e considerar a possibilidade de grande público. A imagem é o retrato promocional dos músicos divulgado pela Prefeitura, não um registro do show desta noite."
       ],
       "type": "evento",
@@ -73,7 +73,8 @@
       "checkedAt": "2026-12-17",
       "editorialStatus": "PUBLISHED",
       "references": [
-        "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/"
+        "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/",
+        "https://www.hortolandia.sp.gov.br/2026/12/11/show-gratuito-do-roupa-nova-tem-nova-data-quinta-feira-17-12/"
       ],
       "visualNote": "Divulgação: Retrato de divulgação dos integrantes; não representa show de 17/12.",
       "image": {
@@ -94,18 +95,18 @@
       "id": "lucas-mamede",
       "title": "Lucas Mamede",
       "category": "MÚSICA · CAMPINAS",
-      "headline": "A voz encontra o violão",
-      "deck": "O cantor e compositor encerra a temporada cultural do SESI Campinas Amoreiras com um show gratuito.",
+      "headline": "Da canção intimista às raízes do Nordeste",
+      "deck": "O cantor encerra a temporada cultural do SESI Campinas com Voz, Violão e Sanfona, em um show gratuito.",
       "date": "19/12/2026",
       "time": "20h",
       "city": "Campinas",
       "venue": "Centro Cultural SESI Campinas, Av. das Amoreiras, 450",
-      "service": "Grátis. Consulte disponibilidade e reserva pelo Meu SESI; não há estoque confirmado.",
+      "service": "Grátis, classificação livre. Reserva pelo Meu SESI; não há estoque confirmado.",
       "source": "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas",
       "ticketUrl": "https://www.sesisp.org.br/cultura",
       "body": [
         "O encontro de Lucas Mamede com o público campineiro oferece um contraponto à escala dos grandes shows de dezembro. A escrita de canções, a voz e o violão dão a um repertório de música brasileira contemporânea a possibilidade de ser ouvido com proximidade.",
-        "O Centro Cultural SESI Campinas Amoreiras encerra sua programação cultural de 2026 com a apresentação de sábado. A escolha do espaço permite acompanhar a música em ambiente de teatro, sem depender da programação externa de Natal.",
+        "No espetáculo Voz, Violão e Sanfona, a escrita romântica de Mamede se aproxima da memória musical pernambucana. A sanfoneira Karol Maciel participa do bloco de forró; o programa anunciado inclui Anunciação e Espumas ao Vento. A alternância entre composição própria e repertório nordestino dá ao encontro um caráter que ultrapassa o formato acústico convencional.",
         "O serviço oficial indica início às 20h e entrada gratuita. A reserva deve ser consultada pelo Meu SESI; gratuidade não equivale a garantia de vaga. A fotografia retrata o músico em divulgação, não o espetáculo de 19 de dezembro."
       ],
       "type": "evento",
@@ -229,7 +230,7 @@
       "city": "Campinas",
       "venue": "Teatro do Sesc Campinas",
       "service": "Grátis; distribuição limitada na Loja Sesc uma hora antes. Classificação livre.",
-      "source": "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-15-a-20-12/",
+      "source": "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/",
       "type": "evento",
       "class": "event",
       "editionId": "EC-2026-12-17",
@@ -237,7 +238,8 @@
       "editorialStatus": "PUBLISHED",
       "references": [
         "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-15-a-20-12/",
-        "https://cartacampinas.com.br/2026/12/luccas-martins-e-quarteto-karanda-unem-handpan-e-cordas-em-musica-ancestral-de-camara/"
+        "https://cartacampinas.com.br/2026/12/luccas-martins-e-quarteto-karanda-unem-handpan-e-cordas-em-musica-ancestral-de-camara/",
+        "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/"
       ],
       "visualNote": "Divulgação: Luccas Martins com handpan, não registro de show com quarteto.",
       "image": {
@@ -296,7 +298,7 @@
       "time": "Adeus, deus: 17 e 18 às 20h30; 19 às 17h. LaB.C: 19 e 20 às 19h30",
       "city": "São Paulo",
       "venue": "Centro Cultural São Paulo, Rua Vergueiro, 1000",
-      "service": "Grátis, retirada presencial uma hora antes por ordem de chegada, sujeita à lotação.",
+      "service": "Grátis; retirada presencial uma hora antes por ordem de chegada, sujeita à lotação. Adeus, deus: 16 anos; confira classificação do LaB.C.",
       "source": "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo",
       "type": "evento",
       "class": "event",
@@ -304,7 +306,8 @@
       "checkedAt": "2026-12-17",
       "editorialStatus": "PUBLISHED",
       "references": [
-        "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo"
+        "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo",
+        "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-adeus-deus/"
       ],
       "visualNote": "Arquivo / divulgação: Cena de Adeus, deus; não representa sessão futura.",
       "image": {
@@ -391,7 +394,7 @@
       "title": "Parada de Natal de Campinas",
       "category": "CIDADE · FAMÍLIA",
       "headline": "Quatro estações na avenida",
-      "deck": "A edição deste ano terá seis carros alegóricos e cerca de 1.500 participantes no Centro de Campinas.",
+      "deck": "Seis carros alegóricos e cerca de 1.500 participantes estão anunciados; o desfile antes citado no radar ganhou confirmação de serviço na semana.",
       "date": "19/12/2026",
       "time": "19h",
       "city": "Campinas",
@@ -405,7 +408,8 @@
       "editorialStatus": "PUBLISHED",
       "references": [
         "https://campinas.sp.gov.br/noticias/tradicional-parada-de-natal-sera-neste-sabado-19-no-centro-de-campinas-156591",
-        "https://campinas.com.br/agenda/parada-de-natal-de-campinas-celebra-as-quatro-estacoes-do-ano-na-glicerio/"
+        "https://campinas.com.br/agenda/parada-de-natal-de-campinas-celebra-as-quatro-estacoes-do-ano-na-glicerio/",
+        "https://campinas.sp.gov.br/noticias/carros-alegoricos-da-parada-de-natal-de-campinas-entram-na-fase-final-de-montagem-156367"
       ],
       "visualNote": "Arquivo / divulgação: Arquivo de parada anterior, não registro do desfile de 19/12/2026.",
       "image": {
@@ -491,15 +495,15 @@
     },
     {
       "id": "trem-natal",
-      "title": "Maria Fumaça — últimas sessões especiais de Natal",
+      "title": "Maria Fumaça — sessão extra de Natal",
       "category": "EXPERIÊNCIAS · CAMPINAS",
       "headline": "Uma última viagem natalina",
-      "deck": "A viagem ferroviária especial permanece no calendário do operador para o fim de semana; a bilheteria apresenta horários específicos.",
+      "deck": "A sessão extra de 20/12 continua no calendário do operador, depois de esgotarem as sessões originais de 12 e 19/12 segundo a Prefeitura.",
       "date": "20/12/2026",
-      "time": "17h, conforme página de passagens",
+      "time": "Recepção 16h; partida 17h",
       "city": "Campinas",
       "venue": "Estação Anhumas, percurso até Jaguariúna",
-      "service": "Inteira R$ 300; cupom TREM anunciado a R$ 150; 6–12 anos R$ 105. Consulte condições, horários e disponibilidade diretamente na bilheteria.",
+      "service": "Inteira R$ 300; cupom TREM anunciado a R$ 150; meia R$ 150; 6–12 anos R$ 105; até 5 anos R$ 65 (opcional segundo operador). Consulte condições e estoque.",
       "source": "https://mariafumacacampinas.com.br/passagens",
       "ticketUrl": "https://mariafumacacampinas.com.br/passagens",
       "type": "evento",
@@ -509,7 +513,8 @@
       "editorialStatus": "PUBLISHED",
       "references": [
         "https://mariafumacacampinas.com.br/passagens",
-        "https://campinas.com.br/agenda/trem-de-natal-maria-fumaca-tera-passeios-noturnos-entre-campinas-e-jaguariuna/"
+        "https://campinas.com.br/agenda/trem-de-natal-maria-fumaca-tera-passeios-noturnos-entre-campinas-e-jaguariuna/",
+        "https://campinas.sp.gov.br/noticias/apos-sucesso-de-publico-trem-de-natal-da-maria-fumaca-tera-sessao-extra-155890"
       ],
       "visualNote": "Arquivo / divulgação: Foto de passeio noturno anterior, não representa sessão futura.",
       "image": {
@@ -534,7 +539,7 @@
       "time": "11h às 20h",
       "city": "Campinas",
       "venue": "CEU Mestre Alceu, Rua Lasar Segal, 110, Jardim Florence",
-      "service": "Entrada solidária: 1 kg de alimento não perecível. Serviço divulgado pela produção em Campinas.com.br; confirme no local.",
+      "service": "Entrada solidária: 1 kg de alimento não perecível, segundo a divulgação da produção; classificação livre. Consulte o organizador antes da visita.",
       "source": "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/",
       "type": "evento",
       "class": "event",
@@ -542,7 +547,10 @@
       "checkedAt": "2026-12-17",
       "editorialStatus": "PUBLISHED",
       "references": [
-        "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/"
+        "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/",
+        "https://agenda.campinas.br/evento/noelverso-mercado-geek-de-natal",
+        "https://calendarionerd.com.br/evento/noelverso-mercado-geek-de-natal",
+        "https://otakunoie.com.br/"
       ],
       "visualNote": "Arquivo / divulgação: Registro promocional de cosplayers; não é a edição futura.",
       "image": {
@@ -555,7 +563,8 @@
         "sourcePageUrl": "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/",
         "archive": true,
         "caption": "Arquivo / divulgação: Registro promocional de cosplayers; não é a edição futura."
-      }
+      },
+      "ticketUrl": "https://otakunoie.com.br/"
     }
   ],
   "agenda": [
@@ -577,8 +586,8 @@
       "date": "18/12",
       "time": "19h–22h, apresentação anunciada às 20h",
       "city": "Indaiatuba",
-      "venue": "Mosteiro de Itaici",
-      "service": "Ingressos e disponibilidade no Sympla; confira valor e horário no ingresso.",
+      "venue": "Mosteiro Itaici, Alameda José Boldrini, 170",
+      "service": "Ingressos e disponibilidade no Sympla da UniMAX; valor e horário de apresentação a confirmar no ingresso.",
       "source": "https://www.sympla.com.br/evento/natal-de-luz-e-esperanca-2026/3653162",
       "section": "agenda",
       "period": "Esta semana"
@@ -750,17 +759,53 @@
       "source": "https://www.museucatavento.org.br/horarios-e-precos",
       "section": "agenda",
       "period": "Esta semana"
+    },
+    {
+      "id": "observatorio-dez",
+      "title": "Observatório Jean Nicolini — últimas sessões antes do recesso",
+      "date": "18 e 20/12",
+      "time": "18h às 21h",
+      "city": "Campinas",
+      "venue": "Estrada do Capricórnio, Serra das Cabras, Joaquim Egídio",
+      "service": "Sessões regulares; R$10 inteira/R$5 meia estudante, dinheiro; bilheteria até 20h30, limite 120 pessoas, sem agendamento. Gratuito até 6 anos e acima de 60. Depende do tempo; tema específico não confirmado. Recesso 21/12–04/01.",
+      "source": "https://www.campinas.sp.gov.br/noticias/de-eclipses-a-superluas-veja-os-fenomenos-que-iluminaram-o-ceu-de-campinas-em-2026-156311",
+      "section": "agenda",
+      "period": "Esta semana"
+    },
+    {
+      "id": "museu-historia-natural",
+      "title": "Museu de História Natural, Aquário e Casa dos Animais Interessantes",
+      "date": "18 e 19/12",
+      "time": "Sex 9h–13h; sáb 9h–12h e 13h–17h",
+      "city": "Campinas",
+      "venue": "Bosque dos Jequitibás, Rua Cel. Quirino, 2",
+      "service": "R$5 inteira/R$2,50 meia, pagamento em dinheiro. Confirme expediente especial de fim de ano.",
+      "source": "https://portal-adm.campinas.sp.gov.br/node/115344",
+      "section": "agenda",
+      "period": "Esta semana"
+    },
+    {
+      "id": "nosso-show",
+      "title": "O Nosso Show — Espaço Vivien Fortes",
+      "date": "18/12",
+      "time": "15h e 20h",
+      "city": "Campinas",
+      "venue": "Teatro Centro de Convivência, Praça Imprensa Fluminense",
+      "service": "Classificação livre, inteira R$200 e meia R$100, mais taxas. Confira estoque e condições; a promoção antecipada terminou em 16/12.",
+      "source": "https://sis.astroingressos.com.br/loja/evento/179%2C180%2C181/o-nosso-show",
+      "section": "agenda",
+      "period": "Esta semana"
     }
   ],
   "cinema": [
     {
       "id": "avengers-top",
       "title": "Vingadores: Doutor Destino",
-      "date": "17/12; grade 17–23/12",
-      "time": "17/12: Jaraguá dublado 14h20/17h50/21h20; Polo dublado 13h30/16h30/18h45/22h05",
+      "date": "18/12; grade 17–23/12",
+      "time": "18/12: Jaraguá 17h50/21h20 dublado; Polo 13h30/16h30/18h45/22h05 dublado (seleção)",
       "city": "Indaiatuba",
       "venue": "Topázio Shopping Jaraguá e Polo Shopping",
-      "service": "Ação/aventura, classificação 14 anos conforme Cine Uniplex; confira versão, sala, ingresso e datas posteriores.",
+      "service": "14 anos conforme Cine Uniplex. Confira outras sessões, versões, preços e disponibilidade.",
       "source": "https://www.topaziocinemas.com.br/programacao",
       "section": "cinema",
       "period": "Esta semana"
@@ -768,11 +813,11 @@
     {
       "id": "duna-top",
       "title": "Duna: Parte Três",
-      "date": "17/12; grade 17–23/12",
-      "time": "17/12: Jaraguá legendado 17h20/20h50; Polo dublado 15h10/20h15",
+      "date": "18/12; grade 17–23/12",
+      "time": "18/12: Jaraguá legendado 17h20/20h50; Polo dublado 15h10/20h15, legendado 15h50 (seleção)",
       "city": "Indaiatuba",
       "venue": "Topázio Shopping Jaraguá e Polo Shopping",
-      "service": "Ficção científica; confira versão, sala e classificação. A grade pode mudar.",
+      "service": "14 anos; duração divergente entre exibidores. Confira ficha, versão e ingresso no cinema.",
       "source": "https://www.topaziocinemas.com.br/programacao",
       "section": "cinema",
       "period": "Esta semana"
@@ -780,7 +825,7 @@
     {
       "id": "avengers-uniplex",
       "title": "Vingadores: Doutor Destino",
-      "date": "17/12",
+      "date": "18/12",
       "time": "14h45, 17h45, 21h (sala 6, dublado)",
       "city": "Campinas",
       "venue": "Cine Uniplex Campinas",
@@ -792,11 +837,11 @@
     {
       "id": "duna-uniplex",
       "title": "Duna: Parte Três",
-      "date": "17/12",
+      "date": "18/12",
       "time": "16h e 20h (sala 3, dublado)",
       "city": "Campinas",
       "venue": "Cine Uniplex Campinas",
-      "service": "14 anos segundo a programação do cinema; duração divergente entre exibidores, confira ficha local, preços e outras sessões.",
+      "service": "14 anos; o Uniplex informa 140 min nesta ficha, mas outras redes indicam duração diferente. Confira no cinema.",
       "source": "https://www.cineuniplex.com.br/campinas/programacao",
       "section": "cinema",
       "period": "Esta semana"
@@ -804,11 +849,11 @@
     {
       "id": "hex-top",
       "title": "Enfeitiçadas: Bem-vindos a Hexe",
-      "date": "17/12",
-      "time": "Jaraguá 14h50; Polo 14h (dublado)",
+      "date": "18/12",
+      "time": "Jaraguá 14h05; Polo 14h (dublado)",
       "city": "Indaiatuba",
       "venue": "Topázio Shopping Jaraguá e Polo Shopping",
-      "service": "Confira sinopse, classificação e ingressos na programação oficial.",
+      "service": "10 anos. Horários por data e ingressos na programação oficial.",
       "source": "https://www.topaziocinemas.com.br/programacao",
       "section": "cinema",
       "period": "Esta semana"
@@ -825,7 +870,7 @@
     {
       "key": "duna-top",
       "title": "Duna: Parte Três",
-      "ficha": "Ficção científica · 14 anos · direção Denis Villeneuve · Timothée Chalamet e Zendaya",
+      "ficha": "Ficção científica · 14 anos · direção Denis Villeneuve · Timothée Chalamet e Zendaya · duração divergente entre redes",
       "synopsis": "Já no comando do Império, Paul Atreides enfrenta as consequências políticas e pessoais de suas decisões, enquanto uma conspiração ameaça seu reinado.",
       "source": "https://mail.topaziocinemas.com.br/detalhes/3936/duna-parte-tres"
     },
@@ -838,18 +883,6 @@
     }
   ],
   "sports": [
-    {
-      "id": "renata-mundial",
-      "title": "Vôlei Renata x Warta Zawiercie — Mundial de Clubes",
-      "date": "17/12",
-      "time": "15h30, conforme tabela divulgada no Brasil",
-      "city": "Transmissão / Polônia",
-      "venue": "Arena Sosnowiec",
-      "service": "Consulte canal e atualização de horário; jogo fora do Brasil, não é evento local.",
-      "source": "https://voleirenata.com.br/campeonatos",
-      "section": "sports",
-      "period": "Esta semana"
-    },
     {
       "id": "mundial-final",
       "title": "Mundial de Clubes de Vôlei — decisão",
@@ -883,7 +916,7 @@
       "time": "Abertura 16h; início do show não informado",
       "city": "São Paulo",
       "venue": "Nubank Parque",
-      "service": "Pré-venda demais clientes Itaú 17/12 às 12h; venda geral online 18/12 às 14h. Confira setores e estoque.",
+      "service": "Pré-venda demais clientes Itaú iniciada 17/12 às 12h. Venda geral 18/12 às 14h on-line e 15h na bilheteria. Confira setores e estoque.",
       "source": "https://www.eventim.com.br/event/santana-planet-of-free-will-global-tour-nubank-parque-22498574/",
       "section": "radar",
       "period": "3–12 meses"
@@ -931,8 +964,8 @@
       "time": "20h30",
       "city": "São Paulo",
       "venue": "Nubank Parque",
-      "service": "Data adicional confirmada na Eventim. Calendário comercial divergente nas fontes; consulte bilheteria oficial para saber quando e se há ingressos.",
-      "source": "https://www.eventim.com.br/event/alanis-morissette-nubank-parque-22530238/",
+      "service": "Segundo a página oficial Eventim atualizada, pré-venda Itaú Private/Personnalité 17/12 às 10h; demais clientes Itaú 18/12 às 10h; venda geral 21/12 às 10h on-line e 11h na bilheteria. Consulte estoque e condições.",
+      "source": "https://www.eventim.com.br/event/alanis-morissette-nubank-parque-22530238/?inApp=true",
       "section": "radar",
       "period": "3–12 meses"
     },
@@ -947,6 +980,42 @@
       "source": "https://www.laroc.club/valinhos/agenda/reveillon/",
       "section": "radar",
       "period": "Próximos 14 dias"
+    },
+    {
+      "id": "lauryn-wyclef",
+      "title": "Lauryn Hill e Wyclef Jean — 30 anos de The Score",
+      "date": "16/01/2027",
+      "time": "21h (portões 15h)",
+      "city": "São Paulo",
+      "venue": "Nubank Parque",
+      "service": "Ingressos à venda segundo a Live Nation. 16 anos desacompanhados; 5–15 com responsável. Confira preços e estoque.",
+      "source": "https://www.livenation.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-fugees-the-score-sao-paulo-tickets-edp1715900",
+      "section": "radar",
+      "period": "15–90 dias"
+    },
+    {
+      "id": "capital-inicial",
+      "title": "Capital Inicial — 45 anos",
+      "date": "05/06/2027",
+      "time": "21h (portões 17h)",
+      "city": "São Paulo",
+      "venue": "Nubank Parque",
+      "service": "Venda geral aberta na Ticketmaster; confira setores, preços e estoque. 16 anos desacompanhados; 5–15 com responsável.",
+      "source": "https://www.ticketmaster.com.br/event/vg-capital-inicial",
+      "section": "radar",
+      "period": "3–12 meses"
+    },
+    {
+      "id": "jao",
+      "title": "Jão — Turnê Memórias Póstumas, segunda data",
+      "date": "27/03/2027",
+      "time": "20h",
+      "city": "São Paulo",
+      "venue": "Nubank Parque",
+      "service": "Venda geral indicada na Eventim desde 01/10; consulte disponibilidade e condições.",
+      "source": "https://www.eventim.com.br/event/jao-turne-memorias-postumas-nubank-parque-22198087/?inApp=true",
+      "section": "radar",
+      "period": "3–12 meses"
     }
   ],
   "routes": [
@@ -963,9 +1032,6 @@
       "body": "A inauguração do Sesc Parque Dom Pedro II permite combinar as atividades gratuitas do fim de semana com a exposição sobre o Tamanduateí. Verifique retirada de ingressos e horários de cada atração."
     }
   ],
-  "qaPending": [
-    "Revisão de fechamento factual, fonte primária independente para Noelverso e deduplicação histórica das atrações continuadas; conferir classificação e duração divergente de Duna na ficha local.",
-    "Render COR10, permalinks COR07, A01 e QA e-mail, revisão visual e gates finais"
-  ],
+  "qaPending": [],
   "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/"
 }

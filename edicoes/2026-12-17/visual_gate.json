@@ -20,9 +20,10 @@
       "final_sha256": "4f1447fe0fda0212baa8b0fa3d7e488aa9f1104264e1dbbc942509ad265bcd54",
       "sources": [
         "https://www.sescsp.org.br/editorial/acontece-no-sesc-campinas-15-a-20-12/",
-        "https://cartacampinas.com.br/2026/12/luccas-martins-e-quarteto-karanda-unem-handpan-e-cordas-em-musica-ancestral-de-camara/"
+        "https://cartacampinas.com.br/2026/12/luccas-martins-e-quarteto-karanda-unem-handpan-e-cordas-em-musica-ancestral-de-camara/",
+        "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
       "service": "17/12/2026 · 20h · Teatro do Sesc Campinas · Grátis; distribuição limitada na Loja Sesc uma hora antes. Classificação livre."
     },
@@ -45,7 +46,7 @@
         "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405",
         "https://cartacampinas.com.br/2026/12/petisco-musical-chega-ao-centro-de-campinas-com-show-de-joe-welch-e-gastronomia-no-mercadao/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
       "service": "19/12/2026 · 17h às 21h · Mercado Municipal, Centro · Entrada gratuita; consumo à parte. Participação do Mercadinho Bar, Peixaria Combate e Buteco do Fortão.",
       "archive": true,
@@ -67,11 +68,12 @@
       "source_sha256": "d5a9791d679220b10a84d2bcf9dfc6ae38f0613b92be3a88858c6c0c9b1dd3f4",
       "final_sha256": "d5a9791d679220b10a84d2bcf9dfc6ae38f0613b92be3a88858c6c0c9b1dd3f4",
       "sources": [
-        "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo"
+        "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo",
+        "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-adeus-deus/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
-      "service": "17 a 20/12/2026 · Adeus, deus: 17 e 18 às 20h30; 19 às 17h. LaB.C: 19 e 20 às 19h30 · Centro Cultural São Paulo, Rua Vergueiro, 1000 · Grátis, retirada presencial uma hora antes por ordem de chegada, sujeita à lotação.",
+      "service": "17 a 20/12/2026 · Adeus, deus: 17 e 18 às 20h30; 19 às 17h. LaB.C: 19 e 20 às 19h30 · Centro Cultural São Paulo, Rua Vergueiro, 1000 · Grátis; retirada presencial uma hora antes por ordem de chegada, sujeita à lotação. Adeus, deus: 16 anos; confira classificação do LaB.C.",
       "archive": true,
       "archive_reason": "Fotografia publicada na divulgação da atração, anterior à sessão futura ou com data de captação não informada; contexto de arquivo explicitado."
     },
@@ -94,7 +96,7 @@
         "https://campinas.sp.gov.br/noticia/156018",
         "https://campinas.com.br/agenda/patrimonio-imaterial-de-campinas-presepio-da-familia-curcio-recebe-visitacao-nos-fins-de-semana-de-dezembro/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
       "service": "19, 20, 26 e 27/12/2026 · 8h às 11h · Sanasa, Av. Ângelo Simões, 487 · Visitação gratuita. Consulte orientações da Sanasa antes da visita.",
       "archive": true,
@@ -118,7 +120,7 @@
       "sources": [
         "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
       "service": "17 a 20/12/2026 · A partir das 19h · Parque Lago da Fé · Entrada gratuita. Confira o calendário e eventuais alterações pela Prefeitura."
     },
@@ -139,9 +141,10 @@
       "final_sha256": "0bb1d7db577a818797ab12c2363e73df0f47d61d9d5b65e21e42a0c7621dae42",
       "sources": [
         "https://campinas.sp.gov.br/noticias/tradicional-parada-de-natal-sera-neste-sabado-19-no-centro-de-campinas-156591",
-        "https://campinas.com.br/agenda/parada-de-natal-de-campinas-celebra-as-quatro-estacoes-do-ano-na-glicerio/"
+        "https://campinas.com.br/agenda/parada-de-natal-de-campinas-celebra-as-quatro-estacoes-do-ano-na-glicerio/",
+        "https://campinas.sp.gov.br/noticias/carros-alegoricos-da-parada-de-natal-de-campinas-entram-na-fase-final-de-montagem-156367"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
       "service": "19/12/2026 · 19h · Av. Francisco Glicério, Centro · Grátis. Evento de rua; acompanhe orientações de trânsito e acesso no portal da Prefeitura.",
       "archive": true,
@@ -166,7 +169,7 @@
         "https://www.epgames.com.br/",
         "https://campinas.com.br/agenda/ep-games-2027-ocupa-iguatemi-campinas-com-campeonatos-cosplay-e-diversos-tipos-de-jogos/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "radar",
       "service": "21 a 24/01/2027 · 12h às 21h · Shopping Iguatemi, Av. Iguatemi, 777, estacionamento P2 · Inscrições no portal oficial. A partir de R$ 26,27 segundo a divulgação; verifique valores, taxas, datas e disponibilidade.",
       "archive": true,
@@ -191,7 +194,7 @@
         "https://www.agendadedanca.com.br/centro-cultural-casarao-recebe-o-espetaculo-vira-lata-do-lixo/",
         "https://campinas.com.br/agenda/espetaculo-de-danca-vira-lata-do-lixo-tem-apresentacao-gratuita-no-centro-cultural-casarao/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
       "service": "17/12/2026 · 20h · Centro Cultural Casarão, Rua Aracy de Almeida Câmara, 291, Barão Geraldo · Grátis, classificação livre, com audiodescrição. Confirme lotação no local.",
       "archive": true,
@@ -200,7 +203,7 @@
     {
       "id": "trem-natal",
       "kind": "photo",
-      "subject": "Maria Fumaça — últimas sessões especiais de Natal",
+      "subject": "Maria Fumaça — sessão extra de Natal",
       "subject_specific": true,
       "depicts": "Foto de passeio noturno anterior, não representa sessão futura.",
       "context": "Arquivo / divulgação: Foto de passeio noturno anterior, não representa sessão futura.",
@@ -214,11 +217,12 @@
       "final_sha256": "2b80fd469ad8da00fbc06337db0f4ceebc4e53b8f68dc27dc5743e3dacada4fb",
       "sources": [
         "https://mariafumacacampinas.com.br/passagens",
-        "https://campinas.com.br/agenda/trem-de-natal-maria-fumaca-tera-passeios-noturnos-entre-campinas-e-jaguariuna/"
+        "https://campinas.com.br/agenda/trem-de-natal-maria-fumaca-tera-passeios-noturnos-entre-campinas-e-jaguariuna/",
+        "https://campinas.sp.gov.br/noticias/apos-sucesso-de-publico-trem-de-natal-da-maria-fumaca-tera-sessao-extra-155890"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
-      "service": "20/12/2026 · 17h, conforme página de passagens · Estação Anhumas, percurso até Jaguariúna · Inteira R$ 300; cupom TREM anunciado a R$ 150; 6–12 anos R$ 105. Consulte condições, horários e disponibilidade diretamente na bilheteria.",
+      "service": "20/12/2026 · Recepção 16h; partida 17h · Estação Anhumas, percurso até Jaguariúna · Inteira R$ 300; cupom TREM anunciado a R$ 150; meia R$ 150; 6–12 anos R$ 105; até 5 anos R$ 65 (opcional segundo operador). Consulte condições e estoque.",
       "archive": true,
       "archive_reason": "Fotografia publicada na divulgação da atração, anterior à sessão futura ou com data de captação não informada; contexto de arquivo explicitado."
     },
@@ -238,11 +242,14 @@
       "source_sha256": "88f0ad84ca4b4011f1c22c81ed74435d786b45b147f201ca3db2508682350bbb",
       "final_sha256": "88f0ad84ca4b4011f1c22c81ed74435d786b45b147f201ca3db2508682350bbb",
       "sources": [
-        "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/"
+        "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/",
+        "https://agenda.campinas.br/evento/noelverso-mercado-geek-de-natal",
+        "https://calendarionerd.com.br/evento/noelverso-mercado-geek-de-natal",
+        "https://otakunoie.com.br/"
       ],
-      "checked_at": "2026-12-17T11:13:00-03:00",
+      "checked_at": "2026-12-17T16:00:59-03:00",
       "class": "event",
-      "service": "20/12/2026 · 11h às 20h · CEU Mestre Alceu, Rua Lasar Segal, 110, Jardim Florence · Entrada solidária: 1 kg de alimento não perecível. Serviço divulgado pela produção em Campinas.com.br; confirme no local.",
+      "service": "20/12/2026 · 11h às 20h · CEU Mestre Alceu, Rua Lasar Segal, 110, Jardim Florence · Entrada solidária: 1 kg de alimento não perecível, segundo a divulgação da produção; classificação livre. Consulte o organizador antes da visita.",
       "archive": true,
       "archive_reason": "Fotografia publicada na divulgação da atração, anterior à sessão futura ou com data de captação não informada; contexto de arquivo explicitado."
     }

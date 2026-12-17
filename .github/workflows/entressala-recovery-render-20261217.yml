@@ -1,0 +1,48 @@
+name: ENTRESSALA EC17 - render canonico e preview (leitura)
+on:
+  push:
+    branches: [entressala-edicao-2026-12-17]
+    paths: ['.github/workflows/entressala-recovery-render-20261217.yml']
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Render canonico COR10 e COR07
+        run: |
+          set -eu
+          root=edicoes/2026-12-17
+          python controle/cor05/revista_template.py --root "$root" --render
+          python controle/cor05/editorial_origin.py --edition-root "$root" --require-home-links
+          python controle/cor05/editorial_origin.py --edition-root "$root" --require-home-links --check
+          mkdir -p render-qa
+          python controle/cor05/editorial_gate.py --root "$root" --packet "$root/editorial_gate.json" --preview --out render-qa/preview.json
+          python - <<'PY'
+          import base64, hashlib, json
+          from pathlib import Path
+          root=Path('edicoes/2026-12-17')
+          files=[root/'index.html',root/'estilo.css',root/'agenda.js',root/'email-preview.html',root/'visual_gate.json',*sorted(root.glob('materias/*/index.html'))]
+          report=[]
+          for p in files:
+              data=p.read_bytes()
+              s=base64.b64encode(data).decode()
+              chunks=[s[i:i+3000] for i in range(0,len(s),3000)]
+              report.append(dict(path=p.as_posix(),sha256=hashlib.sha256(data).hexdigest(),size=len(data),chunks=len(chunks)))
+              for i,c in enumerate(chunks):
+                  print('EC17_RENDER '+json.dumps(dict(path=p.as_posix(),i=i,n=len(chunks),data=c),separators=(',',':')))
+          print('EC17_RENDER_REPORT '+json.dumps(report,separators=(',',':')))
+          (Path('render-qa')/'files.json').write_text(json.dumps(report,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ec17-render-${{ github.sha }}
+          path: |
+            edicoes/2026-12-17/
+            render-qa/
+          retention-days: 7
