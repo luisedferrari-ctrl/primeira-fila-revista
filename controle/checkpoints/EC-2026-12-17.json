@@ -1,9 +1,9 @@
 {
   "id": "EC-2026-12-17",
   "date": "2026-12-17",
-  "status": "PRODUCTION_VERIFIED_DISTRIBUTION_BLOCKED_FILE_REFERENCE",
-  "attempt": "independente-EC-2026-12-17-1600-BRT",
-  "checkedAt": "2026-12-17T16:16:34-03:00",
+  "status": "PRODUCTION_VERIFIED_MANIFEST_QUEUED",
+  "attempt": "manual-EC-2026-12-17-2026-12-17T20:24:13.238Z",
+  "checkedAt": "2026-12-17T17:24:46.137-03:00",
   "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
   "policy": {
     "ref": "entressala-piloto-2026-11",
@@ -1230,10 +1230,20 @@
           "noRetry": true
         }
       }
+    },
+    "manualDistribution": {
+      "id": "1OAsPWXvi1MQFaPxgVoZtmlyVcpEYblgb",
+      "file": "EC-2026-12-17.json",
+      "main": "8b72e21bfc21e89e1998ea395d12367414946562",
+      "manifestSha256": "e9ff657702300aa458fcd6b58db227cb3b1224fcbfa41f3e75a22128083bf0ea",
+      "emailSha256": "72a2da32b847489f57f183bf53001cdd53bb8b5b5fbe2ef46c521fc35a1d3f17",
+      "driveBytesVerified": true,
+      "dispatcherActive": true,
+      "checkedAt": "2026-12-17T17:24:46.137-03:00"
     }
   },
-  "next": "Retomar apenas distribuição após revalidar SHA B, ambos smokes, lock, dedupe e marcador ativo; plataforma bloqueou a referência do arquivo local no upload Drive (BLOCKED_FILE_REFERENCE: this file is unavailable for connector egress). Resolver legitimamente a disponibilidade da referência para upload, sem contornar bloqueio, criar duplicata, enviar diretamente ou republicar. HTML aprovado deve manter SHA-256 registrado; nenhum manifesto da edição semanal foi observado após a tentativa.",
+  "next": "Verificar processamento do único manifesto no Drive e comprovar mensagem enviada aos quatro no Gmail; não criar duplicata nem reenviar.",
   "publication": "VERIFIED_PRODUCTION_SMOKE",
-  "distribution": "BLOCKED_FILE_REFERENCE",
+  "distribution": "MANIFEST_QUEUED_VERIFIED",
   "lastVerifiedHead": "a2bb38a082da6d88d0e12d2af5de0d04302a2d52"
 }
