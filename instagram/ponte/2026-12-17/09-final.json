@@ -1,0 +1,238 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-17",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-17T09:03:40-03:00",
+  "attempt_id": "ENTRESSALA-20261217-09-090340",
+  "status": "READY",
+  "edition_id": "EC-2026-12-10",
+  "evaluations": [
+    {
+      "key": "article:nando-reis",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Nando Reis — Voz e Violão estava datada de 11/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://campinas.com.br/agenda/nando-reis-apresenta-show-intimista-voz-e-violao-com-seu-filho-sebastiao-no-multi-arena-em-campinas/"
+      ]
+    },
+    {
+      "key": "article:sinfonica-natal",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Concerto de Natal — NÓS Fazemos Juntos estava datada de 12/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://campinas.com.br/agenda/concerto-de-natal-da-sinfonica-de-campinas-no-teatro-de-arena-do-convivencia-reune-solistas-coro-e-danca/"
+      ]
+    },
+    {
+      "key": "article:plastico",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Plástico, um mito contemporâneo estava datada de 11/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/"
+      ]
+    },
+    {
+      "key": "article:jota-quest",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Jota Quest — 196 anos de Indaiatuba estava datada de 13/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/"
+      ]
+    },
+    {
+      "key": "article:vila-papai-noel",
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "O candidato de 14/12 já contém as atrações e datas restantes desta programação, inclusive 17, 18 e 20/12; a fonte municipal não trouxe novidade distinta.",
+      "sources": [
+        "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+        "https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292"
+      ]
+    },
+    {
+      "key": "highlight:rock-concha",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Rock na Concha — encerramento 2026 estava datada de 13/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/rock-na-concha-encerra-programacao-de-2026-com-cinco-atracoes-gratuitas-em-campinas-156023"
+      ]
+    },
+    {
+      "key": "highlight:bibi",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para O Céu de Bibi Ferreira estava datada de 11 a 13/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://campinasamoreiras.sesisp.org.br/noticia/o-ceu-de-bibi-ferreira-chega-ao-centro-cultural-sesi-campinas"
+      ]
+    },
+    {
+      "key": "highlight:tarsila",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Tarsila, a brasileira estava datada de 11 a 13/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/"
+      ]
+    },
+    {
+      "key": "highlight:sousas",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Vila Natalina Sonho Encantado estava datada de 11 a 13/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/distrito-de-sousas-recebe-vila-natalina-com-shows-gratuitos-gastronomia-e-chegada-do-papai-noel-155878"
+      ]
+    },
+    {
+      "key": "highlight:danca",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Dança à Deriva estava datada de 11 e 12/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-danca-a-deriva-reune-artistas-latino-americanos-em-sao-paulo"
+      ]
+    },
+    {
+      "key": "highlight:bondosas",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para As Bondosas estava datada de 11 a 13/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-espetaculo-201cas-bondosas201d-entra-em-cartaz-no-teatro-de-arena-eugenio-kusne/"
+      ]
+    },
+    {
+      "key": "highlight:orquestra-jundiai",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Orquestra Municipal de Jundiaí — Especial de Natal estava datada de 12 e 13/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/9o-concerto-da-orquestra-municipal-de-jundiai-temporada-2026/"
+      ]
+    },
+    {
+      "key": "highlight:trilhos",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "A programação da edição para Trilhos da Memória — Cia Jovem de Dança estava datada de 13/12/2026, integralmente anterior a 17/12/2026, sem vigência remanescente naquela pauta.",
+      "sources": [
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/estreia-trilhos-da-memoria-cia-jovem-de-danca/"
+      ]
+    },
+    {
+      "key": "highlight:natal-jundiai",
+      "decision": "SELECTED",
+      "reason": "O release oficial de 13/12 anuncia uma peça teatral autônoma com sessões ainda vigentes e foto inédita de divulgação medida pela COR21; o portal Natal Encantado comprova vínculo com o destaque, sem repetir a pauta de brinquedos de 13/12.",
+      "sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+        "https://jundiai.sp.gov.br/natalencantado/",
+        "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/presepio-vivo-um-belo-natal-cia-um-do-outro-de-teatro-2/"
+      ]
+    },
+    {
+      "key": "highlight:presepios",
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "As duas exposições descritas no destaque já foram abordadas nos candidatos regulares de 15 e 16/12; não foi identificada novidade distinta dessas mostras.",
+      "sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/"
+      ]
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI",
+    "publish_local_date": "2026-12-17",
+    "valid_through_local_date": "2026-12-23",
+    "verified_at": "2026-12-17",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "O jardim vira palco para a peça interativa Presépio Vivo, uma atração teatral específica do Natal Encantado, distinta das exposições e dos brinquedos anteriormente abordados.",
+    "source_edition_id": "EC-2026-12-10",
+    "source_item_kind": "highlight",
+    "source_item_id": "natal-jundiai",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-natal-jundiai/",
+    "factual_sources": [
+      "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+      "https://jundiai.sp.gov.br/natalencantado/",
+      "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+      "https://cultura.jundiai.sp.gov.br/agenda-cultural/presepio-vivo-um-belo-natal-cia-um-do-outro-de-teatro-2/"
+    ],
+    "caption": "O jardim do Solar do Barão vira cenário de teatro. A Cia. Um do Outro apresenta o Presépio Vivo, com texto e direção de Clara de Biagio. São sessões de 15 minutos em que artistas e espectadores compartilham o espaço cênico. É uma atração teatral do Natal Encantado, distinta das exposições de peças natalinas.\n\nQUANDO: 17–18 E 21–23 DEZ 2026 · 19h30 e 20h30 · 15 minutos\nONDE: Jardins do Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/\nPor ser ao ar livre, confira eventuais alterações antes da visita.\n\nSiga @entressala_ para descobrir programas culturais com serviço conferido na região.\n\nFoto de arquivo: SMCULT / Prefeitura de Jundiaí.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "17–18 E 21–23 DEZ 2026 · 19h30 e 20h30 · 15 minutos",
+        "where": "Jardins do Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP",
+        "admission": "Entrada gratuita",
+        "official_url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/"
+      }
+    ],
+    "slides": [
+      {
+        "title": "PRESÉPIO VIVO NOS JARDINS",
+        "eyebrow": "TEATRO · NATAL ENCANTADO",
+        "subtitle": "Uma peça interativa de 15 minutos ao ar livre.",
+        "asset_type": "press_photo",
+        "image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/20251215_203523-1280x853.jpg",
+        "source_page_url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+        "photographer": "SMCULT / Prefeitura de Jundiaí",
+        "license": "OFFICIAL PRESS RELEASE",
+        "year": "2025",
+        "context": "FOTO DE ARQUIVO · DIVULGAÇÃO DE 13/12/2026",
+        "is_archival": true,
+        "rights_checked_at": "2026-12-17",
+        "depicts": "Artistas caracterizados como personagens do nascimento de Jesus, com Maria, José e demais figuras, em cenário noturno iluminado nos jardins; foto de divulgação da própria peça, de arquivo.",
+        "specific_to_subject": true,
+        "venue_is_subject": false,
+        "date_label": "17–18 E 21–23 DEZ 2026",
+        "city": "JUNDIAÍ",
+        "venue_label": "SOLAR DO BARÃO · 19H30 E 20H30",
+        "ticket_label": "ENTRADA GRATUITA",
+        "link_label": "jundiai.sp.gov.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+        "photo_check": {
+          "width": 1280,
+          "height": 853,
+          "bytes": 216519,
+          "sha256": "2f609a9ac9c0f14cd66cfbbd4df0a18201c53be39a52b9793e41d0848be7277e",
+          "run_id": "50048707349"
+        },
+        "press_rights": {
+          "license": "OFFICIAL PRESS RELEASE",
+          "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+          "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/20251215_203523-1280x853.jpg",
+          "channels": [
+            "regular"
+          ],
+          "distributor": "Assessoria de Imprensa da Prefeitura de Jundiaí",
+          "release_id": "jundiai-2026-12-13-presepio-vivo",
+          "source_credit": "SMCULT",
+          "credit": "SMCULT / Prefeitura de Jundiaí",
+          "published_on": "2026-12-13",
+          "checked_at": "2026-12-17T09:05:35-03:00",
+          "distribution_evidence": "Release da Assessoria de Imprensa municipal datado de 13/12/2026, descreve a peça e credita as fotografias à SMCULT. O portal oficial do Natal Encantado inclui o release como notícia de sua programação.",
+          "asset_link_evidence": "Primeira fotografia diretamente vinculada ao release municipal, aberta e inspecionada visualmente; URL idêntica à medida no run COR21 50048707349. Nome do arquivo indica registro de 2025, tratado como arquivo.",
+          "basis_note": "Material oficial destinado à divulgação editorial da montagem; crédito preservado e indicação de arquivo. Uso proporcional integral, sem cortes ou sobreposições; não se presume licença ampla ou autorização nominal.",
+          "source_is_official_press_material": true,
+          "editorial_dissemination_supported": true,
+          "express_permission": false,
+          "editorial_only": true,
+          "restriction_conflict": false,
+          "photo_transform": "proportional resize only; no crop or overlays"
+        }
+      }
+    ]
+  }
+}

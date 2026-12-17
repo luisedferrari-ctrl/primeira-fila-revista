@@ -1088,6 +1088,93 @@
         "reviewed_candidate_sha256": "a9c9496294b1e079d5ada12c1c630f79d5405281c68af20a1e9e48d337730e6e",
         "reviewed_credits_sha256": "083e0951759c89e58a74368c9d65c70d6873eab1c751a7001ea2c7d83df1c05b"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI",
+      "publish_local_date": "2026-12-17",
+      "valid_through_local_date": "2026-12-23",
+      "verified_at": "2026-12-17",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "O jardim vira palco para a peça interativa Presépio Vivo, uma atração teatral específica do Natal Encantado, distinta das exposições e dos brinquedos anteriormente abordados.",
+      "source_edition_id": "EC-2026-12-10",
+      "source_item_kind": "highlight",
+      "source_item_id": "natal-jundiai",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-natal-jundiai/",
+      "factual_sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+        "https://jundiai.sp.gov.br/natalencantado/",
+        "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/presepio-vivo-um-belo-natal-cia-um-do-outro-de-teatro-2/"
+      ],
+      "caption": "O jardim do Solar do Barão vira cenário de teatro. A Cia. Um do Outro apresenta o Presépio Vivo, com texto e direção de Clara de Biagio. São sessões de 15 minutos em que artistas e espectadores compartilham o espaço cênico. É uma atração teatral do Natal Encantado, distinta das exposições de peças natalinas.\n\nQUANDO: 17–18 E 21–23 DEZ 2026 · 19h30 e 20h30 · 15 minutos\nONDE: Jardins do Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/\nPor ser ao ar livre, confira eventuais alterações antes da visita.\n\nSiga @entressala_ para descobrir programas culturais com serviço conferido na região.\n\nFoto de arquivo: SMCULT / Prefeitura de Jundiaí.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "17–18 E 21–23 DEZ 2026 · 19h30 e 20h30 · 15 minutos",
+          "where": "Jardins do Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP",
+          "admission": "Entrada gratuita",
+          "official_url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "PRESÉPIO VIVO NOS JARDINS",
+          "eyebrow": "TEATRO · NATAL ENCANTADO",
+          "subtitle": "Uma peça interativa de 15 minutos ao ar livre.",
+          "asset_type": "press_photo",
+          "image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/20251215_203523-1280x853.jpg",
+          "source_page_url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+          "photographer": "SMCULT / Prefeitura de Jundiaí",
+          "license": "OFFICIAL PRESS RELEASE",
+          "year": "2025",
+          "context": "FOTO DE ARQUIVO · DIVULGAÇÃO DE 13/12/2026",
+          "is_archival": true,
+          "rights_checked_at": "2026-12-17",
+          "depicts": "Artistas caracterizados como personagens do nascimento de Jesus, com Maria, José e demais figuras, em cenário noturno iluminado nos jardins; foto de divulgação da própria peça, de arquivo.",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "17–18 E 21–23 DEZ 2026",
+          "city": "JUNDIAÍ",
+          "venue_label": "SOLAR DO BARÃO · 19H30 E 20H30",
+          "ticket_label": "ENTRADA GRATUITA",
+          "link_label": "jundiai.sp.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+          "photo_check": {
+            "width": 1280,
+            "height": 853,
+            "bytes": 216519,
+            "sha256": "2f609a9ac9c0f14cd66cfbbd4df0a18201c53be39a52b9793e41d0848be7277e",
+            "run_id": "50048707349"
+          },
+          "press_rights": {
+            "license": "OFFICIAL PRESS RELEASE",
+            "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+            "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/20251215_203523-1280x853.jpg",
+            "channels": [
+              "regular"
+            ],
+            "distributor": "Assessoria de Imprensa da Prefeitura de Jundiaí",
+            "release_id": "jundiai-2026-12-13-presepio-vivo",
+            "source_credit": "SMCULT",
+            "credit": "SMCULT / Prefeitura de Jundiaí",
+            "published_on": "2026-12-13",
+            "checked_at": "2026-12-17T09:05:35-03:00",
+            "distribution_evidence": "Release da Assessoria de Imprensa municipal datado de 13/12/2026, descreve a peça e credita as fotografias à SMCULT. O portal oficial do Natal Encantado inclui o release como notícia de sua programação.",
+            "asset_link_evidence": "Primeira fotografia diretamente vinculada ao release municipal, aberta e inspecionada visualmente; URL idêntica à medida no run COR21 50048707349. Nome do arquivo indica registro de 2025, tratado como arquivo.",
+            "basis_note": "Material oficial destinado à divulgação editorial da montagem; crédito preservado e indicação de arquivo. Uso proporcional integral, sem cortes ou sobreposições; não se presume licença ampla ou autorização nominal.",
+            "source_is_official_press_material": true,
+            "editorial_dissemination_supported": true,
+            "express_permission": false,
+            "editorial_only": true,
+            "restriction_conflict": false,
+            "photo_transform": "proportional resize only; no crop or overlays"
+          }
+        }
+      ]
     }
   ]
 }
