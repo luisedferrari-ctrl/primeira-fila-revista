@@ -1,9 +1,9 @@
 {
   "id": "EC-2026-12-17",
   "date": "2026-12-17",
-  "status": "PROMOTED_PENDING_BASE_SMOKE",
+  "status": "BASE_SMOKE_CONFIRMED_PENDING_VERIFIED_SMOKE",
   "attempt": "independente-EC-2026-12-17-1600-BRT",
-  "checkedAt": "2026-12-17T16:13:26-03:00",
+  "checkedAt": "2026-12-17T16:14:38-03:00",
   "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
   "policy": {
     "ref": "entressala-piloto-2026-11",
@@ -1193,14 +1193,20 @@
           "A": "9cdf8b808a3fdb531024caa1887e513a44656953",
           "packageTree": "3fc7de233ba3d6dbfd71c11a47056a2829ad6d1d",
           "baseRun": 50135421537,
-          "baseStatus": "in_progress",
-          "scope": "38 arquivos: home e pasta integral, sem controles/CI"
+          "baseStatus": "success",
+          "scope": "38 arquivos: home e pasta integral, sem controles/CI",
+          "baseLog": "PRODUCTION_SMOKE CONFIRMADO: HTTP 200 + marca correta + sem noindex em 38 rotas para 2026-12-17 | template COR10-BASE | commit 9cdf8b808a3fdb531024caa1887e513a44656953",
+          "baseJob": 154593527698,
+          "B": "8b72e21bfc21e89e1998ea395d12367414946562",
+          "verifiedRun": 50135678836,
+          "verifiedStatus": "in_progress",
+          "publishedVerifiedAt": "2026-12-17T16:14:05.650933-03:00"
         }
       }
     }
   },
-  "next": "Conferir run 50135421537 e log COR10-BASE vinculado ao SHA A. Não distribuir até COR10-VERIFIED do SHA B.",
-  "publication": "PROMOTED_PENDING_BASE_SMOKE",
+  "next": "Conferir segundo smoke COR10-VERIFIED run 50135678836 relativo ao SHA B; revalidar deduplicação e marcador ativo antes de enfileirar.",
+  "publication": "BASE_SMOKE_CONFIRMED_PENDING_VERIFIED_SMOKE",
   "distribution": "NOT_STARTED",
   "lastVerifiedHead": "a2bb38a082da6d88d0e12d2af5de0d04302a2d52"
 }
