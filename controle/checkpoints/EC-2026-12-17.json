@@ -1,9 +1,9 @@
 {
   "id": "EC-2026-12-17",
   "date": "2026-12-17",
-  "status": "EDITORIAL_DRAFT_ASSETS_COMMITTED",
-  "attempt": "independente-EC-2026-12-17-105831-BRT",
-  "checkedAt": "2026-12-17T11:17:12-03:00",
+  "status": "QA_APPROVED_PENDING_PRODUCTION_SMOKE",
+  "attempt": "independente-EC-2026-12-17-1600-BRT",
+  "checkedAt": "2026-12-17T16:11:43-03:00",
   "baseMain": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
   "policy": {
     "ref": "entressala-piloto-2026-11",
@@ -1104,11 +1104,96 @@
         "exactManifestMatches": 0,
         "gmailMatches": 0,
         "checkedAt": "2026-12-17T11:17:12-03:00"
+      },
+      "closing": {
+        "attempt": "independente-EC-2026-12-17-1600-BRT",
+        "checkedAt": "2026-12-17T16:11:43-03:00",
+        "precheck": {
+          "main": "c8ac2a27a4a1ff600cf4f65d36bfdad4018eef81",
+          "principalRun": "aa94be7c-69d0-8320-a644-3ed3c4f9b04c",
+          "principalStatus": "no_update completed",
+          "driveCounts": [
+            0,
+            39,
+            2,
+            27
+          ],
+          "exactManifestMatches": 0,
+          "gmailEditionMatches": 0,
+          "otherMessages": "alerta Xuxa e aviso do distribuidor sem manifesto; não são edição semanal"
+        },
+        "coverage": "Pesquisa anterior reaproveitada, sete categorias consultadas com lacunas registradas; rechecagem 17/12, complementos regionais e radar. Não é cobertura exaustiva.",
+        "claude": "FINAL parcial W=16/12; sem repetir chamada paga",
+        "facts": {
+          "agenda": [
+            "https://www.campinas.sp.gov.br/noticias/de-eclipses-a-superluas-veja-os-fenomenos-que-iluminaram-o-ceu-de-campinas-em-2026-156311",
+            "https://portal-adm.campinas.sp.gov.br/node/115344",
+            "https://sis.astroingressos.com.br/loja/evento/179%2C180%2C181/o-nosso-show",
+            "https://www.sympla.com.br/evento/natal-de-luz-e-esperanca-2026/3653162"
+          ],
+          "noelverso": [
+            "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/",
+            "https://agenda.campinas.br/evento/noelverso-mercado-geek-de-natal",
+            "https://calendarionerd.com.br/evento/noelverso-mercado-geek-de-natal",
+            "https://otakunoie.com.br/"
+          ],
+          "cinema": [
+            "https://www.topaziocinemas.com.br/programacao",
+            "https://www.cineuniplex.com.br/campinas/programacao"
+          ],
+          "radar": [
+            "https://www.eventim.com.br/event/alanis-morissette-nubank-parque-22530238/?inApp=true",
+            "https://www.livenation.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-fugees-the-score-sao-paulo-tickets-edp1715900",
+            "https://www.eventim.com.br/event/jao-turne-memorias-postumas-nubank-parque-22198087/?inApp=true"
+          ],
+          "dedupe": "Acervo 19/11, 26/11, 03/12, 05/12, 10/12 comparado; Capital Inicial removido por repetição; atualização de datas/serviço de atrações continuadas; jogo Renata de hoje removido por horário passado. Duna com duração divergente explicitada. Noelverso fontes alternativas corroboradas; organizador site genérico, sem página direta confirmada."
+        },
+        "counts": {
+          "features": 4,
+          "news": 1,
+          "highlights": 10,
+          "photos": 15,
+          "agenda": 19,
+          "cinema": 5,
+          "movies": 3,
+          "sports": 2,
+          "radar": 8,
+          "routes": 3,
+          "emailPhotos": 4
+        },
+        "render": {
+          "commit": "51e86c5352336f39054418a429b0987753e7a73a",
+          "run": 50134182659,
+          "artifact": 17153442908,
+          "digest": "sha256:6ef92dc761860044e149f7c7a72f2594da8bd4b861b7e98ac4d9002064261c67",
+          "preview": "PASS_PREVIEW_STRUCTURE; COR10 and COR07 10 permalinks; captions refined after first visual review",
+          "failedInitialRun": 50133230545,
+          "initialError": "Pillow ausente no CI isolado; corrigido"
+        },
+        "review": {
+          "browserCommit": "fa9fcc36f6d6efb7776508a6fb7598a205449f43",
+          "browserRun": 50134324193,
+          "browserArtifact": 17154450474,
+          "browserDigest": "sha256:20f26f0694dbe8730c75beaa4feaffd9a2450396b64174a11c2431119f81ee24",
+          "browserChecks": 288,
+          "browserFailures": 0,
+          "emailRun": 50134324230,
+          "emailArtifact": 17153906125,
+          "emailDigest": "sha256:545550afd472afb71d604e8859558fadf3bde4085997cd124052fdc513611d32",
+          "reviewCommit": "a2bb38a082da6d88d0e12d2af5de0d04302a2d52",
+          "finalGateRun": 50134990222,
+          "finalGateArtifact": 17152787369,
+          "finalGate": "PASS_EVIDENCE_STRUCTURE",
+          "emailSha256": "72a2da32b847489f57f183bf53001cdd53bb8b5b5fbe2ef46c521fc35a1d3f17",
+          "packageSha256": "7872e129118853ad227f7996c84339928f6dd9b4abde369af39f9728d7316cb4",
+          "visualReviewBlob": "084ec97a799de07ca652923d519ed15176d550fd",
+          "compare": "Somente dois gates alterados entre browserCommit e reviewCommit. Capturas reais abertas e inspecionadas, código STYLE/SCRIPT idêntico à referência aceita."
+        }
       }
     }
   },
-  "next": "Revisar fonte primária de Noelverso (Agenda Campinas reproduz anúncio; consultar link do organizador) e dedupe histórico de atrações continuadas, conferir ficha divergente de Duna sem inventar duração, fechar serviço e ajustar inventários se necessário. Completar revisão factual; fixar status PUBLISHED e qaPending vazio somente após sanar pendências editoriais. Render COR10, permalinks COR07, A01 e QA e-mail fixados, revisão real 390/1440 e gates finais, promoção, dupla smoke e manifesto único. Os 15 originais já foram incorporados e conferidos. Não repetir pesquisa paga nem exigir comprovação autoral. Retomada não precisa refazer fotos ou rascunho válidos.",
+  "next": "Promover atomicamente home atualizada e pasta integral aprovada ao main; exigir smoke COR10-BASE vinculado ao SHA A, inserir somente os três campos operacionais de prova e exigir COR10-VERIFIED para SHA B. Distribuição não iniciada; revalidar lock e deduplicação antes do manifesto único.",
   "publication": "NOT_STARTED",
   "distribution": "NOT_STARTED",
-  "lastVerifiedHead": "fd8b52f5b6fdb3cd8e680038704197dbd47adf68"
+  "lastVerifiedHead": "a2bb38a082da6d88d0e12d2af5de0d04302a2d52"
 }
