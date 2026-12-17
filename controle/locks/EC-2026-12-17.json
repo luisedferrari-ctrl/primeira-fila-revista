@@ -1,9 +1,7 @@
 {
-  "owner": "independente",
-  "attempt": "independente-EC-2026-12-17-1600-BRT",
-  "acquiredAt": "2026-12-17T16:00:00-03:00",
-  "leaseUntil": "2026-12-17T17:30:00-03:00",
-  "state": "RELEASED",
-  "releasedAt": "2026-12-17T16:16:34-03:00",
-  "reason": "PRODUCTION_VERIFIED_DISTRIBUTION_BLOCKED_FILE_REFERENCE; checkpoint preservado; nenhum manifesto ou e-mail semanal criado"
+  "owner": "manual",
+  "attempt": "manual-EC-2026-12-17-2026-12-17T20:24:13.238Z",
+  "acquiredAt": "2026-12-17T17:24:13.238-03:00",
+  "leaseUntil": "2026-12-17T18:54:13.238-03:00",
+  "state": "HELD"
 }
