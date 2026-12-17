@@ -79,7 +79,31 @@ class GateTests(unittest.TestCase):
         x["slides"][0]["venue_is_subject"]=False
         self.assertBlocked(x,"COVER_NOT_RELEVANT")
 
-    def test_unlicensed_photo_blocked(self):
+    def test_public_photo_without_license_after_policy_change(self):
+        p=copy.deepcopy(self.base)
+        now=NOW.replace(month=12,day=17)
+        p["publish_at"]="2026-12-17T15:00:00-03:00"
+        p["id"]="ENTRESSALA-EXTRA-20261217-EXAMPLE"
+        s=p["slides"][0]
+        s.pop("rights")
+        s["source_image_url"]="https://example.org/original.jpg"
+        for key in ("official_source","editorial_review","remote_checks"):
+            p[key]["checked_at"]=now.isoformat()
+        review=p["editorial_review"]
+        del review["rights_evidence_checked"],review["findings"]["rights_evidence_checked"]
+        def run():
+            return preflight(p,self.root,self.history,now)
+        self.assertTrue(run()["publish_permitted"],run()["issues"])
+        s["source_image_url"]=""
+        self.assertIn("PHOTO_SOURCE",{i["code"] for i in run()["issues"]})
+        s["source_image_url"]="https://example.org/original.jpg"
+        s["media_kind"]="authentic_artwork"
+        self.assertIn("RIGHTS_MISSING",{i["code"] for i in run()["issues"]})
+        s["media_kind"]="authentic_photo"
+        del review["facts_checked"]
+        self.assertIn("REVIEW_MISSING",{i["code"] for i in run()["issues"]})
+
+    def test_historic_unlicensed_photo_blocked(self):
         x=copy.deepcopy(self.base)
         x["slides"][0]["rights"]["evidence_url"]=""
         self.assertBlocked(x,"RIGHTS_MISSING")

@@ -6,15 +6,16 @@ const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
 const channel='6afca93cece6dfde5ffd0832', zone='America/Sao_Paulo', root='luisedferrari-ctrl/primeira-fila-revista';
 const publisher='entressalaV3RotinaDiaria', rescue='entressalaCor20Recuperar', final='entressalaCor20Conferir';
 const day='2026-12-13', id='TEST-ONLY', url='https://www.instagram.com/p/TEST_ONLY/';
-function make(d=day) {
+function make(d=day,policy) {
   const key='ENTRESSALA_COR20_'+d, slot='ENTRESSALA_V3_POST_'+id, reserved='ENTRESSALA_V3_DIA_'+d;
   const s={d,key,slot,reserved,store:{BUFFER_API_KEY:'not-a-secret',ENTRESSALA_V3_ENABLED:'true'},write:0,reads:0,
     logs:[],mail:[],faults:[],rows:[],jobs:[],stamp:d+'T19:06:33-03:00',lock:false,checks:0,delay:[],img:Buffer.from('JPEG'),md:Buffer.from('credits')};
   const suffix='/entressala-piloto-2026-11/instagram/assets/'+id+'/';
   const credits='https://github.com/'+root+'/blob'+suffix+'CREDITOS.md';
-  const text='isolated\n\nCréditos e licença: '+credits;
+  const text='isolated'+(policy?'\n\nCréditos: ':'\n\nCréditos e licença: ')+credits;
   const q={version:'entressala-social-qa-v2.0',id,status:'APPROVED',issues:[],test_only:false,candidate_sha256:hash('A'),
     credits_sha256:hash(s.md),caption_sha256:hash(text),media_sha256:[hash(s.img)]};
+  if (policy) q.photo_source_policy=policy;
   const review={decision:'APPROVED',reviewer_type:'assistant',reviewer:'ChatGPT QA fixture',checked_at:d+'T10:00:00-03:00',
     evidence_url:'https://example.org/test',findings:{},reviewed_candidate_sha256:q.candidate_sha256,
     reviewed_credits_sha256:q.credits_sha256,reviewed_media_sha256:[...q.media_sha256],reviewed_caption_sha256:q.caption_sha256};
@@ -88,8 +89,8 @@ function make(d=day) {
   ctx.entressalaCor20Instalar();s.logs=[];return s;
 }
 let passed=0;
-function check(label,fn,date) {
-  const s=make(date);fn(s);assert(!s.lock);assert(s.write<=1);
+function check(label,fn,date,policy) {
+  const s=make(date,policy);fn(s);assert(!s.lock);assert(s.write<=1);
   assert(!JSON.stringify([s.logs,s.mail]).includes('not-a-secret'));
   console.log('PASS',label);passed++;
 }
@@ -162,4 +163,13 @@ check('scheduled conflict excluded by date filter',s=>{s.history=[s.item({text:'
 check('primary reinstalls missing recovery only',s=>{s.jobs.splice(1,1);ok(s);assert.equal(s.jobs.filter(j=>j.getHandlerFunction()===rescue).length,1)});
 check('paused system does not reinstall',s=>{s.jobs.shift();s.store.ENTRESSALA_V3_ENABLED='false';s.run(rescue);assert.equal(s.jobs.length,3);assert.equal(s.write,0)});
 check('clock repair failure does not cancel confirmed publication',s=>{s.jobs.splice(1,1);s.ctx.ScriptApp.newTrigger=()=>{throw Error('quota')};assert.throws(s.run,/VERIFICAR_GATILHOS/);assert.equal(s.receipt().state,'CONFIRMED');assert.equal(s.write,1)});
+function publicPhoto(s) {
+  delete s.p.editorial_review.rights_evidence_checked;
+  delete s.p.editorial_review.findings.rights_evidence_checked;
+}
+check('public photo with seven checks and no license',s=>{publicPhoto(s);ok(s)},'2026-12-17','public');
+check('photo still requires visual inspection',s=>{publicPhoto(s);delete s.p.editorial_review.visual_mobile_checked;noWrite(s,/QA_BLOQUEADO/)},'2026-12-17','public');
+check('mixed media keep the eighth check',s=>{publicPhoto(s);noWrite(s,/QA_BLOQUEADO/)},'2026-12-17','mixed');
+check('historic package keeps old contract',s=>{publicPhoto(s);noWrite(s,/QA_BLOQUEADO/)},'2026-12-16','public');
+check('existing approved packet remains publishable',ok,'2026-12-17');
 console.log('COR20_OK',passed);

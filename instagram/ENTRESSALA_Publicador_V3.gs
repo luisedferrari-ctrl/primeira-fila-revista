@@ -142,7 +142,7 @@ function eV3LegendaComCreditos_(post) {
     const url = String(post.credits_document || '');
     const expected = 'https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/' + post.id + '/CREDITOS.md';
     if (url !== expected) throw new Error('Documento de créditos ausente ou fora do post.');
-    if (!caption.includes(url)) caption += '\n\nCréditos e licença: ' + url;
+    if (!caption.includes(url)) caption += (post.editorial_qa?.photo_source_policy ? '\n\nCréditos: ' : '\n\nCréditos e licença: ') + url;
   }
   if (!caption || caption.length > 2200) throw new Error('Legenda final excede o limite ou está vazia.');
   return caption;
@@ -164,8 +164,9 @@ function eV3ValidarPacote_(post, caption) {
       q.test_only !== false || q.status !== 'APPROVED' || !Array.isArray(q.issues) || q.issues.length ||
       r.decision !== 'APPROVED' || r.reviewer_type !== 'assistant' || !/chatgpt/i.test(r.reviewer || '') ||
       !/^https:\/\/[^\s/@]+(?:[/?#]|$)/i.test(r.evidence_url || '')) fail('QA ou revisão ausente, bloqueada ou de teste.');
-  const required = ['facts_checked','rights_evidence_checked','subject_match_checked','visual_mobile_checked',
+  const required = ['facts_checked','subject_match_checked','visual_mobile_checked',
                     'caption_checked','dedupe_checked','editorial_appeal_checked','authenticity_checked'];
+  if (q.photo_source_policy !== 'public' || post.publish_local_date < '2026-12-17') required.push('rights_evidence_checked');
   if (!r.findings || required.some(function(k) {
     return r[k] !== true || typeof r.findings[k] !== 'string' || r.findings[k].trim().length < 15;
   })) fail('Revisão incompleta.');

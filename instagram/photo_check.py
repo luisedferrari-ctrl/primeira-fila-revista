@@ -61,7 +61,7 @@ def catalog(root, ed):
             if not row.get('source_url'):
                 continue
             rights = row.get('rights') or {}
-            result = dict(key=kind+':'+row['id'], url=row['source_url'], page=rights.get('evidence_url'))
+            result = dict(key=kind+':'+row['id'], url=row['source_url'], page=row.get('source_page_url') or rights.get('evidence_url') or row['source_url'])
             src = (folder/row.get('source_file','')).resolve()
             if src.is_relative_to(folder.resolve()) and src.is_file() and src.stat().st_size <= MAX_BYTES:
                 data = src.read_bytes()

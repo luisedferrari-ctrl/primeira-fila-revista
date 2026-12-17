@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 
 VERSION = "entressala-social-qa-v2.0"
 EFFECTIVE_DATE = "2026-11-30"
+PUBLIC_PHOTOS_FROM = "2026-12-17"
 REQUIRED_REVIEW = (
     "facts_checked", "rights_evidence_checked", "subject_match_checked",
     "visual_mobile_checked", "caption_checked", "dedupe_checked",
@@ -45,10 +46,11 @@ def https_url(value):
     except ValueError:
         return False
 
-def review_issues(review, media_hashes, caption, now):
+def review_issues(review, media_hashes, caption, now, *, photos_only=False):
     """Same receipt for both social channels. Presence of a receipt is not proof
     of factual truth, rights, or actual visual inspection."""
     issues=[]
+    fields = tuple(k for k in REQUIRED_REVIEW if not (photos_only and k == "rights_evidence_checked"))
     review=review if isinstance(review,dict) else {}
     findings=review.get("findings") if isinstance(review.get("findings"),dict) else {}
     if (review.get("reviewer_type")!="assistant"
@@ -56,8 +58,8 @@ def review_issues(review, media_hashes, caption, now):
         or "chatgpt" not in review["reviewer"].casefold()
         or review.get("decision")!="APPROVED"
         or not https_url(review.get("evidence_url"))
-        or any(review.get(k) is not True for k in REQUIRED_REVIEW)
-        or any(not nonblank(findings.get(k),15) for k in REQUIRED_REVIEW)):
+        or any(review.get(k) is not True for k in fields)
+        or any(not nonblank(findings.get(k),15) for k in fields)):
         issues.append(("REVIEW_MISSING","editorial_review","Segunda passagem editorial real com observacoes e evidencias obrigatoria."))
     try:
         checked=datetime.fromisoformat(review["checked_at"].replace("Z","+00:00"))

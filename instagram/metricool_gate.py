@@ -20,7 +20,7 @@ import sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 from press_rights import BASIS, valid_press_basis
-from social_qa import REQUIRED_REVIEW, visual_issues, review_issues, prior_source_hash, sha_ok
+from social_qa import PUBLIC_PHOTOS_FROM, REQUIRED_REVIEW, visual_issues, review_issues, prior_source_hash, sha_ok
 
 try:
     from PIL import Image
@@ -56,9 +56,9 @@ ISSUE_FIXES = {
     "MEDIA_HASH_MISMATCH": "Recalcular e revisar os bytes finais; repetir a aprovacao apos a alteracao.",
     "MEDIA_SOURCE_MISSING": "Registrar a origem unica e o hash do arquivo-fonte original.",
     "MEDIA_URL_MISSING": "Fornecer URL HTTPS da midia final que sera enviada ao Metricool.",
-    "MEDIA_DUPLICATE": "Substituir imagem repetida e revalidar direitos e historico.",
+    "MEDIA_DUPLICATE": "Substituir imagem repetida e revalidar origem e historico.",
     "RIGHTS_MISSING": "Obter permissao/licenca com prova publica, titular e data de verificacao.",
-    "COVER_NOT_AUTHENTIC": "Usar fotografia autentica do artista/obra/evento, licenciada.",
+    "COVER_NOT_AUTHENTIC": "Usar fotografia autentica do artista/obra/evento, com origem.",
     "COVER_NOT_RELEVANT": "Escolher foto que represente a atracao, nao o predio ou ilustracao generica.",
     "PHOTO_RATIO": "Usar fotografias reais em pelo menos 80% das laminas.",
     "ARTWORK_EXCEPTION_INVALID": "Documentar que a obra original e o proprio assunto e comprovar direitos.",
@@ -103,6 +103,7 @@ def sha256_file(p):
 
 def preflight(post, assets_root, history, now=None):
     now = (now or datetime.now(TZ)).astimezone(TZ)
+    public_photos = now.date().isoformat() >= PUBLIC_PHOTOS_FROM
     issues = []
     def fail(code, field, detail):
         issues.append({"code": code, "field": field, "finding": detail,
@@ -229,7 +230,10 @@ def preflight(post, assets_root, history, now=None):
                     except Exception as e:
                         fail("MEDIA_INVALID", label+".file", "Arquivo nao pode ser decodificado: "+str(e))
         rights = slide.get("rights") if isinstance(slide.get("rights"),dict) else {}
-        if rights.get("license") == BASIS:
+        if public_photos and media_kind in ("authentic_photo", "venue_photo"):
+            if not valid_url(slide.get("source_image_url")):
+                fail("PHOTO_SOURCE", label+".source_image_url", "Indicar a URL da fotografia original.")
+        elif rights.get("license") == BASIS:
             if not (valid_press_basis(rights, channel="metricool_extra", original_url=slide.get("source_image_url"), sources=[source.get("url")]+(post.get("factual_sources") if isinstance(post.get("factual_sources"),list) else []), credit=rights.get("credit"), authentic=media_kind=="authentic_photo") and rights.get("credit","") in str(caption) and rights.get("evidence_url","") in str(caption)):
                 fail("RIGHTS_MISSING",label+".rights","Material de imprensa sem base editorial documentada; nao equivale a licenca expressa.")
         elif (rights.get("license") not in ALLOWED_LICENSES or
@@ -253,7 +257,8 @@ def preflight(post, assets_root, history, now=None):
     for code,field,finding in visual_issues(kinds):
         fail(code,field,finding)
     expected_review_hashes=[s.get("final_sha256") for s in slides if isinstance(s,dict)]
-    for code,field,finding in review_issues(post.get("editorial_review"),expected_review_hashes,caption,now):
+    for code,field,finding in review_issues(post.get("editorial_review"),expected_review_hashes,caption,now,
+            photos_only=public_photos and all(k == "photo" for k in kinds)):
         fail(code,field,finding)
     remote=post.get("remote_checks") if isinstance(post.get("remote_checks"),dict) else {}
     if not (remote.get("brand_connected") is True and
@@ -279,7 +284,7 @@ def preflight(post, assets_root, history, now=None):
         "manifest_sha256": digest,
         "media_hashes": images,
         "approval_digest": (digest if not issues else None),
-        "caveat": "External facts, copyright, subject match and platform status require actual evidence and a second editorial review pass by ChatGPT. This does not prove independent human review or evidence truth. Direct Metricool API is not technically bound to this gate."
+        "caveat": "External facts, non-photo permissions, subject match and platform status require actual evidence and a second editorial review pass by ChatGPT. This does not prove independent human review or evidence truth. Direct Metricool API is not technically bound to this gate."
     }
 
 

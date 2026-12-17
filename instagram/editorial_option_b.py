@@ -115,7 +115,7 @@ def draw_news_first_card(photo, post, slide, number, total, get_font):
     service = slide_service(post, slide)
     kind = service["kind"]
     w, h = 1080, 1350
-    if slide.get('asset_type') == 'press_photo':
+    if slide.get('asset_type') in ('web_photo', 'press_photo'):
         im = Image.new('RGBA', (w,h), (15,26,25,255))
         intact = ImageOps.contain(photo.convert('RGB'), (950,485), Image.Resampling.LANCZOS)
         im.paste(intact, ((w-intact.width)//2, 177+(485-intact.height)//2))
@@ -165,7 +165,7 @@ def draw_news_first_card(photo, post, slide, number, total, get_font):
         _one_line(d, "ENTRESSALA  ·  CULTURA EM FOCO", 1234, get_font, gold, size=23)
     d.line((65, 1293, 1015, 1293), fill=(170, 161, 144), width=2)
     label = "Arte" if slide.get("asset_type") == "official_poster" else "Foto"
-    credit = "{}: {}".format(label, slide["photographer"])
+    credit = "{}: {}".format(label, slide.get("photographer") or "autoria não informada")
     if "ARQUIVO" in str(slide.get("context") or "").upper() or slide.get("is_archival"):
         credit += " · arquivo"
     _one_line(d, credit, 1305, get_font, cream, size=18, min_size=17)

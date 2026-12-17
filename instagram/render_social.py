@@ -2,7 +2,7 @@
 """Render ENTRESSALA's photographic Instagram carousels (never synthetic photos).
 
 Requires: pillow, requests. Run on GitHub Actions; images fetched from Wikimedia Commons,
-not baked into this repository. A bad fetch or invalid rights stops publication output.
+not baked into this repository. A bad fetch or invalid media stops publication output.
 """
 import argparse
 import base64
@@ -32,7 +32,7 @@ from editorial_option_b import (
     validate_news_service, slide_service, draw_news_first_card,
 )
 
-from social_qa import VERSION as SOCIAL_QA_VERSION, EFFECTIVE_DATE as SOCIAL_QA_DATE, visual_issues, review_issues, prior_source_hash, sha, sha_ok
+from social_qa import PUBLIC_PHOTOS_FROM, VERSION as SOCIAL_QA_VERSION, EFFECTIVE_DATE as SOCIAL_QA_DATE, visual_issues, review_issues, prior_source_hash, sha, sha_ok
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SOURCE = ROOT / 'fila-editorial.json'
@@ -40,7 +40,7 @@ ASSET_DIR = ROOT / 'assets'
 PUBLISH_FILE = ROOT / 'fila-publicavel.json'
 IMAGE_HISTORY_FILE = ROOT / 'image-history.json'
 POLICY_EFFECTIVE_DATE = '2026-11-19'
-USER_AGENT = 'ENTRESSALACulturalEditorialBot/0.1 (https://github.com/luisedferrari-ctrl/primeira-fila-revista; rights-cleared images)'
+USER_AGENT = 'ENTRESSALACulturalEditorialBot/0.1 (https://github.com/luisedferrari-ctrl/primeira-fila-revista)'
 PHOTO_CACHE = {}
 NEXT_FETCH_EARLIEST = 0.0
 OWNER = 'luisedferrari-ctrl/primeira-fila-revista'
@@ -80,8 +80,33 @@ def safe_https_image_url(url):
     return url
 
 
+PHOTO_TYPES = ("photo", "authorized_photo", "press_photo", "web_photo")
+
+
+def direct_image(slide):
+    return (slide.get("asset_type") in ("official_poster", "authorized_photo", "press_photo", "web_photo")
+            or (slide.get("asset_type", "photo") == "photo" and bool(slide.get("image_url"))))
+
+
+def public_photos(post):
+    return post.get("publish_local_date", "") >= PUBLIC_PHOTOS_FROM
+
+
+def public_credits(post):
+    # Keep the exact output reviewed before the change, including the current day's slot.
+    review = post.get("editorial_review")
+    if isinstance(review, dict) and review.get("decision") == "APPROVED":
+        try:
+            reviewed = datetime.fromisoformat(review["checked_at"].replace("Z", "+00:00"))
+            if reviewed.tzinfo and reviewed < datetime.fromisoformat("2026-12-17T10:39:00-03:00"):
+                return False
+        except (KeyError, TypeError, ValueError, AttributeError):
+            pass
+    return public_photos(post)
+
+
 def image_source_url(slide):
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
+    if direct_image(slide):
         return slide['image_url']
     return commons_direct_url(slide['file'])
 
@@ -89,20 +114,22 @@ def image_source_url(slide):
 def image_credit_source(slide):
     if slide.get('source_page_url'):
         return slide['source_page_url']
+    if direct_image(slide):
+        return slide['image_url']
     return commons_source_url(slide['file'])
 
 
 def image_license_evidence(slide):
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
+    if direct_image(slide):
         return slide.get('press_rights', {}).get('evidence_url', '') if slide.get('asset_type') == 'press_photo' else slide.get('permission_evidence_url', '')
     return slide.get('license_url', '')
 
 
 def image_key(slide):
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
+    if direct_image(slide):
         safe_https_image_url(slide.get('image_url', ''))
         u = urlsplit(slide['image_url'])
-        kind = 'authorized_photo' if slide['asset_type'] == 'press_photo' else slide['asset_type']
+        kind = 'official_poster' if slide.get('asset_type') == 'official_poster' else 'authorized_photo'  # existing dedupe namespace
         return kind + ':' + urlunsplit(('https', u.netloc.casefold(), u.path, '', ''))
     filename = unicodedata.normalize('NFKC', str(slide.get('file', '')))
     return 'commons:' + filename.replace('_', ' ').strip().casefold()
@@ -268,10 +295,10 @@ def fetch_photo(slide, test_placeholders=False, slide_number=0):
     if key in PHOTO_CACHE:
         return PHOTO_CACHE[key].copy()
     source = image_source_url(slide)
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
+    if direct_image(slide):
         safe_https_image_url(source)
     response = _download_photo(source)
-    if slide.get('asset_type') in ('official_poster', 'authorized_photo', 'press_photo'):
+    if direct_image(slide):
         safe_https_image_url(response.url)
     if not response.headers.get('Content-Type', '').lower().startswith('image/'):
         raise ValueError('Commons did not return image: ' + source)
@@ -300,7 +327,7 @@ def fit_title(draw, text, max_width=920, max_lines=3):
 
 
 def draw_card(photo, slide, number, total, fresh=False):
-    if slide.get('asset_type') == 'press_photo':
+    if slide.get('asset_type') in ('press_photo','web_photo'):
         im = Image.new('RGBA', (W,H), (15,26,25,255))
         intact = ImageOps.contain(photo.convert('RGB'), (940,610), Image.Resampling.LANCZOS)
         im.paste(intact, ((W-intact.width)//2, 135+(610-intact.height)//2))
@@ -375,7 +402,7 @@ def draw_card(photo, slide, number, total, fresh=False):
             draw.text((x, 1253), cta, font=cta_font, fill=COLOR_YELLOW)
         draw.line((x, 1290, 1010, 1290), fill=(192, 182, 160), width=2)
         credit_kind = 'Arte' if slide.get('asset_type') == 'official_poster' else 'Foto'
-        credit = '{}: {}'.format(credit_kind, slide['photographer'])
+        credit = '{}: {}'.format(credit_kind, slide.get('photographer') or 'autoria não informada')
         if 'ARQUIVO' in str(slide.get('context', '')).upper() or slide.get('is_archival'):
             credit += ' · arquivo'
         font_credit = get_font('sans', 19)
@@ -445,7 +472,7 @@ def validate(post):
         return False
     slides = post['slides']
     if not 1 <= len(slides) <= 20:
-        raise ValueError('1-20 licensed image slides required')
+        raise ValueError('1-20 image slides required')
     if len(post.get('caption', '')) > 2100:
         raise ValueError('Instagram caption too long: ' + post['id'])
     fresh = is_new_post(post)
@@ -460,10 +487,16 @@ def validate(post):
     for idx, slide in enumerate(slides, start=1):
         if post.get('publish_local_date','') >= photo_check.FROM:
             photo_check.proof(slide)
-        if not slide.get('photographer') or not slide.get('rights_checked_at'):
-            raise ValueError('Incomplete attribution/rights: ' + post['id'])
         asset_type = slide.get('asset_type', 'photo')
-        if asset_type == 'press_photo':
+        if public_photos(post) and asset_type in PHOTO_TYPES:
+            if direct_image(slide):
+                safe_https_image_url(slide.get('image_url'))
+                safe_https_image_url(image_credit_source(slide))
+            elif not str(slide.get('file') or '').strip():
+                raise ValueError('Photograph source missing: ' + post['id'])
+        elif not slide.get('photographer') or not slide.get('rights_checked_at'):
+            raise ValueError('Incomplete attribution/rights: ' + post['id'])
+        elif asset_type == 'press_photo':
             rights = slide.get('press_rights', {})
             if not (fresh and slide.get('license') == BASIS and slide.get('source_page_url') == rights.get('evidence_url')
                     and valid_press_basis(rights, channel='regular', original_url=slide.get('image_url'), sources=post.get('factual_sources'), credit=slide['photographer'], authentic=True)
@@ -528,7 +561,7 @@ def validate(post):
             if tier == 'secondary':
                 secondary_seen = True
     if post.get('publish_local_date', '') >= SOCIAL_QA_DATE:
-        kinds = ['photo' if s.get('asset_type', 'photo') in ('photo', 'authorized_photo', 'press_photo')
+        kinds = ['photo' if s.get('asset_type', 'photo') in PHOTO_TYPES
                  else 'poster' if s.get('asset_type') == 'official_poster' else 'invalid'
                  for s in slides]
         issues = visual_issues(kinds)
@@ -557,10 +590,14 @@ def validate_manifest(manifest):
 
 def create_credits(post):
     out = ['# ENTRESSALA — créditos de imagens: ' + post['id'], '',
-           'Fotografias reais ou cartazes oficiais com direitos documentados.',
+           'Fotografias e fontes editoriais.' if public_credits(post) else 'Fotografias reais ou cartazes oficiais com direitos documentados.',
            'Imagens de arquivo não são necessariamente registros da edição anunciada.',
            'As mídias podem ter cortes, vinheta e texto editorial sobreposto.', '']
     for idx, slide in enumerate(post['slides'], start=1):
+        if public_credits(post) and slide.get("asset_type","photo") in PHOTO_TYPES:
+            credit = slide.get("photographer") or "autoria não informada"
+            out.append(f"{idx}. **{slide['title']}** — Foto: {credit}. Fonte: {image_credit_source(slide)}. Original: {image_source_url(slide)}. {slide.get('context', '')}")
+            continue
         if slide.get('asset_type') == 'press_photo':
             rights = slide['press_rights']
             out.append('{}. **{}** — Foto: {}. Divulgação oficial de {}. Fonte: {}. Original: {}. Base editorial, sem autorização expressa. {}. Foto integral, redimensionada proporcionalmente.'.format(idx, slide['title'], rights['credit'], rights['published_on'], rights['evidence_url'], rights['source_image_url'], rights['basis_note']))
@@ -583,7 +620,7 @@ def final_caption(post, credits_url):
     # Identical to eV3LegendaComCreditos_: hash the text actually sent to Buffer.
     caption = str(post.get('caption') or '')
     if credits_url not in caption:
-        caption += '\n\nCréditos e licença: ' + credits_url
+        caption += ('\n\nCréditos: ' if public_credits(post) else '\n\nCréditos e licença: ') + credits_url
     if not caption or len(caption.encode('utf-16-le'))//2 > 2200:
         raise ValueError('Final caption exceeds Instagram limit')
     return caption
@@ -616,10 +653,13 @@ def write_social_preview(folder, post, files, signature, credits_url, source_has
              'credits_sha256':credits_hash,'caption':caption,'media':media}
     (folder/'QA-PREVIEW.json').write_text(json.dumps(preview,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
     review=post.get('editorial_review')
-    issues=review_issues(review,hashes,caption,datetime.now(ZoneInfo('America/Sao_Paulo')))
+    photos_only = public_photos(post) and all(s.get("asset_type", "photo") in PHOTO_TYPES for s in post.get("slides", []))
+    issues=review_issues(review,hashes,caption,datetime.now(ZoneInfo('America/Sao_Paulo')), photos_only=photos_only)
     if not isinstance(review,dict) or review.get('reviewed_candidate_sha256')!=signature or review.get('reviewed_credits_sha256')!=credits_hash:
         issues.append(('REVIEW_CONTENT_MISMATCH','editorial_review','Pauta ou creditos mudaram depois da revisao.'))
     qa={k:v for k,v in preview.items() if k not in ('caption','media')}
+    if public_credits(post):
+        qa['photo_source_policy'] = 'public' if photos_only else 'mixed'
     qa['status']='TEST_ONLY' if test_only else 'APPROVED' if not issues else 'BLOCKED_REVIEW' if review else 'PENDING_REVIEW'
     qa['issues']=[{'code':c,'field':f,'finding':m} for c,f,m in issues]
     qa['preview_file']='instagram/assets/'+post['id']+'/QA-PREVIEW.json'
@@ -650,7 +690,7 @@ def render(manifest_path, test_placeholders=False):
         folder.mkdir(parents=True, exist_ok=True)
         urls = []
         credits_url = 'https://github.com/{}/blob/{}/instagram/assets/{}/CREDITOS.md'.format(OWNER, BRANCH, post['id'])
-        firstcomment = (['Fontes e direitos das imagens: ' + credits_url] if is_new_post(post)
+        firstcomment = ([('Fontes das imagens: ' if public_credits(post) else 'Fontes e direitos das imagens: ') + credits_url] if is_new_post(post)
                         else ['Créditos das fotografias (todas de arquivo, com cortes e sobreposição editorial):'])
         unified = post.get('publish_local_date','') >= SOCIAL_QA_DATE
         signature = candidate_signature(post)

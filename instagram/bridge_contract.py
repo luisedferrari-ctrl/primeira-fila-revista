@@ -5,6 +5,7 @@ origin, candidate identity and persisted checkpoints, not factual truth.
 import hashlib, json, re
 from datetime import datetime
 from pathlib import Path
+from social_qa import PUBLIC_PHOTOS_FROM
 from editorial_origin import validate_origin_shape, validate_origin_membership
 
 EFFECTIVE = "2026-12-08"
@@ -88,6 +89,8 @@ def validate_final(r, start, day, slot, edition, items, candidate=None):
     keys=[x.get("key") for x in rows if isinstance(x,dict)]
     require(len(keys)==len(rows) and len(set(keys))==len(keys) and set(keys)<=set(items),"unknown or duplicate inventory item")
     if status=="BLOCKED_ACCESS":
+        if day >= PUBLIC_PHOTOS_FROM:
+            require(r.get("stage") != "RIGHTS", "photo rights are not an access blocker")
         require(r.get("stage") in STAGES and detail(r.get("reason")),"concrete access/timeout blocker required")
         require(candidate is None and not r.get("candidate_id"),"access blocker cannot claim success")
         return status
@@ -108,6 +111,8 @@ def validate_final(r, start, day, slot, edition, items, candidate=None):
             require(info["eligible"] and status=="READY","unexplored alternative cannot close a blocked cycle")
         if decision=="REJECTED":
             code=row.get("code")
+            if day >= PUBLIC_PHOTOS_FROM:
+                require(code != "RIGHTS","photo rights are not a rejection reason")
             require(code in OBJECTIVE|RESEARCH,"rejection code missing: "+key)
             if code=="ORIGIN_INVALID":
                 require(not info["eligible"],"valid origin cannot be rejected as invalid")
