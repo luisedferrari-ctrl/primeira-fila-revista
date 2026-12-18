@@ -676,6 +676,84 @@
       "date_city_visible": true,
       "image_uniqueness_checked": true,
       "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS",
+      "publish_local_date": "2026-12-18",
+      "valid_through_local_date": "2026-12-20",
+      "verified_at": "2026-12-18",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "O clássico de Tchaikovsky volta ao palco de Campinas com a companhia municipal e o Projeto Dança e Cidadania, duas sessões gratuitas e acessibilidade em Libras.",
+      "source_edition_id": "EC-2026-12-17",
+      "source_item_kind": "article",
+      "source_item_id": "quebra-nozes",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/quebra-nozes/",
+      "factual_sources": [
+        "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597",
+        "https://campinas.sp.gov.br/noticias/espetaculo-o-quebra-nozes-tera-apresentacoes-gratuitas-no-centro-de-convivencia-cultural-de-campinas-156428",
+        "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
+      ],
+      "caption": "O Natal ganha movimento no Centro de Convivência. A Cia. de Dança de Campinas e o Projeto Dança e Cidadania apresentam O Quebra-Nozes, com música de Tchaikovsky, em uma tradição local que começou em 2003. As duas sessões têm classificação livre e acessibilidade em Libras.\n\nQUANDO: 19 DEZ 2026 às 20h e 20 DEZ 2026 às 18h\nONDE: Centro de Convivência Cultural Carlos Gomes, Praça Imprensa Fluminense, s/n, Cambuí, Campinas, SP\nENTRADA: Entrada gratuita; retirada online a partir de 18/12 às 12h, até dois ingressos por CPF, sujeita à disponibilidade\nLINK OFICIAL: https://astroingressos.com.br/evento/182,183/o-quebra-nozes\nConsulte a disponibilidade antes de sair. Chegue com antecedência de pelo menos 30 minutos: ingressos não validados no prazo perdem a validade; lugares remanescentes são liberados à fila presencial.\nFonte: https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597\n\nSiga @entressala_ para descobrir espetáculos e programas culturais na região.\n\nFoto de arquivo: Isabela Senatore/Instagram, reprodução via Campinas.com.br.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "19 DEZ 2026 às 20h e 20 DEZ 2026 às 18h",
+          "where": "Centro de Convivência Cultural Carlos Gomes, Praça Imprensa Fluminense, s/n, Cambuí, Campinas, SP",
+          "admission": "Entrada gratuita; retirada online a partir de 18/12 às 12h, até dois ingressos por CPF, sujeita à disponibilidade",
+          "official_url": "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS",
+        "test_only": false,
+        "candidate_sha256": "08624bd19798d10ce69115a84808a21c6e7a0f36ffc2ef19985ab888435bd8f3",
+        "media_sha256": [
+          "3a82caea3dc0cc3d55affa3b1dcef11974cf74846b63e1339117043941f02e18"
+        ],
+        "source_sha256": [
+          "e459d9288a20f486fe3d7ecc455aa85b7873f226c29f75c0ff381efae29c2267"
+        ],
+        "caption_sha256": "810ff0136b4d597bbaaebccbd1f29e32996efbc139b1054b2b61aaeeab771fb8",
+        "credits_sha256": "b503fec68f0ee8f15ee060cb5b6b38bab8c47fe83842847d8ff5db29cf00657f",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
     }
   ],
   "notice": "Publishing must verify images, factual validity and idempotency. Auto-publish only after verified assets; no synthesized event photography."

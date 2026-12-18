@@ -171,6 +171,12 @@
       "publish_local_date": "2026-12-17",
       "source_image_sha256": "2f609a9ac9c0f14cd66cfbbd4df0a18201c53be39a52b9793e41d0848be7277e",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://campinas.com.br/wp-content/uploads/2026/12/3544292244428646094-n.jpg": {
+      "post_id": "ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS",
+      "publish_local_date": "2026-12-18",
+      "source_image_sha256": "e459d9288a20f486fe3d7ecc455aa85b7873f226c29f75c0ff381efae29c2267",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -239,6 +245,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/20251215_203523-1280x853.jpg",
       "publish_local_date": "2026-12-17"
+    },
+    "c177cc9bcc99c895c874c8b5c891d54e89aba92ba92ba9ab025f0f2fa929a9a9": {
+      "post_id": "ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://campinas.com.br/wp-content/uploads/2026/12/3544292244428646094-n.jpg",
+      "publish_local_date": "2026-12-18"
     }
   }
 }
