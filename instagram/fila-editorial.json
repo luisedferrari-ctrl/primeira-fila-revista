@@ -1206,6 +1206,66 @@
         "reviewed_candidate_sha256": "dfc1cda0db9d030d782f7c861a4c00c3ae014970bd5ed29cfe7c3e7adb2ea94a",
         "reviewed_credits_sha256": "9e615d4e365d96c71ff56c0b57c4e8aefd7e9eca32eacc6d029f5d5fd3265bfa"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS",
+      "publish_local_date": "2026-12-18",
+      "valid_through_local_date": "2026-12-20",
+      "verified_at": "2026-12-18",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "O clássico de Tchaikovsky volta ao palco de Campinas com a companhia municipal e o Projeto Dança e Cidadania, duas sessões gratuitas e acessibilidade em Libras.",
+      "source_edition_id": "EC-2026-12-17",
+      "source_item_kind": "article",
+      "source_item_id": "quebra-nozes",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/quebra-nozes/",
+      "factual_sources": [
+        "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597",
+        "https://campinas.sp.gov.br/noticias/espetaculo-o-quebra-nozes-tera-apresentacoes-gratuitas-no-centro-de-convivencia-cultural-de-campinas-156428",
+        "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
+      ],
+      "caption": "O Natal ganha movimento no Centro de Convivência. A Cia. de Dança de Campinas e o Projeto Dança e Cidadania apresentam O Quebra-Nozes, com música de Tchaikovsky, em uma tradição local que começou em 2003. As duas sessões têm classificação livre e acessibilidade em Libras.\n\nQUANDO: 19 DEZ 2026 às 20h e 20 DEZ 2026 às 18h\nONDE: Centro de Convivência Cultural Carlos Gomes, Praça Imprensa Fluminense, s/n, Cambuí, Campinas, SP\nENTRADA: Entrada gratuita; retirada online a partir de 18/12 às 12h, até dois ingressos por CPF, sujeita à disponibilidade\nLINK OFICIAL: https://astroingressos.com.br/evento/182,183/o-quebra-nozes\nConsulte a disponibilidade antes de sair. Chegue com antecedência de pelo menos 30 minutos: ingressos não validados no prazo perdem a validade; lugares remanescentes são liberados à fila presencial.\nFonte: https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597\n\nSiga @entressala_ para descobrir espetáculos e programas culturais na região.\n\nFoto de arquivo: Isabela Senatore/Instagram, reprodução via Campinas.com.br.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "19 DEZ 2026 às 20h e 20 DEZ 2026 às 18h",
+          "where": "Centro de Convivência Cultural Carlos Gomes, Praça Imprensa Fluminense, s/n, Cambuí, Campinas, SP",
+          "admission": "Entrada gratuita; retirada online a partir de 18/12 às 12h, até dois ingressos por CPF, sujeita à disponibilidade",
+          "official_url": "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
+        }
+      ],
+      "slides": [
+        {
+          "title": "O QUEBRA-NOZES EM CAMPINAS",
+          "eyebrow": "DANÇA · CLÁSSICO DE NATAL",
+          "subtitle": "Duas sessões gratuitas do balé de Tchaikovsky.",
+          "asset_type": "web_photo",
+          "image_url": "https://campinas.com.br/wp-content/uploads/2026/12/3544292244428646094-n.jpg",
+          "source_page_url": "https://campinas.com.br/agenda/espetaculo-o-quebra-nozes-tem-apresentacoes-gratuitas-no-centro-de-convivencia/",
+          "photographer": "Isabela Senatore/Instagram, reprodução",
+          "context": "FOTO DE ARQUIVO · MONTAGEM DIVULGADA EM DEZEMBRO DE 2026",
+          "is_archival": true,
+          "depicts": "Bailarinas em figurinos claros executam uma coreografia coletiva em palco com cenário ornamentado, em registro de arquivo da montagem divulgado pelo Campinas.com.br.",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "19–20 DEZ 2026",
+          "city": "CAMPINAS",
+          "venue_label": "CENTRO DE CONVIVÊNCIA · SÁB 20H / DOM 18H",
+          "ticket_label": "GRÁTIS · RESERVA ONLINE, SUJEITA À DISPONIBILIDADE",
+          "link_label": "astroingressos.com.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+          "photo_check": {
+            "width": 1200,
+            "height": 720,
+            "bytes": 116523,
+            "sha256": "e459d9288a20f486fe3d7ecc455aa85b7873f226c29f75c0ff381efae29c2267",
+            "run_id": "50290202151"
+          }
+        }
+      ]
     }
   ]
 }
