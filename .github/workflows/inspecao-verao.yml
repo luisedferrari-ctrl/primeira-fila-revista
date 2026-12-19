@@ -1,0 +1,69 @@
+name: EC19 - inspeção da edição e recibos de prévia
+on:
+  push:
+    branches: [entressala-verao-inspecao-19]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: visual-qa-7db6039c7d2bfb3988eed21827329e9a05ace175
+          path: visual
+          run-id: 50515454000
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: email-qa-7db6039c7d2bfb3988eed21827329e9a05ace175-1
+          path: mail
+          run-id: 50515453939
+          github-token: ${{ github.token }}
+      - run: pip install pillow
+      - run: |
+          PYTHONPATH=controle/cor05 python - <<'PY'
+          import base64,json,io,os
+          from pathlib import Path
+          from PIL import Image, ImageDraw
+          import editorial_gate as gate,revista_visual as v
+          root=Path('edicoes/2026-12-19')
+          a=json.loads((root/'editorial_gate.json').read_text())
+          m=json.loads((root/a['edition_manifest']).read_text())
+          result=v.check_visual(root,m,a,False,gate.valid_editorial_rights,gate.legacy_rights_ok)
+          print('RESULT '+json.dumps(result))
+          assert not result['errors']
+          for folder in ['visual','mail']:
+              report=json.loads(Path(folder,'report.json').read_text())
+              print(folder,report['verdict'],len(report['checks']))
+              assert report['verdict']=='PASS'
+          def emit(pic,name):
+              b=io.BytesIO()
+              pic.convert('RGB').save(b,'JPEG',quality=82)
+              buf=base64.b64encode(b.getvalue()).decode()
+              for i in range(0,len(buf),4000):print('CONTACT '+name+' '+buf[i:i+4000])
+          for w in (390,1440):
+              p=Image.open('visual/'+str(w)+'-0.png')
+              print('SIZE',w,p.size)
+              p.thumbnail((390 if w==390 else 700,40000))
+              sheet=Image.new('RGB',(p.width*3,1200),'white')
+              for i,top in enumerate((0,1200,2400)):sheet.paste(p.crop((0,top,p.width,min(p.height,top+1200))),(p.width*i,0))
+              sheet.thumbnail((1450,1150))
+              emit(sheet,'front'+str(w))
+              other=Image.new('RGB',(1260,1010),'white')
+              for i in range(1,14):
+                  q=Image.open('visual/'+str(w)+'-'+str(i)+'.png')
+                  q=q.crop((0,0,w,min(q.height,int(w*1.5))))
+                  q.thumbnail((235,320))
+                  other.paste(q,((i-1)%5*250,(i-1)//5*335))
+              emit(other,'articles'+str(w))
+              q=Image.open('mail/email-'+str(w)+'.png')
+              if w>700:q=q.crop((380,0,1060,q.height))
+              q.thumbnail((310,1250))
+              emit(q,'email'+str(w))
+          PY
