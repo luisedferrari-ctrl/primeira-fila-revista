@@ -1,1 +1,1 @@
-{"id":"EC-2026-12-19","status":"PREVIEW","next":"A01_EMAIL_QA","pin":"d0b83dda8002f2819d20fc742f0f72dc25787bed","media":"87abf3add01e216a294ce1def993c9bb1652cb0d"}
+{"id":"EC-2026-12-19","status":"REVIEWED","browser_commit":"7db6039c7d2bfb3988eed21827329e9a05ace175","evidence":"https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50515454000/artifacts/17320807452","verdict":"PASS_EVIDENCE_STRUCTURE","next":"CHECK_FINAL_BEFORE_PUBLICATION"}

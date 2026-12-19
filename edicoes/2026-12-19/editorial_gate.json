@@ -136,5 +136,23 @@
       "credit": "Divulgação / Atlântida",
       "page": "materias/placebo/index.html"
     }
-  ]
+  ],
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT • revisão editorial da edição especial",
+    "checked_at": "2026-12-19T17:12:14.839Z",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50515454000",
+    "browser_commit": "7db6039c7d2bfb3988eed21827329e9a05ace175",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50515454000/artifacts/17320807452",
+    "findings": {
+      "facts": "Programas cotejados com artistas, prefeitura, organizadores e bilheterias. A agenda de Tramandaí reflete a troca de atrações. Dados sem confirmação aparecem como pendentes.",
+      "service": "QR gratuito e serviços pagos separados no Paleta. SABA sem horário de palco anunciado. Em Torres a página do artista confirma a apresentação e a da cidade não fixa hora.",
+      "subject": "Treze registros reais do evento, artista ou destino retratado, inspecionados visualmente. Arquivos de outras edições identificados.",
+      "visual": "Conferência das pranchas de A01 em celular e desktop e das duas capturas de e-mail. Navegação interna, imagens e filtros aprovados.",
+      "dedupe": "Confronto com a edição paulista anterior, sem reutilizar imagens. A nota esportiva detalha a chegada da travessia, sem criar nova corrida."
+    },
+    "package_sha256": "125ee43155d13e94750e9b83be1c39d6efdf7d2c6d5a0089b069c170bd13f949",
+    "metadata_sha256": "9420972da8020f3ed452a9949e936fd83c5a2ae1e679f55b8dd4f3141b78d73b"
+  }
 }
