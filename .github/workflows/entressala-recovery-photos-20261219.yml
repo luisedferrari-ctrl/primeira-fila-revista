@@ -1,0 +1,80 @@
+name: ENTRESSALA - EC19 recuperacao fotografica (somente leitura)
+on:
+  push:
+    branches: [entressala-edicao-2026-12-19]
+    paths: ['.github/workflows/entressala-recovery-photos-20261219.yml']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests pillow beautifulsoup4
+      - name: Retrieve original public photo candidates for editorial inspection
+        run: |
+          python - <<'PY'
+          import concurrent.futures as cf, hashlib, io, json, pathlib, requests
+          from bs4 import BeautifulSoup
+          from PIL import Image,ImageOps,ImageDraw
+          from urllib.parse import urljoin
+          root=pathlib.Path('photo-evidence')
+          root.mkdir(exist_ok=True)
+          rows=json.loads("[[\"pal-0\",\"https://paletaatlantida.com.br/xangri-la-2027\",\"\"],[\"pal-2\",\"https://litoralmania.com.br/maior-churrasco-mundo-paleta-atlantida-2027/\",\"\"],[\"pal-3\",\"https://www.nbnoticias.com.br/noticia/130840/litoral-norte-maior-churrasco-do-mundo-tera-edicao-especial-em-2027\",\"\"],[\"pal-4\",\"https://www.consumidorrs.com.br/2026/site/noticia.php?id=71282\",\"\"],[\"pal-5\",\"https://www.terra.com.br/noticias/brasil/paleta-atlantida-anuncia-edicao-de-10-anos-com-novas-atracoes-e-parceria-com-a-opus%2Cba3cbbb7444c0e0bb8f2bd8602fbded5pjknf3vy.html\",\"\"],[\"pop-3\",\"https://www.gruporbs.com.br/noticia/9786/planeta-atlantida-divulga-line-up-para-edicao-de-2027\",\"\"],[\"saba-0\",\"https://atl.clicrbs.com.br/musica/noticias/noticia/2026/12/planeta-atlantida-divulga-atracoes-por-dia-para-edicao-de-2027-cmxiyckrj01lx016i4jsdxep6.html\",\"\"],[\"pop-2\",\"https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/10/planeta-atlantida-anuncia-datas-para-edicao-de-2027-cmviignzk014n014wa5n4ppqh.html\",\"\"],[\"plan-0\",\"https://planetaatlantida.com.br/informacoes\",\"\"],[\"tm-0\",\"https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027\",\"\"],[\"tm-2\",\"https://litoralnarede.com.br/?p=130306\",\"\"],[\"tm-3\",\"https://www.meromidia.com.br/show-dos-paralamas-do-sucesso-no-reveillon-2027-em-torres\",\"\"],[\"par-0\",\"https://www.osparalamas.com.br/evento/torres-rs/\",\"\"],[\"arr-0\",\"https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/\",\"\"],[\"arr-1\",\"https://litoralnarede.com.br/veja-a-programacao-do-show-da-virada-2027-de-arroio-do-sal/\",\"\"],[\"arr-2\",\"https://gauchazh.clicrbs.com.br/pioneiro/cultura-e-lazer/noticia/2026/12/rafael-malenotti-carlinhos-carneiro-fabricio-beck-e-mais-confira-as-atracoes-do-show-da-virada-de-arroio-do-sal-cmxel06dp00de016idlxllli1.html\",\"\"],[\"capao-1\",\"https://www.litoralnoticias.com.br/noticia/4315/turma-do-pagode-sera-a-atracao-principal-do-reveillon-2027-em-capao-da-canoa\",\"\"],[\"capao-2\",\"https://litoralnarede.com.br/capao-da-canoa-anuncia-show-nacional-no-reveillon-2027/\",\"\"],[\"cap3-0\",\"https://jornalrotadomar.com.br/news/2026/10/21/turma-do-pagode-e-atracao-confirmada-no-reveillon-2027-de-capao-da-canoa/\",\"\"],[\"cap3-5\",\"https://litoralmania.com.br/capao-da-canoa-atracao-reveillon-2027/\",\"\"],[\"dub-0\",\"https://thetown.com.br/pt/lineup/dubdogz/\",\"\"],[\"dub-1\",\"https://atlantidasc.com.br/dubdogz-conheca-a-historia-do-duo-de-musica-eletronica-mineiro/\",\"\"],[\"dub-2\",\"https://www.nsctotal.com.br/entretenimento/dubdogz-finaliza-noite-do-atlantida-celebration-sc-e-o-melhor-estado-de-musica-eletronica\",\"\"],[\"plaf-1\",\"https://www.mercuryconcerts.com/placebo/\",\"\"],[\"plaf-4\",\"https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/09/placebo-em-porto-alegre-datas-ingressos-e-tudo-que-voce-precisa-saber-cmubec1e80054014xuuuy8njc.html\",\"\"],[\"plaf-5\",\"https://billboard.com.br/PLACEBO-SHOWS-BRASIL-2027/\",\"\"],[\"gold-0\",\"https://araujoviannaoficial.com.br/programacao/golden-era-brasil/\",\"\"],[\"gold-1\",\"https://www.picsphotopress.com/2026/11/15/golden-era-brasil-reune-cacife-clandestino-e-cartel-mcs-em-porto-alegre\",\"\"],[\"pipa2-0\",\"https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/\",\"\"],[\"pipa2-1\",\"https://gilpimentel.com.br/site/pipa-parade-leva-tinas-e-espumantes-ao-litoral-gaucho/\",\"\"],[\"pipa2-4\",\"https://auroracultural.com/noticias/eventos/pipa-parade-leva-60-obras-em-tinas-a-vinicolas-do-rio-grande-do-sul/\",\"\"],[\"tram-0\",\"https://litoralnarede.com.br/veja-as-cinco-atracoes-do-reveillon-2027-na-beira-mar-de-tramandai/\",\"\"],[\"tram-4\",\"https://tramandai.rs.gov.br/evento/285\",\"\"],[\"bal-0\",\"https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR\",\"\"],[\"art-0\",\"https://iberecamargo.org.br/agenda/\",\"\"]]")
+          def fetch(url):
+              if not url.startswith('https://'): raise ValueError('not HTTPS')
+              r=requests.get(url,timeout=18,headers={'User-Agent':'Mozilla/5.0'},stream=True)
+              r.raise_for_status()
+              data=bytearray()
+              for chunk in r.iter_content(65536):
+                  data.extend(chunk)
+                  if len(data)>18000000: raise ValueError('too large')
+              return bytes(data),r.url
+          def work(row):
+              ident,page,direct=row
+              result={'id':ident,'source_page_url':page,'attempts':[]}
+              urls=[direct] if direct else []
+              try:
+                  data,final=fetch(page)
+                  soup=BeautifulSoup(data,'html.parser')
+                  for tag in soup.select('meta[property="og:image"],meta[name="twitter:image"],meta[property="og:image:secure_url"]'):
+                      if tag.get('content'): urls.append(urljoin(final,tag['content']))
+                  for tag in soup.select('article img,.entry-content img,main img'):
+                      for a in ['data-src','data-lazy-src','src']:
+                          if tag.get(a): urls.append(urljoin(final,tag[a]))
+              except Exception as e: result['attempts'].append({'url':page,'error':str(e)})
+              for url in list(dict.fromkeys(urls))[:10]:
+                  try:
+                      data,final=fetch(url)
+                      im=Image.open(io.BytesIO(data)); im.load()
+                      if min(im.size)<300 or max(im.size)<600: raise ValueError('dimensions below candidate floor')
+                      ext={'JPEG':'jpg','PNG':'png','WEBP':'webp'}.get(im.format)
+                      if not ext: raise ValueError('unsupported actual image format')
+                      name=ident+'.'+ext
+                      (root/name).write_bytes(data)
+                      result.update({'file':name,'source_url':url,'final_url':final,'sha256':hashlib.sha256(data).hexdigest(),'size':im.size,'format':im.format})
+                      break
+                  except Exception as e: result['attempts'].append({'url':url,'error':str(e)})
+              return result
+          with cf.ThreadPoolExecutor(max_workers=7) as e: report=list(e.map(work,rows))
+          (root/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          sheet=Image.new('RGB',(1000,((len(report)+3)//4)*210),'white');draw=ImageDraw.Draw(sheet)
+          for i,row in enumerate(report):
+              x,y=(i%4)*250,(i//4)*210
+              if 'file' in row:
+                  im=Image.open(root/row['file']).convert('RGB'); im.thumbnail((242,180));sheet.paste(im,(x,y))
+              draw.text((x+3,y+182),row['id']+('' if 'file' in row else ' / MISSING'),fill='black')
+          sheet.save(root/'contact.jpg')
+          import base64
+          for row in report:
+              print('DETAIL '+json.dumps({k:v for k,v in row.items() if k!='attempts'}))
+          print('SHEET '+base64.b64encode((root/'contact.jpg').read_bytes()).decode())
+          
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ec19-photo-recovery
+          path: photo-evidence/
+          retention-days: 30
