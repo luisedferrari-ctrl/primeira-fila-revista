@@ -467,6 +467,26 @@ def validate_social_service(post):
     return True
 
 
+def canonical_host(host):
+    return (host or '').casefold().rstrip('.').removeprefix('www.')
+
+
+def official_link_matches(label, urls):
+    # Visual service labels historically permit a bare domain or domain/path.
+    # Do not accept substring matches, sibling subdomains, or arbitrary embedded URLs.
+    value = str(label or '').strip()
+    value = re.sub(r'^(?:SITE OFICIAL|SITE|FONTE|INGRESSOS|LINK OFICIAL|LINK)\s*:\s*', '', value, flags=re.I)
+    try:
+        parsed = urlsplit(value if '://' in value else 'https://' + value)
+        if parsed.scheme != 'https' or parsed.username or parsed.password or parsed.port not in (None, 443):
+            return False
+        if not parsed.hostname or not re.fullmatch(r'[a-zA-Z0-9.-]+', parsed.hostname) or re.search(r'\s|\\', value):
+            return False
+        return canonical_host(parsed.hostname) in {canonical_host(urlsplit(u).hostname) for u in urls}
+    except (ValueError, TypeError):
+        return False
+
+
 def validate(post):
     if not (post.get('approved') is True and post.get('eligibleForScheduling') is True):
         return False
@@ -542,8 +562,7 @@ def validate(post):
                         raise ValueError('Radar image must show unannounced dates and tickets: ' + post['id'])
             if not str(slide.get('link_label') or '').strip():
                 raise ValueError('Visible OFFICIAL SITE domain is mandatory on every NEW slide: ' + post['id'])
-            valid_hosts = {urlsplit(x.get('official_url') or x.get('source_url')).hostname.casefold() for x in post['service_items']}
-            if not any(host in str(slide['link_label']).casefold() for host in valid_hosts):
+            if not official_link_matches(slide['link_label'], [x.get('official_url') or x.get('source_url') for x in post['service_items']]):
                 raise ValueError('Official link label does not match verified source: ' + post['id'])
             if idx == len(slides) and not re.search(r'\bsiga\s+@entressala_', str(slide.get('cta_label') or ''), flags=re.IGNORECASE):
                 raise ValueError('Last new slide must include readable follow CTA: ' + post['id'])

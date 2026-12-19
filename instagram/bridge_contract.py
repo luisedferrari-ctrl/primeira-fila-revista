@@ -6,7 +6,7 @@ import hashlib, json, re
 from datetime import datetime
 from pathlib import Path
 from social_qa import PUBLIC_PHOTOS_FROM
-from editorial_origin import validate_origin_shape, validate_origin_membership
+from editorial_origin import validate_origin_shape, validate_origin_membership, active_editions, inventory_key
 
 EFFECTIVE = "2026-12-08"
 SLOTS = ("09", "10", "11")
@@ -29,6 +29,9 @@ def https(value):
 
 def inventory(root, edition):
     """Exact published universe; excluded origin entries still require a reason."""
+    if "editions" in edition:
+        return {inventory_key(edition, e["id"], *key.split(":", 1)): value
+                for e in active_editions(edition) for key, value in inventory(root, e).items()}
     day = edition["date"]
     folder = Path(root) / "edicoes" / day
     data = json.loads((folder/"dados"/("edicao-"+day+".json")).read_text(encoding="utf-8"))
@@ -94,9 +97,12 @@ def validate_final(r, start, day, slot, edition, items, candidate=None):
         require(r.get("stage") in STAGES and detail(r.get("reason")),"concrete access/timeout blocker required")
         require(candidate is None and not r.get("candidate_id"),"access blocker cannot claim success")
         return status
-    require(r.get("edition_id")==edition["id"],"wrong latest edition")
+    require(r.get("edition_id") in {e["id"] for e in active_editions(edition)}, "wrong latest edition")
+    if "editions" in edition:
+        require(r.get("edition_ids")==[e["id"] for e in active_editions(edition)],"wrong active edition inventory")
     require(set(keys)==set(items),"complete published inventory required")
     selected=[]
+    priorities={}
     for row in rows:
         key=row["key"]; info=items[key]; decision=row.get("decision")
         require(decision in DECISIONS and detail(row.get("reason")), "specific evaluation required: "+key)
@@ -104,6 +110,12 @@ def validate_final(r, start, day, slot, edition, items, candidate=None):
         require(isinstance(sources,list) and bool(sources) and all(https(u) for u in sources),"source evidence missing: "+key)
         if info["source"] and https(info["source"]):
             require(info["source"] in sources,"canonical factual source missing: "+key)
+        if day >= "2026-12-20":
+            priority=row.get("editorial_priority")
+            require(priority in {"MAJOR_SHOW","OTHER"}, "editorial priority missing: "+key)
+            if priority=="MAJOR_SHOW":
+                require(detail(row.get("priority_evidence")), "major show scale evidence missing: "+key)
+            priorities[key]=priority
         if decision=="SELECTED":
             require(info["eligible"],"ineligible selected origin")
             selected.append(key)
@@ -123,9 +135,12 @@ def validate_final(r, start, day, slot, edition, items, candidate=None):
         require(not selected and candidate is None and not r.get("candidate_id"),"blocked receipt cannot claim candidate")
         return status
     require(len(selected)==1 and isinstance(candidate,dict),"exactly one selected candidate")
+    if priorities and priorities[selected[0]]!="MAJOR_SHOW":
+        require(not any(r["decision"]=="ALTERNATIVE" and priorities[r["key"]]=="MAJOR_SHOW" for r in rows),
+                "major show alternative must be tried before other cultural content")
     validate_origin_membership(candidate,edition)
     kind,sid=validate_origin_shape(candidate)
-    require(selected[0]==kind+":"+sid and candidate.get("id")==r.get("candidate_id") and candidate.get("publish_local_date")==day,"selected item/ID/date differs from queue")
+    require(r.get("edition_id")==candidate.get("source_edition_id") and selected[0]==inventory_key(edition,candidate["source_edition_id"],kind,sid) and candidate.get("id")==r.get("candidate_id") and candidate.get("publish_local_date")==day,"selected item/ID/date differs from queue")
     require(candidate.get("approved") is True and candidate.get("eligibleForScheduling") is True,"candidate not eligible")
     # Compare the entire candidate except the subsequent legitimate QA review.
     snapshot=r.get("candidate_snapshot")
@@ -164,6 +179,45 @@ def photo_revision(candidate, previous, final, day):
         return [(image_source_url(s),{k:v for k,v in (s.get('photo_check') or {}).items() if k!='run_id'})
                 for s in p['slides']]
     require(fingerprint(prior)!=fingerprint(candidate), "photo correction did not change file or proof")
+
+
+def technical_revision(candidate, previous, final, day, root):
+    fix=final.get("supersedes")
+    code=fix.get("code") if isinstance(fix,dict) else None
+    if code=="PHOTO_TECHNICAL":
+        photo_revision(candidate,previous,final,day)
+        return
+    require(day >= "2026-12-20" and previous and code in {"VALIDATION_TECHNICAL","UNRENDERED_ALTERNATIVE"},
+            "unsupported technical correction")
+    old_path,old=previous
+    prior=old["candidate_snapshot"]
+    require(fix.get("final_blob")==git_blob(old_path) and
+            re.fullmatch(r"[1-9][0-9]{5,19}",str(fix.get("failed_run_id",""))) and
+            detail(fix.get("finding")), "invalid technical correction evidence")
+    require(old["attempt_id"]!=final["attempt_id"] and old["slot"]<final["slot"] and
+            datetime.fromisoformat(final["at"])>datetime.fromisoformat(old["at"]), "technical correction order")
+    base=Path(root).parent
+    if code=="UNRENDERED_ALTERNATIVE":
+        require(prior["id"]!=candidate["id"] and
+                (prior["source_edition_id"],validate_origin_shape(prior)) !=
+                (candidate["source_edition_id"],validate_origin_shape(candidate)), "alternative must be a different subject and ID")
+        require(not (base/"assets"/prior["id"]).exists(), "previous candidate already rendered")
+        feed=base/"fila-publicavel.json"
+        if feed.exists():
+            require(not any(p.get("id")==prior["id"] for p in json.loads(feed.read_text())["posts"]), "previous candidate already packaged")
+        hist=base/"image-history.json"
+        if hist.exists():
+            require(not any(v.get("post_id")==prior["id"] for v in json.loads(hist.read_text())["used_sources"].values()), "previous candidate already reserved")
+        return
+    require(prior["id"]==candidate["id"], "technical validation changed ID")
+    require({k:v for k,v in prior.items() if k!="slides"}==
+            {k:v for k,v in candidate.items() if k!="slides"}, "technical validation changed editorial fields")
+    fields={"link_label","title","eyebrow","subtitle","cta_label","venue_label","ticket_label","date_label","city","subject_label","news_deck"}
+    require(len(prior["slides"])==len(candidate["slides"]), "technical validation changed slides")
+    for a,b in zip(prior["slides"],candidate["slides"]):
+        require({k:v for k,v in a.items() if k not in fields}=={k:v for k,v in b.items() if k not in fields},
+                "technical validation changed photo or subject")
+    require(prior!=candidate,"technical validation correction changed nothing")
 
 
 def check_current_media(root, candidate, day):
@@ -208,7 +262,7 @@ def require_ready(root, source_root, edition, manifest, day):
             snapshot = final.get("candidate_snapshot")
             validate_final(final,start,day,slot,edition,items,snapshot)
             if "supersedes" in final:
-                photo_revision(snapshot,previous,final,day)
+                technical_revision(snapshot,previous,final,day,root)
                 revised=True
                 passed=[]
             elif previous:

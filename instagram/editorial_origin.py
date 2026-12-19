@@ -138,8 +138,18 @@ def validate_origin_shape(post):
     raise ValueError('Source edition article URL missing or mismatched')
 
 
+def active_editions(edition):
+    return edition.get('editions', [edition])
+
+
+def inventory_key(edition, edition_id, kind, sid):
+    key = kind + ':' + sid
+    return edition_id + ':' + key if 'editions' in edition else key
+
+
 def validate_origin_membership(post, edition):
-    if post.get('source_edition_id') != edition['id']:
+    edition = next((e for e in active_editions(edition) if post.get('source_edition_id') == e['id']), None)
+    if edition is None:
         raise ValueError('Candidate does not use latest published edition in main')
     kind, sid = validate_origin_shape(post)
     if kind == 'article':

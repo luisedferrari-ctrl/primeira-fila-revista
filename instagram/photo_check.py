@@ -51,6 +51,11 @@ def verify(slide, pic):
 
 
 def catalog(root, ed):
+    if 'editions' in ed:
+        for edition in ed['editions']:
+            for entry in catalog(root, edition):
+                yield dict(entry, key=edition['id']+':'+entry['key'])
+        return
     folder = root/'edicoes'/ed['date']
     for kind, file, field in [('article','editorial_gate.json','units'),
                                ('highlight','visual_gate.json','highlights')]:

@@ -8,6 +8,9 @@ from zoneinfo import ZoneInfo
 from editorial_origin import SITE, verified_permalinks, validate_origin_membership
 
 
+DUAL_SOURCE_FROM = "2026-12-20"
+
+
 def latest_edition(root, today):
     editions = []
     for path in pathlib.Path(root).glob('edicoes/????-??-??/dados/edicao-*.json'):
@@ -16,6 +19,17 @@ def latest_edition(root, today):
         date.fromisoformat(day)
         if data.get('status') != 'PUBLISHED' or day > today:
             continue
+        # Daily source pool is frozen at the start of the earliest accepted
+        # morning slot; an afternoon edition must not invalidate morning QA.
+        if today >= DUAL_SOURCE_FROM and day == today:
+            verified = data.get('publishedVerifiedAt')
+            if verified:
+                stamp = datetime.fromisoformat(verified.replace('Z', '+00:00'))
+                local = ZoneInfo('America/Sao_Paulo')
+                if stamp.tzinfo is None:
+                    stamp = stamp.replace(tzinfo=local)
+                if stamp.astimezone(local) > datetime.fromisoformat(today+'T08:45:00-03:00'):
+                    continue
         if data.get('id') != 'EC-' + day or data.get('date') != day:
             raise ValueError('Published edition has inconsistent identity: ' + str(path))
         if data.get('publicUrl') != SITE + '/edicoes/' + day + '/':
@@ -28,12 +42,25 @@ def latest_edition(root, today):
         if not articles:
             raise ValueError('Published edition has no articles: ' + day)
         highlights, excluded = verified_permalinks(path.parents[1], data, require_home_links=day >= '2026-12-10')
-        editions.append({'id': data['id'], 'date': day, 'url': data['publicUrl'],
+        # A standalone summer issue must not displace the weekly magazine.
+        # Mixed weekly editions have at least one non-summer editorial item.
+        rows = [r for k in ('features', 'news', 'highlights') for r in data.get(k, [])
+                if r.get('editorialStatus', 'PUBLISHED') == 'PUBLISHED']
+        summer = data.get('editionKind') == 'SUMMER' or bool(rows and all(r.get('verao') is True for r in rows))
+        editions.append({'summer_only': summer, 'id': data['id'], 'date': day, 'url': data['publicUrl'],
                          'publication_evidence': data['publicationEvidence'], 'articles': articles,
                          'highlights': highlights, 'excluded_highlights': excluded})
     if not editions:
         raise ValueError('NO_PUBLISHED_EDITION_IN_MAIN: source unavailable or no eligible edition; never infer from Instagram queue')
-    return max(editions, key=lambda item: item['date'])
+    latest = max(editions, key=lambda item: item['date'])
+    if today < DUAL_SOURCE_FROM:
+        return latest
+    regular = max((e for e in editions if not e['summer_only']), key=lambda e: e['date'], default=None)
+    summer = max((e for e in editions if e['summer_only']), key=lambda e: e['date'], default=None)
+    active = sorted([e for e in (regular, summer) if e], key=lambda e: e['date'], reverse=True)
+    if len(active) == 1:
+        return active[0]
+    return dict(latest, editions=active)
 
 
 def inspect_queue(manifest, edition, today):
