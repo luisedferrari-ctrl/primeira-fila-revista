@@ -1,0 +1,45 @@
+name: Segunda ao Sol - prévia isolada
+on:
+  push:
+    branches: [entressala-segunda-ao-sol]
+    paths: ['controle/sol/**', '.github/workflows/sol-qa.yml']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node controle/sol/test.js
+      - run: pip install playwright==1.51.0 pillow && python -m playwright install --with-deps chromium
+      - name: Conferir HTML em celular e computador
+        run: |
+          python - <<'PY'
+          import io,base64,json
+          from pathlib import Path
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+          data=json.loads(Path('controle/sol/estreia.json').read_text())
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              for width in [390,1440]:
+                  page=browser.new_page(viewport={'width':width,'height':844})
+                  page.goto('file:///tmp/sol-preview.html')
+                  imgs=page.evaluate('[...document.images].map(i=>[i.src,i.naturalWidth,i.naturalHeight])')
+                  print('PHOTOS',imgs)
+                  assert len(imgs)==3 and all(w>0 and h>0 for _,w,h in imgs)
+                  hrefs=page.evaluate('[...document.links].map(i=>i.href)')
+                  assert all(i['url'] in hrefs for i in data['items']) and data['base'] in hrefs
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  pic=Image.open(io.BytesIO(page.screenshot(full_page=True))).convert('RGB')
+                  if width>700:pic=pic.crop((400,0,1040,pic.height))
+                  pic.thumbnail((360,1200))
+                  out=io.BytesIO()
+                  pic.save(out,'JPEG',quality=80)
+                  print('PREVIEW',width,base64.b64encode(out.getvalue()).decode())
+                  page.close()
+              browser.close()
+          PY

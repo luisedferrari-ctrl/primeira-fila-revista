@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-21",
+  "base": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/#verao",
+  "intro": "Quarta tem circo ao ar livre em Arroio do Sal. Em Porto Alegre, os últimos dias de luzes no Harmonia. E já dá para escolher entre dois fins de semana de janeiro em Atlântida.",
+  "items": [
+    {
+      "title": "Uma caravana de circo à beira-mar",
+      "label": "ARROIO DO SAL  /  QUARTA, 23 DE DEZEMBRO",
+      "date": "2026-12-23",
+      "venue": "Av. Assis Brasil, em frente à Praça do Mar",
+      "time": "21h",
+      "price": "Grátis",
+      "copy": "Em Um Sonho de Natal, a companhia Caravana da Ilusão transforma o veículo em palco. A peça reúne acrobacias e cenas circenses para todas as idades. Para encontrar a frente do palco, procure o lado da avenida voltado para a serra.",
+      "url": "https://arroiodosal.rs.gov.br/2026/11/24/espetaculo-um-sonho-de-natal-abrira-programacao-de-fim-de-ano-em-arroio-do-sal/",
+      "photo": "https://arroiodosal.rs.gov.br/wp-content/uploads/photo-gallery/Um-Sonho-de-Natal-Divulgacao-3.jpeg",
+      "caption": "Um Sonho de Natal · Divulgação via Prefeitura de Arroio do Sal",
+      "origin": "https://arroiodosal.rs.gov.br/2026/11/24/espetaculo-um-sonho-de-natal-abrira-programacao-de-fim-de-ano-em-arroio-do-sal/"
+    },
+    {
+      "title": "As últimas noites do Harmonia",
+      "label": "PORTO ALEGRE  /  SEGUNDA A QUARTA",
+      "date": "2026-12-21",
+      "end": "2026-12-23",
+      "venue": "Parque Harmonia, Área Encantos de Natal",
+      "time": "Luzes às 19h30 e música às 20h15",
+      "price": "Área gratuita",
+      "copy": "A visita ao Papai Noel começa às 18h. Depois vêm as luzes e a música. A Vila da Harmonia tem ingresso separado e, na segunda, não há apresentação de Meu Pedido de Natal.",
+      "url": "https://prefeitura.poa.br/smdete/noticias/ultimos-dias-do-porto-alegre-encantada-terao-sessao-extra-de-espetaculo-natalino"
+    },
+    {
+      "title": "Um lugar na areia para o Paleta",
+      "label": "ATLÂNTIDA  /  PARA RESERVAR",
+      "date": "2027-01-23",
+      "venue": "Beira-mar de Atlântida, entre a Av. Atlântida e a Rua Rio Divisa, Xangri-lá",
+      "time": "10h",
+      "price": "Visita gratuita com cadastro",
+      "copy": "Para caminhar entre as tendas e ver os shows, basta guardar o QR de visitante. A comida é paga à parte. O camarote e a inscrição dos trios de assadores têm ingressos próprios.",
+      "url": "https://paletaatlantida.com.br/xangri-la-2027",
+      "photo": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/assets/paleta.jpg",
+      "origin": "https://paletaatlantida.com.br/xangri-la-2027",
+      "caption": "Arquivo · Paleta Atlântida"
+    },
+    {
+      "title": "Dois dias de Planeta",
+      "label": "ATLÂNTIDA  /  INGRESSOS",
+      "date": "2027-01-29",
+      "end": "2027-01-30",
+      "time": "Portões às 16h",
+      "price": "A partir de R$ 365",
+      "venue": "SABA, sede campestre, Xangri-lá",
+      "copy": "Anitta e Jorge & Mateus estão na sexta. No sábado, João Gomes, Jota.pê e Mestrinho levam o Dominguinho ao festival. Consulte o preço do dia e do setor antes de fechar a compra.",
+      "url": "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",
+      "photo": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/assets/planeta.webp",
+      "origin": "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/10/planeta-atlantida-anuncia-datas-para-edicao-de-2027-cmviignzk014n014wa5n4ppqh.html",
+      "caption": "Arquivo · Nani ArtClub / Divulgação",
+      "extra": "https://atl.clicrbs.com.br/musica/noticias/noticia/2026/12/planeta-atlantida-divulga-atracoes-por-dia-para-edicao-de-2027-cmxiyckrj01lx016i4jsdxep6.html"
+    }
+  ]
+}
