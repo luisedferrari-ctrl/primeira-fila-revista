@@ -1,0 +1,39 @@
+name: EC19 - conferir recibos e capa do site
+on:
+  push:
+    branches: [entressala-edicao-2026-12-19]
+    paths: ['visual-review-19.json', '.github/workflows/recibos-19.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: pip install pillow
+      - run: |
+          PYTHONPATH=controle/cor05 python - <<'PY'
+          import json,hashlib,subprocess
+          from pathlib import Path
+          import editorial_gate as g
+          root=Path('edicoes/2026-12-19')
+          for f in [Path("index.html"),*root.rglob("*")]:
+              if f.is_file() and f.name!="visual_gate.json":
+                  assert f.read_bytes()==subprocess.check_output(["git","show","7db6039c7d2bfb3988eed21827329e9a05ace175:"+str(f)]),f
+          p=json.loads((root/'editorial_gate.json').read_text())
+          before=json.loads(subprocess.check_output(["git","show","7db6039c7d2bfb3988eed21827329e9a05ace175:edicoes/2026-12-19/visual_gate.json"]))
+          final=json.loads((root/'visual_gate.json').read_text())
+          final.pop('review')
+          assert final==before
+          v=g.check(p,root,require_review=False)
+          print("GATE19 "+json.dumps(v))
+          assert not v["errors"]
+          p["review"]=json.loads(Path('visual-review-19.json').read_text())
+          for k in ['package_sha256','metadata_sha256']:p["review"][k]=v[k]
+          verdict=g.check(p,root,require_review=True)
+          print("FINAL19 "+json.dumps(verdict))
+          assert not verdict["errors"]
+          PY

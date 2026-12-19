@@ -206,5 +206,29 @@
     "planeta": true,
     "torres": true,
     "mazah": true
+  },
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT • revisão editorial da edição especial",
+    "checked_at": "2026-12-19T17:12:14.839Z",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50515454000",
+    "browser_commit": "7db6039c7d2bfb3988eed21827329e9a05ace175",
+    "mobile_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50515454000/artifacts/17320807452",
+    "desktop_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50515454000/artifacts/17320807452",
+    "email_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/50515453939/artifacts/17320791430",
+    "package_sha256": "5978efaab2b70fb99bdd32325692ecdbdd8eb04f3dba448fed9172e04ea781d6",
+    "metadata_sha256": "ecfc4cad5d741b721a7e3f893f4309d83ca42991ce7fc61856cdf4dc9e550f3d",
+    "email_sha256": "db672397250dc11a6a7554249360965d3291d9208c820ac8ab3e9a3d70d4bb55",
+    "findings": {
+      "cover": "O Paleta abre a edição com vista real da orla, foto identificada como arquivo e serviço separado da imagem. O QR de visitante fica claro.",
+      "density_rhythm": "Treze imagens distintas entre cinco reportagens e oito destaques. O sumário de verão denso intercala a abertura e o mosaico fotográfico.",
+      "hierarchy": "O título da capa predomina sobre o serviço e as duas chamadas secundárias. Os programas de família aparecem junto aos demais.",
+      "image_quality": "Os originais foram inspecionados em pranchas. A cena da Turma do Pagode é escura, mas mostra o palco real e está identificada como arquivo.",
+      "mobile": "A primeira parte da captura 390-0 e as aberturas das 13 internas mostram textos dentro da coluna e serviço separado. O índice do Verão exige rolagem.",
+      "desktop": "Em 1440-0, capa dividida e fotos inteiras. O mosaico retém espaços no fim das linhas incompletas, sem prejudicar os textos ou links.",
+      "email": "Nas capturas 390 e 1440, quatro fotografias distintas, botão da edição e link do caderno, sem transbordamento na validação.",
+      "template_fidelity": "A conferência das pranchas A01 em 390 e 1440 preserva a hierarquia COR10 com sua tipografia e o vermelho e verde da revista. Na variante sazonal, marinho e turquesa distinguem o Verão. Inspeção em escala reduzida, com verificações de overflow e imagens no navegador."
+    }
   }
 }
