@@ -1,0 +1,75 @@
+name: ENTRESSALA EC19 - transferir originais revisados (leitura)
+on:
+  push:
+    branches: [entressala-edicao-2026-12-19]
+    paths: ['.github/workflows/entressala-recovery-transfer-20261219a.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  original:
+    name: original-${{ matrix.id }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - id: pal-0
+            file: pal-0.jpg
+            run: 50514587352
+            sha: 0ff702bba96e03060cc7df70810989b043de934b988cd1400e8c1191d0f01e6b
+          - id: pop-2
+            file: pop-2.webp
+            run: 50514587352
+            sha: 4f5861fc5e1155c1e7f136f75c01281234df168f0025a5906e39b5c6964f9545
+          - id: tm-0
+            file: tm-0.webp
+            run: 50514587352
+            sha: 4c6f0e680cd443c0f9cceb92cc432e9506e1ae9f6d82517ff764f3fbb52d46bf
+          - id: arr-1
+            file: arr-1.webp
+            run: 50514587352
+            sha: a48062c6f29cbea918d36edf5ada405fb2e88a02e9df525fed93177d7b93be5c
+          - id: dub-1
+            file: dub-1.jpg
+            run: 50514587352
+            sha: e26a1850b03cdfca6631cca31867b68448782242d6ace33edb3e494dc71e4a23
+          - id: plaf-4
+            file: plaf-4.webp
+            run: 50514587352
+            sha: 9e8448652ecfa2cff04b8bdc3d760af0827a40305eacea2a33114dff84cd92cc
+          - id: pipa2-0
+            file: pipa2-0.jpg
+            run: 50514587352
+            sha: e3490a2e5fbbf2cdb44ab4fa0c1787e22b0329c5e11c795f1bd914e011851978
+          - id: tram-4
+            file: tram-4.webp
+            run: 50514587352
+            sha: df996c328e3d898d6533a30d476e5ddb46f6a3c5956c70acd4cb39e3cd189d13
+          - id: bal-0
+            file: bal-0.webp
+            run: 50514587352
+            sha: dc148745f2950d25cb2df42c4c24f34f191c819887c2af6b14deb912cab4c972
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ec19-photo-recovery
+          path: photos
+          run-id: ${{ matrix.run }}
+          github-token: ${{ github.token }}
+      - name: Export checked public original for authorized Git blob creation
+        env:
+          FILE: ${{ matrix.file }}
+          SHA: ${{ matrix.sha }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,os,pathlib
+          b=(pathlib.Path('photos')/os.environ['FILE']).read_bytes()
+          assert hashlib.sha256(b).hexdigest()==os.environ['SHA']
+          s=base64.b64encode(b).decode()
+          print('EC19_ORIGINAL_BEGIN '+os.environ['FILE']+' '+os.environ['SHA'])
+          for i in range(0,len(s),2048):
+              print('EC19_B64 '+s[i:i+2048])
+          print('EC19_ORIGINAL_END '+str(len(b)))
+          PY
