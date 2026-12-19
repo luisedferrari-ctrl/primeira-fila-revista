@@ -10,6 +10,25 @@ from entressala_site_smoke import (
     TEMPLATE, Target, latest_edition, targets_for, validate
 )
 
+class SummerRelease(unittest.TestCase):
+    def test_variant(self):
+        from entressala_site_smoke import edition_markers
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            v=root/"visual_gate.json"
+            v.write_text('{"template_version":"entressala-editorial-template-v1"}')
+            self.assertEqual(edition_markers(root,"2027-01-14")[0], TEMPLATE)
+            v.write_text('{"template_version":"entressala-editorial-template-v1","template_variant":"entressala-editorial-template-v1.1-verao"}')
+            for day in ("2026-12-19","2027-01-21","2027-03-20"):
+                marker,required=edition_markers(root,day)
+                self.assertIn("v1.1-verao",marker)
+                self.assertIn('id="verao"',required)
+                self.assertIn('data-entressala-cover',required)
+            self.assertEqual(edition_markers(root,"2027-03-21")[0],TEMPLATE)
+            v.write_text('{"template_variant":"other"}')
+            with self.assertRaises(ValueError):
+                edition_markers(root,"2027-01-21")
+
 class SmokeContract(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

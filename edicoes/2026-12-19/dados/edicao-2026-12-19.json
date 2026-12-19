@@ -1,0 +1,732 @@
+{
+  "brand": "ENTRESSALA",
+  "id": "EC-2026-12-19",
+  "editionId": "EC-2026-12-19",
+  "date": "2026-12-19",
+  "title": "Verão no Litoral Norte gaúcho",
+  "status": "PUBLISHED",
+  "checkedAt": "2026-12-19",
+  "features": [
+    {
+      "id": "paleta",
+      "title": "Paleta Atlântida • 10 anos",
+      "category": "Capa · Gastronomia",
+      "headline": "A praia vira mesa",
+      "deck": "Em Atlântida, o churrasco de janeiro faz dez anos. Há três maneiras de participar, da visita gratuita à disputa pela melhor paleta de cordeiro.",
+      "date": "23/01/2027",
+      "time": "A partir das 10h",
+      "city": "Xangri-lá",
+      "venue": "Beira-mar de Atlântida, entre a Av. Atlântida e a Rua Rio Divisa",
+      "service": "Visita gratuita com cadastro e QR. Camarote e trios pagos. Livre, menores de 18 anos com pais ou responsável legal.",
+      "source": "https://paletaatlantida.com.br/xangri-la-2027",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://paletaatlantida.com.br/xangri-la-2027",
+        "https://litoralmania.com.br/maior-churrasco-mundo-paleta-atlantida-2027/",
+        "https://www.terra.com.br/noticias/brasil/paleta-atlantida-anuncia-edicao-de-10-anos-com-novas-atracoes-e-parceria-com-a-opus%2Cba3cbbb7444c0e0bb8f2bd8602fbded5pjknf3vy.html"
+      ],
+      "visualNote": "Arquivo do Paleta Atlântida. Tendas e público à beira-mar.",
+      "image": {
+        "file": "assets/paleta.jpg",
+        "sourceUrl": "https://paletaatlantida.com.br/site/img/og.jpg",
+        "sourceKey": "https://paletaatlantida.com.br/site/img/og.jpg",
+        "sourceSha256": "0ff702bba96e03060cc7df70810989b043de934b988cd1400e8c1191d0f01e6b",
+        "finalSha256": "0ff702bba96e03060cc7df70810989b043de934b988cd1400e8c1191d0f01e6b",
+        "credit": null,
+        "sourcePageUrl": "https://paletaatlantida.com.br/xangri-la-2027",
+        "archive": true,
+        "caption": "Arquivo do Paleta Atlântida. Tendas e público à beira-mar."
+      },
+      "body": [
+        "Quem olha a praia de cima vê uma segunda linha de arrebentação. São as tendas brancas enfileiradas na areia, cada uma com sua turma e seu jeito de cuidar do fogo. É nessa faixa entre a Avenida Atlântida e a Rua Rio Divisa que o Paleta volta ao lugar onde começou, no sábado de 23 de janeiro.",
+        "A pergunta decisiva é simples. Tu queres acompanhar a disputa, assar ou sentar para comer? O ingresso de visitante, gratuito após cadastro, permite circular, assistir aos shows e conhecer a competição. Vale salvar o QR antes de ir. Para almoçar por ali, há venda de comida à parte. A inscrição de visitante, sozinha, não inclui o churrasco.",
+        "Na competição, a unidade de medida é o trio. O grupo leva sua interpretação da paleta de cordeiro para a churrasqueira. Na modalidade Trio de Assador, a organização prevê carvão, facas e aventais. Ao comparar o preço com o das outras modalidades, lembra que o valor anunciado nessa categoria corresponde aos três participantes.",
+        "Para quem vem pela cozinha dos convidados, a janela é bem mais curta que o dia de praia. O serviço do camarote vai do meio-dia às 16h e o consumo fica restrito a essa área. Dá para chegar às dez, caminhar junto às tendas enquanto o fogo se firma e só depois procurar a mesa.",
+        "Se a ideia é reunir uma turma de idades diferentes, a visita livre é a opção mais flexível. Combinem um ponto de encontro junto a um dos acessos e confiram na página do evento os lotes disponíveis. A lista de shows pode esperar. A maneira de passar o dia, essa vale decidir agora."
+      ],
+      "relativeUrl": "materias/paleta/",
+      "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/paleta/"
+    },
+    {
+      "id": "planeta",
+      "title": "Planeta Atlântida 2027",
+      "category": "Festival · Atlântida",
+      "headline": "Uma sexta para Anitta, um sábado para Dominguinho",
+      "deck": "A programação por dia já permite escolher a noite. No mesmo palco de verão cabem o pop, a sanfona e o pagode.",
+      "date": "29 e 30/01/2027",
+      "time": "Horários dos shows a confirmar",
+      "city": "Xangri-lá",
+      "venue": "Sede campestre da SABA, Av. Interbalneários, 413, Atlântida",
+      "service": "Ingressos por setor e lote no site do festival. Classificação sujeita a autorização judicial. Sem estacionamento próprio.",
+      "source": "https://planetaatlantida.com.br/informacoes",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://planetaatlantida.com.br/informacoes",
+        "https://atl.clicrbs.com.br/musica/noticias/noticia/2026/12/planeta-atlantida-divulga-atracoes-por-dia-para-edicao-de-2027-cmxiyckrj01lx016i4jsdxep6.html",
+        "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/10/planeta-atlantida-anuncia-datas-para-edicao-de-2027-cmviignzk014n014wa5n4ppqh.html"
+      ],
+      "visualNote": "Arquivo do Planeta Atlântida. Vista noturna do palco e da plateia.",
+      "image": {
+        "file": "assets/planeta.webp",
+        "sourceUrl": "https://www.rbsdirect.com.br/filestore/7/0/6/9/0/2/6_6fdc26a17ed5863/6209607_1090f6b68f1ca06.jpg?format=webp&w=1280",
+        "sourceKey": "https://www.rbsdirect.com.br/filestore/7/0/6/9/0/2/6_6fdc26a17ed5863/6209607_1090f6b68f1ca06.jpg?format=webp&w=1280",
+        "sourceSha256": "4f5861fc5e1155c1e7f136f75c01281234df168f0025a5906e39b5c6964f9545",
+        "finalSha256": "4f5861fc5e1155c1e7f136f75c01281234df168f0025a5906e39b5c6964f9545",
+        "credit": "Nani ArtClub / Divulgação",
+        "sourcePageUrl": "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/10/planeta-atlantida-anuncia-datas-para-edicao-de-2027-cmviignzk014n014wa5n4ppqh.html",
+        "archive": true,
+        "caption": "Arquivo do Planeta Atlântida. Vista noturna do palco e da plateia."
+      },
+      "body": [
+        "Quem tem uma noite só para o Planeta já pode escolher sem apostar no escuro. A divisão por dia saiu em dezembro e desenha dois caminhos bem diferentes para entrar na sede campestre da SABA.",
+        "Na sexta, dia 29, Anitta e Jorge & Mateus são os nomes de maior alcance. Mas vale olhar as letras menores. Há o pop de Lagum, o rap de BK e o pagode de Thiaguinho. O Baile Lotadão junta Victor Lou e DJ GBR. Neto Fagundes mantém a ligação do festival com a música do estado.",
+        "No sábado, o encontro que nos faria sair de casa tem três vozes e uma sanfona. João Gomes, Jota.pê e Mestrinho levam o Dominguinho a um público que também vai ver Luan Santana, Pedro Sampaio e Marina Sena. A combinação de Péricles com Ferrugem é outro bom motivo para escolher o dia 30. E há uma linha mais solar que passa por Armandinho e Gilsons.",
+        "Para decidir entre passe e ingresso diário, primeiro escolhe os dois shows que lamentaria perder. A divisão por data já é pública, mas a ordem da lista não garante a sequência dos palcos. Confere a grade de horários quando sair, sobretudo se a volta depender de carona.",
+        "O acesso usa pulseira eletrônica, empregada também no consumo dentro do festival. A organização indica que não há estacionamento próprio. Para os menores, a informação decisiva será a classificação autorizada pela Justiça. Vale consultá-la novamente antes da compra."
+      ],
+      "relativeUrl": "materias/planeta/",
+      "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/planeta/",
+      "ticketUrl": "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025"
+    },
+    {
+      "id": "torres",
+      "title": "Os Paralamas do Sucesso em Torres",
+      "category": "Réveillon · Torres",
+      "headline": "Uma virada ao som dos Paralamas",
+      "deck": "A banda confirmou a noite de 31 na beira-mar. A Praia Grande dá o cenário a uma escolha que atravessa gerações.",
+      "date": "31/12/2026",
+      "time": "À noite • horário do show a confirmar",
+      "city": "Torres",
+      "venue": "Orla da Praia Grande",
+      "service": "Entrada gratuita. Acompanhe a atualização dos acessos e da grade da noite nos canais da cidade.",
+      "source": "https://www.osparalamas.com.br/evento/torres-rs/",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://www.osparalamas.com.br/evento/torres-rs/",
+        "https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027",
+        "https://www.meromidia.com.br/show-dos-paralamas-do-sucesso-no-reveillon-2027-em-torres"
+      ],
+      "visualNote": "Arquivo da orla de Torres em uma virada anterior.",
+      "image": {
+        "file": "assets/torres.webp",
+        "sourceUrl": "https://passaporte.torres.rs.gov.br/uploads/admin/assistant-cover/2026-10/1792180007747-c396356af208-medium.webp",
+        "sourceKey": "https://passaporte.torres.rs.gov.br/uploads/admin/assistant-cover/2026-10/1792180007747-c396356af208-medium.webp",
+        "sourceSha256": "4c6f0e680cd443c0f9cceb92cc432e9506e1ae9f6d82517ff764f3fbb52d46bf",
+        "finalSha256": "4c6f0e680cd443c0f9cceb92cc432e9506e1ae9f6d82517ff764f3fbb52d46bf",
+        "credit": null,
+        "sourcePageUrl": "https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027",
+        "archive": true,
+        "caption": "Arquivo da orla de Torres em uma virada anterior."
+      },
+      "body": [
+        "Ao escolher entre as praias na última noite do ano, a primeira decisão é musical. Em Capão, ela passa pelo samba paulista. Em Arroio do Sal, por uma reunião de vozes do rock gaúcho. Em Torres, a aposta é num trio cujo repertório viajou do rádio dos anos 1980 às playlists dos filhos de quem estava lá.",
+        "Herbert Vianna, Bi Ribeiro e João Barone construíram uma maneira muito própria de fazer a guitarra conversar com a síncope do reggae e do ska. Basta lembrar a distância entre a urgência de Alagados e o balanço de Uma Brasileira. São referências para entrar no clima, sem antecipar o repertório da noite.",
+        "A agenda dos Paralamas registra show gratuito no dia 31. O portal municipal situa a festa na região da Praia Grande e ainda deixa os horários em aberto. O relógio que aparece na ficha do calendário não deve ser tomado como horário de subida ao palco.",
+        "A melhor maneira de aproveitar Torres nesse dia é resolver a viagem antes do fim da tarde. Quem quiser combinar a Guarita com o show pode reservar duas a três horas para o parque e deixar uma folga para jantar e seguir até a Praia Grande. A foto desta página é de outra virada. O desenho da festa deste ano ainda pode mudar."
+      ],
+      "relativeUrl": "materias/torres/",
+      "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/torres/"
+    },
+    {
+      "id": "mazah",
+      "title": "Mazah e convidados",
+      "category": "Réveillon · Arroio do Sal",
+      "headline": "Três vozes do rock gaúcho na Praça do Mar",
+      "deck": "A Mazah recebe Rafael Malenotti, Carlinhos Carneiro e Fabrício Beck. A noite gratuita começa com a Banda do Posto.",
+      "date": "31/12/2026",
+      "time": "21h • abertura",
+      "city": "Arroio do Sal",
+      "venue": "Praça do Mar, Av. Assis Brasil com a Beira-Mar",
+      "service": "Acesso gratuito. O horário corresponde ao começo da programação. A prefeitura não separou os horários dos convidados.",
+      "source": "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+        "https://litoralnarede.com.br/veja-a-programacao-do-show-da-virada-2027-de-arroio-do-sal/",
+        "https://gauchazh.clicrbs.com.br/pioneiro/cultura-e-lazer/noticia/2026/12/rafael-malenotti-carlinhos-carneiro-fabricio-beck-e-mais-confira-as-atracoes-do-show-da-virada-de-arroio-do-sal-cmxel06dp00de016idlxllli1.html"
+      ],
+      "visualNote": "Banda Mazah, anfitriã do encontro na Praça do Mar.",
+      "image": {
+        "file": "assets/mazah.webp",
+        "sourceUrl": "https://litoralnarede.com.br/wp-content/uploads/2026/12/Mazah.webp",
+        "sourceKey": "https://litoralnarede.com.br/wp-content/uploads/2026/12/Mazah.webp",
+        "sourceSha256": "a48062c6f29cbea918d36edf5ada405fb2e88a02e9df525fed93177d7b93be5c",
+        "finalSha256": "a48062c6f29cbea918d36edf5ada405fb2e88a02e9df525fed93177d7b93be5c",
+        "credit": "Reprodução / Litoral na Rede",
+        "sourcePageUrl": "https://litoralnarede.com.br/veja-a-programacao-do-show-da-virada-2027-de-arroio-do-sal/",
+        "archive": false,
+        "caption": "Banda Mazah, anfitriã do encontro na Praça do Mar."
+      },
+      "body": [
+        "Este é o show da virada que merece ser descoberto antes de escolher a praia pelo tamanho do palco. Em Arroio do Sal, uma banda de Igrejinha empresta a mesma base a três intérpretes que ajudaram a dar sotaques bem diferentes ao rock feito no Rio Grande do Sul.",
+        "Rafael Malenotti traz a escola de guitarras do Acústicos & Valvulados. Carlinhos Carneiro, do Bidê ou Balde, tem o humor e a teatralidade que fazem um refrão virar cena. Fabrício Beck, da Vera Loca, completa a reunião. O interesse está em ouvir essas vozes dividindo a noite com a Mazah, fora das formações habituais.",
+        "A festa começa com uma atração da casa, a Banda do Posto. Depois vem a Mazah com os convidados. Quem estiver planejando chegar só para um dos cantores deve levar em conta que os horários individuais não foram detalhados.",
+        "A Praça do Mar também oferece um motivo para uma primeira visita antes do Réveillon. Em 23 de dezembro, às nove da noite, a Companhia Caravana da Ilusão apresenta Um Sonho de Natal. As duas noites ocupam o mesmo endereço, na esquina da Assis Brasil com a Beira-Mar."
+      ],
+      "relativeUrl": "materias/mazah/",
+      "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/mazah/"
+    },
+    {
+      "id": "placebo",
+      "title": "Placebo • RE:CREATED",
+      "category": "Vale a viagem · Porto Alegre",
+      "headline": "Outra escuta para o Placebo",
+      "deck": "A turnê de 30 anos chega ao Araújo Vianna no domingo que fecha fevereiro.",
+      "date": "28/02/2027",
+      "time": "20h • abertura às 18h",
+      "city": "Porto Alegre",
+      "venue": "Auditório Araújo Vianna, Av. Osvaldo Aranha, 685",
+      "service": "Valores divulgados a partir de R$ 205 no setor lateral em pé. Livre, até 15 anos com acompanhamento nas condições da casa. Confira taxas e disponibilidade.",
+      "source": "https://araujoviannaoficial.com.br/programacao/placebo/",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/",
+        "https://www.mercuryconcerts.com/placebo/",
+        "https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro",
+        "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/09/placebo-em-porto-alegre-datas-ingressos-e-tudo-que-voce-precisa-saber-cmubec1e80054014xuuuy8njc.html"
+      ],
+      "visualNote": "Placebo em imagem de divulgação da turnê.",
+      "image": {
+        "file": "assets/placebo.webp",
+        "sourceUrl": "https://www.rbsdirect.com.br/filestore/3/4/5/2/9/1/6_d01c1e7f5a88aab/6192543_7d03bd788e26d51.jpg?format=webp&w=1280",
+        "sourceKey": "https://www.rbsdirect.com.br/filestore/3/4/5/2/9/1/6_d01c1e7f5a88aab/6192543_7d03bd788e26d51.jpg?format=webp&w=1280",
+        "sourceSha256": "9e8448652ecfa2cff04b8bdc3d760af0827a40305eacea2a33114dff84cd92cc",
+        "finalSha256": "9e8448652ecfa2cff04b8bdc3d760af0827a40305eacea2a33114dff84cd92cc",
+        "credit": "Divulgação / Atlântida",
+        "sourcePageUrl": "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/09/placebo-em-porto-alegre-datas-ingressos-e-tudo-que-voce-precisa-saber-cmubec1e80054014xuuuy8njc.html",
+        "archive": false,
+        "caption": "Placebo em imagem de divulgação da turnê."
+      },
+      "body": [
+        "Uma ocasião para interromper a temporada na praia e voltar à capital por uma noite. O Placebo escolheu o último domingo de fevereiro para a passagem por Porto Alegre de uma turnê que revisita três décadas de trajetória.",
+        "A voz de Brian Molko e o baixo de Stefan Olsdal são dois bons fios para seguir nessa história. Quem quiser preparar o ouvido pode começar pelo primeiro disco, de 1996, e depois saltar para Without You I’m Nothing. O contraste entre a aspereza das guitarras e a fragilidade da voz ajuda a entender o espaço que a banda ocupou no rock britânico daquele período.",
+        "Na hora da compra, a diferença entre os setores importa. O menor valor anunciado pela casa corresponde a uma lateral em pé. Para assistir sentado, compare as plateias no mapa antes de fechar o pedido. O espetáculo está marcado para as oito da noite e a casa abre duas horas antes.",
+        "Em janeiro, o mesmo auditório recebe dois outros encontros que justificam a estrada. O Golden Era Brasil reúne nomes do rap nacional no dia 21. Uma semana depois, o Summer Reggae põe The Wailers e Pato Banton na mesma noite. Os detalhes estão na agenda desta edição."
+      ],
+      "relativeUrl": "materias/placebo/",
+      "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/placebo/",
+      "ticketUrl": "https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro"
+    }
+  ],
+  "news": [],
+  "highlights": [
+    {
+      "id": "pipa",
+      "title": "Pipa Parade no Ramblas",
+      "category": "Arte · Xangri-lá",
+      "headline": "Do vinhedo ao calçadão",
+      "deck": "Tinas de gelo transformadas por artistas chegam ao Ramblas. A etapa de domingo reúne Mena Kaho, Lidio Carraro e Peterlongo.",
+      "date": "20/12/2026",
+      "time": "19h",
+      "city": "Xangri-lá",
+      "venue": "Ramblas, Atlântida",
+      "service": "Evento gratuito. Bebidas alcoólicas apenas para maiores de 18 anos. Confirme com a organização as condições de degustação.",
+      "source": "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/",
+        "https://gilpimentel.com.br/site/pipa-parade-leva-tinas-e-espumantes-ao-litoral-gaucho/",
+        "https://pipaparade.com.br/locais"
+      ],
+      "visualNote": "Arquivo do projeto Pipa Parade com uma tina pintada.",
+      "image": {
+        "file": "assets/pipa.jpg",
+        "sourceUrl": "https://serraelitoral.com.br/wp-content/uploads/2026/12/Abertura-oficial-da-3a-edicao-do-projeto-Pipa-Parade-Foto-Fernando-Fagundes-DSC07731-1013x675.jpg",
+        "sourceKey": "https://serraelitoral.com.br/wp-content/uploads/2026/12/Abertura-oficial-da-3a-edicao-do-projeto-Pipa-Parade-Foto-Fernando-Fagundes-DSC07731-1013x675.jpg",
+        "sourceSha256": "e3490a2e5fbbf2cdb44ab4fa0c1787e22b0329c5e11c795f1bd914e011851978",
+        "finalSha256": "e3490a2e5fbbf2cdb44ab4fa0c1787e22b0329c5e11c795f1bd914e011851978",
+        "credit": "Fernando Fagundes",
+        "sourcePageUrl": "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/",
+        "archive": true,
+        "caption": "Arquivo do projeto Pipa Parade com uma tina pintada."
+      }
+    },
+    {
+      "id": "capao",
+      "title": "Turma do Pagode no Baronda",
+      "category": "Réveillon · Capão da Canoa",
+      "headline": "O samba paulista chega ao Baronda",
+      "deck": "Para quem quer passar a virada em Capão, o grupo de São Paulo leva o pagode à orla. O Largo do Baronda é o ponto de encontro. O aviso de contratação consta na página 79 do Diário dos Municípios.",
+      "date": "31/12/2026",
+      "time": "À noite • horário a confirmar",
+      "city": "Capão da Canoa",
+      "venue": "Largo do Baronda, beira-mar",
+      "service": "Show gratuito. Confira os acessos e o horário final com a prefeitura antes da saída.",
+      "source": "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
+        "https://litoralnarede.com.br/capao-da-canoa-anuncia-show-nacional-no-reveillon-2027/",
+        "https://jornalrotadomar.com.br/news/2026/10/21/turma-do-pagode-e-atracao-confirmada-no-reveillon-2027-de-capao-da-canoa/",
+        "https://www.correiodopovo.com.br/arteagenda/turma-do-pagode-apresenta-turne-mixturadin-na-kto-arena-1.1650576"
+      ],
+      "visualNote": "Arquivo da Turma do Pagode em apresentação anterior.",
+      "image": {
+        "file": "assets/capao.png",
+        "sourceUrl": "https://www.correiodopovo.com.br/image/contentid/policy:1.1650575:1758376497/turma%20do%20pagode.PNG?a=191%3A100&q=0.6&w=1200&$p$a$q$w=e573902",
+        "sourceKey": "https://www.correiodopovo.com.br/image/contentid/policy:1.1650575:1758376497/turma%20do%20pagode.PNG?a=191%3A100&q=0.6&w=1200&$p$a$q$w=e573902",
+        "sourceSha256": "2f8a56aad8c15059ab120592702888eca6f3a9a369a504ae963877d916698174",
+        "finalSha256": "2f8a56aad8c15059ab120592702888eca6f3a9a369a504ae963877d916698174",
+        "credit": null,
+        "sourcePageUrl": "https://www.correiodopovo.com.br/arteagenda/turma-do-pagode-apresenta-turne-mixturadin-na-kto-arena-1.1650576",
+        "archive": true,
+        "caption": "Arquivo da Turma do Pagode em apresentação anterior."
+      }
+    },
+    {
+      "id": "dubdogz",
+      "title": "Dubdogz no Privilège Sul",
+      "category": "Eletrônica · Xangri-lá",
+      "headline": "Da última hora do ano às nove da manhã",
+      "deck": "Os gêmeos mineiros Marcos e Lucas são a atração anunciada para a virada do Privilège. A festa tem dez horas de duração e três setores.",
+      "date": "31/12/2026 a 01/01/2027",
+      "time": "23h às 9h",
+      "city": "Xangri-lá",
+      "venue": "Privilège Sul",
+      "service": "18 anos. Lotes dinâmicos na Sympla. A festa abre às 23h. Horário do set a confirmar.",
+      "source": "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+        "https://atlantidasc.com.br/dubdogz-conheca-a-historia-do-duo-de-musica-eletronica-mineiro/",
+        "https://thetown.com.br/pt/lineup/dubdogz/"
+      ],
+      "visualNote": "Dubdogz em foto de divulgação.",
+      "image": {
+        "file": "assets/dubdogz.jpg",
+        "sourceUrl": "https://atlantidasc.com.br/wp-content/uploads/2025/07/DUBDOGZ-e-atracao-confirmada-do-festival-da-Radio-Atlantida.jpg",
+        "sourceKey": "https://atlantidasc.com.br/wp-content/uploads/2025/07/DUBDOGZ-e-atracao-confirmada-do-festival-da-Radio-Atlantida.jpg",
+        "sourceSha256": "e26a1850b03cdfca6631cca31867b68448782242d6ace33edb3e494dc71e4a23",
+        "finalSha256": "e26a1850b03cdfca6631cca31867b68448782242d6ace33edb3e494dc71e4a23",
+        "credit": "Reprodução / Atlântida",
+        "sourcePageUrl": "https://atlantidasc.com.br/dubdogz-conheca-a-historia-do-duo-de-musica-eletronica-mineiro/",
+        "archive": false,
+        "caption": "Dubdogz em foto de divulgação."
+      }
+    },
+    {
+      "id": "ttt",
+      "title": "Travessia Torres–Tramandaí",
+      "category": "Esporte · Litoral Norte",
+      "headline": "Uma corrida de 84 quilômetros pela areia",
+      "deck": "A 21ª TTT esgotou as cinco mil vagas. Para ver a prova passar, há duas boas opções além da largada em Torres, a maratona em Curumim e a chegada na Barra de Imbé.",
+      "date": "16/01/2027",
+      "time": "Ultra às 6h • maratona às 7h",
+      "city": "Torres",
+      "venue": "Ponte do Passo de Torres até a Barra de Imbé",
+      "service": "Inscrições esgotadas. Largadas em ondas. Consulte o regulamento antes de escolher o ponto de observação.",
+      "source": "https://www.esportif.com.br/evento/TTT",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://www.esportif.com.br/evento/TTT",
+        "https://travessiatttrs.com.br/edicao-2027",
+        "https://www.trailrunningbrasil.com.br/2026/12/ttt-2027-esgota-inscricoes-antecipadamente-e-vai-reunir-5-mil-atletas/"
+      ],
+      "visualNote": "Arquivo da travessia. Corredores na faixa de areia.",
+      "image": {
+        "file": "assets/ttt.jpg",
+        "sourceUrl": "https://i0.wp.com/www.trailrunningbrasil.com.br/wp-content/uploads/2026/12/travessia-torres-tramandai-ttt.jpg?fit=1200%2C800&ssl=1",
+        "sourceKey": "https://i0.wp.com/www.trailrunningbrasil.com.br/wp-content/uploads/2026/12/travessia-torres-tramandai-ttt.jpg?fit=1200%2C800&ssl=1",
+        "sourceSha256": "c275d054e196c8eccfb14904e53feaced6d394a65fd6d387d6fcb491e9e0b07d",
+        "finalSha256": "c275d054e196c8eccfb14904e53feaced6d394a65fd6d387d6fcb491e9e0b07d",
+        "credit": null,
+        "sourcePageUrl": "https://www.trailrunningbrasil.com.br/2026/12/ttt-2027-esgota-inscricoes-antecipadamente-e-vai-reunir-5-mil-atletas/",
+        "archive": true,
+        "caption": "Arquivo da travessia. Corredores na faixa de areia."
+      }
+    },
+    {
+      "id": "guarita",
+      "title": "Parque da Guarita",
+      "category": "Paisagem · Torres",
+      "headline": "O litoral visto do alto",
+      "deck": "O encontro do basalto com o mar vale uma manhã inteira. O roteiro municipal passa pela Torre do Meio, pela Guarita Sul e pela Torre Sul.",
+      "date": "Durante a temporada",
+      "time": "Reserve de 2 a 3 horas",
+      "city": "Torres",
+      "venue": "Parque José Lutzenberger",
+      "service": "Estacionamento interno pago. Confira as condições de acesso e respeite a sinalização das trilhas.",
+      "source": "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
+      "type": "radar",
+      "class": "radar",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
+        "https://torres.rs.gov.br/vivatorres/parque-da-guarita/",
+        "https://torres.rs.gov.br/viva/trilhas-do-parque/"
+      ],
+      "visualNote": "Vista aérea das formações da Guarita em Torres.",
+      "image": {
+        "file": "assets/guarita.webp",
+        "sourceUrl": "https://passaporte.torres.rs.gov.br/uploads/admin/location/2026-10/1791390651352-61ac5d2fffb9-medium.webp",
+        "sourceKey": "https://passaporte.torres.rs.gov.br/uploads/admin/location/2026-10/1791390651352-61ac5d2fffb9-medium.webp",
+        "sourceSha256": "05f82797bc0bc9b6eb38758061bff6219262e3287a357fcc098465cd810f51b9",
+        "finalSha256": "05f82797bc0bc9b6eb38758061bff6219262e3287a357fcc098465cd810f51b9",
+        "credit": null,
+        "sourcePageUrl": "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
+        "archive": false,
+        "caption": "Vista aérea das formações da Guarita em Torres."
+      }
+    },
+    {
+      "id": "mampituba",
+      "title": "Cantinho do Pescador",
+      "category": "À mesa · Torres",
+      "headline": "Almoço de frente para o Mampituba",
+      "deck": "Entre a praia e o rio, uma mesa ao ar livre para dividir frutos do mar. O restaurante tem espaço infantil e aceita reservas.",
+      "date": "Durante a temporada",
+      "time": "Diariamente, das 11h à meia-noite",
+      "city": "Torres",
+      "venue": "Av. Beira Rio, 210",
+      "service": "Consulte o cardápio e reserve pelo canal da casa. Confirme os horários de festa.",
+      "source": "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR",
+      "type": "radar",
+      "class": "radar",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR",
+        "https://torres.rs.gov.br/viva/restaurante-cantinho-do-pescador/"
+      ],
+      "visualNote": "Apresentação de um prato do Cantinho do Pescador.",
+      "image": {
+        "file": "assets/mampituba.webp",
+        "sourceUrl": "https://passaporte.torres.rs.gov.br/uploads/admin/assistant-cover/2026-10/1791722358803-a4bbc5ae16ee-medium.webp",
+        "sourceKey": "https://passaporte.torres.rs.gov.br/uploads/admin/assistant-cover/2026-10/1791722358803-a4bbc5ae16ee-medium.webp",
+        "sourceSha256": "f016717ae86429b2229a556538fd1f9cb3f89eeae7f32d6d177bf028f6b39cd6",
+        "finalSha256": "f016717ae86429b2229a556538fd1f9cb3f89eeae7f32d6d177bf028f6b39cd6",
+        "credit": null,
+        "sourcePageUrl": "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR",
+        "archive": false,
+        "caption": "Apresentação de um prato do Cantinho do Pescador."
+      }
+    },
+    {
+      "id": "tramandai",
+      "title": "Virada junto à plataforma",
+      "category": "Réveillon · Tramandaí",
+      "headline": "Cinco atrações na beira-mar",
+      "deck": "Após o cancelamento de Raça Negra, a nova grade passa do pop rock de Carlos D’Lucka ao samba do Grupo Doce Desejo, que toca à meia-noite.",
+      "date": "31/12/2026",
+      "time": "A partir das 20h",
+      "city": "Tramandaí",
+      "venue": "Av. Beira-Mar com Av. Protásio Alves",
+      "service": "Robson Almeida abre a noite. DJ Jeff Graciano toca antes da meia-noite. Consulte os avisos municipais da orla.",
+      "source": "https://tramandai.rs.gov.br/evento/285",
+      "type": "evento",
+      "class": "event",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://tramandai.rs.gov.br/evento/285",
+        "https://tramandai.rs.gov.br/noticia/18650",
+        "https://litoralnarede.com.br/veja-as-cinco-atracoes-do-reveillon-2027-na-beira-mar-de-tramandai/"
+      ],
+      "visualNote": "Arquivo da festa de virada em Tramandaí.",
+      "image": {
+        "file": "assets/tramandai.webp",
+        "sourceUrl": "https://tramandai.rs.gov.br/download/miniaturas/w1400_conteudos_imagens_5beff579b59de2c6bd8f2a7e.webp?v=1795639612",
+        "sourceKey": "https://tramandai.rs.gov.br/download/miniaturas/w1400_conteudos_imagens_5beff579b59de2c6bd8f2a7e.webp?v=1795639612",
+        "sourceSha256": "df996c328e3d898d6533a30d476e5ddb46f6a3c5956c70acd4cb39e3cd189d13",
+        "finalSha256": "df996c328e3d898d6533a30d476e5ddb46f6a3c5956c70acd4cb39e3cd189d13",
+        "credit": "Prefeitura de Tramandaí",
+        "sourcePageUrl": "https://tramandai.rs.gov.br/evento/285",
+        "archive": true,
+        "caption": "Arquivo da festa de virada em Tramandaí."
+      }
+    },
+    {
+      "id": "baloes",
+      "title": "37º Festival Internacional de Balonismo",
+      "category": "Radar · Torres",
+      "headline": "Uma data para guardar depois do verão",
+      "deck": "A cidade já marcou os cinco dias de abril em que volta a olhar para o alto. A programação detalhada ainda será anunciada.",
+      "date": "21 a 25/04/2027",
+      "time": "Horários a divulgar",
+      "city": "Torres",
+      "venue": "Parque do Balonismo",
+      "service": "Voos sujeitos ao tempo. Ingressos e atrações ainda sem confirmação na página municipal.",
+      "source": "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR",
+      "type": "radar",
+      "class": "radar",
+      "verao": true,
+      "editionId": "EC-2026-12-19",
+      "checkedAt": "2026-12-19",
+      "editorialStatus": "PUBLISHED",
+      "references": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR",
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=en"
+      ],
+      "visualNote": "Arquivo do festival de Torres. Balões em voo.",
+      "image": {
+        "file": "assets/baloes.webp",
+        "sourceUrl": "https://passaporte.torres.rs.gov.br/uploads/admin/assistant-cover/2026-09/1789764184561-9403a91b636e-medium.webp",
+        "sourceKey": "https://passaporte.torres.rs.gov.br/uploads/admin/assistant-cover/2026-09/1789764184561-9403a91b636e-medium.webp",
+        "sourceSha256": "dc148745f2950d25cb2df42c4c24f34f191c819887c2af6b14deb912cab4c972",
+        "finalSha256": "dc148745f2950d25cb2df42c4c24f34f191c819887c2af6b14deb912cab4c972",
+        "credit": null,
+        "sourcePageUrl": "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR",
+        "archive": true,
+        "caption": "Arquivo do festival de Torres. Balões em voo."
+      }
+    }
+  ],
+  "agenda": [
+    {
+      "title": "Porto Alegre Encantada",
+      "city": "Porto Alegre",
+      "venue": "Parque Harmonia",
+      "date": "19 a 23/12/2026",
+      "time": "Luzes às 19h30 • música às 20h15",
+      "service": "Área Encantos de Natal gratuita. A Vila da Harmonia exige ingresso e tem sessão extra de Meu Pedido de Natal no domingo, dia 20. Não há espetáculo na segunda.",
+      "source": "https://prefeitura.poa.br/smdete/noticias/ultimos-dias-do-porto-alegre-encantada-terao-sessao-extra-de-espetaculo-natalino",
+      "period": "Dezembro",
+      "verao": true
+    },
+    {
+      "title": "É Natal no Litoral",
+      "city": "Imbé",
+      "venue": "Caravana itinerante",
+      "date": "20/12/2026",
+      "time": "19h",
+      "service": "O grupo Alma Gaudéria leva música e apresentações artísticas às ruas. Verifique o trajeto com o município antes de sair.",
+      "source": "https://www.imbe.rs.gov.br/noticia/28905?titulo=Imb%C3%A9+receber%C3%A1+a+Caravana+Natalina+neste+domingo",
+      "period": "Dezembro",
+      "verao": true
+    },
+    {
+      "title": "Um Sonho de Natal",
+      "city": "Arroio do Sal",
+      "venue": "Praça do Mar",
+      "date": "23/12/2026",
+      "time": "21h",
+      "service": "A Companhia Caravana da Ilusão se apresenta na esquina da Assis Brasil com a Beira-Mar. A prefeitura não detalhou ingressos.",
+      "source": "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+      "period": "Dezembro",
+      "verao": true
+    },
+    {
+      "title": "Livinho na reabertura do Privilège",
+      "city": "Xangri-lá",
+      "venue": "Privilège Sul",
+      "date": "26/12/2026",
+      "time": "A partir das 23h",
+      "service": "Funk na reabertura da casa. Confira lotes, taxa, classificação e horário final no Guichê Web.",
+      "source": "https://www.guicheweb.com.br/reabertura-privilege-livinho_55314",
+      "period": "Dezembro",
+      "verao": true
+    },
+    {
+      "title": "Golden Era Brasil",
+      "city": "Porto Alegre",
+      "venue": "Auditório Araújo Vianna",
+      "date": "21/01/2027",
+      "time": "21h • portas às 19h30",
+      "service": "Cacife Clandestino e Cartel MCs. Setor com meia a R$ 55 e inteira a R$ 110, sujeitos a disponibilidade. Menores de 16 com responsável legal.",
+      "source": "https://araujoviannaoficial.com.br/programacao/golden-era-brasil/",
+      "period": "Janeiro",
+      "verao": true
+    },
+    {
+      "title": "Summer Reggae",
+      "city": "Porto Alegre",
+      "venue": "Auditório Araújo Vianna",
+      "date": "28/01/2027",
+      "time": "21h • portas às 19h30",
+      "service": "Dois shows completos, The Wailers e Pato Banton. Há setor com meia a R$ 105 e inteira a R$ 210. Confirme o lote. Menores de 16 com responsável legal.",
+      "source": "https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/",
+      "period": "Janeiro",
+      "verao": true
+    }
+  ],
+  "cinema": [
+    {
+      "title": "O Estranho Mundo de Jack",
+      "city": "Porto Alegre",
+      "venue": "Cinemateca Capitólio, Rua Demétrio Ribeiro, 1085",
+      "date": "20/12/2026",
+      "time": "15h",
+      "service": "Henry Selick, 76 min. A última Sessão Vagalume do ano exibe a animação em que o rei do Halloween descobre o Natal. R$ 10 e R$ 5. Bilheteria sujeita a lotação.",
+      "source": "https://prefeitura.poa.br/smc/noticias/encerramento-do-ano-na-cinemateca-capitolio-tem-classicos-e-retrospectiva-de-filmes",
+      "period": "Dezembro",
+      "verao": true
+    },
+    {
+      "title": "Os Demônios",
+      "city": "Porto Alegre",
+      "venue": "Cinemateca Capitólio",
+      "date": "20/12/2026",
+      "time": "17h",
+      "service": "Ken Russell, 1971, 114 min. Versão do diretor restaurada em 4K. R$ 16 e R$ 8. Confira a classificação antes de ir.",
+      "source": "https://prefeitura.poa.br/smc/noticias/encerramento-do-ano-na-cinemateca-capitolio-tem-classicos-e-retrospectiva-de-filmes",
+      "period": "Dezembro",
+      "verao": true
+    },
+    {
+      "title": "Folhas de Outono",
+      "city": "Porto Alegre",
+      "venue": "Cinemateca Capitólio",
+      "date": "20/12/2026",
+      "time": "19h",
+      "service": "Aki Kaurismäki, 2023, 81 min. Um romance finlandês de poucas palavras encerra o domingo. Entrada franca. A retrospectiva retorna de 14 a 27 de janeiro.",
+      "source": "https://prefeitura.poa.br/smc/noticias/encerramento-do-ano-na-cinemateca-capitolio-tem-classicos-e-retrospectiva-de-filmes",
+      "period": "Dezembro",
+      "verao": true
+    }
+  ],
+  "movies": [],
+  "sports": [
+    {
+      "title": "O último trecho da TTT",
+      "city": "Litoral Norte",
+      "venue": "Chegada na Barra de Imbé",
+      "date": "16/01/2027",
+      "time": "7h30 • saída do trecho de 8,3 km",
+      "service": "O trecho mais curto começa na mesma faixa de horário dos octetos. Para acompanhar as chegadas das diferentes provas, prefira a Barra de Imbé. Inscrições esgotadas.",
+      "source": "https://www.esportif.com.br/evento/TTT",
+      "period": "Janeiro",
+      "verao": true
+    }
+  ],
+  "radar": [
+    {
+      "title": "O Grande Encontro Gaúcho",
+      "city": "Torres",
+      "venue": "Beira-mar",
+      "date": "Janeiro de 2027",
+      "time": "Data a confirmar",
+      "service": "A prefeitura anunciou a volta do espetáculo regionalista. Aguarde a confirmação de dia, elenco e acesso antes de reservar a viagem.",
+      "source": "https://torres.rs.gov.br/2026/12/08/cultura-e-tradicao-o-grande-encontro-gaucho-confirma-retorno-a-torres-em-janeiro-de-2027/",
+      "period": "Temporada",
+      "verao": true
+    }
+  ],
+  "routes": [
+    {
+      "city": "Xangri-lá",
+      "title": "Bottega del Mare",
+      "body": "Atlântida · Av. Central, 1830. Peixes, polvo e vieiras na brasa, além de massas para dividir. Jantar diário das 19h às 23h30. Cardápio e reserva no site.",
+      "source": "https://www.bottegadelmare.com.br/atlantida",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "city": "Xangri-lá",
+      "title": "Cantina Pastasciutta",
+      "body": "Atlântida · Ramblas, Av. Central, 1960. Massas depois do passeio pelo calçadão. Abre diariamente na temporada. Confira os horários especiais e reserve pelo site.",
+      "source": "https://pastasciutta.com.br/nossas-casas/cantina-pastasciutta-atlantida/",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "city": "Capão da Canoa",
+      "title": "Petiskos",
+      "body": "Av. Paraguassú. Vinho e petiscos para uma mesa sem pressa. Há camarão crocante, moranga recheada e opções vegetarianas. Confirme horário e reservas pelo guia.",
+      "source": "https://vivaors.com.br/lugares/petiskos-bar-e-restaurante",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "city": "Capão da Canoa",
+      "title": "Milenium",
+      "body": "Centro. Para quem prefere peixe ao grelhado de carne, a casa trabalha com linguado e merluza. O risoto de pesto com polvo é a alternativa para dividir. Consulte horário e valores.",
+      "source": "https://vivaors.com.br/lugares/4e80d81f-434a-4b1e-ae41-9b767cb890d7",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "city": "Arroio do Sal",
+      "title": "Dimmer",
+      "body": "Centro · Av. Assis Brasil, 522. Churrascaria gaúcha para uma pausa antes de ir à Praça do Mar. O cadastro é antigo. Confirme funcionamento e valores pelo (51) 3687-1548.",
+      "source": "https://www.cliclitoralsul.com.br/praias/arroio_do_sal/restaurantes_churrascarias_arroio_do_sal/restaurante_dimmer_arroiodosal/restaurante_dimmer_arroiodosal.html",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "city": "Torres",
+      "title": "Local Coffee • Molhes",
+      "body": "Rua Egídio Michaelsen, 222. Café antes da caminhada junto ao rio. Das 7h30 às 18h30, com extensão até as 20h no verão, segundo o guia municipal.",
+      "source": "https://passaporte.torres.rs.gov.br/parceiros/local-coffee-molhes?idioma=pt-BR",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "city": "Torres",
+      "title": "Restaurante Souza",
+      "body": "Rua Egídio Michaelsen, 231. Peixes e frutos do mar às margens do Mampituba, com brinquedoteca e mesas externas. Consulte horário, preços e reservas pelo (51) 3664-2730.",
+      "source": "https://passaporte.torres.rs.gov.br/parceiros/restaurante-souza?idioma=pt-BR",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "city": "Atlântida",
+      "title": "Um domingo no Ramblas",
+      "body": "No dia 20, comece pelas obras do Pipa Parade às 19h. Depois, escolha entre ficar no Ramblas para comer massa ou seguir pela Avenida Central para um jantar de frutos do mar. Reserve a mesa à parte.",
+      "source": "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/",
+      "tipo": "roteiro",
+      "verao": true
+    },
+    {
+      "city": "Porto Alegre",
+      "title": "Da sala escura às luzes do parque",
+      "body": "No domingo, dia 20, a sessão das 15h no Capitólio termina antes das 16h30. Dá tempo de fazer um lanche e seguir ao Parque Harmonia para o acendimento das 19h30. A área de música é gratuita.",
+      "source": "https://prefeitura.poa.br/smdete/noticias/ultimos-dias-do-porto-alegre-encantada-terao-sessao-extra-de-espetaculo-natalino",
+      "tipo": "roteiro",
+      "verao": true
+    }
+  ],
+  "qaPending": [],
+  "publicUrl": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/"
+}
