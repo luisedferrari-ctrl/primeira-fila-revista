@@ -27,6 +27,14 @@ class HostTests(unittest.TestCase):
         self.assertTrue(p["service_items"][0]["official_url"].startswith("https://www.sescsp.org.br/"))
         self.assertTrue(render.validate(p))
         render.draw_news_first_card(__import__("PIL.Image",fromlist=["Image"]).new("RGB",(1920,1440)),p,p["slides"][0],1,1,render.get_font)
+    def test_workflow_routes_draft_and_keeps_photo_slots(self):
+        workflow=(ROOT.parent/".github/workflows/entressala-triagem-foto.yml").read_text()
+        for trigger in ("instagram/ponte/*/*-start.json","instagram/triagem/*/*.json","instagram/preflight/*/*.json"):
+            self.assertIn(trigger,workflow)
+        self.assertIn("python instagram/candidate_preflight.py --draft",workflow)
+        self.assertIn("python instagram/photo_scout.py",workflow)
+        self.assertIn("contents: read",workflow)
+        self.assertNotIn("contents: write",workflow)
     def test_equivalence_and_spoof(self):
         official=["https://www.sescsp.org.br/editorial/evento/"]
         for v in ("sescsp.org.br","WWW.SESCSP.ORG.BR","https://sescsp.org.br/a","SITE OFICIAL: sescsp.org.br"):

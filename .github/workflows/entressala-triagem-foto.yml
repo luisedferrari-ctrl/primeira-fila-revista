@@ -5,12 +5,13 @@ on:
     paths:
       - 'instagram/ponte/*/*-start.json'
       - 'instagram/triagem/*/*.json'
+      - 'instagram/preflight/*/*.json'
 permissions:
   contents: read
 jobs:
   fotos:
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,7 +28,15 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install --disable-pip-version-check --retries 4 --timeout 25 pillow requests
-      - name: Conferir as fotografias sem alterar a fila
+      - name: Conferir fotografias ou validar draft sem alterar a fila
+        shell: bash
         env:
           BEFORE: ${{ github.event.before }}
-        run: python instagram/photo_scout.py
+        run: |
+          mapfile -t changes < <(git diff --no-renames --name-status "$BEFORE" HEAD)
+          if [[ "${#changes[@]}" == 1 && "${changes[0]}" =~ ^A$'\t'instagram/preflight/[0-9]{4}-[0-9]{2}-[0-9]{2}/(09|10|11)-[0-9]{2}\.json$ ]]; then
+            draft="${changes[0]#*$'\t'}"
+            python instagram/candidate_preflight.py --draft "$draft"
+          else
+            python instagram/photo_scout.py
+          fi
