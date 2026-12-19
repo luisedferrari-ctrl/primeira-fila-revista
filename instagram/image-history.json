@@ -187,8 +187,10 @@
       "source_item_id": "planeta",
       "subject": "Planeta Atlântida 2027",
       "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/planeta/",
-      "status": "PENDING",
-      "metricool_uuid": "-7303588546461086935"
+      "status": "PUBLISHED",
+      "metricool_uuid": "-7303588546461086935",
+      "public_url": "https://www.instagram.com/p/DhJj-_Ljb4A/",
+      "confirmed_at": "2026-12-19T20:59:23-03:00"
     }
   },
   "visual_hashes": {
