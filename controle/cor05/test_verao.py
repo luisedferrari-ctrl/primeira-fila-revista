@@ -23,12 +23,14 @@ class Summer(unittest.TestCase):
         ident="EC-"+date
         self.m.update(date=date,id=ident)
         for r in self.m["highlights"]:r.update(editionId=ident)
-        self.f.visual.update(id=ident,template_version=tpl.version_for(self.m))
+        self.f.visual.update(id=ident,template_version=tpl.VERSION)
+        if tpl.summer(self.m):self.f.visual["template_variant"]=tpl.SUMMER_VERSION
+        else:self.f.visual.pop("template_variant",None)
         self.f.packet.update(id=ident)
     def render(self):
         return tpl.render_files(self.m,self.f.packet,self.f.visual)
     def test_dates(self):
-        for day,expected in (("2026-12-17",False),("2026-12-24",True),("2027-01-07",True),("2027-03-18",True),("2027-03-20",True),("2027-03-21",False),("2027-03-25",False)):
+        for day,expected in (("2026-12-17",False),("2026-12-19",True),("2026-12-24",True),("2027-01-07",True),("2027-03-18",True),("2027-03-20",True),("2027-03-21",False),("2027-03-25",False)):
             self.day(day)
             out=self.render()
             self.assertEqual('id="verao"' in out["index.html"],expected)
@@ -59,6 +61,15 @@ class Summer(unittest.TestCase):
         self.assertEqual(out["email-preview.html"].count('data-entressala-email-unit='),4)
         (root/"estilo.css").write_text(tpl.STYLE)
         self.assertIn("COR10_TEMPLATE_BYTES",self.f.check())
+    def test_distribution_contract(self):
+        self.day("2026-12-19")
+        self.f.write()
+        self.assertEqual(self.f.visual["template_version"],"entressala-editorial-template-v1")
+        self.assertEqual(self.f.visual["template_variant"],tpl.SUMMER_VERSION)
+        self.assertEqual(self.f.check(),[])
+        self.f.visual.pop("template_variant")
+        self.f.write()
+        self.assertIn("COR10_VARIANT",self.f.check())
     def test_reject_bad_routes(self):
         for key,value in (("source","javascript:bad"),("city",""),("tipo","unknown")):
             row=self.m["routes"][0]

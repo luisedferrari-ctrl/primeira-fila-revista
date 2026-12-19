@@ -87,7 +87,7 @@ SUMMER_STYLE = """
 """
 
 def summer(meta):
-    return ("2026-12-24" <= meta.get("date","") <= "2027-03-20" and
+    return ("2026-12-19" <= meta.get("date","") <= "2027-03-20" and
             any(r.get("verao") is True for k in ("features","news","highlights","agenda","routes","sports","cinema","radar") for r in meta.get(k,[])))
 
 def version_for(meta):
@@ -216,7 +216,7 @@ def index_html(meta,packet,visual):
         body+=section(ident,name,"SERVIÇO E FONTES",content)
     remaining=[r for r in meta.get("routes",[]) if not(active and r.get("verao") is True)]
     routes='<div class="compact-grid">'+''.join('<article class="route"><h3>'+esc(need(r.get("title"),"route title"))+'</h3><p>'+esc(need(r.get("body"),"route text"))+'</p></article>' for r in remaining)+'</div>'
-    body+=section("roteiros","Roteiros para aproveitar","PARA SALVAR",routes if remaining or not active else '<a href="#verao">Veja os roteiros e o guia no caderno Verão ↑</a>')+'</main><script src="agenda.js"></script>'
+    body+=section("roteiros","Roteiros para aproveitar","PARA SALVAR",routes if remaining or not active else '<a href="#verao">Voltar ao caderno Verão ↑</a>')+'</main><script src="agenda.js"></script>'
     return document(meta,meta["title"],body)
 
 def article_html(meta,row,main,by,index):
@@ -271,7 +271,8 @@ def check_template(root,meta,packet,require_review):
     def bad(code,field):errors.append({"code":"COR10_"+code,"field":str(field)})
     try:
         visual=json.loads(safe_path(root,"visual_gate.json").read_text(encoding="utf-8"))
-        if visual.get("template_version")!=version_for(meta):bad("VERSION","visual_gate.template_version")
+        if visual.get("template_version")!=VERSION:bad("VERSION","visual_gate.template_version")
+        if visual.get("template_variant")!=(SUMMER_VERSION if summer(meta) else None):bad("VARIANT","visual_gate.template_variant")
         expected=render_files(meta,packet,visual)
         for rel,content in expected.items():
             p=safe_path(root,rel)
@@ -296,7 +297,9 @@ def main():
         files=render_files(m,p,v)
         for rel,body in files.items():
             path=safe_path(root,rel);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(body.encode("utf-8"))
-        v["template_version"]=version_for(m)
+        v["template_version"]=VERSION
+        if summer(m):v["template_variant"]=SUMMER_VERSION
+        else:v.pop("template_variant",None)
         (root/"visual_gate.json").write_text(json.dumps(v,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     errors=check_template(root,m,p,False)
     print(json.dumps({"template":version_for(m),"errors":errors,"verdict":"BLOCKED" if errors else "PASS_STRUCTURE_ONLY"},ensure_ascii=False,indent=2))
