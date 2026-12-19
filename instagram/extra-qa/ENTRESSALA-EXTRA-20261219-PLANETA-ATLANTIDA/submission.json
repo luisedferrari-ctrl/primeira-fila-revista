@@ -1,0 +1,28 @@
+{
+  "post_id": "ENTRESSALA-EXTRA-20261219-PLANETA-ATLANTIDA",
+  "status": "PENDING",
+  "metricool_id": 476460109,
+  "metricool_uuid": "-7303588546461086935",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8230360&openWithPostUuid=-7303588546461086935",
+  "publish_at": "2026-12-19T20:58:00-03:00",
+  "autoPublish": true,
+  "approved_candidate_commit": "dd118967b6cc2e7476cf479d52d939d9f50b60e9",
+  "asset_commit": "5cbd0289ca78cf5dedd875cb72bde5c90ae425d4",
+  "approval_digest": "511972731afb9a7a2ef74821b232406e4ff138882e2583daf5b779f4465e8349",
+  "pre_submission_gate_executed": true,
+  "caption_matches": true,
+  "media": [
+    "https://static.metricool.com/planner/202612/8230360-file-5722240479844724061.jpeg"
+  ],
+  "final_sha256": [
+    "239afdcc88968efd4d1510f1e8c57c4c7d1e02973989e60812dc0f11cd7d524b"
+  ],
+  "source_image_sha256": [
+    "4f5861fc5e1155c1e7f136f75c01281234df168f0025a5906e39b5c6964f9545"
+  ],
+  "checked_at": "2026-12-19T20:56:23-03:00",
+  "paid_promotion": false,
+  "public_url": null,
+  "origin": "MANUAL_AUTHORIZED_RECOVERY",
+  "regular_autonomy": false
+}

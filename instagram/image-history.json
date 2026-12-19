@@ -177,6 +177,18 @@
       "publish_local_date": "2026-12-18",
       "source_image_sha256": "e459d9288a20f486fe3d7ecc455aa85b7873f226c29f75c0ff381efae29c2267",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://www.rbsdirect.com.br/filestore/7/0/6/9/0/2/6_6fdc26a17ed5863/6209607_1090f6b68f1ca06.jpg": {
+      "post_id": "ENTRESSALA-EXTRA-20261219-PLANETA-ATLANTIDA",
+      "publish_local_date": "2026-12-19",
+      "source_image_sha256": "4f5861fc5e1155c1e7f136f75c01281234df168f0025a5906e39b5c6964f9545",
+      "channel": "Metricool",
+      "source_edition_id": "EC-2026-12-19",
+      "source_item_id": "planeta",
+      "subject": "Planeta Atlântida 2027",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/planeta/",
+      "status": "PENDING",
+      "metricool_uuid": "-7303588546461086935"
     }
   },
   "visual_hashes": {
@@ -251,6 +263,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://campinas.com.br/wp-content/uploads/2026/12/3544292244428646094-n.jpg",
       "publish_local_date": "2026-12-18"
+    },
+    "249992992293cb36baa79ca554ad82ff065a147398677b6b770be619991333a3": {
+      "post_id": "ENTRESSALA-EXTRA-20261219-PLANETA-ATLANTIDA",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://www.rbsdirect.com.br/filestore/7/0/6/9/0/2/6_6fdc26a17ed5863/6209607_1090f6b68f1ca06.jpg",
+      "publish_local_date": "2026-12-19"
     }
   }
 }
