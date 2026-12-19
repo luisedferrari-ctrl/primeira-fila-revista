@@ -1,6 +1,7 @@
 """Read-only public-site smoke. COR10 checks the approved local edition bytes."""
 from entressala_release import START, SITE, extend
 import hashlib
+import json
 import os
 import re
 import time
@@ -31,12 +32,27 @@ def latest_edition(repo):
         raise ValueError("Nenhuma edicao digital encontrada")
     return dates[-1]
 
+def edition_markers(root, day):
+    """Keep v1 as the delivery contract. Require the specific theme on every primary page."""
+    if not "2026-12-19" <= day <= "2027-03-20":
+        return TEMPLATE, INDEX_MARKERS
+    visual = json.loads((root / "visual_gate.json").read_text(encoding="utf-8"))
+    variant = visual.get("template_variant")
+    if variant is None:
+        return TEMPLATE, INDEX_MARKERS
+    if variant != "entressala-editorial-template-v1.1-verao" or visual.get("template_version") != "entressala-editorial-template-v1":
+        raise ValueError("Variante COR10 desconhecida")
+    marker = 'name="entressala-template" content="entressala-editorial-template-v1.1-verao"'
+    return marker, (marker, *INDEX_MARKERS[1:], 'id="verao"', 'href="#verao"', 'ENTRESSALA. Verão')
+
+
 def targets_for(repo, day, *, strict=False):
     root = repo / "edicoes" / day
     index = root / "index.html"
     content = index.read_text(encoding="utf-8")
+    marker, index_markers = edition_markers(root, day)
     cor10 = day >= CUTOFF or TEMPLATE in content
-    if cor10 and TEMPLATE not in content:
+    if cor10 and marker not in content:
         raise ValueError("COR10 obrigatoria: marcador de template ausente no index")
     articles = sorted(root.glob("materias/*/index.html"))
     primary = [p for p in articles if not p.parent.name.startswith("destaque-")]
@@ -45,12 +61,12 @@ def targets_for(repo, day, *, strict=False):
     prefix = "/edicoes/" + day + "/"
     targets = [
         Target("/", repo / "index.html", ("ENTRESSALA",)),
-        Target(prefix, index, ("ENTRESSALA",) + INDEX_MARKERS if cor10 else ("ENTRESSALA",), cor10),
+        Target(prefix, index, ("ENTRESSALA",) + index_markers if cor10 else ("ENTRESSALA",), cor10),
         Target(prefix+"estilo.css", root/"estilo.css", CSS_MARKERS if cor10 else ("cover",), cor10),
         Target(prefix+"agenda.js", root/"agenda.js", JS_MARKERS if cor10 else ("agenda",), cor10),
     ]
     for p in articles:
-        marks = ("ENTRESSALA", TEMPLATE) if cor10 and p in primary else ("ENTRESSALA",)
+        marks = ("ENTRESSALA", marker) if cor10 and p in primary else ("ENTRESSALA",)
         targets.append(Target(prefix+"materias/"+p.parent.name+"/", p, marks, cor10))
     phase = None
     if day >= START or strict:

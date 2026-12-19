@@ -1,0 +1,26 @@
+name: EC19 - validação local antes de publicar
+on:
+  push:
+    branches: [entressala-verao-release-19]
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: pip install pillow
+      - run: |
+          export PYTHONPATH=controle/cor05:.github/scripts
+          python -m unittest discover -s .github/scripts -p 'test_entressala_*.py' -v
+          python - <<'PY'
+          from pathlib import Path
+          from entressala_site_smoke import targets_for
+          root=Path.cwd()
+          layout,targets=targets_for(root,'2026-12-19')
+          print(layout,len(targets))
+          assert len(targets)==34 and layout=='COR10-BASE'
+          PY
