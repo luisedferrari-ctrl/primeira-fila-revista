@@ -1295,6 +1295,66 @@
         "reviewed_candidate_sha256": "08624bd19798d10ce69115a84808a21c6e7a0f36ffc2ef19985ab888435bd8f3",
         "reviewed_credits_sha256": "b503fec68f0ee8f15ee060cb5b6b38bab8c47fe83842847d8ff5db29cf00657f"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261219-SESC-PARQUE-DOM-PEDRO-II",
+      "publish_local_date": "2026-12-19",
+      "valid_through_local_date": "2026-12-20",
+      "verified_at": "2026-12-19",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A inauguração de uma nova unidade cultural no centro histórico de São Paulo reúne mais de 80 atividades gratuitas e abre novos espaços de convivência junto ao Mercado Municipal.",
+      "source_edition_id": "EC-2026-12-17",
+      "source_item_kind": "article",
+      "source_item_id": "sesc-inauguracao",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/sesc-inauguracao/",
+      "factual_sources": [
+        "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/",
+        "https://www.sescsp.org.br/editorial/tudo-o-que-voce-precisa-saber-sobre-a-inauguracao-do-sesc-parque-dom-pedro-ii/",
+        "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-inaugura-nos-dias-19-e-20-de-dezembro/"
+      ],
+      "caption": "São Paulo ganha um novo endereço para cultura e convivência. O Sesc Parque Dom Pedro II abre neste fim de semana com mais de 80 atividades gratuitas, entre shows, teatro, circo, exposição e oficinas. No domingo, Nathalia Timberg apresenta Fôlego às 14h30, com retirada presencial de ingressos uma hora antes. A nova unidade fica junto ao Mercado Municipal e ao Museu Catavento.\n\nQUANDO: 19 DEZ 2026, 9h às 20h; 20 DEZ 2026, 9h às 18h\nONDE: Sesc Parque Dom Pedro II, Praça São Vito, s/n, Centro, São Paulo, SP\nENTRADA: Programação gratuita; algumas atividades exigem retirada de ingressos, presencial ou online, sujeita à lotação\nLINK OFICIAL: https://www.sescsp.org.br/editorial/tudo-o-que-voce-precisa-saber-sobre-a-inauguracao-do-sesc-parque-dom-pedro-ii/\nConfira a programação e a disponibilidade de cada atividade antes de sair. Prefira transporte público.\n\nSiga @entressala_ para descobrir novos espaços e programas culturais.\n\nFoto: Julia Parpulov, via A Vida no Centro (divulgação de 03/12).",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "19 DEZ 2026, 9h às 20h; 20 DEZ 2026, 9h às 18h",
+          "where": "Sesc Parque Dom Pedro II, Praça São Vito, s/n, Centro, São Paulo, SP",
+          "admission": "Programação gratuita; algumas atividades exigem retirada de ingressos, presencial ou online, sujeita à lotação",
+          "official_url": "https://www.sescsp.org.br/editorial/tudo-o-que-voce-precisa-saber-sobre-a-inauguracao-do-sesc-parque-dom-pedro-ii/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "UM NOVO SESC NO CENTRO DE SP",
+          "eyebrow": "CIDADE · INAUGURAÇÃO",
+          "subtitle": "Mais de 80 atividades gratuitas no fim de semana.",
+          "asset_type": "web_photo",
+          "image_url": "https://www.avidanocentro.com.br/apidata/imgcache/e91dcbf52ee04c8df96fb45b6d894461.webp",
+          "source_page_url": "https://www.avidanocentro.com.br/noticia/conheca-o-sesc-parque-dom-pedro-ii-com-piscina-jardim-e-mirantes-para-o-centro-historico",
+          "photographer": "Julia Parpulov",
+          "context": "Registro da nova unidade divulgado em 03/12/2026, antes da inauguração.",
+          "is_archival": false,
+          "depicts": "Espelho d’água triangular e terraço da nova unidade do Sesc Parque Dom Pedro II, com vista para o Mercado Municipal e a paisagem urbana do centro de São Paulo.",
+          "specific_to_subject": true,
+          "venue_is_subject": true,
+          "date_label": "19–20 DEZ 2026",
+          "city": "SÃO PAULO",
+          "venue_label": "SESC PARQUE DOM PEDRO II · PRAÇA SÃO VITO",
+          "ticket_label": "GRÁTIS · INGRESSOS CONFORME A ATIVIDADE",
+          "link_label": "sescsp.org.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+          "photo_check": {
+            "width": 1920,
+            "height": 1440,
+            "bytes": 387598,
+            "sha256": "6e95ffda13dbcb82e5695ae82b2da092dbc6d90f8581344841ac851cdc4bc23c",
+            "run_id": "50485276946"
+          }
+        }
+      ]
     }
   ]
 }
