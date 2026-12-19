@@ -1,0 +1,23 @@
+name: ENTRESSALA - COR09 visual contract tests
+on:
+  push:
+    branches: [entressala-piloto-2026-11]
+    paths:
+      - 'controle/cor05/revista_visual.py'
+      - 'controle/cor05/editorial_gate.py'
+      - 'controle/cor05/test_revistavisual.py'
+      - 'controle/cor09/**'
+      - '.github/workflows/entressala-cor09-qa.yml'
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.1.0
+      - run: cd controle/cor05 && python -m unittest discover -p 'test_*.py' -v

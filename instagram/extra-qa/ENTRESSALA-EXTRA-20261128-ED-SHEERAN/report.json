@@ -1,0 +1,18 @@
+{
+  "policy_version": "entressala-metricool-extra-2026-11-25-v2",
+  "post_id": "ENTRESSALA-EXTRA-20261128-ED-SHEERAN",
+  "checked_at": "2026-11-28T15:23:48.213194-03:00",
+  "verdict": "APPROVED_FOR_METRICOOL_SUBMISSION",
+  "publish_permitted": true,
+  "issues": [],
+  "issue_count": 0,
+  "manifest_sha256": "5b682270320ae3e56bcf9769a4364b18ed664399c1ee5e13b5b67296d534859f",
+  "media_hashes": [
+    {
+      "file": "01.jpg",
+      "sha256": "b4ed09eb07c2d294ad4ff4cbaff44cc3c58e2b13cb7b401ce0c6fb2adfaab188"
+    }
+  ],
+  "approval_digest": "5b682270320ae3e56bcf9769a4364b18ed664399c1ee5e13b5b67296d534859f",
+  "caveat": "External facts, copyright, subject match and platform status require actual evidence and a second editorial review pass by ChatGPT. This does not prove independent human review or evidence truth. Direct Metricool API is not technically bound to this gate."
+}

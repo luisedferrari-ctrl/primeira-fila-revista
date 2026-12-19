@@ -1,0 +1,239 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-13",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-13T09:00:30-03:00",
+  "attempt_id": "ENTRESSALA-20261213-09",
+  "status": "READY",
+  "edition_id": "EC-2026-12-10",
+  "evaluations": [
+    {
+      "key": "article:nando-reis",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Show de 11/12 já encerrado; pauta de serviço não é útil na data de hoje.",
+      "sources": [
+        "https://campinas.com.br/agenda/nando-reis-apresenta-show-intimista-voz-e-violao-com-seu-filho-sebastiao-no-multi-arena-em-campinas/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/nando-reis/"
+      ]
+    },
+    {
+      "key": "article:sinfonica-natal",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Concerto de 12/12 já encerrado; sua foto também consta no histórico extraordinário de 12/12.",
+      "sources": [
+        "https://campinas.com.br/agenda/concerto-de-natal-da-sinfonica-de-campinas-no-teatro-de-arena-do-convivencia-reune-solistas-coro-e-danca/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/sinfonica-natal/"
+      ]
+    },
+    {
+      "key": "article:plastico",
+      "decision": "REJECTED",
+      "code": "OUT_OF_SCOPE",
+      "reason": "Peça de 11/12 encerrada e última oficina hoje às 14h30–17h30 termina antes da publicação regular; sem novo fato de pós-evento.",
+      "sources": [
+        "https://campinas.com.br/agenda/palco-do-sesc-campinas-recebe-a-peca-plastico-um-mito-contemporaneo-e-oficina-gratuita/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/plastico/"
+      ]
+    },
+    {
+      "key": "article:jota-quest",
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "Mesmo show divulgado no extraordinário de 04/12, com foto registrada no histórico; não há novidade comprovada.",
+      "sources": [
+        "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36321/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/jota-quest/",
+        "https://www.instagram.com/p/Dgi95KRCAjQ/"
+      ]
+    },
+    {
+      "key": "article:vila-papai-noel",
+      "decision": "ALTERNATIVE",
+      "reason": "Agenda artística gratuita de Campinas até 23/12, com foto de divulgação de Rogério Capela; alternativa ainda exige checagem de calendário e material original.",
+      "sources": [
+        "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/vila-papai-noel/"
+      ]
+    },
+    {
+      "key": "highlight:rock-concha",
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "O projeto e sua foto já constam do extraordinário de 12/12, registrado no histórico; início às 13h de hoje.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/rock-na-concha-encerra-programacao-de-2026-com-cinco-atracoes-gratuitas-em-campinas-156023",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-rock-concha/"
+      ]
+    },
+    {
+      "key": "highlight:bibi",
+      "decision": "REJECTED",
+      "code": "OUT_OF_SCOPE",
+      "reason": "Última sessão de Bibi hoje às 18h, anterior ao horário regular de publicação; não há notícia nova de extensão.",
+      "sources": [
+        "https://campinasamoreiras.sesisp.org.br/noticia/o-ceu-de-bibi-ferreira-chega-ao-centro-cultural-sesi-campinas",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-bibi/"
+      ]
+    },
+    {
+      "key": "highlight:tarsila",
+      "decision": "ALTERNATIVE",
+      "reason": "Última sessão hoje às 20h ainda consta na edição; janela de serviço muito curta, requer verificar bilheteria e nova evidência fotográfica.",
+      "sources": [
+        "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-tarsila/"
+      ]
+    },
+    {
+      "key": "highlight:sousas",
+      "decision": "REJECTED",
+      "code": "OUT_OF_SCOPE",
+      "reason": "A edição informa encerramento hoje às 16h, antes da publicação regular; não há notícia nova de extensão.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/distrito-de-sousas-recebe-vila-natalina-com-shows-gratuitos-gastronomia-e-chegada-do-papai-noel-155878",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-sousas/"
+      ]
+    },
+    {
+      "key": "highlight:danca",
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "O encontro terminou em 12/12, segundo a programação registrada na edição de 10/12.",
+      "sources": [
+        "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-danca-a-deriva-reune-artistas-latino-americanos-em-sao-paulo",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-danca/"
+      ]
+    },
+    {
+      "key": "highlight:bondosas",
+      "decision": "REJECTED",
+      "code": "OUT_OF_SCOPE",
+      "reason": "Última sessão hoje às 19h coincide com a publicação regular; bilheteria abre uma hora antes e não há notícia de extensão.",
+      "sources": [
+        "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/agenda-funarte-sp-espetaculo-201cas-bondosas201d-entra-em-cartaz-no-teatro-de-arena-eugenio-kusne/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-bondosas/"
+      ]
+    },
+    {
+      "key": "highlight:orquestra-jundiai",
+      "decision": "ALTERNATIVE",
+      "reason": "Último concerto gratuito hoje às 20h em Vila Arens; alternativa de prazo muito curto e foto de arquivo a verificar.",
+      "sources": [
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/9o-concerto-da-orquestra-municipal-de-jundiai-temporada-2026/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-orquestra-jundiai/"
+      ]
+    },
+    {
+      "key": "highlight:trilhos",
+      "decision": "REJECTED",
+      "code": "OUT_OF_SCOPE",
+      "reason": "Estreia hoje às 15h, antes da publicação regular; não há sessão futura anunciada na edição.",
+      "sources": [
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/estreia-trilhos-da-memoria-cia-jovem-de-danca/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-trilhos/"
+      ]
+    },
+    {
+      "key": "highlight:natal-jundiai",
+      "decision": "SELECTED",
+      "reason": "Programa familiar até 23/12, horários diários e condição solidária confirmados; fotografia específica autêntica da abertura disponibilizada para download pela assessoria de imprensa.",
+      "sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-natal-jundiai/",
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/natal-encantado-smcult/",
+        "https://jundiai.sp.gov.br/noticias/2026/12/10/alem-das-atracoes-do-natal-encantado-centro-de-jundiai-recebe-investimentos-em-infraestrutura-e-seguranca/?apenas_conteudo=S"
+      ]
+    },
+    {
+      "key": "highlight:presepios",
+      "decision": "ALTERNATIVE",
+      "reason": "Duas mostras gratuitas com mais de 300 peças cada, vigentes até 23/12 segundo comunicado municipal; alternativa cultural com visitação e foto a confirmar.",
+      "sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+        "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-presepios/"
+      ]
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261213-NATAL-JUNDIAI",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261213-NATAL-JUNDIAI",
+    "publish_local_date": "2026-12-13",
+    "valid_through_local_date": "2026-12-23",
+    "verified_at": "2026-12-13",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Roda-gigante, carrossel e cultura de Natal no centro histórico de Jundiaí seguem até 23 de dezembro com acesso solidário.",
+    "source_edition_id": "EC-2026-12-10",
+    "source_item_kind": "highlight",
+    "source_item_id": "natal-jundiai",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-natal-jundiai/",
+    "factual_sources": [
+      "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+      "https://cultura.jundiai.sp.gov.br/agenda-cultural/natal-encantado-smcult/",
+      "https://jundiai.sp.gov.br/noticias/2026/12/10/alem-das-atracoes-do-natal-encantado-centro-de-jundiai-recebe-investimentos-em-infraestrutura-e-seguranca/?apenas_conteudo=S"
+    ],
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "13 A 23 DEZ 2026 · RODA-GIGANTE E CARROSSEL DIARIAMENTE, 18H–22H",
+        "where": "Praça Governador Pedro de Toledo (Praça da Matriz), Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP",
+        "admission": "Entrada gratuita; para roda-gigante e carrossel: 1 kg de alimento não perecível ou nota fiscal de compra no comércio local.",
+        "official_url": "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/"
+      }
+    ],
+    "caption": "Uma roda-gigante ao lado da catedral, um carrossel e a praça iluminada: o Natal Encantado continua em Jundiaí até 23 de dezembro. O programa também reúne apresentações artísticas, artesanato e a Casa do Papai Noel com neve artificial.\n\nQUANDO: 13 A 23 DEZ 2026 · RODA-GIGANTE E CARROSSEL DIARIAMENTE, 18H–22H\nONDE: Praça Governador Pedro de Toledo (Praça da Matriz), Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita; para roda-gigante e carrossel: 1 kg de alimento não perecível ou nota fiscal de compra no comércio local.\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/\n\nSiga @entressala_ para descobrir programas culturais e passeios em família na região, com serviço conferido.\n\nFoto da abertura (01/12): Fotógrafos PMJ.",
+    "slides": [
+      {
+        "title": "O NATAL ILUMINA JUNDIAÍ",
+        "eyebrow": "CULTURA · PASSEIO EM FAMÍLIA",
+        "subtitle": "Roda-gigante, carrossel e atrações natalinas até 23 de dezembro.",
+        "asset_type": "press_photo",
+        "image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/abertuta_natal_encantado-51-1.jpg",
+        "source_page_url": "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+        "photographer": "Fotógrafos PMJ",
+        "license": "OFFICIAL PRESS RELEASE",
+        "year": "2026",
+        "context": "FOTO DA ABERTURA · 01 DEZ 2026",
+        "rights_checked_at": "2026-12-13",
+        "depicts": "Abertura do Natal Encantado em Jundiaí: roda-gigante, árvore iluminada, coral e público na Praça da Matriz.",
+        "specific_to_subject": true,
+        "venue_is_subject": false,
+        "date_label": "13–23 DEZ 2026 · 18H–22H (BRINQUEDOS)",
+        "city": "JUNDIAÍ",
+        "venue_label": "PRAÇA DA MATRIZ",
+        "ticket_label": "RODA-GIGANTE/CARROSSEL: 1 KG DE ALIMENTO OU NOTA FISCAL",
+        "link_label": "jundiai.sp.gov.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para descobrir cultura perto de você.",
+        "press_rights": {
+          "license": "OFFICIAL PRESS RELEASE",
+          "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+          "channels": [
+            "regular"
+          ],
+          "distributor": "Prefeitura de Jundiaí — Assessoria de Imprensa",
+          "release_id": "natal-encantado-abertura-2026-12-02",
+          "source_credit": "Fotógrafos PMJ",
+          "credit": "Fotógrafos PMJ",
+          "published_on": "2026-12-02",
+          "checked_at": "2026-12-13T09:00:30-03:00",
+          "distribution_evidence": "Comunicado oficial de 02/12/2026 assinado Assessoria de Imprensa, com crédito Fotos: Fotógrafos PMJ, álbum de fotos da abertura e links explícitos de download de fotografias.",
+          "asset_link_evidence": "O link Clique para fazer o download da foto Abertuta_Natal_Encantado-51 aponta para o arquivo exato abertuta_natal_encantado-51-1.jpg, aberto e inspecionado: roda-gigante, coral, árvore e público na Praça da Matriz.",
+          "basis_note": "Material fotográfico da própria abertura disponibilizado para download pela assessoria oficial do organizador, com autoria identificada; uso exclusivamente editorial e atribuição preservada, sem presumir licença geral ou autorização nominal. Manter a imagem integral sem recorte nem sobreposição; nenhuma restrição conflitante identificada no comunicado.",
+          "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/abertuta_natal_encantado-51-1.jpg",
+          "source_is_official_press_material": true,
+          "editorial_dissemination_supported": true,
+          "express_permission": false,
+          "editorial_only": true,
+          "restriction_conflict": false,
+          "photo_transform": "proportional resize only; no crop or overlays"
+        }
+      }
+    ]
+  }
+}

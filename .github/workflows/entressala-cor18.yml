@@ -1,0 +1,16 @@
+name: ENTRESSALA - COR18 independent audit offline
+on:
+  push:
+    branches: ['qa/entressala-continuidade-20261211', 'entressala-piloto-2026-11']
+    paths: ['instagram/COR18.gs','instagram/test_cor18.js','.github/workflows/entressala-cor18.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node instagram/test_cor18.js

@@ -1,0 +1,43 @@
+{
+  "post_id": "ENTRESSALA-EXTRA-20261128-ED-SHEERAN",
+  "status": "METRICOOL_PUBLISHED",
+  "policy_version": "entressala-metricool-extra-2026-11-25-v2",
+  "approval_digest": "5b682270320ae3e56bcf9769a4364b18ed664399c1ee5e13b5b67296d534859f",
+  "manifest_blob": "d8e0d9a4d043dbef48d3055604ad8a042bf63962",
+  "report_blob": "fab6f1902a29f5243b3a76223d4edc480d656d3b",
+  "approved_candidate_commit": "5b642c3cca15769c10cd53af23f883cb0e9c4e74",
+  "approved_run": 46175607787,
+  "scheduled_at": "2026-11-28T15:30:00-03:00",
+  "brand_id": "8230360",
+  "source_image_id": "commons:ed sheeran performing live.jpg",
+  "media_url": "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/cff867459c88c0f5f518230b70db00f8469c2995/instagram/assets/ENTRESSALA-EXTRA-20261128-ED-SHEERAN/01.jpg",
+  "final_sha256": "b4ed09eb07c2d294ad4ff4cbaff44cc3c58e2b13cb7b401ce0c6fb2adfaab188",
+  "caption_sha256": "e0bcb2dc2aa34345f1c41d6ca6fb1dfc6503562a84a993aed990b798995b124d",
+  "reserved_at": "2026-11-28T18:24:10.352Z",
+  "remote_recheck": {
+    "brand_connected": true,
+    "scheduled": 0,
+    "published_scanned": 14,
+    "duplicates": 0
+  },
+  "notes": "Reserva antes da única chamada. Não representa publicação.",
+  "receipt": {
+    "id": 445691040,
+    "uuid": "9002957260217532489",
+    "status": "PUBLISHED",
+    "public_url": "https://www.instagram.com/p/DgS565qiNV6/",
+    "planner_url": "https://app.metricool.com/planner/calendar?blogId=8230360&openWithPostUuid=9002957260217532489",
+    "publicationDate": {
+      "dateTime": "2026-11-28T15:30:00",
+      "timezone": "America/Sao_Paulo"
+    },
+    "autoPublish": true,
+    "caption_matched": true,
+    "media_count": 1,
+    "media": [
+      "https://static.metricool.com/planner/202611/8230360-file-969130387536406392.jpeg"
+    ],
+    "verified_at": "2026-11-28T22:31:03.620Z",
+    "verification_source": "Metricool getScheduledPosts provider status; caption and media URL matched; published image bytes not independently retrieved."
+  }
+}

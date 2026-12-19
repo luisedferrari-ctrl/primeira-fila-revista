@@ -1,0 +1,1360 @@
+{
+  "brand": "ENTRESSALA",
+  "channel": "@entressala_",
+  "timezone": "America/Sao_Paulo",
+  "version": 3,
+  "editorial_policy": {
+    "posts_per_week": 7,
+    "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+    ],
+    "indefinite": true,
+    "real_photographs_only": false,
+    "photo_credit_required": true,
+    "no_synthetic_event_images": true,
+    "source_fact_check_required": true,
+    "visual_policy_version": "2026-11-18",
+    "applies_to_new_posts_from": "2026-11-19",
+    "priority": "mass_appeal_first",
+    "growth_and_discovery": true,
+    "no_generic_images": true,
+    "no_reused_image_within_or_across_posts": true,
+    "use_image_history": "instagram/image-history.json",
+    "require_visible_city_and_date_on_every_new_slide": true,
+    "secondary_at_end_of_mixed_carousels": true,
+    "permit_different_photos_of_same_artist": true,
+    "permit_official_posters_only_with_verified_instagram_republication_rights": true,
+    "photographs_primary": true,
+    "target_real_photo_fraction": 0.8,
+    "verified_authorized_photo_allowed": true,
+    "editorial_mode": "invoga_conceitual_option_b_newsfirst",
+    "newsfirst_effective_from": "2026-11-23",
+    "priority_geography": [
+      "Sao Paulo",
+      "Campinas",
+      "Indaiatuba",
+      "regiao"
+    ],
+    "coverage_scope": [
+      "regional",
+      "brasil",
+      "internacional"
+    ],
+    "allowed_service_kinds": [
+      "event",
+      "radar",
+      "news"
+    ],
+    "regular_posts_source": "ultima_edicao_regular_publicada",
+    "extraordinary_publisher": "Metricool",
+    "regular_publisher": "GitHub -> Apps Script -> Buffer",
+    "verified_news_sources_required": true,
+    "no_fabricated_event_service_for_news": true
+  },
+  "posts": [
+    {
+      "id": "ENTRESSALA-IG-20261117-LANCAMENTO",
+      "publish_local_date": "2026-11-17",
+      "valid_through_local_date": "2026-11-21",
+      "kind": "lancamento",
+      "verified_at": "2026-11-17",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "caption": "Um show pode justificar a ida a São Paulo. Uma exposição pode mudar o roteiro de um sábado em Campinas. E um bom programa pode estar a poucos minutos de casa.\n\nA ENTRESSALA acompanha a cultura entre Indaiatuba, Campinas e São Paulo, com boas histórias, curadoria e informações para escolher o que ver e fazer.\n\nMúsica, teatro, cinema, artes, esporte e descobertas pela região. A revista digital está a caminho.\n\nFotos: Danilo Bertelli, Edison Marcon, Henrique Boney, enioprado e Nani carneiro.",
+      "factual_sources": [
+        "https://commons.wikimedia.org/wiki/File:Parque_Ecol%C3%B3gico_-_Indaiatuba_-_panoramio.jpg",
+        "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Cultura_Campinas.jpg",
+        "https://commons.wikimedia.org/wiki/File:Concerto_na_Sala_S%C3%A3o_Paulo.jpg",
+        "https://commons.wikimedia.org/wiki/File:Teatro_Municipal_Castro_Mendes.jpg",
+        "https://commons.wikimedia.org/wiki/File:Pinacoteca_de_S%C3%A3o_Paulo.jpg"
+      ],
+      "slides": [
+        {
+          "title": "ENTRESSALA",
+          "eyebrow": "REVISTA CULTURAL",
+          "subtitle": "Indaiatuba, Campinas e São Paulo",
+          "file": "Parque Ecológico - Indaiatuba - panoramio.jpg",
+          "photographer": "Danilo Bertelli",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "year": "2012",
+          "context": "FOTO DO LOCAL · ARQUIVO",
+          "rights_checked_at": "2026-11-17"
+        },
+        {
+          "title": "A cultura também acontece perto de casa.",
+          "eyebrow": "CAMPINAS",
+          "subtitle": "Música, exposições e encontros na região",
+          "file": "Estação Cultura Campinas.jpg",
+          "photographer": "Edison Marcon",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": "2018",
+          "context": "FOTO DO LOCAL · ARQUIVO",
+          "rights_checked_at": "2026-11-17"
+        },
+        {
+          "title": "Algumas noites justificam a viagem.",
+          "eyebrow": "SÃO PAULO",
+          "subtitle": "Concertos, teatro e grandes palcos",
+          "file": "Concerto na Sala São Paulo.jpg",
+          "photographer": "Henrique Boney",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": "2014",
+          "context": "FOTO DE ARQUIVO",
+          "rights_checked_at": "2026-11-17"
+        },
+        {
+          "title": "Arte também é descobrir outros caminhos.",
+          "eyebrow": "CAMPINAS",
+          "subtitle": "Teatro, cinema, dança e novas ideias",
+          "file": "Teatro Municipal Castro Mendes.jpg",
+          "photographer": "enioprado",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "year": "2013",
+          "context": "FOTO DO LOCAL · ARQUIVO",
+          "rights_checked_at": "2026-11-17"
+        },
+        {
+          "title": "Boa programação. Boas histórias.",
+          "eyebrow": "A REVISTA",
+          "subtitle": "A edição digital completa está em preparação",
+          "file": "Pinacoteca de São Paulo.jpg",
+          "photographer": "Nani carneiro",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": "2016",
+          "context": "FOTO DO LOCAL · ARQUIVO",
+          "rights_checked_at": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "ENTRESSALA-IG-20261118-FIMDESEMANA",
+      "publish_local_date": "2026-11-18",
+      "valid_through_local_date": "2026-11-20",
+      "kind": "selecao_semana",
+      "verified_at": "2026-11-17",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "caption": "Rock no Ibirapuera, hip-hop na Estação Cultura e arte contemporânea na Pina Estação. Três programas bem diferentes para os próximos dias.\n\nNo Best of Blues and Rock, Eddie Vedder se apresenta nos dias 20 e 22 de novembro. As duas datas estavam esgotadas na consulta de 17/11. No sábado, 21, a programação reúne Roger Daltrey, Chris Isaak, Christone “Kingfish” Ingram e Artur Menezes.\n\nEm Campinas, o Hip Hop Festival ocupa a Estação Cultura no domingo, 22, das 13h às 22h, com Edi Rock, KL Jay, Dexter, Tasha & Tracie e outros artistas. Entrada gratuita.\n\nNa Pina Estação, em São Paulo, a mostra A fúria dos restos vivos, de Sara Ramo, segue até abril de 2027.\n\nAntes de sair, confira horários e ingressos nos canais oficiais.\n\nFotos: Raph_PH, Mike Kubacheck, Fernando Eduardo, Edison Marcon e CORRETOR-CARVALHO.",
+      "factual_sources": [
+        "https://www.bestofbluesandrock.com.br/",
+        "https://www.ticketmaster.com.br/event/best-of-blues-and-rock",
+        "https://campinas.sp.gov.br/noticias/estacao-cultura-recebe-13-edicao-do-campinas-hip-hop-festival-no-dia-22-de-novembro-151750",
+        "https://pinacoteca.org.br/programacao/exposicoes/sara-ramo/"
+      ],
+      "slides": [
+        {
+          "title": "Três dias para sair de casa.",
+          "eyebrow": "20—22 NOV · SP & CAMPINAS",
+          "subtitle": "Shows, hip-hop e exposição em cartaz",
+          "file": "Eddie Vedder 2018.jpg",
+          "photographer": "Raph_PH",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "year": "2018",
+          "context": "FOTO DE ARQUIVO · ARTISTA",
+          "rights_checked_at": "2026-11-17"
+        },
+        {
+          "title": "Eddie Vedder no Ibirapuera.",
+          "eyebrow": "20 E 22 NOV · SÃO PAULO",
+          "subtitle": "Datas esgotadas na consulta de 17/11",
+          "file": "Eddie Vedder 2018.jpg",
+          "photographer": "Raph_PH",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "year": "2018",
+          "context": "FOTO DE ARQUIVO · ARTISTA",
+          "rights_checked_at": "2026-11-17"
+        },
+        {
+          "title": "Roger Daltrey, Chris Isaak e blues.",
+          "eyebrow": "21 NOV · SÃO PAULO",
+          "subtitle": "Ingressos na bilheteria oficial: verificar lote",
+          "file": "Roger Daltrey (2008).jpg",
+          "photographer": "Mike Kubacheck",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "year": "2008",
+          "context": "FOTO DE ARQUIVO · ARTISTA",
+          "rights_checked_at": "2026-11-17"
+        },
+        {
+          "title": "Hip-hop gratuito em Campinas.",
+          "eyebrow": "22 NOV · 13H ÀS 22H",
+          "subtitle": "Edi Rock, KL Jay, Dexter e muitos outros",
+          "file": "Racionais MC's (12197895433).jpg",
+          "photographer": "Fernando Eduardo",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "year": "2013",
+          "context": "FOTO DE ARQUIVO · EDI ROCK",
+          "rights_checked_at": "2026-11-17"
+        },
+        {
+          "title": "Domingo na Estação Cultura.",
+          "eyebrow": "CAMPINAS · 22 NOV",
+          "subtitle": "Entrada gratuita · estacionamento gratuito",
+          "file": "Estação Cultura Campinas.jpg",
+          "photographer": "Edison Marcon",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": "2018",
+          "context": "FOTO DO LOCAL · ARQUIVO",
+          "rights_checked_at": "2026-11-17"
+        },
+        {
+          "title": "Arte para uma visita sem pressa.",
+          "eyebrow": "PINACOTECA · SÃO PAULO",
+          "subtitle": "Sara Ramo na Pina Estação · foto do edifício",
+          "file": "Estação Pinacoteca - Largo General Osório, 66 – Luz - São Paulo - SP - panoramio (1).jpg",
+          "photographer": "CORRETOR-CARVALHO",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "year": "2012",
+          "context": "FOTO DO LOCAL · PINA ESTAÇÃO",
+          "rights_checked_at": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "ENTRESSALA-IG-20261124-PESCADORES-DE-PEROLAS",
+      "publish_local_date": "2026-11-24",
+      "valid_through_local_date": "2026-12-06",
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A nova montagem de Os Pescadores de Pérolas abre temporada no Theatro Municipal com oito sessões confirmadas.",
+      "verified_at": "2026-11-24",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "source_edition_id": "EC-2026-11-19",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-19/materias/opera/",
+      "factual_sources": [
+        "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
+        "https://commons.wikimedia.org/wiki/File:The_Pearl_Fishers_Final_Dress_Rehearsal_(16466931637).jpg"
+      ],
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "27 NOV 2026 · 20H; 28–29 NOV · 17H; 1–2 DEZ · 20H; 4 DEZ · 20H; 5–6 DEZ 2026 · 17H",
+          "where": "Theatro Municipal de São Paulo, Praça Ramos de Azevedo, s/nº — Sé, São Paulo, SP",
+          "admission": "R$ 47 a R$ 290 (inteira)",
+          "official_url": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/"
+        }
+      ],
+      "caption": "Uma amizade levada ao limite, um amor impossível e uma das partituras mais luminosas de Bizet: Os Pescadores de Pérolas volta ao Theatro Municipal em nova montagem, com Roberto Minczuk à frente da Orquestra Sinfônica Municipal.\n\nQUANDO: 27 NOV 2026 · 20H; 28–29 NOV · 17H; 1–2 DEZ · 20H; 4 DEZ · 20H; 5–6 DEZ 2026 · 17H\nONDE: Theatro Municipal de São Paulo, Praça Ramos de Azevedo, s/nº — Sé, São Paulo, SP\nINGRESSOS: R$ 47 a R$ 290 (inteira)\nLINK OFICIAL: https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/\n\nSiga @entressala_ para escolher a próxima noite que vale sair de casa — e compartilhe com quem iria ao Municipal.\n\nFoto de arquivo: Florida Grand Opera (2015) · CC BY 2.0.",
+      "slides": [
+        {
+          "title": "BIZET VOLTA AO MUNICIPAL",
+          "eyebrow": "ÓPERA · SÃO PAULO",
+          "subtitle": "Os Pescadores de Pérolas abre em 27 de novembro",
+          "asset_type": "photo",
+          "file": "The Pearl Fishers Final Dress Rehearsal (16466931637).jpg",
+          "photographer": "Florida Grand Opera",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "year": "2015",
+          "context": "FOTO DE ARQUIVO · PRODUÇÃO DE 2015",
+          "rights_checked_at": "2026-11-24",
+          "depicts": "Cena de ensaio geral de The Pearl Fishers, produção da Florida Grand Opera (2015)",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "27 NOV–06 DEZ 2026",
+          "city": "SÃO PAULO",
+          "appeal_tier": "mass",
+          "venue_label": "THEATRO MUNICIPAL",
+          "ticket_label": "R$ 47–290 · INTEIRA",
+          "link_label": "theatromunicipal.org.br",
+          "cta_label": "Siga @entressala_ para escolher a próxima noite no palco."
+        }
+      ]
+    },
+    {
+      "id": "ENTRESSALA-IG-20261125-FOLEGO",
+      "publish_local_date": "2026-11-25",
+      "valid_through_local_date": "2026-12-13",
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Nathália Timberg sustenta Fôlego em uma temporada que segue no Sesc Santo Amaro até 13 de dezembro.",
+      "verified_at": "2026-11-25",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "source_edition_id": "EC-2026-11-19",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-19/materias/folego/",
+      "factual_sources": [
+        "https://www.sescsp.org.br/programacao/folego/",
+        "https://www.sescsp.org.br/editorial/a-partir-do-dia-23-de-outubro-natalia-timberg-protagoniza-folego/",
+        "https://commons.wikimedia.org/wiki/File:Nat%C3%A1lia_Timberg.jpg"
+      ],
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "27–29 NOV e 5–6, 11–13 DEZ 2026 · SEX/SÁB 20H · DOM 18H; 4 DEZ · 15H",
+          "where": "Sesc Santo Amaro, Rua Amador Bueno, 505 — Santo Amaro, São Paulo, SP",
+          "admission": "R$ 21 a R$ 70",
+          "official_url": "https://www.sescsp.org.br/programacao/folego/"
+        }
+      ],
+      "caption": "Nathália Timberg está em cena em Fôlego, peça escrita para ela e atravessada por uma pergunta que o teatro conhece bem: como continuar quando tudo parece pedir recolhimento? Com Carla Marins e Rita Elmôr, a temporada segue no Sesc Santo Amaro até dezembro.\n\nQUANDO: 27–29 NOV e 5–6, 11–13 DEZ 2026 · SEX/SÁB 20H · DOM 18H; 4 DEZ · 15H\nONDE: Sesc Santo Amaro, Rua Amador Bueno, 505 — Santo Amaro, São Paulo, SP\nINGRESSOS: R$ 21 a R$ 70\nLINK OFICIAL: https://www.sescsp.org.br/programacao/folego/\n\nSiga @entressala_ para descobrir histórias e programas que merecem uma noite fora de casa.\n\nFoto de arquivo: Lindomar Cruz / Agência Brasil (2003) · CC BY 3.0 BR.",
+      "slides": [
+        {
+          "title": "NATHÁLIA TIMBERG SEGUE EM CENA",
+          "eyebrow": "TEATRO · SÃO PAULO",
+          "subtitle": "Fôlego fica no Sesc Santo Amaro até 13 de dezembro",
+          "asset_type": "photo",
+          "file": "Natália Timberg.jpg",
+          "photographer": "Lindomar Cruz / Agência Brasil",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/br/",
+          "year": "2003",
+          "context": "FOTO DE ARQUIVO · ATRIZ",
+          "rights_checked_at": "2026-11-25",
+          "depicts": "Retrato de Nathália Timberg, protagonista de Fôlego",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "27 NOV–13 DEZ 2026",
+          "city": "SÃO PAULO",
+          "appeal_tier": "mass",
+          "venue_label": "SESC SANTO AMARO",
+          "ticket_label": "R$ 21–70",
+          "link_label": "www.sescsp.org.br",
+          "cta_label": "Siga @entressala_ para encontrar a próxima história em cena."
+        }
+      ]
+    },
+    {
+      "id": "ENTRESSALA-IG-20261126-VIA-SATELITE",
+      "publish_local_date": "2026-11-26",
+      "valid_through_local_date": "2027-04-18",
+      "verified_at": "2026-11-26",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A retrospectiva aproxima videoarte, música e comunicação de massa em São Paulo.",
+      "source_edition_id": "EC-2026-11-19",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-19/materias/pina/",
+      "factual_sources": [
+        "https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/",
+        "https://commons.wikimedia.org/wiki/File:The_More,_the_Better_(%EB%8B%A4%EB%8B%A4%EC%9D%B5%EC%84%A0(%E5%A4%9A%E5%A4%9A%E7%9B%8A%EC%84%A0))_%EB%B0%B1%EB%82%A8%EC%A4%80_PAIK_Namjune(1932~2006).jpg"
+      ],
+      "caption": "A televisão deixa de ser aparelho e vira matéria, música e pergunta. Via Satélite reúne Nam June Paik, Charlotte Moorman e Vivian Caccuri na Pina Contemporânea — uma visita para quem quer ver a videoarte antes de ela parecer apenas “conteúdo”.\n\nQUANDO: 17 OUT 2026–18 ABR 2027 · QUA–SEG 10H–18H (ENTRADA ATÉ 17H)\nONDE: Pina Contemporânea, Avenida Tiradentes, 273 — Luz, São Paulo, SP\nINGRESSOS: SÁBADOS E SEGUNDOS DOMINGOS DO MÊS GRATUITOS; DEMAIS DIAS: CONSULTE INGRESSOS\nLINK OFICIAL: https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/\n\nSiga @entressala_ para encontrar exposições que merecem tempo de verdade — e compartilhe com quem gosta de arte, som e tecnologia.\n\nFoto de arquivo: Republic of Korea / Lee Jeong Woo · CC BY-SA 4.0.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "17 OUT 2026–18 ABR 2027 · QUA–SEG 10H–18H (ENTRADA ATÉ 17H)",
+          "where": "Pina Contemporânea, Avenida Tiradentes, 273 — Luz, São Paulo, SP",
+          "admission": "SÁBADOS E SEGUNDOS DOMINGOS DO MÊS GRATUITOS; DEMAIS DIAS: CONSULTE INGRESSOS",
+          "official_url": "https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "NAM JUNE PAIK OCUPA A PINA",
+          "eyebrow": "VIDEOARTE · SÃO PAULO",
+          "subtitle": "Via Satélite põe arte, som e tecnologia na mesma frequência",
+          "asset_type": "photo",
+          "file": "The More, the Better (다다익선(多多益善)) 백남준 PAIK Namjune(1932~2006).jpg",
+          "photographer": "Republic of Korea / Lee Jeong Woo",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": "2026",
+          "context": "FOTO DE ARQUIVO · OBRA DE NAM JUNE PAIK EM OUTRO MUSEU",
+          "rights_checked_at": "2026-11-26",
+          "depicts": "The More, the Better (1988), instalação de Nam June Paik fotografada no National Museum of Modern and Contemporary Art, Coreia, em 2026",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "17 OUT 2026–18 ABR 2027",
+          "city": "SÃO PAULO",
+          "appeal_tier": "mass",
+          "venue_label": "PINA CONTEMPORÂNEA",
+          "ticket_label": "GRÁTIS SÁB. E 2º DOM.; OUTROS DIAS: CONSULTE",
+          "link_label": "pinacoteca.org.br",
+          "cta_label": "Siga @entressala_ para achar a próxima exposição que vale tempo."
+        }
+      ]
+    },
+    {
+      "id": "ENTRESSALA-IG-20261201-SANDY-JUNIOR",
+      "publish_local_date": "2026-12-01",
+      "valid_through_local_date": "2027-07-25",
+      "verified_at": "2026-12-01",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A pré-venda confirma uma residência de seis noites de Sandy e Junior em São Paulo.",
+      "source_edition_id": "EC-2026-11-26",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-26/materias/sandy-junior/",
+      "factual_sources": [
+        "https://www.ticketmaster.com.br/event/sandy-e-junior",
+        "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+        "https://commons.wikimedia.org/wiki/File:Sandy_e_Junior_Vogue_May_11,_2004_(32784946157).jpg"
+      ],
+      "caption": "Sandy & Junior voltam a dividir o palco em uma residência de seis noites no Nubank Parque. A pré-venda Elo começa hoje; a venda geral abre em 3 de dezembro.\n\nQUANDO: 01, 03, 09, 11, 23 E 25 JUL 2027 · 19H30 (PORTÕES 16H)\nONDE: Nubank Parque, Rua Palestra Itália, 200 — Água Branca, São Paulo, SP\nINGRESSOS/ENTRADA: R$ 175 A R$ 690 (MEIA/INTEIRA, SEM TAXA NA BILHETERIA); PRÉ-VENDA ELO 01–02 DEZ 2026, 10H; VENDA GERAL 03 DEZ 2026, 10H\nLINK OFICIAL: https://www.ticketmaster.com.br/event/sandy-e-junior\n\nSiga @entressala_ para decidir com antecedência quais grandes noites entram no seu calendário.\n\nFoto de arquivo: Paulo Segura · CC BY-SA 2.0.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "01, 03, 09, 11, 23 E 25 JUL 2027 · 19H30 (PORTÕES 16H)",
+          "where": "Nubank Parque, Rua Palestra Itália, 200 — Água Branca, São Paulo, SP",
+          "admission": "R$ 175 A R$ 690 (MEIA/INTEIRA, SEM TAXA NA BILHETERIA); PRÉ-VENDA ELO 01–02 DEZ 2026, 10H; VENDA GERAL 03 DEZ 2026, 10H",
+          "official_url": "https://www.ticketmaster.com.br/event/sandy-e-junior"
+        }
+      ],
+      "slides": [
+        {
+          "title": "SANDY & JUNIOR VOLTAM EM 2027",
+          "eyebrow": "MÚSICA · SÃO PAULO",
+          "subtitle": "Residência de seis shows abre pré-venda",
+          "asset_type": "photo",
+          "file": "Sandy e Junior Vogue May 11, 2004 (32784946157).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Sandy_e_Junior_Vogue_May_11,_2004_(32784946157).jpg",
+          "photographer": "Paulo Segura",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "year": "2004",
+          "context": "FOTO DE ARQUIVO · SANDY E JUNIOR, MAIO DE 2004",
+          "rights_checked_at": "2026-12-01T09:10:00-03:00",
+          "depicts": "Sandy e Junior fotografados por Paulo Segura em maio de 2004",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "01–25 JUL 2027",
+          "city": "SÃO PAULO",
+          "appeal_tier": "cover",
+          "venue_label": "NUBANK PARQUE",
+          "ticket_label": "R$ 175–690 · MEIA/INTEIRA",
+          "link_label": "www.ticketmaster.com.br",
+          "cta_label": "Siga @entressala_ para escolher sua próxima grande noite."
+        }
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-01T09:13:00-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261201-SANDY-JUNIOR/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Datas, horários, endereço, valores e fases de venda conferidos nas páginas oficiais Ticketmaster.",
+          "rights_evidence_checked": "Arquivo Commons de Paulo Segura tem CC BY-SA 2.0, fonte, licença e adaptação registradas.",
+          "subject_match_checked": "A fotografia mostra Sandy e Junior; a identificação de foto de arquivo evita atribuição ao show de 2027.",
+          "visual_mobile_checked": "Prévia JPEG 390 px vista: manchete, datas, cidade, serviço, CTA e crédito permanecem legíveis.",
+          "caption_checked": "Legenda final contém os quatro dados literais de serviço, URL oficial, CTA e crédito curto.",
+          "dedupe_checked": "Arquivo Commons e hash da fonte foram confrontados com fila, histórico e saídas anteriores sem repetição.",
+          "editorial_appeal_checked": "Capa prioriza anúncio concreto e duo reconhecível, com leitura imediata e serviço útil.",
+          "authenticity_checked": "Única lâmina é foto real licenciada, não cartaz promocional nem imagem sintética."
+        },
+        "reviewed_media_sha256": [
+          "fe96d069e853b19fdc75cd8b8bebcca1f0890bed24d078ca7aff6281710b3434"
+        ],
+        "reviewed_caption_sha256": "ff311881f772ab3dddbff8ec69c623d2245b00e2780b00775d603ad9a5b989ae",
+        "reviewed_candidate_sha256": "4cd481399a7bb4d8e27b03830612ec112c26e39571da80b59091327d990aa4cd",
+        "reviewed_credits_sha256": "fbc54fce1b9437d2c74d4e7d5d4b82288e69e781714935329044b9f6e3594c0d"
+      }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261202-CONVIVENCIA",
+      "publish_local_date": "2026-12-02",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-02",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "news",
+      "editorial_scope": "regional",
+      "editorial_angle": "O balanço mede acesso cultural em Campinas sem confundir frequência com público único.",
+      "source_edition_id": "EC-2026-11-26",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-26/materias/convivencia/",
+      "factual_sources": [
+        "https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760",
+        "https://commons.wikimedia.org/wiki/File:Centro_de_Conviv%C3%AAncia_-_Campinas_-_20260912152506.jpeg"
+      ],
+      "caption": "O Centro de Convivência voltou a ocupar um lugar concreto no mapa cultural de Campinas: balanço municipal aponta 59 mil frequentadores em 2026 e 60% da programação gratuita. São dados de frequência e oferta — não de público único —, mas um bom termômetro para acompanhar a retomada do espaço.\n\nDATA DA NOTÍCIA: 20 NOV 2026\nASSUNTO: Centro de Convivência registra 59 mil frequentadores e 60% de eventos gratuitos em 2026\nFONTE: Prefeitura de Campinas\nLINK: https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760\nABRANGÊNCIA: Campinas, SP\n\nSiga @entressala_ para acompanhar a cultura regional com serviço e contexto.\n\nFoto de arquivo: Ygor G. Alves de Souza · CC BY-SA 4.0.",
+      "service_items": [
+        {
+          "kind": "news",
+          "when": "20 NOV 2026",
+          "topic": "Centro de Convivência registra 59 mil frequentadores e 60% de eventos gratuitos em 2026",
+          "source_name": "Prefeitura de Campinas",
+          "source_url": "https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760",
+          "verified": true
+        }
+      ],
+      "slides": [
+        {
+          "title": "CENTRO DE CONVIVÊNCIA RECEBEU 59 MIL PESSOAS",
+          "eyebrow": "CULTURA · CAMPINAS",
+          "subtitle": "60% dos eventos foram gratuitos, diz balanço municipal.",
+          "asset_type": "photo",
+          "file": "Centro de Convivência - Campinas - 20260912152506.jpeg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Centro_de_Conviv%C3%AAncia_-_Campinas_-_20260912152506.jpeg",
+          "photographer": "Ygor G. Alves de Souza",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": "2026",
+          "context": "FOTO DE ARQUIVO · CENTRO DE CONVIVÊNCIA, CAMPINAS",
+          "rights_checked_at": "2026-12-02",
+          "depicts": "Centro de Convivência Cultural de Campinas fotografado em setembro de 2026",
+          "specific_to_subject": true,
+          "venue_is_subject": true,
+          "date_label": "20 NOV 2026",
+          "city": "CAMPINAS",
+          "appeal_tier": "cover",
+          "subject_label": "ACESSO À CULTURA",
+          "news_deck": "59 MIL FREQUENTADORES · 60% GRATUITO",
+          "link_label": "campinas.sp.gov.br",
+          "cta_label": "Siga @entressala_ para acompanhar cultura regional."
+        }
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-02T09:03:00-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "O dado, a data, o alcance e a fonte municipal foram conferidos na matéria individual publicada da edição canônica.",
+          "rights_evidence_checked": "Foto Commons de Ygor G. Alves de Souza tem autoria, licença CC BY-SA 4.0 e adaptação documentadas.",
+          "subject_match_checked": "A imagem mostra o Centro de Convivência, que é o próprio tema factual da notícia, sem sugerir um evento específico.",
+          "visual_mobile_checked": "Prévia JPEG de 390 px visualizada: manchete, data, cidade, assunto, fonte, CTA e crédito permanecem legíveis.",
+          "caption_checked": "Legenda final reproduz data, assunto, fonte e URL oficial; inclui contexto, CTA e crédito breve.",
+          "dedupe_checked": "Arquivo canônico e hash de origem foram confrontados com fila, histórico e saídas existentes sem repetição.",
+          "editorial_appeal_checked": "Capa apresenta dado cultural concreto, referência visual do equipamento e leitura direta em escala móvel.",
+          "authenticity_checked": "A capa usa fotografia real licenciada do Centro de Convivência, sem mídia sintética ou cartaz promocional."
+        },
+        "reviewed_media_sha256": [
+          "81403e2b767267b1559c7a71d6bbf9d0c398b685caa2b99cf142327a87083f05"
+        ],
+        "reviewed_caption_sha256": "b4cf0113287c9de3823b9cdc6f5e849610840645085e418fd3eeb4909be9ac50",
+        "reviewed_candidate_sha256": "21a22c60571be0a2967eb6ac8d45dbab48a7abb654966666a7d6cfd50229a753",
+        "reviewed_credits_sha256": "64f0ee1223afa445ee298d11989bc4dce228d44b5cbad7a45f3856067f25468f"
+      }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS",
+      "publish_local_date": "2026-12-03",
+      "valid_through_local_date": "2026-12-06",
+      "verified_at": "2026-12-03",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "O concerto aproxima Mozart e Borodin em duas sessões de fim de tarde, com serviço cultural claro para Campinas.",
+      "source_edition_id": "EC-2026-12-03",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-03/materias/sinfonica-campinas/",
+      "factual_sources": [
+        "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589",
+        "https://commons.wikimedia.org/wiki/File:Apresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg"
+      ],
+      "caption": "Mozart e Borodin se encontram em duas sessões de fim de tarde da Sinfônica de Campinas. O programa “Do Clássico ao Épico” reúne o Concerto para Violino nº 5, de Mozart, e a Sinfonia nº 2, de Borodin, sob regência de Martin Jorge, com Gabriela Queiroz como solista.\n\nQUANDO: 05 E 06 DEZ 2026 · 18H\nONDE: Teatro do Centro de Convivência Cultural Carlos Gomes · Praça Imprensa Fluminense, s/n · Campinas, SP\nINGRESSOS: R$ 30 (inteira) · R$ 15 (meia)\nLINK OFICIAL: https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589\n\nSiga @entressala_ para encontrar bons programas culturais da região com serviço já conferido.\n\nFoto de arquivo: MPMrocha · CC BY-SA 4.0.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "05 E 06 DEZ 2026 · 18H",
+          "where": "Teatro do Centro de Convivência Cultural Carlos Gomes · Praça Imprensa Fluminense, s/n · Campinas, SP",
+          "admission": "R$ 30 (inteira) · R$ 15 (meia)",
+          "official_url": "https://www.campinas.sp.gov.br/noticias/sinfonica-de-campinas-celebra-os-60-anos-da-unicamp-com-concertos-nos-dias-5-e-6-de-dezembro-155589"
+        }
+      ],
+      "slides": [
+        {
+          "title": "MOZART E BORODIN EM CAMPINAS",
+          "eyebrow": "CLÁSSICOS · ORQUESTRA",
+          "subtitle": "Duas sessões de fim de tarde com a Sinfônica de Campinas.",
+          "asset_type": "photo",
+          "file": "Apresentação junina da Sinfônica de Campinas 2.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Apresenta%C3%A7%C3%A3o_junina_da_Sinf%C3%B4nica_de_Campinas_2.jpg",
+          "photographer": "MPMrocha",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": "2025",
+          "context": "FOTO DE ARQUIVO · SINFÔNICA DE CAMPINAS, TAQUARAL",
+          "rights_checked_at": "2026-12-03",
+          "depicts": "Orquestra Sinfônica de Campinas em apresentação de junho de 2025, no Taquaral",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "05–06 DEZ 2026",
+          "city": "CAMPINAS",
+          "venue_label": "CENTRO DE CONVIVÊNCIA CULTURAL CARLOS GOMES",
+          "ticket_label": "R$ 30 INTEIRA · R$ 15 MEIA",
+          "link_label": "www.campinas.sp.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para escolher cultura perto de você."
+        }
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-03T09:09:00-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261203-SINFONICA-CAMPINAS/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Datas, horário, local, preços, artistas e programa foram confrontados com a notícia municipal oficial e a matéria individual publicada.",
+          "rights_evidence_checked": "A foto Commons de MPMrocha tem autoria, origem própria, licença CC BY-SA 4.0 e adaptação documentadas no crédito técnico.",
+          "subject_match_checked": "A imagem mostra a própria Sinfônica de Campinas em 2025 e está explicitamente identificada como arquivo, sem alegar registro do concerto atual.",
+          "visual_mobile_checked": "Prévia JPEG de 390 px visualizada: manchete, período, cidade, serviço, domínio, CTA e crédito curto permanecem legíveis.",
+          "caption_checked": "Legenda final reproduz literalmente quando, onde, ingressos e link oficial, além de contexto, CTA e crédito resumido.",
+          "dedupe_checked": "Arquivo canônico, imagem fonte e hash foram comparados contra a fila, image-history e registros extraordinários sem repetição.",
+          "editorial_appeal_checked": "A capa relaciona repertório reconhecível, fotografia real da orquestra e serviço de fim de semana com leitura imediata.",
+          "authenticity_checked": "A capa usa fotografia real licenciada da Sinfônica de Campinas, marcada como arquivo, sem mídia sintética ou cartaz não autorizado."
+        },
+        "reviewed_media_sha256": [
+          "d65af4c7cb9ab36ffb39236986f8c343f3aee8aeb68de6ecc87de8b9eaa2c5fd"
+        ],
+        "reviewed_caption_sha256": "53b6eabe524404114ad826a5a8aa44aba0c3d56e92d93feae9cbff3ef59a2305",
+        "reviewed_candidate_sha256": "72c7e0926971621b37dd7b8109de1bf61c782cc876590fee63d8efa34c007267",
+        "reviewed_credits_sha256": "c3141db36adc489770480e3f5bba13c3d3665a22375791babeeec95ab3e3a24f"
+      }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261213-NATAL-JUNDIAI",
+      "publish_local_date": "2026-12-13",
+      "valid_through_local_date": "2026-12-23",
+      "verified_at": "2026-12-13",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Roda-gigante, carrossel e cultura de Natal no centro histórico de Jundiaí seguem até 23 de dezembro com acesso solidário.",
+      "source_edition_id": "EC-2026-12-10",
+      "source_item_kind": "highlight",
+      "source_item_id": "natal-jundiai",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-natal-jundiai/",
+      "factual_sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/natal-encantado-smcult/",
+        "https://jundiai.sp.gov.br/noticias/2026/12/10/alem-das-atracoes-do-natal-encantado-centro-de-jundiai-recebe-investimentos-em-infraestrutura-e-seguranca/?apenas_conteudo=S"
+      ],
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "13 A 23 DEZ 2026 · RODA-GIGANTE E CARROSSEL DIARIAMENTE, 18H–22H",
+          "where": "Praça Governador Pedro de Toledo (Praça da Matriz), Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP",
+          "admission": "Entrada gratuita; para roda-gigante e carrossel: 1 kg de alimento não perecível ou nota fiscal de compra no comércio local.",
+          "official_url": "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/"
+        }
+      ],
+      "caption": "Uma roda-gigante ao lado da catedral, um carrossel e a praça iluminada: o Natal Encantado continua em Jundiaí até 23 de dezembro. O programa também reúne apresentações artísticas, artesanato e a Casa do Papai Noel com neve artificial.\n\nQUANDO: 13 A 23 DEZ 2026 · RODA-GIGANTE E CARROSSEL DIARIAMENTE, 18H–22H\nONDE: Praça Governador Pedro de Toledo (Praça da Matriz), Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita; para roda-gigante e carrossel: 1 kg de alimento não perecível ou nota fiscal de compra no comércio local.\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/\n\nSiga @entressala_ para descobrir programas culturais e passeios em família na região, com serviço conferido.\n\nFoto da abertura (01/12): Fotógrafos PMJ.",
+      "slides": [
+        {
+          "title": "O NATAL ILUMINA JUNDIAÍ",
+          "eyebrow": "CULTURA · PASSEIO EM FAMÍLIA",
+          "subtitle": "Roda-gigante, carrossel e atrações natalinas até 23 de dezembro.",
+          "asset_type": "press_photo",
+          "image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/abertuta_natal_encantado-51-1.jpg",
+          "source_page_url": "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+          "photographer": "Fotógrafos PMJ",
+          "license": "OFFICIAL PRESS RELEASE",
+          "year": "2026",
+          "context": "FOTO DA ABERTURA · 01 DEZ 2026",
+          "rights_checked_at": "2026-12-13",
+          "depicts": "Abertura do Natal Encantado em Jundiaí: roda-gigante, árvore iluminada, coral e público na Praça da Matriz.",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "13–23 DEZ 2026 · 18H–22H (BRINQUEDOS)",
+          "city": "JUNDIAÍ",
+          "venue_label": "PRAÇA DA MATRIZ",
+          "ticket_label": "RODA-GIGANTE/CARROSSEL: 1 KG DE ALIMENTO OU NOTA FISCAL",
+          "link_label": "jundiai.sp.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura perto de você.",
+          "press_rights": {
+            "license": "OFFICIAL PRESS RELEASE",
+            "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+            "channels": [
+              "regular"
+            ],
+            "distributor": "Prefeitura de Jundiaí — Assessoria de Imprensa",
+            "release_id": "natal-encantado-abertura-2026-12-02",
+            "source_credit": "Fotógrafos PMJ",
+            "credit": "Fotógrafos PMJ",
+            "published_on": "2026-12-02",
+            "checked_at": "2026-12-13T09:00:30-03:00",
+            "distribution_evidence": "Comunicado oficial de 02/12/2026 assinado Assessoria de Imprensa, com crédito Fotos: Fotógrafos PMJ, álbum de fotos da abertura e links explícitos de download de fotografias.",
+            "asset_link_evidence": "O link Clique para fazer o download da foto Abertuta_Natal_Encantado-51 aponta para o arquivo exato abertuta_natal_encantado-51-1.jpg, aberto e inspecionado: roda-gigante, coral, árvore e público na Praça da Matriz.",
+            "basis_note": "Material fotográfico da própria abertura disponibilizado para download pela assessoria oficial do organizador, com autoria identificada; uso exclusivamente editorial e atribuição preservada, sem presumir licença geral ou autorização nominal. Manter a imagem integral sem recorte nem sobreposição; nenhuma restrição conflitante identificada no comunicado.",
+            "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/abertuta_natal_encantado-51-1.jpg",
+            "source_is_official_press_material": true,
+            "editorial_dissemination_supported": true,
+            "express_permission": false,
+            "editorial_only": true,
+            "restriction_conflict": false,
+            "photo_transform": "proportional resize only; no crop or overlays"
+          }
+        }
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-13T10:04:05-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/7fa6009a00536316ff2ebcb0dce71498edd752ae/instagram/assets/ENTRESSALA-IG-20261213-NATAL-JUNDIAI/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Matéria individual PUBLISHED da edição EC-2026-12-10, recibo READY e serviço coincidem: Natal Encantado até 23/12, brinquedos 18h–22h, Praça da Matriz e contrapartida solidária. Fontes municipais registradas na pauta.",
+          "rights_evidence_checked": "Créditos técnicos conferidos com press_rights e fonte do download oficial da assessoria municipal; Fotógrafos PMJ, abertura de 01/12, sem autorização nominal presumida. Foto integral e redimensionamento proporcional.",
+          "subject_match_checked": "Prévia mostra a praça de Jundiaí com roda-gigante, árvore iluminada e público da abertura, correspondendo à pauta natalina; legenda identifica a data da fotografia.",
+          "visual_mobile_checked": "Prévia JPEG de 390 px efetivamente visualizada: título, data, cidade, local, contrapartida dos brinquedos, domínio e CTA legíveis; fotografia preservada sem texto sobreposto.",
+          "caption_checked": "Legenda final reproduz literalmente data/horário, endereço, entrada e URL oficial, inclui CTA e crédito curto da abertura, com link técnico de créditos; hash da legenda conferido.",
+          "dedupe_checked": "Fila editorial, histórico de imagens e SHA-256 original confrontados: única ocorrência do original no histórico pertence ao mesmo ID; sem outro candidato na data ou evento duplicado na fila.",
+          "editorial_appeal_checked": "Capa destaca experiência familiar acessível e fotografia noturna autêntica da roda-gigante, com prazo até 23/12 e informações práticas de visita.",
+          "authenticity_checked": "Única lâmina apresenta fotografia real específica da abertura, sem imagem sintética ou cartaz; autoria e evidência da assessoria municipal documentadas. SHA-256 do JPEG, pauta, legenda e créditos recalculados e coincidentes com a prévia."
+        },
+        "reviewed_media_sha256": [
+          "0033af3158749450784220ae29594cb8759169b8dff29305846fef97e79905c3"
+        ],
+        "reviewed_caption_sha256": "5e58f61262d1b0fd2905bc3497d30c5c16627e741d5e2b79b932f5f52d86b5b0",
+        "reviewed_candidate_sha256": "6285df2ed326c10a7088d9a3519bc00fb82b568b6be7f90f72d0b64f4e9bdb5d",
+        "reviewed_credits_sha256": "be297b803f9994d982284413ef3c4b95255d640a9d667bcdc830a2b5a290553a"
+      }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS",
+      "publish_local_date": "2026-12-14",
+      "valid_through_local_date": "2026-12-23",
+      "verified_at": "2026-12-14",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Programação artística gratuita da Vila do Papai Noel em Campinas, com dança, música e espetáculo infantil até 23 de dezembro.",
+      "source_edition_id": "EC-2026-12-10",
+      "source_item_kind": "article",
+      "source_item_id": "vila-papai-noel",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/vila-papai-noel/",
+      "factual_sources": [
+        "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+        "https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292",
+        "https://campinas.sp.gov.br/noticia/156064"
+      ],
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "15–23 DEZ 2026 · 15, 16, 17 E 21: 17h; 18: 19h; 20, 22 E 23: 18h",
+          "where": "Praça Guilherme de Almeida (praça do Fórum), s/n, Centro, Campinas, SP",
+          "admission": "Entrada gratuita; classificação livre.",
+          "official_url": "https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292"
+        }
+      ],
+      "caption": "Na sexta, a praça do Fórum vira palco de dança. No domingo, é a vez das crianças. 🎄\n\nEm Campinas, a Vila do Papai Noel recebe “Conto de Fadas” na sexta (18), às 19h, e “As Princesas e o Lago dos Cisnes” no domingo (20), às 18h. Os dois espetáculos são gratuitos. Prefere sertanejo? Tem show na terça (15) e na quinta (17), a partir das 17h.\n\nSalve a agenda e mande para quem vai com você.\n\nQUANDO: 15–23 DEZ 2026 · 15, 16, 17 E 21: 17h; 18: 19h; 20, 22 E 23: 18h\nONDE: Praça Guilherme de Almeida (praça do Fórum), s/n, Centro, Campinas, SP\nENTRADA: Entrada gratuita; classificação livre.\nLINK OFICIAL: https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292\n\nSiga @entressala_ para descobrir programas culturais e passeios em família na região.\n\nFoto de divulgação: Rogério Capela/Prefeitura de Campinas, divulgação · https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+      "slides": [
+        {
+          "title": "MÚSICA E DANÇA NA VILA DO PAPAI NOEL",
+          "eyebrow": "NATAL · AGENDA CULTURAL",
+          "subtitle": "Atrações gratuitas no centro de Campinas até 23 de dezembro.",
+          "asset_type": "press_photo",
+          "image_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829.jpg",
+          "source_page_url": "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+          "photographer": "Rogério Capela/Prefeitura de Campinas, divulgação",
+          "license": "OFFICIAL PRESS RELEASE",
+          "year": "2026",
+          "context": "FOTO DE DIVULGAÇÃO DA VILA · NÃO É REGISTRO DAS APRESENTAÇÕES FUTURAS",
+          "rights_checked_at": "2026-12-14",
+          "depicts": "Papai Noel com microfone, personagens natalinos e público diante do palco iluminado, na imagem de divulgação da Vila do Papai Noel creditada à Prefeitura de Campinas.",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "15–23 DEZ 2026",
+          "city": "CAMPINAS",
+          "appeal_tier": "cover",
+          "venue_label": "PRAÇA GUILHERME DE ALMEIDA",
+          "ticket_label": "ENTRADA GRATUITA",
+          "link_label": "www.campinas.sp.gov.br",
+          "cta_label": "Siga @entressala_ para descobrir cultura perto de você.",
+          "press_rights": {
+            "license": "OFFICIAL PRESS RELEASE",
+            "evidence_url": "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+            "channels": [
+              "regular"
+            ],
+            "distributor": "Prefeitura de Campinas",
+            "release_id": "vila-papai-noel-programacao-artistica-2026-12-10",
+            "source_credit": "Rogério Capela/Prefeitura de Campinas, divulgação",
+            "credit": "Rogério Capela/Prefeitura de Campinas, divulgação",
+            "published_on": "2026-12-10",
+            "checked_at": "2026-12-14T23:10:50-03:00",
+            "distribution_evidence": "Campinas.com.br publica a programação correspondente ao comunicado municipal de 10/12, com crédito explícito Rogério Capela/Prefeitura de Campinas, divulgação, na fotografia de abertura.",
+            "asset_link_evidence": "A matéria de divulgação referencia dsc1829.jpg e a miniatura de 800 × 480. Conferência visual lado a lado e download do original de 1200 × 720 no run 49444027410. Mesma foto de Rogério Capela.",
+            "basis_note": "Base editorial COR08 documentada por publicação de fotografia municipal de divulgação em veículo de imprensa, com autoria explícita e contexto de programação cultural. Não se presume licença geral; uso editorial com crédito e imagem integral, sem recorte ou sobreposição.",
+            "source_image_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829.jpg",
+            "source_is_official_press_material": true,
+            "editorial_dissemination_supported": true,
+            "express_permission": false,
+            "editorial_only": true,
+            "restriction_conflict": false,
+            "photo_transform": "proportional resize only; no crop or overlays"
+          }
+        }
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-14T23:11:58-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/9bcd2fd5514a6fc8f689cd557e4e4d6041497491/instagram/assets/ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Prefeitura de Campinas e Campinas.com.br confirmam os shows de 15 e 17, a dança do dia 18 e o espetáculo do dia 20. Serviço até 23/12 na praça do Fórum e origem na EC-2026-12-10 conferidos.",
+          "rights_evidence_checked": "Divulgação da Prefeitura de Campinas com crédito de Rogério Capela. A página de imprensa vincula o original 1200 × 720. Conferido CREDITOS.md sob COR08, sem presumir autorização expressa.",
+          "subject_match_checked": "Na foto do palco aparecem Papai Noel, personagens com microfone e o público. A legenda não atribui a imagem a um dos eventos futuros.",
+          "visual_mobile_checked": "Prévia de 390 px inspecionada. Foto integral acima do título, datas, Campinas, praça, gratuidade, site e chamada de perfil legíveis, sem sobreposição.",
+          "caption_checked": "Legenda final conferida com a programação e locais, CTA para salvar e seguir, crédito e link técnico incluídos. Hash da legenda recalculado.",
+          "dedupe_checked": "Histórico de fonte e imagem remete apenas ao mesmo ID, único na fila de 14/12. Buffer sem postagem do dia ou item em fila na conferência.",
+          "editorial_appeal_checked": "A abertura contrapõe duas opções gratuitas de fim de semana em Campinas e oferece datas de sertanejo para quem prefere música.",
+          "authenticity_checked": "Mesma fotografia vista em duas resoluções na fonte, sem ampliação artificial. Hash da fonte integral igual ao do download isolado. Pauta e créditos conferidos."
+        },
+        "reviewed_media_sha256": [
+          "b27f74879c27f7c359e5fc4bd4b36c0bbb615418f23316b81b3042151135b63f"
+        ],
+        "reviewed_caption_sha256": "076ba4dfca4a97f76341f48d0ac33831bb9e9b3685ab8ecc78ea0f256e4a5145",
+        "reviewed_candidate_sha256": "f154a16290142e45f1b95cccd5acc098647aae633e10ee77ba87bc7f248ad616",
+        "reviewed_credits_sha256": "db8459f98fed23a807b8f20de9987e1b7c7afe9b1ab2f03333bf327c4278c947"
+      }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261215-PRESEPIOS-JUNDIAI",
+      "publish_local_date": "2026-12-15",
+      "valid_through_local_date": "2026-12-23",
+      "verified_at": "2026-12-15",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A mostra de mais de 300 presépios valoriza a tradição artesanal de Jundiaí e o presépio mecânico preservado pela família de Laércio Tetto.",
+      "source_edition_id": "EC-2026-12-10",
+      "source_item_kind": "highlight",
+      "source_item_id": "presepios",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-presepios/",
+      "factual_sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+        "https://cultura.jundiai.sp.gov.br/espacos-culturais/museu-historico-e-cultural-de-jundiai/",
+        "https://cultura.jundiai.sp.gov.br/exposicoes/"
+      ],
+      "caption": "Uma tradição que começou em 1978 na Festa da Uva hoje reúne mais de 300 presépios feitos por moradores de Jundiaí. No Solar do Barão, o presépio mecânico de Laércio Tetto está presente na mostra há quatro décadas e continua sendo cuidado pela família.\n\nQUANDO: ATÉ 23 DEZ 2026 E DE 4 A 6 JAN 2027 · horário regular: ter–sex 10h–17h, sáb 10h–14h, dom 9h–14h; confirme horários especiais de Natal e janeiro\nONDE: Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/\nHorários regulares do museu: https://cultura.jundiai.sp.gov.br/espacos-culturais/museu-historico-e-cultural-de-jundiai/\n\nSiga @entressala_ para descobrir histórias e passeios culturais na região.\n\nFoto de divulgação: SMCULT / Prefeitura de Jundiaí.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "ATÉ 23 DEZ 2026 E DE 4 A 6 JAN 2027 · horário regular: ter–sex 10h–17h, sáb 10h–14h, dom 9h–14h; confirme horários especiais de Natal e janeiro",
+          "where": "Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP",
+          "admission": "Entrada gratuita",
+          "official_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "300 PRESÉPIOS, UMA TRADIÇÃO",
+          "eyebrow": "ARTE POPULAR · NATAL",
+          "subtitle": "A mostra gratuita no Solar do Barão reúne criações de moradores de Jundiaí.",
+          "asset_type": "press_photo",
+          "image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/exposicao-de-presepio.jpg",
+          "source_page_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+          "photographer": "SMCULT / Prefeitura de Jundiaí",
+          "license": "OFFICIAL PRESS RELEASE",
+          "year": "2026",
+          "context": "FOTO DE DIVULGAÇÃO · PUBLICADA EM 30/11/2026",
+          "rights_checked_at": "2026-12-15",
+          "depicts": "Presépio artesanal em exposição no Solar do Barão, com miniaturas de casas, figuras, vegetação e roda de moinho; fotografia do comunicado municipal.",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "ATÉ 23 DEZ 2026 · 4–6 JAN 2027",
+          "city": "JUNDIAÍ",
+          "venue_label": "SOLAR DO BARÃO",
+          "ticket_label": "ENTRADA GRATUITA",
+          "link_label": "jundiai.sp.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+          "photo_check": {
+            "width": 1900,
+            "height": 1425,
+            "bytes": 541127,
+            "sha256": "c79777daeec78a8fdfccf0860ed89590f78864e22d6d6865716ad4188171e736",
+            "run_id": "49535946464"
+          },
+          "press_rights": {
+            "license": "OFFICIAL PRESS RELEASE",
+            "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+            "channels": [
+              "regular"
+            ],
+            "distributor": "Assessoria de Imprensa da Prefeitura de Jundiaí",
+            "release_id": "jundiai-2026-11-30-exposicoes-presepios-papais-noeis",
+            "source_credit": "SMCULT",
+            "credit": "SMCULT / Prefeitura de Jundiaí",
+            "published_on": "2026-11-30",
+            "checked_at": "2026-12-15T09:06:00-03:00",
+            "distribution_evidence": "Comunicado da Assessoria de Imprensa municipal de 30/11/2026 identifica as duas exposições e informa Fotos: SMCULT.",
+            "asset_link_evidence": "A foto dos presépios aparece no comunicado com legenda específica; a versão integral da edição foi visualizada e o URL original foi medido no run COR21 49535946464, com SHA-256 igual ao manifesto publicado.",
+            "basis_note": "Distribuição editorial oficial documentada na notícia da assessoria municipal com crédito SMCULT. Uso exclusivamente editorial, atribuição e reprodução proporcional integral; não se presume licença geral nem autorização nominal. A versão integral arquivada na revista corresponde à URL e ao hash medidos hoje.",
+            "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/exposicao-de-presepio.jpg",
+            "source_is_official_press_material": true,
+            "editorial_dissemination_supported": true,
+            "express_permission": false,
+            "editorial_only": true,
+            "restriction_conflict": false,
+            "photo_transform": "proportional resize only; no crop or overlays"
+          }
+        }
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-15T09:57:39-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/2d0a4d00f4e098fb3c4933dbb51e9019c8db6295/instagram/assets/ENTRESSALA-IG-20261215-PRESEPIOS-JUNDIAI/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Comunicado municipal de 30/11 confirma mais de 300 presépios, peça de Laércio Tetto, datas até 23/12 e 4–6/01, gratuidade e endereço. Página oficial do Solar confirma horários regulares; a legenda ressalva horários especiais.",
+          "rights_evidence_checked": "CREDITOS.md atribui a fotografia à SMCULT / Prefeitura de Jundiaí, identifica comunicado oficial e URL original, explicita ausência de autorização expressa e reprodução integral proporcional. Hash da origem coincide com manifesto e COR21.",
+          "subject_match_checked": "Prévia mostra o presépio artesanal com miniaturas e cenário da exposição, assunto específico da matéria; não há representação genérica nem atribuição à peça mecânica em particular.",
+          "visual_mobile_checked": "Prévia JPEG mobile de 390 px efetivamente aberta: foto integral, manchete, período com anos, cidade, local, gratuidade, domínio, CTA e crédito legíveis; sem texto sobre a foto.",
+          "caption_checked": "Legenda final reproduz serviço, fonte municipal, horários regulares com ressalva, CTA e crédito breve; link automático de créditos presente. SHA-256 recalculado sobre texto final e coincidente.",
+          "dedupe_checked": "Um único candidato de 15/12 com FINAL READY e snapshot correspondente. O SHA-256 original aparece uma vez no histórico, no registro do próprio ID; render confirma unicidade.",
+          "editorial_appeal_checked": "Título concreto de 300 presépios, foto específica de montagem artesanal e serviço gratuito de Natal; data, cidade e benefício ao leitor aparecem com hierarquia clara.",
+          "authenticity_checked": "Única lâmina apresenta fotografia real do comunicado municipal, sem IA ou cartaz; COR21 mede 1900 × 1425 e 541127 bytes. SHA-256 do JPEG final e do documento de créditos recalculados e coincidentes."
+        },
+        "reviewed_media_sha256": [
+          "92020c6403e366b42e73ce96ca5885c5c9687b4d7d4963b88ad7b06285a49a08"
+        ],
+        "reviewed_caption_sha256": "44d3c3a21f2323a9c18fee45c8d147285a2761c779c4461cefeccb6d7ff31d53",
+        "reviewed_candidate_sha256": "ae2760ca7497419aa93d17019d5ea0e34dc56a4607b23285aa00220c22c9e2db",
+        "reviewed_credits_sha256": "2554290930d18640a31cd9da748b957b368f5407fe36742c5d7b2087d2a53547"
+      }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA",
+      "publish_local_date": "2026-12-16",
+      "valid_through_local_date": "2026-12-23",
+      "verified_at": "2026-12-16",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Uma exposição distinta da mostra de presépios: a quinta edição de Papais Noéis reúne mais de 300 peças na Pinacoteca de Jundiaí, com novos exemplares e renovação curatorial.",
+      "source_edition_id": "EC-2026-12-10",
+      "source_item_kind": "highlight",
+      "source_item_id": "presepios",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-presepios/",
+      "factual_sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+        "https://cultura.jundiai.sp.gov.br/espacos-culturais/centro-jundiaiense-de-cultura-jorosil/pinacoteca-diogenes-duarte-paes/",
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/abertura-5a-exposicao-de-papais-noeis-2026/",
+        "https://cultura.jundiai.sp.gov.br/exposicoes/"
+      ],
+      "caption": "Mais de 300 peças ocupam a Pinacoteca de Jundiaí na quinta Exposição de Papais Noéis. A edição de 2026 traz novos exemplares e uma concepção curatorial renovada, assinada por Alex Roch e Maria Inês Bernardi em parceria com a Secretaria de Cultura. A agenda municipal registra obras e coleções de 52 artistas. É uma exposição própria, em outro espaço cultural, distinta da mostra de presépios do Solar do Barão.\n\nQUANDO: ATÉ 23 DEZ 2026 · horário regular: ter–sex 10h–17h, sáb 10h–14h; confirme horários especiais\nONDE: Pinacoteca Municipal Diógenes Duarte Paes, Rua Barão de Jundiaí, 109, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/\nHorários regulares da Pinacoteca: https://cultura.jundiai.sp.gov.br/espacos-culturais/centro-jundiaiense-de-cultura-jorosil/pinacoteca-diogenes-duarte-paes/\n\nSiga @entressala_ para descobrir exposições e passeios culturais na região.\n\nFoto de divulgação: SMCULT / Prefeitura de Jundiaí.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "ATÉ 23 DEZ 2026 · horário regular: ter–sex 10h–17h, sáb 10h–14h; confirme horários especiais",
+          "where": "Pinacoteca Municipal Diógenes Duarte Paes, Rua Barão de Jundiaí, 109, Centro, Jundiaí, SP",
+          "admission": "Entrada gratuita",
+          "official_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "PAPAIS NOÉIS NA PINACOTECA",
+          "eyebrow": "ARTES VISUAIS · NATAL",
+          "subtitle": "Mais de 300 peças, novos exemplares e uma curadoria renovada.",
+          "asset_type": "press_photo",
+          "image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/5-exposicao-papais-noeis-1280x960.jpg",
+          "source_page_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+          "photographer": "SMCULT / Prefeitura de Jundiaí",
+          "license": "OFFICIAL PRESS RELEASE",
+          "year": "2026",
+          "context": "FOTO DE DIVULGAÇÃO · PUBLICADA EM 30/11/2026",
+          "rights_checked_at": "2026-12-16",
+          "depicts": "Dois bonecos natalinos em trajes preto e branco na frente de uma sala expositiva, com árvore e peças de Papai Noel nas paredes; fotografia da mostra na Pinacoteca identificada na legenda municipal.",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "ATÉ 23 DEZ 2026",
+          "city": "JUNDIAÍ",
+          "venue_label": "PINACOTECA DIÓGENES DUARTE PAES",
+          "ticket_label": "ENTRADA GRATUITA",
+          "link_label": "jundiai.sp.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+          "photo_check": {
+            "width": 1280,
+            "height": 960,
+            "bytes": 172083,
+            "sha256": "b6a415172eea10f091a7a1965e38f144791f77c627bb9b2116d4a7af43af894d",
+            "run_id": "49791397769"
+          },
+          "press_rights": {
+            "license": "OFFICIAL PRESS RELEASE",
+            "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/",
+            "channels": [
+              "regular"
+            ],
+            "distributor": "Assessoria de Imprensa da Prefeitura de Jundiaí",
+            "release_id": "jundiai-2026-11-30-exposicoes-presepios-papais-noeis",
+            "source_credit": "SMCULT",
+            "credit": "SMCULT / Prefeitura de Jundiaí",
+            "published_on": "2026-11-30",
+            "checked_at": "2026-12-16T08:59:49-03:00",
+            "distribution_evidence": "Comunicado oficial de 30/11 da Assessoria de Imprensa da Prefeitura descreve ambas as exposições e atribui as fotografias à SMCULT.",
+            "asset_link_evidence": "O link direto da terceira fotografia do comunicado tem legenda específica da quinta Exposição de Papais Noéis na Pinacoteca; a imagem foi aberta visualmente e a URL exata medida no run COR21 49791397769.",
+            "basis_note": "Divulgação editorial oficial documentada, com atribuição SMCULT; uso editorial de fotografia específica da exposição, reprodução proporcional integral, sem sobreposição. Não se presume licença ampla nem autorização nominal.",
+            "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/11/5-exposicao-papais-noeis-1280x960.jpg",
+            "source_is_official_press_material": true,
+            "editorial_dissemination_supported": true,
+            "express_permission": false,
+            "editorial_only": true,
+            "restriction_conflict": false,
+            "photo_transform": "proportional resize only; no crop or overlays"
+          }
+        }
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-16T09:59:03-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/d4d1aa4e613e81bd52826746c00b7c3f5a1a6fdb/instagram/assets/ENTRESSALA-IG-20261216-PAPAIS-NOEIS-PINACOTECA/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Manifesto PUBLISHED EC-2026-12-10 e destaque presepios conferidos; release municipal de 30/11 e agenda oficial confirmam quinta mostra, mais de 300 peças, 52 artistas, entrada gratuita, endereço e encerramento em 23/12. Horário regular confirmado na página da Pinacoteca; ressalva de horários especiais preservada.",
+          "rights_evidence_checked": "Release oficial municipal, atribuição SMCULT, URL direta e evidência COR08 constam no slide e CREDITOS.md; photo_check mede 1280 x 960, 172083 bytes e SHA original coincide com QA. Não há autorização nominal presumida.",
+          "subject_match_checked": "Prévia efetivamente aberta mostra dois bonecos natalinos em preto e branco, árvore e outras peças em sala expositiva, consistente com a fotografia específica da Pinacoteca descrita no release; distinta da exposição de presépios.",
+          "visual_mobile_checked": "JPEG de prévia mobile efetivamente visualizado: título, data, cidade, local, entrada gratuita, domínio e CTA legíveis; foto integral em área própria, sem texto sobreposto. Crédito discreto no rodapé.",
+          "caption_checked": "Legenda final da prévia lida integralmente; data, endereço, gratuidade, horários regulares com ressalva, URL oficial, CTA, crédito breve e link técnico presentes. SHA-256 da legenda recalculado e coincidente.",
+          "dedupe_checked": "Fila editorial contém exatamente um candidato de 16/12; histórico registra o SHA da foto original somente para este ID. Mostra autônoma na Pinacoteca, distinta da mostra do Solar do Barão selecionada em 15/12; snapshot READY coincide integralmente.",
+          "editorial_appeal_checked": "Capa apresenta exposição natalina gratuita e específica, com fotografia de peças reais, prazo e serviço prático; abordagem de descoberta cultural regional.",
+          "authenticity_checked": "Único slide com fotografia real de divulgação específica, sem cartaz ou imagem sintética; origem e autoria documentadas. JPEG final (228970 bytes), candidato, legenda e créditos tiveram SHA-256 recalculado e coincidente com a prévia."
+        },
+        "reviewed_media_sha256": [
+          "97a62eac5e21c87a835edbc52607f7cd6de2ecae65c0a2c04b74f35096a9e62e"
+        ],
+        "reviewed_caption_sha256": "8b42598df58819f579da33294a1548dc3f35cd1f67a647128e712aec335367f2",
+        "reviewed_candidate_sha256": "a9c9496294b1e079d5ada12c1c630f79d5405281c68af20a1e9e48d337730e6e",
+        "reviewed_credits_sha256": "083e0951759c89e58a74368c9d65c70d6873eab1c751a7001ea2c7d83df1c05b"
+      }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI",
+      "publish_local_date": "2026-12-17",
+      "valid_through_local_date": "2026-12-23",
+      "verified_at": "2026-12-17",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "O jardim vira palco para a peça interativa Presépio Vivo, uma atração teatral específica do Natal Encantado, distinta das exposições e dos brinquedos anteriormente abordados.",
+      "source_edition_id": "EC-2026-12-10",
+      "source_item_kind": "highlight",
+      "source_item_id": "natal-jundiai",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/destaque-natal-jundiai/",
+      "factual_sources": [
+        "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/",
+        "https://jundiai.sp.gov.br/natalencantado/",
+        "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+        "https://cultura.jundiai.sp.gov.br/agenda-cultural/presepio-vivo-um-belo-natal-cia-um-do-outro-de-teatro-2/"
+      ],
+      "caption": "O jardim do Solar do Barão vira cenário de teatro. A Cia. Um do Outro apresenta o Presépio Vivo, com texto e direção de Clara de Biagio. São sessões de 15 minutos em que artistas e espectadores compartilham o espaço cênico. É uma atração teatral do Natal Encantado, distinta das exposições de peças natalinas.\n\nQUANDO: 17–18 E 21–23 DEZ 2026 · 19h30 e 20h30 · 15 minutos\nONDE: Jardins do Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/\nPor ser ao ar livre, confira eventuais alterações antes da visita.\n\nSiga @entressala_ para descobrir programas culturais com serviço conferido na região.\n\nFoto de arquivo: SMCULT / Prefeitura de Jundiaí.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "17–18 E 21–23 DEZ 2026 · 19h30 e 20h30 · 15 minutos",
+          "where": "Jardins do Museu Histórico e Cultural de Jundiaí – Solar do Barão, Rua Barão de Jundiaí, 762, Centro, Jundiaí, SP",
+          "admission": "Entrada gratuita",
+          "official_url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "PRESÉPIO VIVO NOS JARDINS",
+          "eyebrow": "TEATRO · NATAL ENCANTADO",
+          "subtitle": "Uma peça interativa de 15 minutos ao ar livre.",
+          "asset_type": "press_photo",
+          "image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/20251215_203523-1280x853.jpg",
+          "source_page_url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+          "photographer": "SMCULT / Prefeitura de Jundiaí",
+          "license": "OFFICIAL PRESS RELEASE",
+          "year": "2025",
+          "context": "FOTO DE ARQUIVO · DIVULGAÇÃO DE 13/12/2026",
+          "is_archival": true,
+          "rights_checked_at": "2026-12-17",
+          "depicts": "Artistas caracterizados como personagens do nascimento de Jesus, com Maria, José e demais figuras, em cenário noturno iluminado nos jardins; foto de divulgação da própria peça, de arquivo.",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "17–18 E 21–23 DEZ 2026",
+          "city": "JUNDIAÍ",
+          "venue_label": "SOLAR DO BARÃO · 19H30 E 20H30",
+          "ticket_label": "ENTRADA GRATUITA",
+          "link_label": "jundiai.sp.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+          "photo_check": {
+            "width": 1280,
+            "height": 853,
+            "bytes": 216519,
+            "sha256": "2f609a9ac9c0f14cd66cfbbd4df0a18201c53be39a52b9793e41d0848be7277e",
+            "run_id": "50048707349"
+          },
+          "press_rights": {
+            "license": "OFFICIAL PRESS RELEASE",
+            "evidence_url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/",
+            "source_image_url": "https://jundiai.sp.gov.br/noticias/wp-content/uploads/sites/32/2026/12/20251215_203523-1280x853.jpg",
+            "channels": [
+              "regular"
+            ],
+            "distributor": "Assessoria de Imprensa da Prefeitura de Jundiaí",
+            "release_id": "jundiai-2026-12-13-presepio-vivo",
+            "source_credit": "SMCULT",
+            "credit": "SMCULT / Prefeitura de Jundiaí",
+            "published_on": "2026-12-13",
+            "checked_at": "2026-12-17T09:05:35-03:00",
+            "distribution_evidence": "Release da Assessoria de Imprensa municipal datado de 13/12/2026, descreve a peça e credita as fotografias à SMCULT. O portal oficial do Natal Encantado inclui o release como notícia de sua programação.",
+            "asset_link_evidence": "Primeira fotografia diretamente vinculada ao release municipal, aberta e inspecionada visualmente; URL idêntica à medida no run COR21 50048707349. Nome do arquivo indica registro de 2025, tratado como arquivo.",
+            "basis_note": "Material oficial destinado à divulgação editorial da montagem; crédito preservado e indicação de arquivo. Uso proporcional integral, sem cortes ou sobreposições; não se presume licença ampla ou autorização nominal.",
+            "source_is_official_press_material": true,
+            "editorial_dissemination_supported": true,
+            "express_permission": false,
+            "editorial_only": true,
+            "restriction_conflict": false,
+            "photo_transform": "proportional resize only; no crop or overlays"
+          }
+        }
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-17T09:58:57-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/38f263a55ddbcd6aa81aacdd2c80eebdeb5bee52/instagram/assets/ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI/QA-PREVIEW.json",
+        "facts_checked": true,
+        "rights_evidence_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Release municipal de 13/12 e agenda atual confirmam sessoes restantes, 19h30 e 20h30, 15 minutos, endereco e gratuidade.",
+          "rights_evidence_checked": "Release da assessoria credita SMCULT; foto de arquivo identificada na arte e legenda, base editorial COR08 sem permissao nominal; CREDITOS.md confere.",
+          "subject_match_checked": "Previa mostra atores caracterizados em cena natalina ao ar livre, da montagem anunciada, nao foto generica ou de exposicao de pecas.",
+          "visual_mobile_checked": "Previa JPEG aberta visualmente: titulo, cidade, datas, horario, gratuidade e CTA legiveis; foto integral, sem texto sobreposto.",
+          "caption_checked": "Legenda final preserva servico, fonte oficial, aviso de alteracoes ao ar livre, CTA, credito breve e link de creditos.",
+          "dedupe_checked": "Hash original e URL no image-history correspondem somente a este ID; montagem teatral distinta das exposicoes anteriores, sem segundo candidato do dia.",
+          "editorial_appeal_checked": "Atracao teatral interativa gratuita, com sessoes vigentes e interesse regional; vinculada ao destaque Natal Encantado da edicao publicada.",
+          "authenticity_checked": "Foto real de arquivo da propria montagem, creditada pela Prefeitura; sem imagem sintetica ou cartaz generico; triagem COR21 e hash original coincidentes."
+        },
+        "reviewed_media_sha256": [
+          "b2b6dd4e8201e39c264284f9118d191450664c37a09f96d1ddc7dda573d68363"
+        ],
+        "reviewed_caption_sha256": "73ce50b4cfe8868770afdd5032f8c301198833504861f0beb9b97297c5bb8c54",
+        "reviewed_candidate_sha256": "dfc1cda0db9d030d782f7c861a4c00c3ae014970bd5ed29cfe7c3e7adb2ea94a",
+        "reviewed_credits_sha256": "9e615d4e365d96c71ff56c0b57c4e8aefd7e9eca32eacc6d029f5d5fd3265bfa"
+      }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS",
+      "publish_local_date": "2026-12-18",
+      "valid_through_local_date": "2026-12-20",
+      "verified_at": "2026-12-18",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "O clássico de Tchaikovsky volta ao palco de Campinas com a companhia municipal e o Projeto Dança e Cidadania, duas sessões gratuitas e acessibilidade em Libras.",
+      "source_edition_id": "EC-2026-12-17",
+      "source_item_kind": "article",
+      "source_item_id": "quebra-nozes",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/quebra-nozes/",
+      "factual_sources": [
+        "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597",
+        "https://campinas.sp.gov.br/noticias/espetaculo-o-quebra-nozes-tera-apresentacoes-gratuitas-no-centro-de-convivencia-cultural-de-campinas-156428",
+        "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
+      ],
+      "caption": "O Natal ganha movimento no Centro de Convivência. A Cia. de Dança de Campinas e o Projeto Dança e Cidadania apresentam O Quebra-Nozes, com música de Tchaikovsky, em uma tradição local que começou em 2003. As duas sessões têm classificação livre e acessibilidade em Libras.\n\nQUANDO: 19 DEZ 2026 às 20h e 20 DEZ 2026 às 18h\nONDE: Centro de Convivência Cultural Carlos Gomes, Praça Imprensa Fluminense, s/n, Cambuí, Campinas, SP\nENTRADA: Entrada gratuita; retirada online a partir de 18/12 às 12h, até dois ingressos por CPF, sujeita à disponibilidade\nLINK OFICIAL: https://astroingressos.com.br/evento/182,183/o-quebra-nozes\nConsulte a disponibilidade antes de sair. Chegue com antecedência de pelo menos 30 minutos: ingressos não validados no prazo perdem a validade; lugares remanescentes são liberados à fila presencial.\nFonte: https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597\n\nSiga @entressala_ para descobrir espetáculos e programas culturais na região.\n\nFoto de arquivo: Isabela Senatore/Instagram, reprodução via Campinas.com.br.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "19 DEZ 2026 às 20h e 20 DEZ 2026 às 18h",
+          "where": "Centro de Convivência Cultural Carlos Gomes, Praça Imprensa Fluminense, s/n, Cambuí, Campinas, SP",
+          "admission": "Entrada gratuita; retirada online a partir de 18/12 às 12h, até dois ingressos por CPF, sujeita à disponibilidade",
+          "official_url": "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
+        }
+      ],
+      "slides": [
+        {
+          "title": "O QUEBRA-NOZES EM CAMPINAS",
+          "eyebrow": "DANÇA · CLÁSSICO DE NATAL",
+          "subtitle": "Duas sessões gratuitas do balé de Tchaikovsky.",
+          "asset_type": "web_photo",
+          "image_url": "https://campinas.com.br/wp-content/uploads/2026/12/3544292244428646094-n.jpg",
+          "source_page_url": "https://campinas.com.br/agenda/espetaculo-o-quebra-nozes-tem-apresentacoes-gratuitas-no-centro-de-convivencia/",
+          "photographer": "Isabela Senatore/Instagram, reprodução",
+          "context": "FOTO DE ARQUIVO · MONTAGEM DIVULGADA EM DEZEMBRO DE 2026",
+          "is_archival": true,
+          "depicts": "Bailarinas em figurinos claros executam uma coreografia coletiva em palco com cenário ornamentado, em registro de arquivo da montagem divulgado pelo Campinas.com.br.",
+          "specific_to_subject": true,
+          "venue_is_subject": false,
+          "date_label": "19–20 DEZ 2026",
+          "city": "CAMPINAS",
+          "venue_label": "CENTRO DE CONVIVÊNCIA · SÁB 20H / DOM 18H",
+          "ticket_label": "GRÁTIS · RESERVA ONLINE, SUJEITA À DISPONIBILIDADE",
+          "link_label": "astroingressos.com.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+          "photo_check": {
+            "width": 1200,
+            "height": 720,
+            "bytes": 116523,
+            "sha256": "e459d9288a20f486fe3d7ecc455aa85b7873f226c29f75c0ff381efae29c2267",
+            "run_id": "50290202151"
+          }
+        }
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-18T10:00:02.768-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/0ba47687c42d4158a153877f87b503ec6ece33ae/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/QA-PREVIEW.json",
+        "facts_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Conferidos anúncio municipal de 16/12 e plataforma Astro: sessões de 19 e 20/12 às 20h e 18h, respectivamente, gratuitas, Libras, reserva a partir de 18/12 às 12h e endereço. Legenda recomenda chegar 30 minutos antes, margem conservadora diante dos prazos distintos informados.",
+          "subject_match_checked": "Prévia real mostra bailarinas em figurinos de balé clássico, em composição coletiva no palco; imagem corresponde ao registro de arquivo da montagem na página Campinas.com.br, com crédito conferido.",
+          "visual_mobile_checked": "Prévia JPEG mobile efetivamente aberta: fotografia nítida e específica, título contrastante em duas linhas, cidade e datas visíveis, horários, local, gratuidade, site e CTA legíveis, crédito discreto no rodapé; sem truncamento observado.",
+          "caption_checked": "Legenda final lida integralmente, com horários, endereço, gratuidade, limite de ingressos, link Astro, disponibilidade condicionada, CTA e crédito de arquivo, além do link automático de créditos. SHA-256 recalculado e coincidente.",
+          "dedupe_checked": "Conferidos URL e SHA-256 original no histórico de imagens e slides da fila: somente registro do próprio ID, nenhuma outra correspondência; um candidato e um slide. FINAL READY coincide com snapshot.",
+          "editorial_appeal_checked": "Clássico natalino de reconhecimento amplo, programação regional gratuita no fim de semana, informação prática e chamada de benefício cultural; capa centrada em fotografia da dança.",
+          "authenticity_checked": "Fotografia real de arquivo atribuída a Isabela Senatore/Instagram, reprodução, conforme página Campinas.com.br; original medido COR21 em 1200 x 720 px e 116523 bytes. Prévia do JPEG real aberta; sem mídia sintética aparente. SHA-256 da arte, pauta, legenda e créditos recalculados e coincidentes."
+        },
+        "reviewed_media_sha256": [
+          "3a82caea3dc0cc3d55affa3b1dcef11974cf74846b63e1339117043941f02e18"
+        ],
+        "reviewed_caption_sha256": "810ff0136b4d597bbaaebccbd1f29e32996efbc139b1054b2b61aaeeab771fb8",
+        "reviewed_candidate_sha256": "08624bd19798d10ce69115a84808a21c6e7a0f36ffc2ef19985ab888435bd8f3",
+        "reviewed_credits_sha256": "b503fec68f0ee8f15ee060cb5b6b38bab8c47fe83842847d8ff5db29cf00657f"
+      }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261219-SESC-PARQUE-DOM-PEDRO-II",
+      "publish_local_date": "2026-12-19",
+      "valid_through_local_date": "2026-12-20",
+      "verified_at": "2026-12-19",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A inauguração de uma nova unidade cultural no centro histórico de São Paulo reúne mais de 80 atividades gratuitas e abre novos espaços de convivência junto ao Mercado Municipal.",
+      "source_edition_id": "EC-2026-12-17",
+      "source_item_kind": "article",
+      "source_item_id": "sesc-inauguracao",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/sesc-inauguracao/",
+      "factual_sources": [
+        "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/",
+        "https://www.sescsp.org.br/editorial/tudo-o-que-voce-precisa-saber-sobre-a-inauguracao-do-sesc-parque-dom-pedro-ii/",
+        "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-inaugura-nos-dias-19-e-20-de-dezembro/"
+      ],
+      "caption": "São Paulo ganha um novo endereço para cultura e convivência. O Sesc Parque Dom Pedro II abre neste fim de semana com mais de 80 atividades gratuitas, entre shows, teatro, circo, exposição e oficinas. No domingo, Nathalia Timberg apresenta Fôlego às 14h30, com retirada presencial de ingressos uma hora antes. A nova unidade fica junto ao Mercado Municipal e ao Museu Catavento.\n\nQUANDO: 19 DEZ 2026, 9h às 20h; 20 DEZ 2026, 9h às 18h\nONDE: Sesc Parque Dom Pedro II, Praça São Vito, s/n, Centro, São Paulo, SP\nENTRADA: Programação gratuita; algumas atividades exigem retirada de ingressos, presencial ou online, sujeita à lotação\nLINK OFICIAL: https://www.sescsp.org.br/editorial/tudo-o-que-voce-precisa-saber-sobre-a-inauguracao-do-sesc-parque-dom-pedro-ii/\nConfira a programação e a disponibilidade de cada atividade antes de sair. Prefira transporte público.\n\nSiga @entressala_ para descobrir novos espaços e programas culturais.\n\nFoto: Julia Parpulov, via A Vida no Centro (divulgação de 03/12).",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "19 DEZ 2026, 9h às 20h; 20 DEZ 2026, 9h às 18h",
+          "where": "Sesc Parque Dom Pedro II, Praça São Vito, s/n, Centro, São Paulo, SP",
+          "admission": "Programação gratuita; algumas atividades exigem retirada de ingressos, presencial ou online, sujeita à lotação",
+          "official_url": "https://www.sescsp.org.br/editorial/tudo-o-que-voce-precisa-saber-sobre-a-inauguracao-do-sesc-parque-dom-pedro-ii/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "UM NOVO SESC NO CENTRO DE SP",
+          "eyebrow": "CIDADE · INAUGURAÇÃO",
+          "subtitle": "Mais de 80 atividades gratuitas no fim de semana.",
+          "asset_type": "web_photo",
+          "image_url": "https://www.avidanocentro.com.br/apidata/imgcache/e91dcbf52ee04c8df96fb45b6d894461.webp",
+          "source_page_url": "https://www.avidanocentro.com.br/noticia/conheca-o-sesc-parque-dom-pedro-ii-com-piscina-jardim-e-mirantes-para-o-centro-historico",
+          "photographer": "Julia Parpulov",
+          "context": "Registro da nova unidade divulgado em 03/12/2026, antes da inauguração.",
+          "is_archival": false,
+          "depicts": "Espelho d’água triangular e terraço da nova unidade do Sesc Parque Dom Pedro II, com vista para o Mercado Municipal e a paisagem urbana do centro de São Paulo.",
+          "specific_to_subject": true,
+          "venue_is_subject": true,
+          "date_label": "19–20 DEZ 2026",
+          "city": "SÃO PAULO",
+          "venue_label": "SESC PARQUE DOM PEDRO II · PRAÇA SÃO VITO",
+          "ticket_label": "GRÁTIS · INGRESSOS CONFORME A ATIVIDADE",
+          "link_label": "sescsp.org.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para descobrir cultura na região.",
+          "photo_check": {
+            "width": 1920,
+            "height": 1440,
+            "bytes": 387598,
+            "sha256": "6e95ffda13dbcb82e5695ae82b2da092dbc6d90f8581344841ac851cdc4bc23c",
+            "run_id": "50485276946"
+          }
+        }
+      ]
+    }
+  ]
+}

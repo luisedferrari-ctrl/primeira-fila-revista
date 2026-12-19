@@ -1,0 +1,114 @@
+{
+  "mode": "ASSISTED_RECOVERY",
+  "at": "2026-12-14T23:10:50-03:00",
+  "candidate_id": "ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS",
+  "from_commit": "133d032e0f710a3950377bc883aa62c771798caf",
+  "original_final_blob": "91730569ce023ea78c65aec3e17a8f990d007957",
+  "original_snapshot": {
+    "id": "ENTRESSALA-IG-20261214-VILA-PAPAI-NOEL-CAMPINAS",
+    "publish_local_date": "2026-12-14",
+    "valid_through_local_date": "2026-12-23",
+    "verified_at": "2026-12-14",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Programação artística gratuita da Vila do Papai Noel em Campinas, com dança, música e espetáculo infantil até 23 de dezembro.",
+    "source_edition_id": "EC-2026-12-10",
+    "source_item_kind": "article",
+    "source_item_id": "vila-papai-noel",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-10/materias/vila-papai-noel/",
+    "factual_sources": [
+      "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+      "https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292",
+      "https://campinas.sp.gov.br/noticia/156064"
+    ],
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "15–23 DEZ 2026 · 15, 16, 17 E 21: 17h; 18: 19h; 20, 22 E 23: 18h",
+        "where": "Praça Guilherme de Almeida (praça do Fórum), s/n, Centro, Campinas, SP",
+        "admission": "Entrada gratuita; classificação livre.",
+        "official_url": "https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292"
+      }
+    ],
+    "caption": "O centro de Campinas tem uma programação artística gratuita para os próximos dias. Na Vila do Papai Noel, o palco da Praça Guilherme de Almeida recebe música sertaneja, dança e atrações infantis. Entre os destaques: Conto de Fadas (18/12) e As Princesas e o Lago dos Cisnes (20/12). A agenda termina dia 23 com Igor Faria.\n\nQUANDO: 15–23 DEZ 2026 · 15, 16, 17 E 21: 17h; 18: 19h; 20, 22 E 23: 18h\nONDE: Praça Guilherme de Almeida (praça do Fórum), s/n, Centro, Campinas, SP\nENTRADA: Entrada gratuita; classificação livre.\nLINK OFICIAL: https://www.campinas.sp.gov.br/noticias/vila-do-papai-noel-inicia-programacao-artistica-nesta-sexta-feira-em-campinas-156292\n\nSiga @entressala_ para descobrir programas culturais e passeios em família na região.\n\nFoto de divulgação: Rogério Capela/Prefeitura de Campinas, divulgação · https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+    "slides": [
+      {
+        "title": "MÚSICA E DANÇA NA VILA DO PAPAI NOEL",
+        "eyebrow": "NATAL · AGENDA CULTURAL",
+        "subtitle": "Atrações gratuitas no centro de Campinas até 23 de dezembro.",
+        "asset_type": "press_photo",
+        "image_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg",
+        "source_page_url": "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+        "photographer": "Rogério Capela/Prefeitura de Campinas, divulgação",
+        "license": "OFFICIAL PRESS RELEASE",
+        "year": "2026",
+        "context": "FOTO DE DIVULGAÇÃO DA VILA · NÃO É REGISTRO DAS APRESENTAÇÕES FUTURAS",
+        "rights_checked_at": "2026-12-14",
+        "depicts": "Papai Noel com microfone, personagens natalinos e público diante do palco iluminado, na imagem de divulgação da Vila do Papai Noel creditada à Prefeitura de Campinas.",
+        "specific_to_subject": true,
+        "venue_is_subject": false,
+        "date_label": "15–23 DEZ 2026",
+        "city": "CAMPINAS",
+        "appeal_tier": "cover",
+        "venue_label": "PRAÇA GUILHERME DE ALMEIDA",
+        "ticket_label": "ENTRADA GRATUITA",
+        "link_label": "www.campinas.sp.gov.br",
+        "cta_label": "Siga @entressala_ para descobrir cultura perto de você.",
+        "press_rights": {
+          "license": "OFFICIAL PRESS RELEASE",
+          "evidence_url": "https://campinas.com.br/agenda/vila-do-papai-noel-no-centro-de-campinas-tem-programacao-artistica-gratuita-ate-23-de-dezembro/",
+          "channels": [
+            "regular"
+          ],
+          "distributor": "Prefeitura de Campinas",
+          "release_id": "vila-papai-noel-programacao-artistica-2026-12-10",
+          "source_credit": "Rogério Capela/Prefeitura de Campinas, divulgação",
+          "credit": "Rogério Capela/Prefeitura de Campinas, divulgação",
+          "published_on": "2026-12-10",
+          "checked_at": "2026-12-14T08:56:21-03:00",
+          "distribution_evidence": "Campinas.com.br publica a programação correspondente ao comunicado municipal de 10/12, com crédito explícito Rogério Capela/Prefeitura de Campinas, divulgação, na fotografia de abertura.",
+          "asset_link_evidence": "A fotografia da matéria está vinculada diretamente ao arquivo dsc1829-800x480.jpg, aberto e visualizado: Papai Noel, personagens e público diante do palco.",
+          "basis_note": "Base editorial COR08 documentada por publicação de fotografia municipal de divulgação em veículo de imprensa, com autoria explícita e contexto de programação cultural. Não se presume licença geral; uso editorial com crédito e imagem integral, sem recorte ou sobreposição.",
+          "source_image_url": "https://campinas.com.br/wp-content/uploads/2026/12/dsc1829-800x480.jpg",
+          "source_is_official_press_material": true,
+          "editorial_dissemination_supported": true,
+          "express_permission": false,
+          "editorial_only": true,
+          "restriction_conflict": false,
+          "photo_transform": "proportional resize only; no crop or overlays"
+        }
+      }
+    ]
+  },
+  "reason": "A miniatura de 800 × 480 foi reprovada na renderização. O Buffer não tinha envio de hoje nem post na fila. Recuperação pontual solicitada pelo titular.",
+  "evidence_run": 49444027410,
+  "source_sha256": "df1869b0fd159132e9a4af58c37ee1ad99a60ed813ad4db9dd89cc5ff6b08fad",
+  "changes": [
+    "Imagem integral de 1200 × 720 da mesma página, mesmo crédito e mesma política COR08.",
+    "Abertura da legenda e chamada para salvar o programa."
+  ],
+  "autonomous": false,
+  "result": {
+    "state": "CONFIRMED",
+    "origin": "ASSISTED_RECOVERY/20261214",
+    "regular_cycle": "FAILED",
+    "autonomous": false,
+    "render_run": 49444599263,
+    "review_run": 49444739651,
+    "approved_commit": "2c60c2d8a7affd42bb714db621ca360e3ed37db4",
+    "publisher_version": "3.3-COR20.2",
+    "publisher_restored": true,
+    "buffer_id": "6b20a30ecc96372284437aad",
+    "status": "sent",
+    "sent_at": "2026-12-14T23:16:59.508-03:00",
+    "checked_at": "2026-12-14T23:17:40.051-03:00",
+    "permalink": "https://www.instagram.com/p/Dg87261jsoD/",
+    "public_check": "Perfil @entressala_, fotografia identificada em 14 de dezembro e legenda de Campinas conferidos diretamente.",
+    "media_sha256": [
+      "b27f74879c27f7c359e5fc4bd4b36c0bbb615418f23316b81b3042151135b63f"
+    ],
+    "caption_sha256": "076ba4dfca4a97f76341f48d0ac33831bb9e9b3685ab8ecc78ea0f256e4a5145"
+  }
+}
