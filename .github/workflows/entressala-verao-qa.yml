@@ -1,0 +1,21 @@
+name: ENTRESSALA - Verão - validação isolada
+on:
+  push:
+    branches: [entressala-verao-2026-27]
+permissions:
+  contents: read
+jobs:
+  teste:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.1.0 playwright==1.51.0
+      - run: python -m unittest discover -s controle/cor05 -p 'test_*.py' -v
+      - run: python -m playwright install --with-deps chromium
+      - run: python controle/cor05/test_verao.py

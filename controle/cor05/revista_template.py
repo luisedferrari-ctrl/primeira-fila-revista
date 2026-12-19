@@ -55,16 +55,83 @@ def article_path(row,highlight=False):
 def title(row):
     return need(row.get("headline") or row.get("title"),"headline")
 
+SUMMER_VERSION = "entressala-editorial-template-v1.1-verao"
+SUMMER_JS = """
+function revealSummerEvent(){
+ const id=location.hash.slice(1);
+ if(!id.startsWith('verao-agenda-'))return;
+ const target=document.getElementById(id);
+ if(target && target.hidden && q && c && p){q.value=c.value=p.value='';filterAgenda();target.scrollIntoView();}
+}
+window.addEventListener('hashchange',revealSummerEvent);
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash)revealSummerEvent();});
+revealSummerEvent();
+"""
+SUMMER_STYLE = """
+/* Atlântico gaúcho: oceano, lagoa, areia e sol. */
+#verao,.verao{--green:#00645f;--dark:#073957;--wine:#154862;--red:#075886;--cream:#fff8e9;--gold:#ffbb67;--line:#91c7c7;--ink:#10394b}
+#verao{background:#f9f2df;border-bottom:5px solid #00958e;color:var(--ink);margin:16px 0 26px;overflow-wrap:anywhere}
+#verao header{background:#073957;border-top:7px solid #14b9b0;color:#fff8e9;padding:clamp(14px,3vw,32px);display:flex;align-items:baseline;justify-content:space-between;gap:8px 20px;flex-wrap:wrap}
+#verao h2{margin:0;font:bold italic clamp(28px,5vw,58px)/1.09 var(--serif);letter-spacing:-.045em}
+#verao header span{font:700 12px/1.4 var(--sans);color:#ffce90;letter-spacing:.08em}
+#verao h3{margin:0;padding:14px 16px 6px;font:bold italic 26px/1.1 var(--serif);color:#07526c}
+.verao-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1px;background:#b4d5ce}
+.verao-lista>a,.verao-lista>article{min-width:0;background:#fffaf0;padding:14px 16px;display:block;text-decoration:none}
+.verao-lista a:hover{text-decoration:underline}
+.verao-lista strong{display:block;font:bold 20px/1.2 var(--serif);margin:3px 0}
+.verao-lista small,.verao-lista p,.verao-lista article a{font:14px/1.5 var(--sans);margin:4px 0;color:#124c53}
+.verao-lista small,.verao-lista article a{font-weight:700}
+.nav .verao-link{color:#ffce90;border-bottom:2px solid #14b9b0}
+.hero.verao .copy,.article-head.verao{background:linear-gradient(152deg,#00645f,#073957 75%)}
+.verao .service{background:#fff8e9;border-color:#00a69d}
+"""
+
+def summer(meta):
+    return ("2026-12-24" <= meta.get("date","") <= "2027-03-20" and
+            any(r.get("verao") is True for k in ("features","news","highlights","agenda","routes","sports","cinema","radar") for r in meta.get(k,[])))
+
+def version_for(meta):
+    return SUMMER_VERSION if summer(meta) else VERSION
+
+def summer_section(meta,main,highlights):
+    # Link to existing reporting once. Never duplicate photo inventory or event facts.
+    parts=[]
+    def group(label,items):
+        if items:
+            parts.append('<h3>'+label+'</h3><div class="verao-lista">'+''.join(items)+'</div>')
+    stories=[]
+    for rows,hl in ((main,False),(highlights,True)):
+        for r in rows:
+            if r.get("verao") is True:
+                stories.append('<a href="'+esc(article_path(r,hl))+'"><small>'+esc(r.get("city") or r.get("category"))+'</small><strong>'+esc(r["title"] if hl else title(r))+' ↗</strong></a>')
+    group("Em destaque",stories)
+    group("Na agenda",['<a href="#verao-'+k+'-'+str(i)+'"><small>'+esc(" · ".join(str(x) for x in [r.get("city"),r.get("date")] if x))+'</small><strong>'+esc(r["title"])+' ↓</strong></a>' for k in ("agenda","cinema","sports","radar") for i,r in enumerate(meta.get(k,[])) if r.get("verao") is True])
+    for kind,name in (("gastronomia","Guia gastronômico"),("roteiro","Experiências e passeios")):
+        items=[]
+        for r in meta.get("routes",[]):
+            if r.get("verao") is not True:continue
+            if r.get("tipo") not in ("gastronomia","roteiro"):raise ValueError("invalid summer route")
+            if r["tipo"]!=kind:continue
+            items.append('<article><small>'+esc(need(r.get("city"),"route city"))+'</small><strong>'+esc(need(r.get("title"),"route title"))+'</strong><p>'+esc(need(r.get("body"),"route body"))+'</p><a href="'+esc(https(r.get("source")))+'">Consultar a fonte ↗</a></article>')
+        group(name,items)
+    return '<section id="verao"><header><h2>ENTRESSALA. Verão</h2><span>LITORAL NORTE GAÚCHO · 2026/27</span></header>'+''.join(parts)+'</section>'
+
+def summer_row(row,key,i,active):
+    markup=compact(row,key=="agenda")
+    if active and row.get("verao") is True:
+        return markup.replace("<article ", '<article id="verao-'+key+'-'+str(i)+'" ',1)
+    return markup
+
 def mast(meta,up=""):
     day=need(meta.get("date"),"edition date")
     if not re.fullmatch(r"20\d{2}-\d{2}-\d{2}",day):raise ValueError("invalid edition date")
-    return '<header class="mast"><div class="wrap"><div class="brand"><a class="logo" href="'+(up or "./")+'">ENTRESSALA<em>.</em></a><div class="edition">REVISTA CULTURAL<br>'+esc(day[8:]+"/"+day[5:7]+"/"+day[:4])+'</div></div><div class="strap"><span>CULTURA, MÚSICA, TEATRO E AGENDA</span><span>INDAIATUBA · CAMPINAS · JUNDIAÍ · SÃO PAULO</span></div></div></header>'
+    return '<header class="mast"><div class="wrap"><div class="brand"><a class="logo" href="'+(up or "./")+'">ENTRESSALA<em>.</em></a><div class="edition">REVISTA CULTURAL<br>'+esc(day[8:]+"/"+day[5:7]+"/"+day[:4])+'</div></div><div class="strap"><span>CULTURA, MÚSICA, TEATRO E AGENDA</span><span>'+('LITORAL NORTE GAÚCHO · PORTO ALEGRE · SP' if summer(meta) else 'INDAIATUBA · CAMPINAS · JUNDIAÍ · SÃO PAULO')+'</span></div></div></header>'
 
 def footer():
     return '<footer class="foot"><div class="wrap"><strong>ENTRESSALA.</strong><span>Curadoria independente. Confira serviço e disponibilidade na fonte.</span><a href="https://www.instagram.com/entressala_/">Siga @entressala_</a></div></footer>'
 
 def document(meta,caption,body,up=""):
-    return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="entressala-template" content="'+VERSION+'"><title>'+esc(caption)+' | ENTRESSALA</title><link rel="stylesheet" href="'+up+'estilo.css"></head><body><a class="skip" href="#principal">Ir ao conteúdo</a>'+mast(meta,up)+body+footer()+'</body></html>\n'
+    return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="entressala-template" content="'+version_for(meta)+'"><title>'+esc(caption)+' | ENTRESSALA</title><link rel="stylesheet" href="'+up+'estilo.css"></head><body><a class="skip" href="#principal">Ir ao conteúdo</a>'+mast(meta,up)+body+footer()+'</body></html>\n'
 
 def photo(row,u,up="",cover=False):
     if u.get("kind") not in ("photo","authorized_photo","authentic_artwork"):
@@ -97,10 +164,10 @@ def compact(row,agenda=False):
 def select(ident,label,values):
     return '<label>'+label+'<select id="'+ident+'"><option value="">Todos</option>'+''.join('<option value="'+esc(x)+'">'+esc(x)+'</option>' for x in sorted(set(x for x in values if x)))+'</select></label>'
 
-def agenda(rows):
+def agenda(rows,active=False):
     if not rows:raise ValueError("agenda cannot be empty")
     filt='<div class="filter"><label>Buscar<input id="agenda-search" placeholder="Evento, cidade, data"></label>'+select("agenda-city","Cidade",[r.get("city") or "" for r in rows])+select("agenda-period","Período",[r.get("period") or r.get("date") or "Consultar fonte" for r in rows])+'</div>'
-    return filt+'<div class="compact-grid">'+''.join(compact(r,True) for r in rows)+'</div>'
+    return filt+'<div class="compact-grid">'+''.join(summer_row(r,"agenda",i,active) for i,r in enumerate(rows))+'</div>'
 
 def inventory(meta,packet,visual):
     main=meta.get("features",[])+meta.get("news",[])
@@ -121,9 +188,12 @@ def index_html(meta,packet,visual):
     main,highlights,by=inventory(meta,packet,visual)
     cover=main[0]
     navs=[("materias","Matérias"),("destaques","Destaques"),("agenda","Agenda"),("cinema","Cinema"),("esporte","Esporte"),("radar","Radar"),("roteiros","Roteiros")]
-    nav='<nav class="nav"><div class="wrap">'+''.join('<a href="#'+i+'">'+n+'</a>' for i,n in navs)+'</div></nav>'
-    body=nav+'<main id="principal" class="wrap edition-body"><div class="theme">EDIÇÃO · '+esc(need(meta.get("title"),"edition title"))+'</div>'+card(cover,by[cover["id"]],"hero","cover",True)
+    active=summer(meta)
+    lead='<a class="verao-link" href="#verao">Verão</a>' if active else ''
+    nav='<nav class="nav"><div class="wrap">'+lead+''.join('<a href="#'+i+'">'+n+'</a>' for i,n in navs)+'</div></nav>'
+    body=nav+'<main id="principal" class="wrap edition-body"><div class="theme">EDIÇÃO · '+esc(need(meta.get("title"),"edition title"))+'</div>'+card(cover,by[cover["id"]],"hero verao" if active and cover.get("verao") is True else "hero","cover",True)
     body+='<div class="hero-calls" data-component="secondary-calls">'+''.join('<a href="'+esc(article_path(x))+'"><small>'+esc(x.get("category") or "MATÉRIA")+'</small>'+esc(title(x))+' ↗</a>' for x in main[1:3])+'</div>'
+    if active:body+=summer_section(meta,main,highlights)
     variants=["feature-spotlight","feature-split","feature-banner"]
     features='<div class="feature-mosaic" data-component="primary-mosaic">'+''.join(card(r,by[r["id"]],variants[i]) for i,r in enumerate(main[1:4]))+'</div>'
     features+=''.join(card(r,by[r["id"]],"feature-extended") for r in main[4:])
@@ -132,10 +202,10 @@ def index_html(meta,packet,visual):
     pattern=["wide saturated","side saturated red","thumbnail","thumbnail saturated","medium","medium saturated red","medium","wide saturated","side","thumbnail","thumbnail saturated red"]
     cards=''.join(card(r,by[r["id"]],pattern[i%len(pattern)],"highlight") for i,r in enumerate(highlights))
     body+=section("destaques","O que merece sua atenção",str(len(highlights))+" DESTAQUES",'<div class="highlight-mosaic" data-component="highlight-mosaic">'+cards+'</div>')
-    body+=section("agenda","Agenda da semana","ENCONTRE SEU PRÓXIMO PROGRAMA",agenda(meta["agenda"]))
+    body+=section("agenda","Agenda da semana","ENCONTRE SEU PRÓXIMO PROGRAMA",agenda(meta["agenda"],active))
     for key,ident,name in [("cinema","cinema","Cinema e audiovisual"),("sports","esporte","Esporte e movimento"),("radar","radar","Radar cultural")]:
         rows=meta.get(key,[])
-        content='<div class="compact-grid">'+''.join(compact(r) for r in rows)+'</div>'
+        content='<div class="compact-grid">'+''.join(summer_row(r,key,i,active) for i,r in enumerate(rows))+'</div>'
         if not rows:content='<p class="small">Nenhuma entrada verificada nesta editoria.</p>'
         if key=="cinema" and meta.get("movies"):
             lookup={r.get("id"):r.get("title") for r in rows}
@@ -144,13 +214,14 @@ def index_html(meta,packet,visual):
                 movies.append('<article class="movie"><h3>'+esc(m.get("title") or lookup.get(m.get("key")) or m.get("key") or "Ficha de filme")+'</h3><p>'+esc(m.get("ficha"))+'</p><p>'+esc(m.get("synopsis"))+'</p><a href="'+esc(https(m["source"]))+'">Fonte ↗</a></article>')
             content+='<div class="compact-grid">'+''.join(movies)+'</div>'
         body+=section(ident,name,"SERVIÇO E FONTES",content)
-    routes='<div class="compact-grid">'+''.join('<article class="route"><h3>'+esc(need(r.get("title"),"route title"))+'</h3><p>'+esc(need(r.get("body"),"route text"))+'</p></article>' for r in meta.get("routes",[]))+'</div>'
-    body+=section("roteiros","Roteiros para aproveitar","PARA SALVAR",routes or '<p class="small">Nenhum roteiro verificado nesta edição.</p>')+'</main><script src="agenda.js"></script>'
+    remaining=[r for r in meta.get("routes",[]) if not(active and r.get("verao") is True)]
+    routes='<div class="compact-grid">'+''.join('<article class="route"><h3>'+esc(need(r.get("title"),"route title"))+'</h3><p>'+esc(need(r.get("body"),"route text"))+'</p></article>' for r in remaining)+'</div>'
+    body+=section("roteiros","Roteiros para aproveitar","PARA SALVAR",routes if remaining or not active else '<a href="#verao">Veja os roteiros e o guia no caderno Verão ↑</a>')+'</main><script src="agenda.js"></script>'
     return document(meta,meta["title"],body)
 
 def article_html(meta,row,main,by,index):
     ident=idof(row);u=by[ident];up="../../"
-    body='<main id="principal" class="wrap edition-body"><a class="article-back" href="../../">← VOLTAR À REVISTA</a><header class="article-head"><span class="kicker">'+esc(row.get("category") or row.get("city") or "MATÉRIA")+'</span><h1>'+esc(title(row))+'</h1><p class="deck">'+esc(row["deck"])+'</p></header>'+photo(row,u,up)
+    body='<main id="principal" class="wrap edition-body"><a class="article-back" href="../../">← VOLTAR À REVISTA</a><header class="article-head'+(' verao' if summer(meta) and row.get("verao") is True else '')+'"><span class="kicker">'+esc(row.get("category") or row.get("city") or "MATÉRIA")+'</span><h1>'+esc(title(row))+'</h1><p class="deck">'+esc(row["deck"])+'</p></header>'+photo(row,u,up)
     layout=["layout-split","layout-full","layout-reverse","layout-split"][index%4]
     paragraphs=row.get("body")
     if not isinstance(paragraphs,list) or not paragraphs or any(not isinstance(x,str) or not x.strip() for x in paragraphs):raise ValueError("primary article body required "+ident)
@@ -170,6 +241,8 @@ def email_html(meta,packet,visual):
     if len(rows)!=len(ids):raise ValueError("email inventory")
     site="https://primeira-fila-revista.pages.dev/edicoes/"+meta["date"]+"/"
     head='<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ENTRESSALA | '+esc(meta["title"])+'</title></head><body style="margin:0;background:#eadcc0;color:#202b23;font-family:Georgia,serif"><table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr><td align="center"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:640px;background:#fff4d8"><tr><td style="background:#a52b1d;color:#fff4d8;padding:18px;border-top:5px solid #e8b84a;border-bottom:4px solid #e8b84a"><div style="font:bold 42px/1 Georgia,serif;letter-spacing:-2px">ENTRESSALA.</div><div style="font:12px Arial">CULTURA · '+esc(meta["date"])+'</div></td></tr><tr><td style="padding:16px;background:#073e2d;color:#fff4d8"><h1 style="font:bold italic 34px/1.06 Georgia;margin:0 0 12px">'+esc(meta["title"])+'</h1><a href="'+site+'" style="display:inline-block;background:#e8b84a;color:#05291f;font:bold 14px Arial;padding:10px 14px;text-decoration:none">ABRIR A REVISTA COMPLETA</a></td></tr>'
+    if summer(meta):
+        head+='<tr><td style="padding:14px 16px;background:#073957;border-top:5px solid #14b9b0"><a href="'+site+'#verao" style="color:#fff8e9;font:bold italic 26px Georgia">ENTRESSALA. Verão ↗</a><br><span style="font:13px Arial;color:#ffce90">Litoral Norte gaúcho · 2026/27</span></td></tr>'
     cards=[]
     main_ids={r["id"] for r in main}
     for i,row in enumerate(rows):
@@ -182,7 +255,7 @@ def email_html(meta,packet,visual):
 def render_files(meta,packet,visual):
     main,highlights,by=inventory(meta,packet,visual)
     if packet.get("index")!="index.html" or meta.get("id",meta.get("editionId"))!=packet.get("id") or "EC-"+meta.get("date","")!=packet.get("id"):raise ValueError("edition identity")
-    out={"index.html":index_html(meta,packet,visual),"estilo.css":STYLE,"agenda.js":AGENDA_JS,"email-preview.html":email_html(meta,packet,visual)}
+    out={"index.html":index_html(meta,packet,visual),"estilo.css":STYLE+(SUMMER_STYLE if summer(meta) else ""),"agenda.js":AGENDA_JS+(SUMMER_JS if summer(meta) else ""),"email-preview.html":email_html(meta,packet,visual)}
     for i,r in enumerate(main):
         out[article_path(r)+"index.html"]=article_html(meta,r,main,by,i)
     return out
@@ -198,7 +271,7 @@ def check_template(root,meta,packet,require_review):
     def bad(code,field):errors.append({"code":"COR10_"+code,"field":str(field)})
     try:
         visual=json.loads(safe_path(root,"visual_gate.json").read_text(encoding="utf-8"))
-        if visual.get("template_version")!=VERSION:bad("VERSION","visual_gate.template_version")
+        if visual.get("template_version")!=version_for(meta):bad("VERSION","visual_gate.template_version")
         expected=render_files(meta,packet,visual)
         for rel,content in expected.items():
             p=safe_path(root,rel)
@@ -223,10 +296,10 @@ def main():
         files=render_files(m,p,v)
         for rel,body in files.items():
             path=safe_path(root,rel);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(body.encode("utf-8"))
-        v["template_version"]=VERSION
+        v["template_version"]=version_for(m)
         (root/"visual_gate.json").write_text(json.dumps(v,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     errors=check_template(root,m,p,False)
-    print(json.dumps({"template":VERSION,"errors":errors,"verdict":"BLOCKED" if errors else "PASS_STRUCTURE_ONLY"},ensure_ascii=False,indent=2))
+    print(json.dumps({"template":version_for(m),"errors":errors,"verdict":"BLOCKED" if errors else "PASS_STRUCTURE_ONLY"},ensure_ascii=False,indent=2))
     return bool(errors)
 
 if __name__=="__main__":raise SystemExit(main())
