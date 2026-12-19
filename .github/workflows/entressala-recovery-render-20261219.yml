@@ -1,0 +1,52 @@
+name: ENTRESSALA EC19 - render canonico e preview (leitura)
+on:
+  push:
+    branches: [entressala-edicao-2026-12-19]
+    paths: ['.github/workflows/entressala-recovery-render-20261219.yml']
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install pillow
+      - name: Render canonico COR10 e COR07
+        run: |
+          set -eu
+          root=edicoes/2026-12-19
+          python controle/cor05/revista_template.py --root "$root" --render
+          python controle/cor05/editorial_origin.py --edition-root "$root" --require-home-links
+          python controle/cor05/editorial_origin.py --edition-root "$root" --require-home-links --check
+          mkdir -p render-qa
+          echo 'Special 87abf3add01e216a294ce1def993c9bb1652cb0d'
+          python controle/cor05/editorial_gate.py --root "$root" --packet "$root/editorial_gate.json" --preview --out render-qa/preview.json || { cat render-qa/preview.json; exit 1; }
+          python - <<'PY'
+          import base64, hashlib, json
+          from pathlib import Path
+          root=Path('edicoes/2026-12-19')
+          files=[root/'index.html',root/'estilo.css',root/'agenda.js',root/'email-preview.html',root/'visual_gate.json',*sorted(root.glob('materias/*/index.html'))]
+          report=[]
+          for p in files:
+              data=p.read_bytes()
+              s=base64.b64encode(data).decode()
+              chunks=[s[i:i+3000] for i in range(0,len(s),3000)]
+              report.append(dict(path=p.as_posix(),sha256=hashlib.sha256(data).hexdigest(),size=len(data),chunks=len(chunks)))
+              for i,c in enumerate(chunks):
+                  print('EC19_RENDER '+json.dumps(dict(path=p.as_posix(),i=i,n=len(chunks),data=c),separators=(',',':')))
+          print('EC19_RENDER_REPORT '+json.dumps(report,separators=(',',':')))
+          (Path('render-qa')/'files.json').write_text(json.dumps(report,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ec19-render-${{ github.sha }}
+          path: |
+            edicoes/2026-12-19/
+            render-qa/
+          retention-days: 7
+
+# Rerender after editorial caption review (unapproved package).
