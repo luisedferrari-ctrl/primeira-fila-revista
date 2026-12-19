@@ -1,0 +1,55 @@
+name: ENTRESSALA EC19 - transferir originais revisados (leitura)
+on:
+  push:
+    branches: [entressala-edicao-2026-12-19]
+    paths: ['.github/workflows/entressala-recovery-transfer-20261219b.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  original:
+    name: original-${{ matrix.id }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - id: turma-5
+            file: turma-5.png
+            run: 50514721789
+            sha: 2f8a56aad8c15059ab120592702888eca6f3a9a369a504ae963877d916698174
+          - id: mara-3
+            file: mara-3.jpg
+            run: 50514721789
+            sha: c275d054e196c8eccfb14904e53feaced6d394a65fd6d387d6fcb491e9e0b07d
+          - id: guar-4
+            file: guar-4.webp
+            run: 50514721789
+            sha: 05f82797bc0bc9b6eb38758061bff6219262e3287a357fcc098465cd810f51b9
+          - id: gast-3
+            file: gast-3.webp
+            run: 50514721789
+            sha: f016717ae86429b2229a556538fd1f9cb3f89eeae7f32d6d177bf028f6b39cd6
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ec19-photo-more
+          path: photos
+          run-id: ${{ matrix.run }}
+          github-token: ${{ github.token }}
+      - name: Export checked public original for authorized Git blob creation
+        env:
+          FILE: ${{ matrix.file }}
+          SHA: ${{ matrix.sha }}
+        run: |
+          python - <<'PY'
+          import base64,hashlib,os,pathlib
+          b=(pathlib.Path('photos')/os.environ['FILE']).read_bytes()
+          assert hashlib.sha256(b).hexdigest()==os.environ['SHA']
+          s=base64.b64encode(b).decode()
+          print('EC19_ORIGINAL_BEGIN '+os.environ['FILE']+' '+os.environ['SHA'])
+          for i in range(0,len(s),2048):
+              print('EC19_B64 '+s[i:i+2048])
+          print('EC19_ORIGINAL_END '+str(len(b)))
+          PY
