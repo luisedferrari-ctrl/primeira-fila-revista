@@ -1,0 +1,90 @@
+{
+  "id": "ENTRESSALA-EXTRA-20261219-PLANETA-ATLANTIDA",
+  "publication_channel": "metricool_extra",
+  "brand_id": "8230360",
+  "policy_version": "entressala-metricool-extra-2026-11-25-v2",
+  "publish_at": "2026-12-19T20:58:00-03:00",
+  "content_kind": "event",
+  "subject": "Planeta Atlântida 2027",
+  "headline": "Planeta Atlântida: grandes atrações por dia",
+  "novelty": "Programação dividida por dia anunciada em 11/12; ponto físico de Capão da Canoa começou a funcionar em 18/12.",
+  "share_reason": "Planejar com amigos e decidir qual noite do festival assistir.",
+  "recognition_signal": "Anitta, Jorge & Mateus, Luan Santana, Pedro Sampaio e Dominguinho são atrações de grande projeção.",
+  "official_source": {
+    "name": "Planeta Atlântida — informações oficiais",
+    "url": "https://planetaatlantida.com.br/informacoes",
+    "checked_at": "2026-12-19T20:55:33-03:00"
+  },
+  "factual_sources": [
+    "https://planetaatlantida.com.br/informacoes",
+    "https://atl.clicrbs.com.br/musica/noticias/noticia/2026/12/planeta-atlantida-divulga-atracoes-por-dia-para-edicao-de-2027-cmxiyckrj01lx016i4jsdxep6.html",
+    "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/planeta/"
+  ],
+  "service": {
+    "when": "29 e 30 de janeiro de 2027 · horários dos shows a confirmar",
+    "where": "Sede campestre da SABA, Av. Interbalneários, 413, Atlântida, Xangri-Lá (RS)",
+    "admission": "Ingressos por setor e lote no site oficial; consulte disponibilidade e classificação etária",
+    "official_url": "https://planetaatlantida.com.br/informacoes"
+  },
+  "caption": "Planeta Atlântida 2027: já dá para escolher a sua noite! 🎶\n\nNa sexta (29/01), Anitta, Jorge & Mateus e Dennis estão entre os destaques. No sábado (30/01), é a vez de Luan Santana, Pedro Sampaio e Dominguinho — o trio de João Gomes, Jota.pê e Mestrinho.\n\nO ponto de venda em Capão da Canoa iniciou atendimento em 18/12, na Renner da Av. Paraguassu, 2172. Consulte os horários e as condições no site do festival.\n\nQUANDO: 29 e 30 de janeiro de 2027 · horários dos shows a confirmar\nLOCAL: Sede campestre da SABA, Av. Interbalneários, 413, Atlântida, Xangri-Lá (RS)\nINGRESSOS: Ingressos por setor e lote no site oficial; consulte disponibilidade e classificação etária\nSite oficial: https://planetaatlantida.com.br/informacoes\nMatéria ENTRESSALA: https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/planeta/\n\nSiga @entressala_ para descobrir grandes shows e festivais. Compartilhe com quem vai curtir o verão com você.\n\nFoto de arquivo: Nani ArtClub / Divulgação.",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "media_url": "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/5cbd0289ca78cf5dedd875cb72bde5c90ae425d4/instagram/extra-qa/ENTRESSALA-EXTRA-20261219-PLANETA-ATLANTIDA/01.jpg",
+      "media_kind": "authentic_photo",
+      "subject_specific": true,
+      "source_image_url": "https://www.rbsdirect.com.br/filestore/7/0/6/9/0/2/6_6fdc26a17ed5863/6209607_1090f6b68f1ca06.jpg?format=webp&w=1280",
+      "source_image_id": "authorized_photo:https://www.rbsdirect.com.br/filestore/7/0/6/9/0/2/6_6fdc26a17ed5863/6209607_1090f6b68f1ca06.jpg",
+      "source_image_sha256": "4f5861fc5e1155c1e7f136f75c01281234df168f0025a5906e39b5c6964f9545",
+      "source_page_url": "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/10/planeta-atlantida-anuncia-datas-para-edicao-de-2027-cmviignzk014n014wa5n4ppqh.html",
+      "photographer": "Nani ArtClub / Divulgação",
+      "final_sha256": "239afdcc88968efd4d1510f1e8c57c4c7d1e02973989e60812dc0f11cd7d524b",
+      "visible_text": {
+        "headline": "Planeta Atlântida — Grandes atrações por dia",
+        "when": "29–30 JAN 2027",
+        "where": "SABA · Atlântida · Xangri-Lá, RS",
+        "source": "planetaatlantida.com.br",
+        "cta": "Siga @entressala_ para mais grandes shows"
+      }
+    }
+  ],
+  "remote_checks": {
+    "brand_connected": true,
+    "duplicate_absent": true,
+    "checked_at": "2026-12-19T20:55:12-03:00",
+    "evidence_url": "https://app.metricool.com/planner/calendar?blogId=8230360",
+    "detail": "Marca 8230360 conectada a @entressala_; agenda 19/12 vazia; Analytics sem publicação feed hoje e Planeta ausente em dezembro; COR20 indisponível SEM_PAUTA sem ID, sem candidato na fila publicável."
+  },
+  "editorial_review": {
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT — editor ENTRESSALA",
+    "decision": "APPROVED",
+    "checked_at": "2026-12-19T20:55:33-03:00",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/tree/5cbd0289ca78cf5dedd875cb72bde5c90ae425d4/instagram/extra-qa/ENTRESSALA-EXTRA-20261219-PLANETA-ATLANTIDA",
+    "reviewed_media_sha256": [
+      "239afdcc88968efd4d1510f1e8c57c4c7d1e02973989e60812dc0f11cd7d524b"
+    ],
+    "reviewed_caption_sha256": "34d4bcc597674fcf5253c2410bdc3935d3684adb05ed77022fcc02de7d554ec3",
+    "findings": {
+      "facts_checked": "Datas, SABA e endereço conferidos no FAQ oficial; divisão dos artistas por dia na Rádio Atlântida de 11/12; ponto Renner Capão de 18/12 no FAQ.",
+      "subject_match_checked": "Vista aérea noturna do palco e plateia do próprio festival na matéria de anúncio de datas, identificada como arquivo.",
+      "visual_mobile_checked": "JPEG final inspecionado em 390×488: foto integral, destaque de data, manchete, duas colunas de artistas, serviço, CTA e crédito sem colisões.",
+      "caption_checked": "Divisão por dia, datas, local, ingressos, link oficial, nota sobre horários e CTA confrontados com o FAQ e anúncio.",
+      "dedupe_checked": "Analytics feed de dezembro até 19/12 sem Planeta; consulta hoje sem feed, agenda Metricool vazia e COR20 sem ID. Origem e hash visual sem conflito no histórico.",
+      "editorial_appeal_checked": "Festival de projeção nacional com artistas reconhecíveis; programação por dia facilita planejar viagem e compra; bilheteria em Capão torna informação atual.",
+      "authenticity_checked": "Foto real de arquivo da matéria publicada, hash SHA-256 coincide com registro de origem; preservada inteira, nenhum ativo sintético."
+    },
+    "facts_checked": true,
+    "subject_match_checked": true,
+    "visual_mobile_checked": true,
+    "caption_checked": true,
+    "dedupe_checked": true,
+    "editorial_appeal_checked": true,
+    "authenticity_checked": true
+  },
+  "source_edition_id": "EC-2026-12-19",
+  "source_item_kind": "article",
+  "source_item_id": "planeta",
+  "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/planeta/",
+  "recovery_reason": "Entrega extraordinária autorizada pelo titular em 19/12; regular falhou no preflight. Não conta para homologação autônoma."
+}

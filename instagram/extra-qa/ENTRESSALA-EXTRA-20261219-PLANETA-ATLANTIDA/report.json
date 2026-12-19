@@ -1,0 +1,18 @@
+{
+  "policy_version": "entressala-metricool-extra-2026-11-25-v2",
+  "post_id": "ENTRESSALA-EXTRA-20261219-PLANETA-ATLANTIDA",
+  "checked_at": "2026-12-19T20:55:33.124739-03:00",
+  "verdict": "APPROVED_FOR_METRICOOL_SUBMISSION",
+  "publish_permitted": true,
+  "issues": [],
+  "issue_count": 0,
+  "manifest_sha256": "511972731afb9a7a2ef74821b232406e4ff138882e2583daf5b779f4465e8349",
+  "media_hashes": [
+    {
+      "file": "01.jpg",
+      "sha256": "239afdcc88968efd4d1510f1e8c57c4c7d1e02973989e60812dc0f11cd7d524b"
+    }
+  ],
+  "approval_digest": "511972731afb9a7a2ef74821b232406e4ff138882e2583daf5b779f4465e8349",
+  "caveat": "External facts, non-photo permissions, subject match and platform status require actual evidence and a second editorial review pass by ChatGPT. This does not prove independent human review or evidence truth. Direct Metricool API is not technically bound to this gate."
+}
