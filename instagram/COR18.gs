@@ -8,7 +8,7 @@ function cor18Issues_(day, props, triggers, feed) {
   if (!feed || feed.brand !== 'ENTRESSALA' || feed.channel !== '@entressala_' || !Array.isArray(feed.posts))
     return issues.concat('FILA_INDISPONIVEL');
   const posts = feed.posts.filter(p=>p && p.publish_local_date===day && p.kind!=='lancamento' && p.id!==E_V3.SECOND);
-  if (posts.length !== 1) return issues.concat(posts.length ? 'DUPLICIDADE' : 'SEM_REGULAR');
+  if (posts.length !== 1) return issues.concat(posts.length ? 'DUPLICIDADE' : 'SEM_FILA_PUBLICAVEL');
   const p = posts[0];
   if (!p.id || p.approved!==true || p.eligibleForScheduling!==true || p.assetsReady!==true ||
       !p.editorial_qa || p.editorial_qa.status!=='APPROVED') issues.push('QA_PENDENTE');

@@ -21,7 +21,8 @@ def latest_edition(root, today):
             continue
         # Daily source pool is frozen at the start of the earliest accepted
         # morning slot; an afternoon edition must not invalidate morning QA.
-        if today >= DUAL_SOURCE_FROM and day == today:
+        # An older issue may be verified today after the cutoff, too.
+        if today >= DUAL_SOURCE_FROM:
             verified = data.get('publishedVerifiedAt')
             if verified:
                 stamp = datetime.fromisoformat(verified.replace('Z', '+00:00'))

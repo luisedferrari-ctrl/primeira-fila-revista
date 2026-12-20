@@ -61,19 +61,26 @@ def inventory(root, edition):
     require(bool(result), "empty source inventory")
     return result
 
-def timestamp(s, day, slot):
+def timestamp(s, day, slot, *, final=False):
     try:
         dt = datetime.fromisoformat(s.replace("Z","+00:00"))
         from zoneinfo import ZoneInfo
         local = dt.astimezone(ZoneInfo("America/Sao_Paulo"))
-        return dt.tzinfo is not None and local.date().isoformat()==day and 8 <= local.hour <= 12
+        if dt.tzinfo is None or local.date().isoformat()!=day or slot not in SLOTS:
+            return False
+        if day < "2026-12-20":
+            return 8 <= local.hour <= 12
+        # STARTED may fire up to 15 minutes early. A longer investigation
+        # may finish in the next hour, but never in the COR16 window.
+        minute=local.hour*60+local.minute
+        return int(slot)*60-15 <= minute < (720 if final else (int(slot)+1)*60)
     except (ValueError, AttributeError, TypeError):
         return False
 
 def common(r, day, slot):
     require(isinstance(r,dict),"receipt object required")
     require(r.get("version")==VERSION and r.get("date")==day and r.get("slot")==slot and slot in SLOTS,"date/slot/version mismatch")
-    require(r.get("origin")=="AGENDADA" and timestamp(r.get("at"),day,slot),"scheduled origin/timestamp absent")
+    require(r.get("origin")=="AGENDADA" and timestamp(r.get("at"),day,slot,final=r.get("status")!="STARTED"),"scheduled origin/timestamp absent")
     require(isinstance(r.get("attempt_id"),str) and re.fullmatch(r"[A-Za-z0-9_-]{8,100}",r["attempt_id"]), "attempt ID invalid")
 
 def validate_start(r, day, slot):
@@ -85,6 +92,9 @@ def validate_final(r, start, day, slot, edition, items, candidate=None):
     validate_start(start,day,slot)
     common(r,day,slot)
     require(r["attempt_id"]==start["attempt_id"],"attempt differs from start")
+    if day >= "2026-12-20":
+        require(datetime.fromisoformat(r["at"].replace("Z","+00:00")) >=
+                datetime.fromisoformat(start["at"].replace("Z","+00:00")), "final predates STARTED")
     status=r.get("status")
     require(status in {"READY","BLOCKED_EDITORIAL","BLOCKED_ACCESS"},"no terminal receipt")
     rows=r.get("evaluations")

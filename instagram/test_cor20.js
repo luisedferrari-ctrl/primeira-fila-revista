@@ -132,7 +132,8 @@ check('13 December stale receipt',s=>{s.store[s.slot]='ID BUF1 STATUS sending DU
   s.rows=[s.item()];s.stamp=day+'T22:30:00-03:00';assert(s.audit().includes('CONFIRMAR_BUFFER'));
   assert.equal(s.ctx.entressalaCor20Reconciliar().state,'CONFIRMED');assert.deepEqual(s.audit(),[]);assert.equal(s.write,0)});
 check('no local receipt, no second create',s=>{s.rows=[s.item()];assert.equal(s.run().state,'CONFIRMED');assert.equal(s.write,0);assert(s.store[s.reserved]);assert.equal(s.receipt().origin,'PREEXISTENTE')});
-check('absent approved candidate',s=>{s.feed.posts=[];noWrite(s,/SEM_PAUTA/)});
+check('absent approved candidate',s=>{s.feed.posts=[];noWrite(s,/SEM_FILA_PUBLICAVEL/)});
+check('empty public feed never means exhausted inventory',s=>{s.feed.posts=[];assert.throws(()=>s.run(final),/SEM_FILA_PUBLICAVEL/);assert.equal(s.write,0);assert.equal(s.mail.length,1);assert.match(s.mail[0].msg,/SEM_FILA_PUBLICAVEL/);assert(!s.store[s.reserved])});
 check('multiple candidates',s=>{s.feed.posts.push({...s.p});noWrite(s,/DUPLICIDADE/)});
 check('QA pending',s=>{s.p.editorial_qa.status='PENDING_REVIEW';noWrite(s,/QA_BLOQUEADO/)});
 check('stale review',s=>{s.p.editorial_review.checked_at='2026-12-05T13:00:00Z';noWrite(s,/QA_BLOQUEADO/)});

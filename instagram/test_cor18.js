@@ -30,18 +30,18 @@ check('disabled',()=>change(props,'enabled','false',()=>expect('ROTINA_DESATIVAD
 check('missing configuration',()=>change(props,'BUFFER_API_KEY','',()=>expect('CONEXAO_NAO_CONFIGURADA')));
 check('missing feed',()=>{online=false;assert.throws(env.entressalaCor18Vigiar,/FILA_INDISPONIVEL/);online=true});
 check('wrong channel',()=>change(feed,'channel','other',()=>expect('FILA_INDISPONIVEL')));
-check('absent',()=>change(feed,'posts',[],()=>expect('SEM_REGULAR')));
+check('absent',()=>change(feed,'posts',[],()=>expect('SEM_FILA_PUBLICAVEL')));
 check('duplicate',()=>change(feed,'posts',[post,post],()=>expect('DUPLICIDADE')));
 check('review pending',()=>change(post.editorial_qa,'status','PENDING_REVIEW',()=>expect('QA_PENDENTE')));
 check('wrong reservation',()=>change(props,'ENTRESSALA_V3_DIA_'+day,'POST OTHER',()=>expect('RESERVA_AUSENTE_OU_DIVERGENTE')));
 for(const [v,issue] of [['TENTATIVA','ENVIO_INDETERMINADO'],['ID abc STATUS error DUE x','BUFFER_ERRO'],['ID abc STATUS scheduled DUE x','CONFIRMAR_BUFFER']])check(issue,()=>change(props,'p_TEST',v,()=>expect(issue)));
 day='2026-12-12';check('before transition',()=>assert.equal(env.cor18Audit_().skipped,true));
 for(day of ['2026-12-13','2026-12-19','2026-12-20']){
-  check(day+' missing post',()=>assert.deepEqual(issues(),['SEM_REGULAR']));
+  check(day+' missing post',()=>assert.deepEqual(issues(),['SEM_FILA_PUBLICAVEL']));
   check(day+' verified receipt',()=>change(post,'publish_local_date',day,()=>
     change(props,'ENTRESSALA_V3_DIA_'+day,'TENTATIVA test POST TEST',()=>assert.deepEqual(issues(),[]))));
 }
-day='2026-12-11';check('Friday marker confirmed',()=>assert.deepEqual(issues(),['SEM_REGULAR']));
+day='2026-12-11';check('Friday marker confirmed',()=>assert.deepEqual(issues(),['SEM_FILA_PUBLICAVEL']));
 check('draft',()=>{valid=false;expect('REVISTA_SEM_MARCO_PUBLICADO')});
 check('Friday unavailable',()=>{code=503;expect('REVISTA_NAO_VERIFICADA')});
 check('no secret in logs',()=>assert.ok(!logs.join('').includes('fixture')));

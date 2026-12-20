@@ -35,6 +35,14 @@ class HostTests(unittest.TestCase):
         self.assertIn("python instagram/photo_scout.py",workflow)
         self.assertIn("contents: read",workflow)
         self.assertNotIn("contents: write",workflow)
+    def test_real_slot_boundaries(self):
+        from bridge_contract import timestamp
+        for slot in ("09","10","11"):
+            hour=int(slot)
+            self.assertFalse(timestamp(f"{DAY}T{hour-1:02}:44:59-03:00",DAY,slot))
+            self.assertTrue(timestamp(f"{DAY}T{hour-1:02}:45:00-03:00",DAY,slot))
+            self.assertTrue(timestamp(f"{DAY}T{slot}:59:59-03:00",DAY,slot))
+            self.assertFalse(timestamp(f"{DAY}T{hour+1:02}:00:00-03:00",DAY,slot))
     def test_equivalence_and_spoof(self):
         official=["https://www.sescsp.org.br/editorial/evento/"]
         for v in ("sescsp.org.br","WWW.SESCSP.ORG.BR","https://sescsp.org.br/a","SITE OFICIAL: sescsp.org.br"):
@@ -122,6 +130,10 @@ class ActualDualSourceTests(unittest.TestCase):
         self.assertEqual(feed["posts"][0]["editorial_qa"]["status"],"PENDING_REVIEW")
         self.assertFalse(feed["posts"][0]["assetsReady"])
         self.assertTrue((self.root/"assets"/ident/"01.jpg").is_file())
+    def test_final_cannot_predate_start(self):
+        with self.assertRaisesRegex(ValueError,"final predates STARTED"):
+            validate_final(dict(self.final,at=DAY+"T08:59:59-03:00"),self.start,DAY,"09",self.ed,self.items,self.p)
+        self.assertEqual(validate_final(dict(self.final,at=DAY+"T10:01:00-03:00"),self.start,DAY,"09",self.ed,self.items,self.p),"READY")
     def test_afternoon_issue_does_not_replace_morning_pool(self):
         late=self.source/"edicoes"/DAY
         (late/"dados").mkdir(parents=True)

@@ -1,6 +1,6 @@
 // ENTRESSALA COR20. All times on the wire are UTC. Calendar boundaries use Sao Paulo.
 const COR20 = {
-  version:'3.3-COR20.2', key:'ENTRESSALA_COR20_',
+  version:'3.3-COR20.3', key:'ENTRESSALA_COR20_',
   fields:'id channelId text status dueAt createdAt sentAt externalLink',
   jobs:[['entressalaCor20Recuperar',19,32],['entressalaCor20Conferir',19,53]]
 };
@@ -201,7 +201,7 @@ function cor20Apply_(p,x,pr) {
 function cor20Candidate_(feed,d) {
   if (!feed || feed.brand!=='ENTRESSALA' || feed.channel!=='@entressala_' || !Array.isArray(feed.posts)) throw Error('FILA_INVALIDA');
   const a=feed.posts.filter(p=>p && p.kind!=='lancamento' && p.id!==E_V3.SECOND && p.publish_local_date===d);
-  if (a.length!==1) throw Error(a.length?'DUPLICIDADE':'SEM_PAUTA');
+  if (a.length!==1) throw Error(a.length?'DUPLICIDADE':'SEM_FILA_PUBLICAVEL');
   if (!cor20Id_(a[0].id)) throw Error('PAUTA_INVALIDA');
   return a[0];
 }

@@ -27,6 +27,16 @@ class PipelinePreflightTest(unittest.TestCase):
     def queue(self, items):
         return {'brand': 'ENTRESSALA', 'channel': '@entressala_', 'posts': items}
 
+    def test_late_verification_of_backdated_issue(self):
+        self.edition("2026-12-19")
+        path=self.root/"edicoes/2026-12-19/dados/edicao-2026-12-19.json"
+        row=json.loads(path.read_text())
+        for stamp,expected in [("2026-12-20T11:45:00Z","EC-2026-12-19"),
+                               ("2026-12-20T11:45:01Z","EC-2026-11-19")]:
+            with self.subTest(stamp=stamp):
+                path.write_text(json.dumps(dict(row,publishedVerifiedAt=stamp)))
+                self.assertEqual(latest_edition(self.root,"2026-12-20")["id"],expected)
+
     def test_resolves_main_without_social_queue(self):
         self.assertEqual(latest_edition(self.root, '2026-11-24')['id'], 'EC-2026-11-19')
 
