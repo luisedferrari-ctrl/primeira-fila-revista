@@ -1355,6 +1355,64 @@
           }
         }
       ]
+    },
+    {
+      "id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
+      "publish_local_date": "2026-12-20",
+      "valid_through_local_date": "2027-02-28",
+      "verified_at": "2026-12-20",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A turnê RE:CREATED celebra três décadas do álbum de estreia da banda britânica e chega a Porto Alegre em fevereiro, com serviço e bilheteria já publicados.",
+      "source_edition_id": "EC-2026-12-19",
+      "source_item_kind": "article",
+      "source_item_id": "placebo",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/placebo/",
+      "factual_sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/",
+        "https://www.mercuryconcerts.com/placebo/",
+        "https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro"
+      ],
+      "caption": "PLACEBO em Porto Alegre: a turnê RE:CREATED celebra os 30 anos do álbum de estreia da banda britânica de rock alternativo. A Mercury Concerts anuncia quatro apresentações brasileiras, incluindo São Paulo em 20 de fevereiro e Porto Alegre em 28 de fevereiro de 2027.\n\nQUANDO: 28 FEV 2027, show às 20h; abertura às 18h\nONDE: Auditório Araújo Vianna, Av. Osvaldo Aranha, 685, Porto Alegre, RS\nENTRADA: Ingressos pela Bilheteria Digital; consulte lotes, valores e disponibilidade. Classificação livre, com regras de acompanhamento para menores\nLINK OFICIAL: https://araujoviannaoficial.com.br/programacao/placebo/\nBILHETERIA: https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro\nNa consulta de 20/12, a bilheteria exibia a campanha Natal WOW com 25% de desconto em modalidades selecionadas. Confira as condições, taxas e disponibilidade antes de comprar; ofertas podem mudar.\nFonte: https://www.mercuryconcerts.com/placebo/\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: divulgação, via Atlântida.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "28 FEV 2027, show às 20h; abertura às 18h",
+          "where": "Auditório Araújo Vianna, Av. Osvaldo Aranha, 685, Porto Alegre, RS",
+          "admission": "Ingressos pela Bilheteria Digital; consulte lotes, valores e disponibilidade. Classificação livre, com regras de acompanhamento para menores",
+          "official_url": "https://araujoviannaoficial.com.br/programacao/placebo/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "PLACEBO EM PORTO ALEGRE",
+          "eyebrow": "MÚSICA · TURNÊ INTERNACIONAL",
+          "subtitle": "RE:CREATED celebra 30 anos do álbum de estreia.",
+          "asset_type": "web_photo",
+          "image_url": "https://www.rbsdirect.com.br/filestore/3/4/5/2/9/1/6_d01c1e7f5a88aab/6192543_7d03bd788e26d51.jpg?format=webp&w=1280",
+          "source_page_url": "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/09/placebo-em-porto-alegre-datas-ingressos-e-tudo-que-voce-precisa-saber-cmubec1e80054014xuuuy8njc.html",
+          "context": "Retrato de arquivo da banda publicado na divulgação da turnê em 21/09/2026; fotografia não retrata o show futuro.",
+          "is_archival": true,
+          "depicts": "Retrato de dois integrantes do Placebo em fundo preto, um com suéter azul-turquesa e outro de roupa preta.",
+          "specific_to_subject": true,
+          "date_label": "28 FEV 2027 · 20H",
+          "city": "PORTO ALEGRE",
+          "venue_label": "AUDITÓRIO ARAÚJO VIANNA",
+          "ticket_label": "INGRESSOS · CONSULTE LOTES",
+          "link_label": "araujoviannaoficial.com.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para acompanhar grandes shows.",
+          "photo_check": {
+            "width": 1280,
+            "height": 720,
+            "bytes": 31338,
+            "sha256": "9e8448652ecfa2cff04b8bdc3d760af0827a40305eacea2a33114dff84cd92cc",
+            "run_id": "50621887663"
+          }
+        }
+      ]
     }
   ]
 }
