@@ -1,4 +1,5 @@
 {
+  "render_recovery": {"incident":"CORR-20261220-COR23-FIXTURE","candidate_id":"ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE","failed_run":50622196817,"qa_only_run":50636565919,"previous_queue_blob":"5efd0bceed0e2ae1dbc716165b86bca697306449","scope":"render_only"},
   "brand": "ENTRESSALA",
   "channel": "@entressala_",
   "timezone": "America/Sao_Paulo",
