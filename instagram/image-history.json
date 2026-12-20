@@ -191,6 +191,16 @@
       "metricool_uuid": "-7303588546461086935",
       "public_url": "https://www.instagram.com/p/DhJj-_Ljb4A/",
       "confirmed_at": "2026-12-19T20:59:23-03:00"
+    },
+    "authorized_photo:https://www.avidanocentro.com.br/apidata/imgcache/e91dcbf52ee04c8df96fb45b6d894461.webp": {
+      "post_id": "ENTRESSALA-IG-20261219-SESC-PARQUE-DOM-PEDRO-II",
+      "publish_local_date": "2026-12-19"
+    },
+    "authorized_photo:https://www.rbsdirect.com.br/filestore/3/4/5/2/9/1/6_d01c1e7f5a88aab/6192543_7d03bd788e26d51.jpg": {
+      "post_id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
+      "publish_local_date": "2026-12-20",
+      "source_image_sha256": "9e8448652ecfa2cff04b8bdc3d760af0827a40305eacea2a33114dff84cd92cc",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -271,6 +281,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://www.rbsdirect.com.br/filestore/7/0/6/9/0/2/6_6fdc26a17ed5863/6209607_1090f6b68f1ca06.jpg",
       "publish_local_date": "2026-12-19"
+    },
+    "00000940098009600968136805e8236827682d70259821b82398139803580558": {
+      "post_id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://www.rbsdirect.com.br/filestore/3/4/5/2/9/1/6_d01c1e7f5a88aab/6192543_7d03bd788e26d51.jpg",
+      "publish_local_date": "2026-12-20"
     }
   }
 }

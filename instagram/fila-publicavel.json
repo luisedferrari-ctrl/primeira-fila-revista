@@ -661,7 +661,7 @@
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI/CREDITOS.md",
       "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI/CREDITOS.md",
-      "assetsReady": true,
+      "assetsReady": false,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI",
@@ -675,8 +675,14 @@
         ],
         "caption_sha256": "73ce50b4cfe8868770afdd5032f8c301198833504861f0beb9b97297c5bb8c54",
         "credits_sha256": "9e615d4e365d96c71ff56c0b57c4e8aefd7e9eca32eacc6d029f5d5fd3265bfa",
-        "status": "APPROVED",
-        "issues": [],
+        "status": "BLOCKED_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          }
+        ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261217-PRESEPIO-VIVO-JUNDIAI/QA-PREVIEW.json"
       },
       "date_city_visible": true,
@@ -746,7 +752,7 @@
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/CREDITOS.md",
       "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/CREDITOS.md",
-      "assetsReady": true,
+      "assetsReady": false,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS",
@@ -761,9 +767,93 @@
         "caption_sha256": "810ff0136b4d597bbaaebccbd1f29e32996efbc139b1054b2b61aaeeab771fb8",
         "credits_sha256": "b503fec68f0ee8f15ee060cb5b6b38bab8c47fe83842847d8ff5db29cf00657f",
         "photo_source_policy": "public",
-        "status": "APPROVED",
-        "issues": [],
+        "status": "BLOCKED_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          }
+        ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
+      "publish_local_date": "2026-12-20",
+      "valid_through_local_date": "2027-02-28",
+      "verified_at": "2026-12-20",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A turnê RE:CREATED celebra três décadas do álbum de estreia da banda britânica e chega a Porto Alegre em fevereiro, com serviço e bilheteria já publicados.",
+      "source_edition_id": "EC-2026-12-19",
+      "source_item_kind": "article",
+      "source_item_id": "placebo",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/placebo/",
+      "factual_sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/",
+        "https://www.mercuryconcerts.com/placebo/",
+        "https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro"
+      ],
+      "caption": "PLACEBO em Porto Alegre: a turnê RE:CREATED celebra os 30 anos do álbum de estreia da banda britânica de rock alternativo. A Mercury Concerts anuncia quatro apresentações brasileiras, incluindo São Paulo em 20 de fevereiro e Porto Alegre em 28 de fevereiro de 2027.\n\nQUANDO: 28 FEV 2027, show às 20h; abertura às 18h\nONDE: Auditório Araújo Vianna, Av. Osvaldo Aranha, 685, Porto Alegre, RS\nENTRADA: Ingressos pela Bilheteria Digital; consulte lotes, valores e disponibilidade. Classificação livre, com regras de acompanhamento para menores\nLINK OFICIAL: https://araujoviannaoficial.com.br/programacao/placebo/\nBILHETERIA: https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro\nNa consulta de 20/12, a bilheteria exibia a campanha Natal WOW com 25% de desconto em modalidades selecionadas. Confira as condições, taxas e disponibilidade antes de comprar; ofertas podem mudar.\nFonte: https://www.mercuryconcerts.com/placebo/\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: divulgação, via Atlântida.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "28 FEV 2027, show às 20h; abertura às 18h",
+          "where": "Auditório Araújo Vianna, Av. Osvaldo Aranha, 685, Porto Alegre, RS",
+          "admission": "Ingressos pela Bilheteria Digital; consulte lotes, valores e disponibilidade. Classificação livre, com regras de acompanhamento para menores",
+          "official_url": "https://araujoviannaoficial.com.br/programacao/placebo/"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
+        "test_only": false,
+        "candidate_sha256": "35a9655ca7ce81336f18dce6de9b978ea8b80556b4dc3ae77abd68d4850df5b9",
+        "media_sha256": [
+          "56e157cbd183f364315c22ed7240f5f592dd1d1fc2b545e61ffcd2d44e4f2c7c"
+        ],
+        "source_sha256": [
+          "9e8448652ecfa2cff04b8bdc3d760af0827a40305eacea2a33114dff84cd92cc"
+        ],
+        "caption_sha256": "5edddd9a3200835c24cf38aef94e65696c213f8ddc49d05b0665c11cb6d5df66",
+        "credits_sha256": "5e160eaa63b04bdc3821f5afa394b5c1528e7626354ba728b7f213df3b221455",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,
