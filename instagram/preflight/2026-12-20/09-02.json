@@ -1,0 +1,366 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-20",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-20T08:55:40-03:00",
+  "attempt_id": "bridge-20261220-09-8c77fde8",
+  "status": "READY",
+  "edition_id": "EC-2026-12-19",
+  "edition_ids": [
+    "EC-2026-12-19",
+    "EC-2026-12-17"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento gastronômico de 23/01 com acesso visitante mediante cadastro; shows são complementares, não o assunto central.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Festival já publicado em 19/12 no extraordinário confirmado; nenhuma novidade distinta apurada hoje.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes",
+        "https://www.instagram.com/p/DhJj-_Ljb4A/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador identifica o evento como maior festival musical do Sul, com 31 anos de trajetória.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "ALTERNATIVE",
+      "reason": "Agenda da banda confirma virada gratuita em Torres, mas o horário do show ainda não foi divulgado e a foto medida retrata a orla, não a banda.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/",
+        "https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Banda de projeção nacional com discografia histórica; atração musical principal anunciada na agenda oficial para a virada."
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "ALTERNATIVE",
+      "reason": "Município confirma abertura às 21h e três convidados; fotografia original não atingiu o mínimo e precisaria de alternativa.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura anuncia vocalistas de Acústicos & Valvulados, Bidê ou Balde e Vera Loka no encontro de rock gaúcho."
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "SELECTED",
+      "reason": "Turnê internacional de 30 anos com quatro shows brasileiros, serviço completo confirmado pelo local e produtora e retrato específico inédito medido; permite planejar ingresso com antecedência. A bilheteria consultada hoje apresenta campanha Natal WOW, com oferta sujeita a condições e disponibilidade.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/",
+        "https://www.mercuryconcerts.com/placebo/",
+        "https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro",
+        "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/09/placebo-em-porto-alegre-datas-ingressos-e-tudo-que-voce-precisa-saber-cmubec1e80054014xuuuy8njc.html"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Produtora Mercury confirma turnê internacional de 30 anos com quatro apresentações no Brasil, incluindo São Paulo e Porto Alegre."
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Etapa de 20/12 começa às 19h, simultaneamente à publicação regular, sem antecedência útil para planejar a visita.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "ALTERNATIVE",
+      "reason": "Show da virada anunciado no Largo do Baronda; horário ainda pendente e fotografia original abaixo da resolução mínima.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
+        "https://jornalrotadomar.com.br/news/2026/10/21/turma-do-pagode-e-atracao-confirmada-no-reveillon-2027-de-capao-da-canoa/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Contratação para show de virada e confirmação da atração nacional de pagode na cobertura local."
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "ALTERNATIVE",
+      "reason": "Bilheteria confirma festa às 23h e classificação 18 anos; foto original não alcança resolução mínima e precisa de nova triagem.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+        "https://thetown.com.br/pt/lineup/dubdogz/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "O duo consta no line-up oficial do The Town 2025 e possui repertório de circulação internacional descrito pelo festival."
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Prova de 16/01 tem inscrições esgotadas na edição, mas mantém interesse de observação e imagem medida suficiente.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "ALTERNATIVE",
+      "reason": "Roteiro de temporada com fonte municipal e fotografia medida; prioridade inferior a turnê musical acionável.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Restaurante com roteiro de temporada e foto de prato medida; prioridade inferior a grande show confirmado.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura confirma virada com shows desde 20h; grade local após cancelamento de Raça Negra, sem atração nacional equivalente comprovada.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de abril tem datas publicadas, mas atrações e ingressos sem confirmação; foto de arquivo passou na medição.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:article:quebra-nozes",
+      "decision": "REJECTED",
+      "reason": "O mesmo espetáculo já foi candidato regular aprovado de 18/12, sem fato novo identificado.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-17:article:roupa-nova",
+      "decision": "REJECTED",
+      "reason": "Apresentação gratuita reagendada para 17/12; data anterior à publicação de hoje.",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura identifica Roupa Nova como atração da programação municipal; banda de projeção nacional e repertório multigeracional.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:lucas-mamede",
+      "decision": "REJECTED",
+      "reason": "Show de encerramento do SESI ocorreu na programação de 19/12 às 20h, antes da janela de hoje.",
+      "sources": [
+        "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:grafrica",
+      "decision": "REJECTED",
+      "reason": "Dois veículos registram cancelamento pelos organizadores apesar do anúncio municipal inicial.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/feira-grafrica-latina-reune-51-expositores-em-campinas-em-dezembro-155411",
+        "https://campinas.com.br/agenda/feira-grafrica-latina-reune-51-expositores-na-bilblioteca-zink-em-campinas/",
+        "https://portalhortolandia.com.br/noticias/campinas/organizadores-cancelam-feira-grafrica-latina-em-campinas-250207/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "FACTS",
+      "attempts": [
+        {
+          "url": "https://campinas.com.br/agenda/feira-grafrica-latina-reune-51-expositores-na-bilblioteca-zink-em-campinas/",
+          "finding": "Atualização de 16/12 informa explicitamente cancelamento da feira."
+        },
+        {
+          "url": "https://portalhortolandia.com.br/noticias/campinas/organizadores-cancelam-feira-grafrica-latina-em-campinas-250207/",
+          "finding": "Notícia de 17/12 confirma cancelamento divulgado pela prefeitura."
+        }
+      ]
+    },
+    {
+      "key": "EC-2026-12-17:article:sesc-inauguracao",
+      "decision": "REJECTED",
+      "reason": "Programação inaugural de domingo termina às 18h segundo serviço confirmado da edição; publicação regular às 19h já não permite a visita.",
+      "sources": [
+        "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:karanda",
+      "decision": "REJECTED",
+      "reason": "Concerto de câmara programado para 17/12 às 20h, data já encerrada.",
+      "sources": [
+        "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:petisco-joe",
+      "decision": "REJECTED",
+      "reason": "Evento no Mercado Municipal estava previsto para 19/12 das 17h às 21h, data encerrada.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:bale",
+      "decision": "REJECTED",
+      "reason": "Última sessão do laboratório em 20/12 às 19h30, sem antecedência suficiente para retirada presencial uma hora antes da sessão.",
+      "sources": [
+        "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:presepio",
+      "decision": "ALTERNATIVE",
+      "reason": "Visitação possui datas futuras em 26 e 27/12, acesso gratuito e fotografia de arquivo medida.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticia/156018"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:hortolandia-natal",
+      "decision": "REJECTED",
+      "reason": "Última noite da programação às 19h de 20/12, sem antecedência útil na publicação regular.",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:parada",
+      "decision": "REJECTED",
+      "reason": "Desfile municipal anunciado para 19/12 às 19h, data anterior ao ciclo de hoje.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/tradicional-parada-de-natal-sera-neste-sabado-19-no-centro-de-campinas-156591"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:epgames",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento de cultura digital de janeiro com inscrição e preço de referência publicados; fotografia tecnicamente aprovada.",
+      "sources": [
+        "https://www.epgames.com.br/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:vira-lata",
+      "decision": "REJECTED",
+      "reason": "Espetáculo de dança anunciado para 17/12, data anterior à publicação de hoje.",
+      "sources": [
+        "https://www.agendadedanca.com.br/centro-cultural-casarao-recebe-o-espetaculo-vira-lata-do-lixo/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:trem-natal",
+      "decision": "ALTERNATIVE",
+      "reason": "Sessão extra de 20/12 exige consulta de disponibilidade; fotografia medida suficiente, mas horário próximo ao publicador.",
+      "sources": [
+        "https://mariafumacacampinas.com.br/passagens"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:noelverso",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento de cultura geek de 20/12, com serviço publicado e imagem medida; necessita verificar horário e vigência antes de selecionar.",
+      "sources": [
+        "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/"
+      ],
+      "editorial_priority": "OTHER"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
+    "publish_local_date": "2026-12-20",
+    "valid_through_local_date": "2027-02-28",
+    "verified_at": "2026-12-20",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "A turnê RE:CREATED celebra três décadas do álbum de estreia da banda britânica e chega a Porto Alegre em fevereiro, com serviço e bilheteria já publicados.",
+    "source_edition_id": "EC-2026-12-19",
+    "source_item_kind": "article",
+    "source_item_id": "placebo",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/placebo/",
+    "factual_sources": [
+      "https://araujoviannaoficial.com.br/programacao/placebo/",
+      "https://www.mercuryconcerts.com/placebo/",
+      "https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro"
+    ],
+    "caption": "PLACEBO em Porto Alegre: a turnê RE:CREATED celebra os 30 anos do álbum de estreia da banda britânica de rock alternativo. A Mercury Concerts anuncia quatro apresentações brasileiras, incluindo São Paulo em 20 de fevereiro e Porto Alegre em 28 de fevereiro de 2027.\n\nQUANDO: 28 FEV 2027, show às 20h; abertura às 18h\nONDE: Auditório Araújo Vianna, Av. Osvaldo Aranha, 685, Porto Alegre, RS\nENTRADA: Ingressos pela Bilheteria Digital; consulte lotes, valores e disponibilidade. Classificação livre, com regras de acompanhamento para menores\nLINK OFICIAL: https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro\nNa consulta de 20/12, a bilheteria exibia a campanha Natal WOW com 25% de desconto em modalidades selecionadas. Confira as condições, taxas e disponibilidade antes de comprar; ofertas podem mudar.\nFonte: https://www.mercuryconcerts.com/placebo/\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: divulgação, via Atlântida.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "28 FEV 2027, show às 20h; abertura às 18h",
+        "where": "Auditório Araújo Vianna, Av. Osvaldo Aranha, 685, Porto Alegre, RS",
+        "admission": "Ingressos pela Bilheteria Digital; consulte lotes, valores e disponibilidade. Classificação livre, com regras de acompanhamento para menores",
+        "official_url": "https://www.bilheteriadigital.com/placebo-porto-alegre-28-de-fevereiro"
+      }
+    ],
+    "slides": [
+      {
+        "title": "PLACEBO EM PORTO ALEGRE",
+        "eyebrow": "MÚSICA · TURNÊ INTERNACIONAL",
+        "subtitle": "RE:CREATED celebra 30 anos do álbum de estreia.",
+        "asset_type": "web_photo",
+        "image_url": "https://www.rbsdirect.com.br/filestore/3/4/5/2/9/1/6_d01c1e7f5a88aab/6192543_7d03bd788e26d51.jpg?format=webp&w=1280",
+        "source_page_url": "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/09/placebo-em-porto-alegre-datas-ingressos-e-tudo-que-voce-precisa-saber-cmubec1e80054014xuuuy8njc.html",
+        "context": "Retrato de arquivo da banda publicado na divulgação da turnê em 21/09/2026; fotografia não retrata o show futuro.",
+        "is_archival": true,
+        "depicts": "Retrato de dois integrantes do Placebo em fundo preto, um com suéter azul-turquesa e outro de roupa preta.",
+        "specific_to_subject": true,
+        "date_label": "28 FEV 2027 · 20H",
+        "city": "PORTO ALEGRE",
+        "venue_label": "AUDITÓRIO ARAÚJO VIANNA",
+        "ticket_label": "INGRESSOS · CONSULTE LOTES",
+        "link_label": "www.bilheteriadigital.com.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para acompanhar grandes shows.",
+        "photo_check": {
+          "width": 1280,
+          "height": 720,
+          "bytes": 31338,
+          "sha256": "9e8448652ecfa2cff04b8bdc3d760af0827a40305eacea2a33114dff84cd92cc",
+          "run_id": "50621887663"
+        }
+      }
+    ]
+  }
+}
