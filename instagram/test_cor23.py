@@ -57,14 +57,17 @@ class ActualDualSourceTests(unittest.TestCase):
         self.start=dict(version="entressala-bridge-v1", date=DAY, slot="09",origin="AGENDADA",at=DAY+"T09:00:00-03:00",attempt_id="TEST-ONLY-09",status="STARTED")
         self.receipts=self.root/"ponte"/DAY;self.receipts.mkdir(parents=True)
         (self.receipts/"09-start.json").write_text(json.dumps(self.start))
-        for f in ("fila-editorial.json","fila-publicavel.json","image-history.json"):
-            data=json.loads((ROOT/f).read_text())
-            if "posts" in data:
-                data["posts"]=[x for x in data["posts"] if x.get("publish_local_date","")<=OLD]
-            else:
-                for k in ("used_sources","visual_hashes"):
-                    data[k]={a:b for a,b in data[k].items() if b.get("publish_local_date","")<=OLD}
-            (self.root/f).write_text(json.dumps(data))
+        # Historical receipt is immutable. Never import the live queue, feed
+        # or photo ledger, even filtered by date (extras can share OLD).
+        previous=json.loads((ROOT/"ponte"/OLD/"09-final.json").read_text())["candidate_snapshot"]
+        base=dict(brand="ENTRESSALA",channel="@entressala_")
+        fixtures={
+            "fila-editorial.json":dict(base,posts=[previous]),
+            "fila-publicavel.json":dict(base,posts=[]),
+            "image-history.json":dict(version=1,effective_from="2026-11-19",used_sources={},visual_hashes={}),
+        }
+        for name,data in fixtures.items():
+            (self.root/name).write_text(json.dumps(data))
         # Use the real published data + photo, with a simulated future execution.
         row=next(r for r in json.loads((SOURCE/"edicoes/2026-12-19/dados/edicao-2026-12-19.json").read_text())["features"] if r["id"]=="planeta")
         gate=next(r for r in json.loads((SOURCE/"edicoes/2026-12-19/editorial_gate.json").read_text())["units"] if r["id"]=="planeta")
@@ -129,6 +132,27 @@ class ActualDualSourceTests(unittest.TestCase):
         self.assertNotEqual(inventory_key(self.ed,"EC-2026-12-17","article","same"),inventory_key(self.ed,"EC-2026-12-19","article","same"))
         p=dict(self.p,source_edition_id="EC-2026-12-17")
         with self.assertRaises(ValueError):validate_origin_membership(p,self.ed)
+    def test_extra_reservation_still_blocks_source_and_visual_reuse(self):
+        path=self.root/"image-history.json"
+        hist=json.loads(path.read_text())
+        slide=self.p["slides"][0]
+        extra=dict(id="ENTRESSALA-EXTRA-20261219-TEST",publish_local_date=OLD)
+        hist["used_sources"][render.image_key(slide)]=dict(post_id=extra["id"],publish_local_date=OLD)
+        render.register_visual_hash(self.im,slide,extra,1,hist)
+        path.write_text(json.dumps(hist))
+        with self.assertRaisesRegex(ValueError,"Previously used image"):
+            check_draft(self.root,self.source,self.final,DAY)
+        with self.assertRaisesRegex(ValueError,"near-identical photo"):
+            render.register_visual_hash(self.im,dict(slide,image_url="https://example.org/other.jpg"),self.p,1,hist)
+        self.assertEqual(json.loads(path.read_text()),hist)
+    def test_competing_major_shows(self):
+        draft=copy.deepcopy(self.final)
+        rival=next(r for r in draft["evaluations"] if r["key"]=="EC-2026-12-17:article:roupa-nova")
+        rival.update(editorial_priority="MAJOR_SHOW",priority_evidence="Simulação de show nacional em São Paulo com grande público.")
+        self.assertEqual(check_draft(self.root,self.source,draft,DAY)[0],self.p["id"])
+        next(r for r in draft["evaluations"] if r["key"]==self.key)["editorial_priority"]="OTHER"
+        with self.assertRaisesRegex(ValueError,"major show alternative"):
+            check_draft(self.root,self.source,draft,DAY)
     def test_bad_draft_never_ready(self):
         for mut in ("label","inventory","priority"):
             f=copy.deepcopy(self.final)
