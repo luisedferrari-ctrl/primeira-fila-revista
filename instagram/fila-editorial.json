@@ -1,5 +1,12 @@
 {
-  "render_recovery": {"incident":"CORR-20261220-COR23-FIXTURE","candidate_id":"ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE","failed_run":50622196817,"qa_only_run":50636565919,"previous_queue_blob":"5efd0bceed0e2ae1dbc716165b86bca697306449","scope":"render_only"},
+  "render_recovery": {
+    "incident": "CORR-20261220-COR23-FIXTURE",
+    "candidate_id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
+    "failed_run": 50622196817,
+    "qa_only_run": 50636565919,
+    "previous_queue_blob": "5efd0bceed0e2ae1dbc716165b86bca697306449",
+    "scope": "render_only"
+  },
   "brand": "ENTRESSALA",
   "channel": "@entressala_",
   "timezone": "America/Sao_Paulo",
@@ -1443,6 +1450,65 @@
         "reviewed_candidate_sha256": "35a9655ca7ce81336f18dce6de9b978ea8b80556b4dc3ae77abd68d4850df5b9",
         "reviewed_credits_sha256": "5e160eaa63b04bdc3821f5afa394b5c1528e7626354ba728b7f213df3b221455"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
+      "publish_local_date": "2026-12-21",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-21",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A agenda oficial dos Paralamas confirma show gratuito na virada em Torres; oportunidade de planejar a celebração na praia com uma banda de mais de quatro décadas de carreira.",
+      "source_edition_id": "EC-2026-12-19",
+      "source_item_kind": "article",
+      "source_item_id": "torres",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/torres/",
+      "factual_sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/",
+        "https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027",
+        "https://www.pucrs.br/cultura/evento/merito-cultural-os-paralamas-do-sucesso-classicos-40-anos/"
+      ],
+      "caption": "OS PARALAMAS DO SUCESSO NA VIRADA DE TORRES\n\nHerbert Vianna, Bi Ribeiro e João Barone levam à beira-mar a trajetória de mais de quatro décadas do rock brasileiro. O show gratuito de 31 de dezembro está confirmado na agenda oficial da banda. O portal municipal ainda não divulgou o horário da apresentação.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Orla da Praia Grande, Torres, RS\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://www.osparalamas.com.br/evento/torres-rs/\nPROGRAMAÇÃO MUNICIPAL: https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: Markos Fortes, via PUCRS.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 DEZ 2026, à noite; horário do show a divulgar",
+          "where": "Orla da Praia Grande, Torres, RS",
+          "admission": "Entrada gratuita",
+          "official_url": "https://www.osparalamas.com.br/evento/torres-rs/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "PARALAMAS EM TORRES",
+          "eyebrow": "MÚSICA · RÉVEILLON",
+          "subtitle": "Rock brasileiro e show gratuito na Praia Grande.",
+          "asset_type": "web_photo",
+          "image_url": "https://www.pucrs.br/cultura/wp-content/uploads/sites/282/2026/07/Paralamas_Cla%CC%81ssicos_03_foto_Markos_Fortes-BAIXA.jpg",
+          "source_page_url": "https://www.pucrs.br/cultura/evento/merito-cultural-os-paralamas-do-sucesso-classicos-40-anos/",
+          "photographer": "Markos Fortes",
+          "context": "Retrato de divulgação do trio publicado pela PUCRS em julho de 2026; foto de arquivo, não registro do show futuro em Torres.",
+          "is_archival": true,
+          "depicts": "Retrato dos três integrantes dos Paralamas do Sucesso em roupas escuras e fundo claro.",
+          "specific_to_subject": true,
+          "date_label": "31 DEZ 2026 · À NOITE",
+          "city": "TORRES · RS",
+          "venue_label": "ORLA DA PRAIA GRANDE",
+          "ticket_label": "ENTRADA GRATUITA",
+          "link_label": "osparalamas.com.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para acompanhar grandes shows.",
+          "photo_check": {
+            "width": 1485,
+            "height": 990,
+            "bytes": 876082,
+            "sha256": "0bf4c06a0e2ab90ba449bf5cb3f9e5b9b0487cce318a699c096ad28ba2e7f729",
+            "run_id": "50796354933"
+          }
+        }
+      ]
     }
   ]
 }
