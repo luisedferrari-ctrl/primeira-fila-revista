@@ -201,6 +201,12 @@
       "publish_local_date": "2026-12-20",
       "source_image_sha256": "9e8448652ecfa2cff04b8bdc3d760af0827a40305eacea2a33114dff84cd92cc",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://www.pucrs.br/cultura/wp-content/uploads/sites/282/2026/07/Paralamas_Cla%CC%81ssicos_03_foto_Markos_Fortes-BAIXA.jpg": {
+      "post_id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
+      "publish_local_date": "2026-12-21",
+      "source_image_sha256": "0bf4c06a0e2ab90ba449bf5cb3f9e5b9b0487cce318a699c096ad28ba2e7f729",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -287,6 +293,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://www.rbsdirect.com.br/filestore/3/4/5/2/9/1/6_d01c1e7f5a88aab/6192543_7d03bd788e26d51.jpg",
       "publish_local_date": "2026-12-20"
+    },
+    "0031003110b13131631663366332cb6aca70ba7c925cd498e5aeeda659b44889": {
+      "post_id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://www.pucrs.br/cultura/wp-content/uploads/sites/282/2026/07/Paralamas_Cla%CC%81ssicos_03_foto_Markos_Fortes-BAIXA.jpg",
+      "publish_local_date": "2026-12-21"
     }
   }
 }

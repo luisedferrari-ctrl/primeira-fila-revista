@@ -690,98 +690,6 @@
       "newsfirst_option_b_checked": true
     },
     {
-      "id": "ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS",
-      "publish_local_date": "2026-12-18",
-      "valid_through_local_date": "2026-12-20",
-      "verified_at": "2026-12-18",
-      "approved": true,
-      "eligibleForScheduling": true,
-      "kind": "event",
-      "editorial_scope": "regional",
-      "editorial_angle": "O clássico de Tchaikovsky volta ao palco de Campinas com a companhia municipal e o Projeto Dança e Cidadania, duas sessões gratuitas e acessibilidade em Libras.",
-      "source_edition_id": "EC-2026-12-17",
-      "source_item_kind": "article",
-      "source_item_id": "quebra-nozes",
-      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-17/materias/quebra-nozes/",
-      "factual_sources": [
-        "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597",
-        "https://campinas.sp.gov.br/noticias/espetaculo-o-quebra-nozes-tera-apresentacoes-gratuitas-no-centro-de-convivencia-cultural-de-campinas-156428",
-        "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
-      ],
-      "caption": "O Natal ganha movimento no Centro de Convivência. A Cia. de Dança de Campinas e o Projeto Dança e Cidadania apresentam O Quebra-Nozes, com música de Tchaikovsky, em uma tradição local que começou em 2003. As duas sessões têm classificação livre e acessibilidade em Libras.\n\nQUANDO: 19 DEZ 2026 às 20h e 20 DEZ 2026 às 18h\nONDE: Centro de Convivência Cultural Carlos Gomes, Praça Imprensa Fluminense, s/n, Cambuí, Campinas, SP\nENTRADA: Entrada gratuita; retirada online a partir de 18/12 às 12h, até dois ingressos por CPF, sujeita à disponibilidade\nLINK OFICIAL: https://astroingressos.com.br/evento/182,183/o-quebra-nozes\nConsulte a disponibilidade antes de sair. Chegue com antecedência de pelo menos 30 minutos: ingressos não validados no prazo perdem a validade; lugares remanescentes são liberados à fila presencial.\nFonte: https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597\n\nSiga @entressala_ para descobrir espetáculos e programas culturais na região.\n\nFoto de arquivo: Isabela Senatore/Instagram, reprodução via Campinas.com.br.",
-      "service_items": [
-        {
-          "kind": "event",
-          "when": "19 DEZ 2026 às 20h e 20 DEZ 2026 às 18h",
-          "where": "Centro de Convivência Cultural Carlos Gomes, Praça Imprensa Fluminense, s/n, Cambuí, Campinas, SP",
-          "admission": "Entrada gratuita; retirada online a partir de 18/12 às 12h, até dois ingressos por CPF, sujeita à disponibilidade",
-          "official_url": "https://astroingressos.com.br/evento/182,183/o-quebra-nozes"
-        }
-      ],
-      "editorial_review": {
-        "reviewer_type": "assistant",
-        "reviewer": "ChatGPT",
-        "decision": "APPROVED",
-        "checked_at": "2026-12-18T10:00:02.768-03:00",
-        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/0ba47687c42d4158a153877f87b503ec6ece33ae/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/QA-PREVIEW.json",
-        "facts_checked": true,
-        "subject_match_checked": true,
-        "visual_mobile_checked": true,
-        "caption_checked": true,
-        "dedupe_checked": true,
-        "editorial_appeal_checked": true,
-        "authenticity_checked": true,
-        "findings": {
-          "facts_checked": "Conferidos anúncio municipal de 16/12 e plataforma Astro: sessões de 19 e 20/12 às 20h e 18h, respectivamente, gratuitas, Libras, reserva a partir de 18/12 às 12h e endereço. Legenda recomenda chegar 30 minutos antes, margem conservadora diante dos prazos distintos informados.",
-          "subject_match_checked": "Prévia real mostra bailarinas em figurinos de balé clássico, em composição coletiva no palco; imagem corresponde ao registro de arquivo da montagem na página Campinas.com.br, com crédito conferido.",
-          "visual_mobile_checked": "Prévia JPEG mobile efetivamente aberta: fotografia nítida e específica, título contrastante em duas linhas, cidade e datas visíveis, horários, local, gratuidade, site e CTA legíveis, crédito discreto no rodapé; sem truncamento observado.",
-          "caption_checked": "Legenda final lida integralmente, com horários, endereço, gratuidade, limite de ingressos, link Astro, disponibilidade condicionada, CTA e crédito de arquivo, além do link automático de créditos. SHA-256 recalculado e coincidente.",
-          "dedupe_checked": "Conferidos URL e SHA-256 original no histórico de imagens e slides da fila: somente registro do próprio ID, nenhuma outra correspondência; um candidato e um slide. FINAL READY coincide com snapshot.",
-          "editorial_appeal_checked": "Clássico natalino de reconhecimento amplo, programação regional gratuita no fim de semana, informação prática e chamada de benefício cultural; capa centrada em fotografia da dança.",
-          "authenticity_checked": "Fotografia real de arquivo atribuída a Isabela Senatore/Instagram, reprodução, conforme página Campinas.com.br; original medido COR21 em 1200 x 720 px e 116523 bytes. Prévia do JPEG real aberta; sem mídia sintética aparente. SHA-256 da arte, pauta, legenda e créditos recalculados e coincidentes."
-        },
-        "reviewed_media_sha256": [
-          "3a82caea3dc0cc3d55affa3b1dcef11974cf74846b63e1339117043941f02e18"
-        ],
-        "reviewed_caption_sha256": "810ff0136b4d597bbaaebccbd1f29e32996efbc139b1054b2b61aaeeab771fb8",
-        "reviewed_candidate_sha256": "08624bd19798d10ce69115a84808a21c6e7a0f36ffc2ef19985ab888435bd8f3",
-        "reviewed_credits_sha256": "b503fec68f0ee8f15ee060cb5b6b38bab8c47fe83842847d8ff5db29cf00657f"
-      },
-      "images": [
-        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/01.jpg"
-      ],
-      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/CREDITOS.md",
-      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/CREDITOS.md",
-      "assetsReady": false,
-      "editorial_qa": {
-        "version": "entressala-social-qa-v2.0",
-        "id": "ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS",
-        "test_only": false,
-        "candidate_sha256": "08624bd19798d10ce69115a84808a21c6e7a0f36ffc2ef19985ab888435bd8f3",
-        "media_sha256": [
-          "3a82caea3dc0cc3d55affa3b1dcef11974cf74846b63e1339117043941f02e18"
-        ],
-        "source_sha256": [
-          "e459d9288a20f486fe3d7ecc455aa85b7873f226c29f75c0ff381efae29c2267"
-        ],
-        "caption_sha256": "810ff0136b4d597bbaaebccbd1f29e32996efbc139b1054b2b61aaeeab771fb8",
-        "credits_sha256": "b503fec68f0ee8f15ee060cb5b6b38bab8c47fe83842847d8ff5db29cf00657f",
-        "photo_source_policy": "public",
-        "status": "BLOCKED_REVIEW",
-        "issues": [
-          {
-            "code": "REVIEW_STALE",
-            "field": "editorial_review.checked_at",
-            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
-          }
-        ],
-        "preview_file": "instagram/assets/ENTRESSALA-IG-20261218-QUEBRA-NOZES-CAMPINAS/QA-PREVIEW.json"
-      },
-      "date_city_visible": true,
-      "image_uniqueness_checked": true,
-      "newsfirst_option_b_checked": true
-    },
-    {
       "id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
       "publish_local_date": "2026-12-20",
       "valid_through_local_date": "2027-02-28",
@@ -862,6 +770,84 @@
         "status": "APPROVED",
         "issues": [],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
+      "publish_local_date": "2026-12-21",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-21",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A agenda oficial dos Paralamas confirma show gratuito na virada em Torres; oportunidade de planejar a celebração na praia com uma banda de mais de quatro décadas de carreira.",
+      "source_edition_id": "EC-2026-12-19",
+      "source_item_kind": "article",
+      "source_item_id": "torres",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/torres/",
+      "factual_sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/",
+        "https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027",
+        "https://www.pucrs.br/cultura/evento/merito-cultural-os-paralamas-do-sucesso-classicos-40-anos/"
+      ],
+      "caption": "OS PARALAMAS DO SUCESSO NA VIRADA DE TORRES\n\nHerbert Vianna, Bi Ribeiro e João Barone levam à beira-mar a trajetória de mais de quatro décadas do rock brasileiro. O show gratuito de 31 de dezembro está confirmado na agenda oficial da banda. O portal municipal ainda não divulgou o horário da apresentação.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Orla da Praia Grande, Torres, RS\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://www.osparalamas.com.br/evento/torres-rs/\nPROGRAMAÇÃO MUNICIPAL: https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: Markos Fortes, via PUCRS.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 DEZ 2026, à noite; horário do show a divulgar",
+          "where": "Orla da Praia Grande, Torres, RS",
+          "admission": "Entrada gratuita",
+          "official_url": "https://www.osparalamas.com.br/evento/torres-rs/"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
+        "test_only": false,
+        "candidate_sha256": "cddbea2c2a745adc30b2e48122ba66a81542a27146e69df9bff55241fda703ff",
+        "media_sha256": [
+          "7961e7e5ff26d3f338b79e0b8b00a6be29bc43db6f3f719bc11fb6e8e4989dd0"
+        ],
+        "source_sha256": [
+          "0bf4c06a0e2ab90ba449bf5cb3f9e5b9b0487cce318a699c096ad28ba2e7f729"
+        ],
+        "caption_sha256": "7c056eb72227ab24b392876be7ea02a5492a5341b546847ae4da2fc18d7d5e5a",
+        "credits_sha256": "18eb8d574b389a257fb353c141776660055a5ecddaf12735f6acaca8aed3e12d",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,
