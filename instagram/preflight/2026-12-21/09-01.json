@@ -1,0 +1,362 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-21",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-21T09:01:51-03:00",
+  "attempt_id": "20261221-09-09232d1e",
+  "status": "READY",
+  "edition_id": "EC-2026-12-19",
+  "edition_ids": [
+    "EC-2026-12-19",
+    "EC-2026-12-17"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento gastronômico de 23/01 com acesso visitante mediante cadastro; shows são complementares, não o assunto central.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Festival já coberto no extraordinário de 19/12 e fotografia rejeitada por duplicidade na triagem de hoje; nenhuma novidade distinta confirmada.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes",
+        "https://www.instagram.com/p/DhJj-_Ljb4A/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador identifica o evento como maior festival musical do Sul, com 31 anos de trajetória.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "SELECTED",
+      "reason": "Agenda oficial confirma show gratuito em 31/12; local confirmado pelo município; retrato específico de Markos Fortes passou COR21 de hoje. Prioridade pela projeção nacional e acesso gratuito, com horário do show explicitamente pendente.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/",
+        "https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027",
+        "https://www.pucrs.br/cultura/evento/merito-cultural-os-paralamas-do-sucesso-classicos-40-anos/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "PUCRS registra quatro décadas de carreira, 27 discos e show comemorativo de 2025 no Allianz Parque com ingressos esgotados."
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura reconfirmou programação gratuita em 31/12 desde 21h, com três vocalistas convidados; foto original abaixo do mínimo na triagem de hoje, ainda admite busca alternativa.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura anuncia vocalistas de Acústicos & Valvulados, Bidê ou Balde e Vera Loka no encontro de rock gaúcho."
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "REJECTED",
+      "reason": "Candidato regular de 20/12 com arte e QA aprovados na fila publicável e foto reservada no histórico; não repetir sem novidade distinta.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/",
+        "https://www.mercuryconcerts.com/placebo/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Produtora Mercury confirma turnê internacional de 30 anos com quatro apresentações no Brasil, incluindo São Paulo e Porto Alegre.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Etapa de Atlântida em 20/12 às 19h, encerrada antes do ciclo de 21/12.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "ALTERNATIVE",
+      "reason": "Show gratuito de 31/12 no Largo do Baronda confirmado em cobertura atual; horário ainda não estabelecido nas fontes consultadas, e foto da edição falhou na triagem de hoje.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
+        "https://litoralnarede.com.br/?p=131736",
+        "https://www.jornaldocomercio.com/jornal-cidades/2026/12/1274146-reveillon-e-natal-no-litoral-norte-do-rs-esperam-milhoes-na-economia.html"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Contratação para show de virada e confirmação da atração nacional de pagode na cobertura local."
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "ALTERNATIVE",
+      "reason": "Sympla confirma festa de 31/12 às 23h, ingresso pago e classificação 18 anos; retrato do duo aprovado na triagem adicional de hoje. Alternativa de grande porte com serviço acionável.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+        "https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842?algoliaID=5616251c42bd0a35801687a5d9b288d2&mp_rloc=R%C3%A9veillon+2027&mp_rtil=Top+10+R%C3%A9veillon",
+        "https://thetown.com.br/pt/lineup/dubdogz/",
+        "https://wegoout.com.br/artistas/dubdogz"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "O duo consta no line-up oficial do The Town 2025 e possui repertório de circulação internacional descrito pelo festival."
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Prova de 16/01 tem inscrições esgotadas na edição, mas mantém interesse de observação e imagem medida suficiente.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "ALTERNATIVE",
+      "reason": "Roteiro de temporada com fonte municipal e fotografia medida; prioridade inferior a turnê musical acionável.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Restaurante com roteiro de temporada e foto de prato medida; prioridade inferior a grande show confirmado.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura confirma virada com shows desde 20h; grade local após cancelamento de Raça Negra, sem atração nacional equivalente comprovada.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de abril tem datas publicadas, mas atrações e ingressos sem confirmação; foto de arquivo passou na medição.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:article:quebra-nozes",
+      "decision": "REJECTED",
+      "reason": "O mesmo espetáculo já foi candidato regular aprovado de 18/12, sem fato novo identificado.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-17:article:roupa-nova",
+      "decision": "REJECTED",
+      "reason": "Apresentação gratuita reagendada para 17/12; data anterior à publicação de hoje.",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura identifica Roupa Nova como atração da programação municipal; banda de projeção nacional e repertório multigeracional.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:lucas-mamede",
+      "decision": "REJECTED",
+      "reason": "Show de encerramento do SESI ocorreu na programação de 19/12 às 20h, antes da janela de hoje.",
+      "sources": [
+        "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:grafrica",
+      "decision": "REJECTED",
+      "reason": "Período anunciado de 19 a 20/12 já encerrado; edição anterior também registrou notícia de cancelamento.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/feira-grafrica-latina-reune-51-expositores-em-campinas-em-dezembro-155411",
+        "https://campinas.com.br/agenda/feira-grafrica-latina-reune-51-expositores-na-bilblioteca-zink-em-campinas/",
+        "https://portalhortolandia.com.br/noticias/campinas/organizadores-cancelam-feira-grafrica-latina-em-campinas-250207/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:sesc-inauguracao",
+      "decision": "REJECTED",
+      "reason": "Programação inaugural da edição ocorreu em 19 e 20/12; encerrada antes do ciclo de hoje.",
+      "sources": [
+        "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:karanda",
+      "decision": "REJECTED",
+      "reason": "Concerto de câmara programado para 17/12 às 20h, data já encerrada.",
+      "sources": [
+        "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:petisco-joe",
+      "decision": "REJECTED",
+      "reason": "Evento no Mercado Municipal estava previsto para 19/12 das 17h às 21h, data encerrada.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:bale",
+      "decision": "REJECTED",
+      "reason": "Última sessão da programação publicada ocorreu em 20/12 às 19h30; anterior ao ciclo de hoje.",
+      "sources": [
+        "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:presepio",
+      "decision": "ALTERNATIVE",
+      "reason": "Visitação possui datas futuras em 26 e 27/12, acesso gratuito e fotografia de arquivo medida.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticia/156018"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:hortolandia-natal",
+      "decision": "REJECTED",
+      "reason": "Programação publicada da Vila de Natal encerrou em 20/12, anterior ao ciclo de hoje.",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:parada",
+      "decision": "REJECTED",
+      "reason": "Desfile municipal anunciado para 19/12 às 19h, data anterior ao ciclo de hoje.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/tradicional-parada-de-natal-sera-neste-sabado-19-no-centro-de-campinas-156591"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:epgames",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento de cultura digital de janeiro com inscrição e preço de referência publicados; fotografia tecnicamente aprovada.",
+      "sources": [
+        "https://www.epgames.com.br/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:vira-lata",
+      "decision": "REJECTED",
+      "reason": "Espetáculo de dança anunciado para 17/12, data anterior à publicação de hoje.",
+      "sources": [
+        "https://www.agendadedanca.com.br/centro-cultural-casarao-recebe-o-espetaculo-vira-lata-do-lixo/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:trem-natal",
+      "decision": "REJECTED",
+      "reason": "Sessão extra de Natal da edição estava prevista para 20/12 às 17h; anterior ao dia de publicação.",
+      "sources": [
+        "https://mariafumacacampinas.com.br/passagens"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:noelverso",
+      "decision": "REJECTED",
+      "reason": "Programação de cultura geek prevista para 20/12 das 11h às 20h; encerrada antes do dia de publicação.",
+      "sources": [
+        "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
+    "publish_local_date": "2026-12-21",
+    "valid_through_local_date": "2026-12-31",
+    "verified_at": "2026-12-21",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "A agenda oficial dos Paralamas confirma show gratuito na virada em Torres; oportunidade de planejar a celebração na praia com uma banda de mais de quatro décadas de carreira.",
+    "source_edition_id": "EC-2026-12-19",
+    "source_item_kind": "article",
+    "source_item_id": "torres",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/torres/",
+    "factual_sources": [
+      "https://www.osparalamas.com.br/evento/torres-rs/",
+      "https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027",
+      "https://www.pucrs.br/cultura/evento/merito-cultural-os-paralamas-do-sucesso-classicos-40-anos/"
+    ],
+    "caption": "OS PARALAMAS DO SUCESSO NA VIRADA DE TORRES\n\nHerbert Vianna, Bi Ribeiro e João Barone levam à beira-mar a trajetória de mais de quatro décadas do rock brasileiro. O show gratuito de 31 de dezembro está confirmado na agenda oficial da banda. O portal municipal ainda não divulgou o horário da apresentação.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Orla da Praia Grande, Torres, RS\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://www.osparalamas.com.br/evento/torres-rs/\nPROGRAMAÇÃO MUNICIPAL: https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: Markos Fortes, via PUCRS.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "31 DEZ 2026, à noite; horário do show a divulgar",
+        "where": "Orla da Praia Grande, Torres, RS",
+        "admission": "Entrada gratuita",
+        "official_url": "https://www.osparalamas.com.br/evento/torres-rs/"
+      }
+    ],
+    "slides": [
+      {
+        "title": "PARALAMAS EM TORRES",
+        "eyebrow": "MÚSICA · RÉVEILLON",
+        "subtitle": "Rock brasileiro e show gratuito na Praia Grande.",
+        "asset_type": "web_photo",
+        "image_url": "https://www.pucrs.br/cultura/wp-content/uploads/sites/282/2026/07/Paralamas_Cla%CC%81ssicos_03_foto_Markos_Fortes-BAIXA.jpg",
+        "source_page_url": "https://www.pucrs.br/cultura/evento/merito-cultural-os-paralamas-do-sucesso-classicos-40-anos/",
+        "photographer": "Markos Fortes",
+        "context": "Retrato de divulgação do trio publicado pela PUCRS em julho de 2026; foto de arquivo, não registro do show futuro em Torres.",
+        "is_archival": true,
+        "depicts": "Retrato dos três integrantes dos Paralamas do Sucesso em roupas escuras e fundo claro.",
+        "specific_to_subject": true,
+        "date_label": "31 DEZ 2026 · À NOITE",
+        "city": "TORRES · RS",
+        "venue_label": "ORLA DA PRAIA GRANDE",
+        "ticket_label": "ENTRADA GRATUITA",
+        "link_label": "osparalamas.com.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para acompanhar grandes shows.",
+        "photo_check": {
+          "width": 1485,
+          "height": 990,
+          "bytes": 876082,
+          "sha256": "0bf4c06a0e2ab90ba449bf5cb3f9e5b9b0487cce318a699c096ad28ba2e7f729",
+          "run_id": "50796354933"
+        }
+      }
+    ]
+  }
+}
