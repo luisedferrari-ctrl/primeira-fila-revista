@@ -1,0 +1,365 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-22",
+  "slot": "10",
+  "origin": "AGENDADA",
+  "at": "2026-12-22T09:59:50-03:00",
+  "attempt_id": "20261222-10-095950",
+  "status": "READY",
+  "edition_id": "EC-2026-12-19",
+  "edition_ids": [
+    "EC-2026-12-19",
+    "EC-2026-12-17"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento de gastronomia de 23/01 com cadastro gratuito confirmado; grande show musical tem prioridade.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Mesmo festival já publicado no extraordinário de 19/12, sem novidade comprovada nesta execução.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Festival de dois dias com programação de artistas nacionais anunciada pelo organizador.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon e banda já selecionados e liberados no pacote regular de 21/12.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Banda de rock nacional com quatro décadas de carreira, confirmada pela própria agenda.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "ALTERNATIVE",
+      "reason": "Show gratuito de rock gaúcho em 31/12 confirmado, mas Turma do Pagode tem projeção nacional e contrato municipal específico; foto original pequena.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+        "https://arroiodosal.rs.gov.br/noticias/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirma participação de vocalistas de Acústicos & Valvulados, Bidê ou Balde e Vera Loka."
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "REJECTED",
+      "reason": "Mesma turnê e data já selecionadas para o pacote regular de 20/12, sem novidade comprovada.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turnê internacional de trinta anos da banda anunciada pela casa oficial.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Etapa do Ramblas prevista para 20/12, encerrada antes de 22/12.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "SELECTED",
+      "reason": "Show nacional gratuito na virada, contratação oficial; foto anterior falhou por COR21_SOURCE_CHANGED, nova fotografia de arquivo de 2026 medida na triagem COR21.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
+        "https://litoralnarede.com.br/?p=131736",
+        "https://www.youtube.com/watch?v=BzY2APx5Yaw",
+        "https://auroracultural.com/noticias/musica/turma-do-pagode-une-futebol-e-samba-em-album-de-17-faixas/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Contrato municipal de atração nacional de Réveillon e canal oficial do grupo com sucessos de alcance nacional."
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "ALTERNATIVE",
+      "reason": "Virada de 31/12 com dupla internacional, bilheteria ativa e fotografia alternativa medida; evento pago e restrito a adultos.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+        "https://metropole.agency/dubdogz",
+        "https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842?algoliaID=65a6465806d4f66b0608e131cd08d225&mp_rloc=R%C3%A9veillon+2027&mp_rtil=Top+10+R%C3%A9veillon"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agência e canal oficial documentam apresentações em Tomorrowland, Rock in Rio e festivais internacionais."
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Prova de 16/01 ainda futura, com inscrições esgotadas e possibilidade de acompanhamento público.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "ALTERNATIVE",
+      "reason": "Roteiro de visita durante a temporada, sem urgência de bilheteria e sem grande show.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Sugestão gastronômica de temporada, sem novidade musical ou data de apresentação.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "ALTERNATIVE",
+      "reason": "Virada municipal mantida às 20h; Raça Negra cancelado conforme nota oficial, grade local em vigor.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285",
+        "https://tramandai.rs.gov.br/noticia/18650"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de abril de 2027 com datas anunciadas mas programação detalhada ainda pendente.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:article:quebra-nozes",
+      "decision": "REJECTED",
+      "reason": "Sessões de 19 e 20/12 encerradas e tema já selecionado em 18/12.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:roupa-nova",
+      "decision": "REJECTED",
+      "reason": "Show nacional remarcado para 17/12, data anterior ao dia de publicação.",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura anuncia show da banda de projeção nacional como atração musical de Natal.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:lucas-mamede",
+      "decision": "REJECTED",
+      "reason": "Apresentação de encerramento do SESI em 19/12 já passou.",
+      "sources": [
+        "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:grafrica",
+      "decision": "REJECTED",
+      "reason": "Feira de 19 e 20/12 terminou antes do dia da publicação.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/feira-grafrica-latina-reune-51-expositores-em-campinas-em-dezembro-155411"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:sesc-inauguracao",
+      "decision": "REJECTED",
+      "reason": "Programação inaugural de 19 e 20/12 encerrada, sem nova matéria vigente.",
+      "sources": [
+        "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:karanda",
+      "decision": "REJECTED",
+      "reason": "Apresentação de câmara em 17/12 já encerrada nesta data.",
+      "sources": [
+        "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:petisco-joe",
+      "decision": "REJECTED",
+      "reason": "Estreia musical no Mercadão ocorreu em 19/12, data passada.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:bale",
+      "decision": "REJECTED",
+      "reason": "Temporada de 17 a 20/12 encerrada antes da data de hoje.",
+      "sources": [
+        "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:presepio",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura confirma visita gratuita em 26 e 27/12; atração patrimonial sem prioridade musical.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticia/156018"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:hortolandia-natal",
+      "decision": "REJECTED",
+      "reason": "Programação publicada de 17 a 20/12 encerrada antes de hoje.",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:parada",
+      "decision": "REJECTED",
+      "reason": "Desfile de Natal anunciado para 19/12 já encerrou.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/tradicional-parada-de-natal-sera-neste-sabado-19-no-centro-de-campinas-156591"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:epgames",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento de jogos de 21 a 24/01/2027 ainda futuro; não se trata de grande show musical.",
+      "sources": [
+        "https://www.epgames.com.br/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:vira-lata",
+      "decision": "REJECTED",
+      "reason": "Espetáculo de dança com data de 17/12, já encerrado.",
+      "sources": [
+        "https://www.agendadedanca.com.br/centro-cultural-casarao-recebe-o-espetaculo-vira-lata-do-lixo/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:trem-natal",
+      "decision": "REJECTED",
+      "reason": "Sessão extra de 20/12 terminou antes da publicação.",
+      "sources": [
+        "https://mariafumacacampinas.com.br/passagens"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:noelverso",
+      "decision": "REJECTED",
+      "reason": "Evento geek de Natal realizado em 20/12, data passada.",
+      "sources": [
+        "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO",
+    "publish_local_date": "2026-12-22",
+    "valid_through_local_date": "2026-12-31",
+    "verified_at": "2026-12-22",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Show nacional na virada em Capão da Canoa, com contratação municipal registrada e acesso gratuito informado na divulgação regional.",
+    "source_edition_id": "EC-2026-12-19",
+    "source_item_kind": "highlight",
+    "source_item_id": "capao",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/destaque-capao/",
+    "factual_sources": [
+      "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
+      "https://litoralnarede.com.br/?p=131736",
+      "https://www.youtube.com/watch?v=BzY2APx5Yaw"
+    ],
+    "caption": "TURMA DO PAGODE NA VIRADA DE CAPÃO\n\nO grupo paulista leva o pagode à beira-mar na noite de 31 de dezembro. A contratação para o Réveillon está registrada no Diário Oficial dos Municípios do RS; a divulgação regional informa entrada gratuita. O horário específico ainda não foi localizado nos canais oficiais.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Largo do Baronda, beira-mar, Capão da Canoa, RS\nENTRADA: Entrada gratuita, segundo a divulgação regional\nLINK OFICIAL: https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo (Turma Futebol Clube, 2026): Cadu Fernandes / Aurora Cultural.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "31 DEZ 2026, à noite; horário do show a divulgar",
+        "where": "Largo do Baronda, beira-mar, Capão da Canoa, RS",
+        "admission": "Entrada gratuita, segundo a divulgação regional",
+        "official_url": "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+      }
+    ],
+    "slides": [
+      {
+        "title": "TURMA DO PAGODE EM CAPÃO",
+        "eyebrow": "MÚSICA · RÉVEILLON",
+        "subtitle": "Pagode na beira-mar para celebrar a virada.",
+        "asset_type": "web_photo",
+        "image_url": "https://auroracultural.com/wp-content/uploads/2026/09/turma-do-pagode-une-futebol-e-samba-em-album-de-17-faixas-galeria-1.webp",
+        "source_page_url": "https://auroracultural.com/noticias/musica/turma-do-pagode-une-futebol-e-samba-em-album-de-17-faixas/",
+        "context": "Foto de arquivo do projeto Turma Futebol Clube, gravado em São Paulo e divulgado em setembro de 2026 pela Aurora Cultural; não retrata o Réveillon de Capão.",
+        "is_archival": true,
+        "depicts": "Turma do Pagode se apresenta no palco do projeto Turma Futebol Clube, com instrumentos, iluminação e público em primeiro plano.",
+        "specific_to_subject": true,
+        "date_label": "31 DEZ 2026 · À NOITE",
+        "city": "CAPÃO DA CANOA · RS",
+        "venue_label": "LARGO DO BARONDA",
+        "ticket_label": "ENTRADA GRATUITA",
+        "link_label": "diariomunicipal.com.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para acompanhar grandes shows.",
+        "photo_check": {
+          "width": 1600,
+          "height": 1067,
+          "bytes": 112550,
+          "sha256": "000b46cee0563d1d7efc9988d2250c5ea324769377a85761a02eeead2c0d7931",
+          "run_id": "51064287150"
+        },
+        "photographer": "Cadu Fernandes"
+      }
+    ]
+  },
+  "supersedes": {
+    "code": "PHOTO_TECHNICAL",
+    "failed_run_id": "51051970562",
+    "final_blob": "dd5a87a0157a1ee1807b695bfc9402563fb9c94c",
+    "finding": "Render falhou em photo_check.verify com COR21_SOURCE_CHANGED; nova fotografia específica medida no run 51064287150."
+  }
+}

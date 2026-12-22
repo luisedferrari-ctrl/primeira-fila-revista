@@ -1558,7 +1558,7 @@
         "https://litoralnarede.com.br/?p=131736",
         "https://www.youtube.com/watch?v=BzY2APx5Yaw"
       ],
-      "caption": "TURMA DO PAGODE NA VIRADA DE CAPÃO\n\nO grupo paulista leva o pagode à beira-mar na noite de 31 de dezembro. A contratação para o Réveillon está registrada no Diário Oficial dos Municípios do RS; a divulgação regional informa entrada gratuita. O horário específico ainda não foi localizado nos canais oficiais.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Largo do Baronda, beira-mar, Capão da Canoa, RS\nENTRADA: Entrada gratuita, segundo a divulgação regional\nLINK OFICIAL: https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: Deezer, via Partituras Brasil.",
+      "caption": "TURMA DO PAGODE NA VIRADA DE CAPÃO\n\nO grupo paulista leva o pagode à beira-mar na noite de 31 de dezembro. A contratação para o Réveillon está registrada no Diário Oficial dos Municípios do RS; a divulgação regional informa entrada gratuita. O horário específico ainda não foi localizado nos canais oficiais.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Largo do Baronda, beira-mar, Capão da Canoa, RS\nENTRADA: Entrada gratuita, segundo a divulgação regional\nLINK OFICIAL: https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo (Turma Futebol Clube, 2026): Cadu Fernandes / Aurora Cultural.",
       "service_items": [
         {
           "kind": "event",
@@ -1574,11 +1574,11 @@
           "eyebrow": "MÚSICA · RÉVEILLON",
           "subtitle": "Pagode na beira-mar para celebrar a virada.",
           "asset_type": "web_photo",
-          "image_url": "https://cdn-images.dzcdn.net/images/artist/9dc636afb188ff7f4a02868e8004721b/1000x1000-000000-80-0-0.jpg",
-          "source_page_url": "https://partiturasbrasil.com.br/mania-do-brasil-turma-do-pagode/",
-          "context": "Retrato do grupo disponibilizado via CDN do Deezer e vinculado à página do artista em Partituras Brasil; data e autoria não identificadas, foto de arquivo.",
+          "image_url": "https://auroracultural.com/wp-content/uploads/2026/09/turma-do-pagode-une-futebol-e-samba-em-album-de-17-faixas-galeria-1.webp",
+          "source_page_url": "https://auroracultural.com/noticias/musica/turma-do-pagode-une-futebol-e-samba-em-album-de-17-faixas/",
+          "context": "Foto de arquivo do projeto Turma Futebol Clube, gravado em São Paulo e divulgado em setembro de 2026 pela Aurora Cultural; não retrata o Réveillon de Capão.",
           "is_archival": true,
-          "depicts": "Retrato dos oito integrantes do Turma do Pagode, em roupas escuras e fundo claro.",
+          "depicts": "Turma do Pagode se apresenta no palco do projeto Turma Futebol Clube, com instrumentos, iluminação e público em primeiro plano.",
           "specific_to_subject": true,
           "date_label": "31 DEZ 2026 · À NOITE",
           "city": "CAPÃO DA CANOA · RS",
@@ -1588,12 +1588,13 @@
           "appeal_tier": "cover",
           "cta_label": "Siga @entressala_ para acompanhar grandes shows.",
           "photo_check": {
-            "width": 1000,
-            "height": 1000,
-            "bytes": 143206,
-            "sha256": "8a418db5269a8461efcceae39d34d738aff1d7bd3b58095bd6b6af6952fbea48",
-            "run_id": "51051546217"
-          }
+            "width": 1600,
+            "height": 1067,
+            "bytes": 112550,
+            "sha256": "000b46cee0563d1d7efc9988d2250c5ea324769377a85761a02eeead2c0d7931",
+            "run_id": "51064287150"
+          },
+          "photographer": "Cadu Fernandes"
         }
       ]
     }
