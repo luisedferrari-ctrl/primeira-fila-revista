@@ -1538,6 +1538,64 @@
         "reviewed_candidate_sha256": "cddbea2c2a745adc30b2e48122ba66a81542a27146e69df9bff55241fda703ff",
         "reviewed_credits_sha256": "18eb8d574b389a257fb353c141776660055a5ecddaf12735f6acaca8aed3e12d"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO",
+      "publish_local_date": "2026-12-22",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-22",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Show nacional na virada em Capão da Canoa, com contratação municipal registrada e acesso gratuito informado na divulgação regional.",
+      "source_edition_id": "EC-2026-12-19",
+      "source_item_kind": "highlight",
+      "source_item_id": "capao",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/destaque-capao/",
+      "factual_sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
+        "https://litoralnarede.com.br/?p=131736",
+        "https://www.youtube.com/watch?v=BzY2APx5Yaw"
+      ],
+      "caption": "TURMA DO PAGODE NA VIRADA DE CAPÃO\n\nO grupo paulista leva o pagode à beira-mar na noite de 31 de dezembro. A contratação para o Réveillon está registrada no Diário Oficial dos Municípios do RS; a divulgação regional informa entrada gratuita. O horário específico ainda não foi localizado nos canais oficiais.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Largo do Baronda, beira-mar, Capão da Canoa, RS\nENTRADA: Entrada gratuita, segundo a divulgação regional\nLINK OFICIAL: https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: Deezer, via Partituras Brasil.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 DEZ 2026, à noite; horário do show a divulgar",
+          "where": "Largo do Baronda, beira-mar, Capão da Canoa, RS",
+          "admission": "Entrada gratuita, segundo a divulgação regional",
+          "official_url": "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+        }
+      ],
+      "slides": [
+        {
+          "title": "TURMA DO PAGODE EM CAPÃO",
+          "eyebrow": "MÚSICA · RÉVEILLON",
+          "subtitle": "Pagode na beira-mar para celebrar a virada.",
+          "asset_type": "web_photo",
+          "image_url": "https://cdn-images.dzcdn.net/images/artist/9dc636afb188ff7f4a02868e8004721b/1000x1000-000000-80-0-0.jpg",
+          "source_page_url": "https://partiturasbrasil.com.br/mania-do-brasil-turma-do-pagode/",
+          "context": "Retrato do grupo disponibilizado via CDN do Deezer e vinculado à página do artista em Partituras Brasil; data e autoria não identificadas, foto de arquivo.",
+          "is_archival": true,
+          "depicts": "Retrato dos oito integrantes do Turma do Pagode, em roupas escuras e fundo claro.",
+          "specific_to_subject": true,
+          "date_label": "31 DEZ 2026 · À NOITE",
+          "city": "CAPÃO DA CANOA · RS",
+          "venue_label": "LARGO DO BARONDA",
+          "ticket_label": "ENTRADA GRATUITA",
+          "link_label": "diariomunicipal.com.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para acompanhar grandes shows.",
+          "photo_check": {
+            "width": 1000,
+            "height": 1000,
+            "bytes": 143206,
+            "sha256": "8a418db5269a8461efcceae39d34d738aff1d7bd3b58095bd6b6af6952fbea48",
+            "run_id": "51051546217"
+          }
+        }
+      ]
     }
   ]
 }
