@@ -860,6 +860,84 @@
       "date_city_visible": true,
       "image_uniqueness_checked": true,
       "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO",
+      "publish_local_date": "2026-12-22",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-22",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Show nacional na virada em Capão da Canoa, com contratação municipal registrada e acesso gratuito informado na divulgação regional.",
+      "source_edition_id": "EC-2026-12-19",
+      "source_item_kind": "highlight",
+      "source_item_id": "capao",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/destaque-capao/",
+      "factual_sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
+        "https://litoralnarede.com.br/?p=131736",
+        "https://www.youtube.com/watch?v=BzY2APx5Yaw"
+      ],
+      "caption": "TURMA DO PAGODE NA VIRADA DE CAPÃO\n\nO grupo paulista leva o pagode à beira-mar na noite de 31 de dezembro. A contratação para o Réveillon está registrada no Diário Oficial dos Municípios do RS; a divulgação regional informa entrada gratuita. O horário específico ainda não foi localizado nos canais oficiais.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Largo do Baronda, beira-mar, Capão da Canoa, RS\nENTRADA: Entrada gratuita, segundo a divulgação regional\nLINK OFICIAL: https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo (Turma Futebol Clube, 2026): Cadu Fernandes / Aurora Cultural.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 DEZ 2026, à noite; horário do show a divulgar",
+          "where": "Largo do Baronda, beira-mar, Capão da Canoa, RS",
+          "admission": "Entrada gratuita, segundo a divulgação regional",
+          "official_url": "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO",
+        "test_only": false,
+        "candidate_sha256": "50bc5a968fe9454e9b8c08405f72e4e7d02ec3a409cf4c1bacde133f4725e368",
+        "media_sha256": [
+          "c5198519c1298766b963a32e697bbf7cef1b988c85a5cc807ec3483c0cbe3d46"
+        ],
+        "source_sha256": [
+          "000b46cee0563d1d7efc9988d2250c5ea324769377a85761a02eeead2c0d7931"
+        ],
+        "caption_sha256": "b28a933f974b611294ec7567de5e63b0508335fbe60d23f484de7d5a79dfdd8f",
+        "credits_sha256": "18ba1e05f8f577d7fd01edcb68158deac7256225ef18231d9c4134516cef55ba",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
     }
   ],
   "notice": "Publishing must verify images, factual validity and idempotency. Auto-publish only after verified assets; no synthesized event photography."

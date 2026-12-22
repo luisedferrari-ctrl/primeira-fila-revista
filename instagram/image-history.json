@@ -207,6 +207,12 @@
       "publish_local_date": "2026-12-21",
       "source_image_sha256": "0bf4c06a0e2ab90ba449bf5cb3f9e5b9b0487cce318a699c096ad28ba2e7f729",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://auroracultural.com/wp-content/uploads/2026/09/turma-do-pagode-une-futebol-e-samba-em-album-de-17-faixas-galeria-1.webp": {
+      "post_id": "ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO",
+      "publish_local_date": "2026-12-22",
+      "source_image_sha256": "000b46cee0563d1d7efc9988d2250c5ea324769377a85761a02eeead2c0d7931",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -299,6 +305,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://www.pucrs.br/cultura/wp-content/uploads/sites/282/2026/07/Paralamas_Cla%CC%81ssicos_03_foto_Markos_Fortes-BAIXA.jpg",
       "publish_local_date": "2026-12-21"
+    },
+    "004100404020000808224a8a41785173f37334b520f708ec350220f3c8c0c45a": {
+      "post_id": "ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://auroracultural.com/wp-content/uploads/2026/09/turma-do-pagode-une-futebol-e-samba-em-album-de-17-faixas-galeria-1.webp",
+      "publish_local_date": "2026-12-22"
     }
   }
 }
