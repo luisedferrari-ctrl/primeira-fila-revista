@@ -752,7 +752,7 @@
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE/CREDITOS.md",
       "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE/CREDITOS.md",
-      "assetsReady": true,
+      "assetsReady": false,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
@@ -767,8 +767,14 @@
         "caption_sha256": "5edddd9a3200835c24cf38aef94e65696c213f8ddc49d05b0665c11cb6d5df66",
         "credits_sha256": "5e160eaa63b04bdc3821f5afa394b5c1528e7626354ba728b7f213df3b221455",
         "photo_source_policy": "public",
-        "status": "APPROVED",
-        "issues": [],
+        "status": "BLOCKED_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          }
+        ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE/QA-PREVIEW.json"
       },
       "date_city_visible": true,
@@ -838,7 +844,7 @@
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/CREDITOS.md",
       "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/CREDITOS.md",
-      "assetsReady": true,
+      "assetsReady": false,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
@@ -853,8 +859,14 @@
         "caption_sha256": "7c056eb72227ab24b392876be7ea02a5492a5341b546847ae4da2fc18d7d5e5a",
         "credits_sha256": "18eb8d574b389a257fb353c141776660055a5ecddaf12735f6acaca8aed3e12d",
         "photo_source_policy": "public",
-        "status": "APPROVED",
-        "issues": [],
+        "status": "BLOCKED_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          }
+        ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/QA-PREVIEW.json"
       },
       "date_city_visible": true,
@@ -942,6 +954,85 @@
         "status": "APPROVED",
         "issues": [],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA",
+      "publish_local_date": "2026-12-23",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-23",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Dupla brasileira de projeção internacional no Réveillon do Privilège, com bilheteria ativa e serviço confirmado pelo produtor.",
+      "source_edition_id": "EC-2026-12-19",
+      "source_item_kind": "highlight",
+      "source_item_id": "dubdogz",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/destaque-dubdogz/",
+      "factual_sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+        "https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842",
+        "https://metropole.agency/dubdogz",
+        "https://www.insomniac.com/music/artists/dubdogz/"
+      ],
+      "caption": "DUBDOGZ NA VIRADA DE XANGRI-LÁ\n\nOs irmãos Marcos e Lucas Schmidt, com passagens por Tomorrowland e Rock in Rio, são a atração confirmada da festa de Réveillon do Privilège Sul. A noite tem dez horas de programação; o horário individual do duo ainda não foi divulgado.\n\nQUANDO: 31 DEZ 2026, 23h, até 01 JAN 2027, 9h; horário do set a confirmar\nONDE: Privilège Sul, RS-389, 6500, Balneário Maristela, Xangri-lá, RS\nINGRESSOS: A partir de R$ 250 (lotes dinâmicos); 18 anos\nLINK OFICIAL: https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842\n\nSiga @entressala_ para descobrir grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: Insomniac.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 DEZ 2026, 23h, até 01 JAN 2027, 9h; horário do set a confirmar",
+          "where": "Privilège Sul, RS-389, 6500, Balneário Maristela, Xangri-lá, RS",
+          "admission": "A partir de R$ 250 (lotes dinâmicos); 18 anos",
+          "official_url": "https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA",
+        "test_only": false,
+        "candidate_sha256": "bd6ccb3bdb1558bf74daa8e3b5e961c4727f063262624ab4045caca9aaea666f",
+        "media_sha256": [
+          "60bf10a9faad9509c7b8c81d35ad9b0428d17e659bc2cffc7ec595b5d60fa099"
+        ],
+        "source_sha256": [
+          "d7a74dc0c05dfb626c174fcb69dc1fd81390bd8e4c720abdcdc4512f1a47d323"
+        ],
+        "caption_sha256": "29aaf239dbfcb67ae54a6d387c469516417040c25ddd8005380b03ca4decb8ef",
+        "credits_sha256": "cddee2a7d83ee18eaf6e21e39206335faea2cdf54131877898a646c8dcd71b4d",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,

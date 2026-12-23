@@ -213,6 +213,12 @@
       "publish_local_date": "2026-12-22",
       "source_image_sha256": "000b46cee0563d1d7efc9988d2250c5ea324769377a85761a02eeead2c0d7931",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://d3vhc53cl8e8km.cloudfront.net/artists/4487/fa2c1472-e72d-11eb-954e-0ecc81f4ee58.jpg": {
+      "post_id": "ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA",
+      "publish_local_date": "2026-12-23",
+      "source_image_sha256": "d7a74dc0c05dfb626c174fcb69dc1fd81390bd8e4c720abdcdc4512f1a47d323",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -311,6 +317,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://auroracultural.com/wp-content/uploads/2026/09/turma-do-pagode-une-futebol-e-samba-em-album-de-17-faixas-galeria-1.webp",
       "publish_local_date": "2026-12-22"
+    },
+    "05c40d8419921633366632ac7e9a46fa44d62497a599a4e0e4e0cef4cef4dcf4": {
+      "post_id": "ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://d3vhc53cl8e8km.cloudfront.net/artists/4487/fa2c1472-e72d-11eb-954e-0ecc81f4ee58.jpg",
+      "publish_local_date": "2026-12-23"
     }
   }
 }
