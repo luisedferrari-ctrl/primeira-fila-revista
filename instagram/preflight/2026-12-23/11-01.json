@@ -1,0 +1,361 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-23",
+  "slot": "11",
+  "origin": "AGENDADA",
+  "at": "2026-12-23T11:02:28-03:00",
+  "attempt_id": "COR23-20261223-11-A01",
+  "status": "READY",
+  "edition_id": "EC-2026-12-19",
+  "edition_ids": [
+    "EC-2026-12-19",
+    "EC-2026-12-17"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento de gastronomia de 23/01 com cadastro gratuito confirmado; grande show musical tem prioridade.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Mesmo festival já publicado no extraordinário de 19/12, sem novidade comprovada nesta execução.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Festival de dois dias com programação de artistas nacionais anunciada pelo organizador.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon e banda já selecionados e liberados no pacote regular de 21/12.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Banda de rock nacional com quatro décadas de carreira, confirmada pela própria agenda.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "ALTERNATIVE",
+      "reason": "Show de rock regional confirmado pela prefeitura para 31/12; Dubdogz tem projeção internacional comprovada e fotografia alternativa medida hoje.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+        "https://arroiodosal.rs.gov.br/noticias/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirma participação de vocalistas de Acústicos & Valvulados, Bidê ou Balde e Vera Loka."
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "REJECTED",
+      "reason": "Mesma turnê e data já selecionadas para o pacote regular de 20/12, sem novidade comprovada.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turnê internacional de trinta anos da banda anunciada pela casa oficial.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Etapa do Ramblas prevista para 20/12, encerrada antes de 22/12.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "REJECTED",
+      "reason": "Mesmo show e edição já constam do pacote regular aprovado de 22/12; não repetir.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
+        "https://litoralnarede.com.br/?p=131736",
+        "https://www.youtube.com/watch?v=BzY2APx5Yaw",
+        "https://auroracultural.com/noticias/musica/turma-do-pagode-une-futebol-e-samba-em-album-de-17-faixas/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Contrato municipal de atração nacional de Réveillon e canal oficial do grupo com sucessos de alcance nacional.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "SELECTED",
+      "reason": "Bilheteria do produtor confirma virada de 31/12, ingressos a partir de R$250, classificação 18 anos; dupla de projeção internacional e foto Insomniac medida em 23/12.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+        "https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842",
+        "https://metropole.agency/dubdogz",
+        "https://www.insomniac.com/music/artists/dubdogz/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agência e canal oficial documentam apresentações em Tomorrowland, Rock in Rio e festivais internacionais."
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Prova de 16/01 ainda futura, com inscrições esgotadas e possibilidade de acompanhamento público.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "ALTERNATIVE",
+      "reason": "Roteiro de visita durante a temporada, sem urgência de bilheteria e sem grande show.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Sugestão gastronômica de temporada, sem novidade musical ou data de apresentação.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "ALTERNATIVE",
+      "reason": "Virada municipal mantida às 20h; Raça Negra cancelado conforme nota oficial, grade local em vigor.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285",
+        "https://tramandai.rs.gov.br/noticia/18650"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de abril de 2027 com datas anunciadas mas programação detalhada ainda pendente.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:article:quebra-nozes",
+      "decision": "REJECTED",
+      "reason": "Sessões de 19 e 20/12 encerradas e tema já selecionado em 18/12.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:roupa-nova",
+      "decision": "REJECTED",
+      "reason": "Show nacional remarcado para 17/12, data anterior ao dia de publicação.",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura anuncia show da banda de projeção nacional como atração musical de Natal.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:lucas-mamede",
+      "decision": "REJECTED",
+      "reason": "Apresentação de encerramento do SESI em 19/12 já passou.",
+      "sources": [
+        "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:grafrica",
+      "decision": "REJECTED",
+      "reason": "Feira de 19 e 20/12 terminou antes do dia da publicação.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/feira-grafrica-latina-reune-51-expositores-em-campinas-em-dezembro-155411"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:article:sesc-inauguracao",
+      "decision": "REJECTED",
+      "reason": "Programação inaugural de 19 e 20/12 encerrada, sem nova matéria vigente.",
+      "sources": [
+        "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:karanda",
+      "decision": "REJECTED",
+      "reason": "Apresentação de câmara em 17/12 já encerrada nesta data.",
+      "sources": [
+        "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:petisco-joe",
+      "decision": "REJECTED",
+      "reason": "Estreia musical no Mercadão ocorreu em 19/12, data passada.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:bale",
+      "decision": "REJECTED",
+      "reason": "Temporada de 17 a 20/12 encerrada antes da data de hoje.",
+      "sources": [
+        "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:presepio",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura confirma visita gratuita em 26 e 27/12; atração patrimonial sem prioridade musical.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticia/156018"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:hortolandia-natal",
+      "decision": "REJECTED",
+      "reason": "Programação publicada de 17 a 20/12 encerrada antes de hoje.",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:parada",
+      "decision": "REJECTED",
+      "reason": "Desfile de Natal anunciado para 19/12 já encerrou.",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/tradicional-parada-de-natal-sera-neste-sabado-19-no-centro-de-campinas-156591"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:epgames",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento de jogos de 21 a 24/01/2027 ainda futuro; não se trata de grande show musical.",
+      "sources": [
+        "https://www.epgames.com.br/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:vira-lata",
+      "decision": "REJECTED",
+      "reason": "Espetáculo de dança com data de 17/12, já encerrado.",
+      "sources": [
+        "https://www.agendadedanca.com.br/centro-cultural-casarao-recebe-o-espetaculo-vira-lata-do-lixo/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:trem-natal",
+      "decision": "REJECTED",
+      "reason": "Sessão extra de 20/12 terminou antes da publicação.",
+      "sources": [
+        "https://mariafumacacampinas.com.br/passagens"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-17:highlight:noelverso",
+      "decision": "REJECTED",
+      "reason": "Evento geek de Natal realizado em 20/12, data passada.",
+      "sources": [
+        "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA",
+    "publish_local_date": "2026-12-23",
+    "valid_through_local_date": "2026-12-31",
+    "verified_at": "2026-12-23",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Dupla brasileira de projeção internacional no Réveillon do Privilège, com bilheteria ativa e serviço confirmado pelo produtor.",
+    "source_edition_id": "EC-2026-12-19",
+    "source_item_kind": "highlight",
+    "source_item_id": "dubdogz",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/destaque-dubdogz/",
+    "factual_sources": [
+      "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+      "https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842",
+      "https://metropole.agency/dubdogz",
+      "https://www.insomniac.com/music/artists/dubdogz/"
+    ],
+    "caption": "DUBDOGZ NA VIRADA DE XANGRI-LÁ\n\nOs irmãos Marcos e Lucas Schmidt, com passagens por Tomorrowland e Rock in Rio, são a atração confirmada da festa de Réveillon do Privilège Sul. A noite tem dez horas de programação; o horário individual do duo ainda não foi divulgado.\n\nQUANDO: 31 DEZ 2026, 23h, até 01 JAN 2027, 9h; horário do set a confirmar\nONDE: Privilège Sul, RS-389, 6500, Balneário Maristela, Xangri-lá, RS\nINGRESSOS: A partir de R$ 250 (lotes dinâmicos); 18 anos\nLINK OFICIAL: https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842\n\nSiga @entressala_ para descobrir grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: Insomniac.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "31 DEZ 2026, 23h, até 01 JAN 2027, 9h; horário do set a confirmar",
+        "where": "Privilège Sul, RS-389, 6500, Balneário Maristela, Xangri-lá, RS",
+        "admission": "A partir de R$ 250 (lotes dinâmicos); 18 anos",
+        "official_url": "https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842"
+      }
+    ],
+    "slides": [
+      {
+        "title": "DUBDOGZ EM XANGRI-LÁ",
+        "eyebrow": "MÚSICA · RÉVEILLON",
+        "subtitle": "O duo brasileiro de projeção internacional na virada do Privilège.",
+        "asset_type": "web_photo",
+        "image_url": "https://d3vhc53cl8e8km.cloudfront.net/artists/4487/fa2c1472-e72d-11eb-954e-0ecc81f4ee58.jpg",
+        "source_page_url": "https://www.insomniac.com/music/artists/dubdogz/",
+        "context": "Retrato de arquivo dos irmãos Marcos e Lucas Schmidt na página de artista da Insomniac; não retrata o evento futuro.",
+        "is_archival": true,
+        "depicts": "Os dois integrantes de Dubdogz sorrindo com jaquetas pretas sobre fundo claro.",
+        "specific_to_subject": true,
+        "date_label": "31 DEZ 2026 · 23H",
+        "city": "XANGRI-LÁ · RS",
+        "venue_label": "PRIVILÈGE SUL",
+        "ticket_label": "A PARTIR DE R$ 250 · 18+",
+        "link_label": "sympla.com.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para acompanhar grandes shows.",
+        "photo_check": {
+          "width": 1400,
+          "height": 860,
+          "bytes": 228669,
+          "sha256": "d7a74dc0c05dfb626c174fcb69dc1fd81390bd8e4c720abdcdc4512f1a47d323",
+          "run_id": "51351036996"
+        }
+      }
+    ]
+  }
+}
