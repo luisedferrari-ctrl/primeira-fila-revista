@@ -1684,7 +1684,36 @@
             "run_id": "51351036996"
           }
         }
-      ]
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-23T11:06:58-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/0102cae70734399890df881186d05b7eaa70f311/instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/QA-PREVIEW.json",
+        "facts_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Página oficial do produtor na Sympla confirma 31/12 às 23h até 01/01 às 9h, Privilège Sul, endereço e 18 anos; horário individual não anunciado. Versão indexada da bilheteria consultada hoje mostra setor a partir de R$250; página direta confirma lotes dinâmicos, mas não exibe preço atual no texto acessível. Legenda alerta sobre lotes dinâmicos, sem garantir disponibilidade. Agência Metropole confirma Tomorrowland e Rock in Rio.",
+          "subject_match_checked": "Retrato da página de artista Insomniac e fotografia original abertos: Marcos e Lucas Schmidt com jaquetas pretas em fundo claro; JPEG final corresponde à mesma fotografia, identificada como arquivo.",
+          "visual_mobile_checked": "Prévia 390x488 e JPEG final de 1080x1350 inspecionados: título em duas linhas, rostos íntegros, data, cidade, local, preço, 18+, domínio e CTA visíveis, contraste suficiente, sem cortes no texto. Crédito discreto no rodapé.",
+          "caption_checked": "Legenda final inclui data/horário de abertura e encerramento, set a confirmar, endereço completo, preço de referência com lotes dinâmicos, restrição etária, URL oficial, CTA e crédito de arquivo mais link de créditos; hash recalculado e coincidente.",
+          "dedupe_checked": "Histórico de origem e SHA original reservados apenas para este ID, registro visual do mesmo ID, preflight COR23 e render antirreuso concluídos com sucesso; fila única e snapshot confirmado.",
+          "editorial_appeal_checked": "Dupla brasileira com projeção internacional documentada pela agência, incluindo festivais Tomorrowland e Rock in Rio; evento futuro de Réveillon com bilheteria e serviço útil, priorizado conforme COR23.",
+          "authenticity_checked": "Retrato real da página de artista Insomniac, sem autoria individual informada, identificado como arquivo na arte e legenda, original medido no COR21 de hoje. JPEG e créditos verificados e quatro hashes recalculados independentemente."
+        },
+        "reviewed_media_sha256": [
+          "60bf10a9faad9509c7b8c81d35ad9b0428d17e659bc2cffc7ec595b5d60fa099"
+        ],
+        "reviewed_caption_sha256": "29aaf239dbfcb67ae54a6d387c469516417040c25ddd8005380b03ca4decb8ef",
+        "reviewed_candidate_sha256": "bd6ccb3bdb1558bf74daa8e3b5e961c4727f063262624ab4045caca9aaea666f",
+        "reviewed_credits_sha256": "cddee2a7d83ee18eaf6e21e39206335faea2cdf54131877898a646c8dcd71b4d"
+      }
     }
   ]
 }
