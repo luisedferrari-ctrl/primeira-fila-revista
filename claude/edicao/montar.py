@@ -454,7 +454,7 @@ def foto(row,destaque=False):
     return u
 ordem=['paulista','primavera','campanha','estadio','masp','torres','corridas','capao','paleta','tramandai','guarita','planeta','harmonia']; features.sort(key=lambda r:ordem.index(r['id']))
 units=[foto(r) for r in features]; hl=[foto(r,True) for r in highlights]
-meta=dict(brand="ENTRESSALA",id="EC-"+D,editionId="EC-"+D,date=D,title="Da virada ao fim de janeiro",status="AGUARDANDO_APROVACAO",checkedAt=D,praca="São Paulo, Campinas, Indaiatuba e litoral gaúcho",
+meta=dict(brand="ENTRESSALA",id="EC-"+D,editionId="EC-"+D,date=D,title="Da virada ao fim de janeiro",status="PUBLISHED",publicUrl=f"https://primeira-fila-revista.pages.dev/edicoes/{D}/",checkedAt=D,praca="São Paulo, Campinas, Indaiatuba e litoral gaúcho",
  lugares=["Indaiatuba","Campinas","Região de Campinas","São Paulo","Litoral gaúcho","Porto Alegre"],features=features,news=[],highlights=highlights,agenda=lista,cinema=cinema,sports=sports,radar=radar,routes=routes,
  linha=linha,semana=semana,disputa=disputa,regiao=regiao,palco=palco,musica=musica,museus=museus,veraoBloco=veraoBloco,email=email,
  materiasBloco=dict(titulo="Em primeiro plano",intro="Quatro histórias para começar o ano, uma delas no quintal de casa."),destaquesBloco=dict(titulo="Vale a saída",intro="Programas de graça ou quase, para um dia sem ingresso na mão."),
