@@ -503,5 +503,23 @@
       "archive_reason": "Fotografia de arquivo, identificada na legenda. Não representa o evento futuro.",
       "page": "materias/harmonia/index.html"
     }
-  ]
+  ],
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "Claude",
+    "checked_at": "2026-12-26T14:54:40Z",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/51963926277",
+    "browser_commit": "664ba2d8c136cdfad7b55b03dbe9504e5196c745",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/51963926277/artifacts/17917619257",
+    "findings": {
+      "facts": "Datas, horários e preços lidos em fontes oficiais, de imprensa ou de bilheteria até 26/12/2026. O que não estava publicado aparece como a confirmar, como a hora do show em Torres e a venda de Primavera e Palmeiras.",
+      "service": "Cada matéria e cada item da lista leva à sua fonte. Esgotados aparecem indicados, como o Rush do dia 24 e a Travessia Torres Tramandaí.",
+      "subject": "As fotos mostram o próprio evento, lugar ou artista tratado. Imagens de edições anteriores estão identificadas como arquivo.",
+      "visual": "Conferência automática sem falhas em celular e desktop, com filtros, links e imagens. Leitura humana das telas feita em execução local do mesmo commit.",
+      "dedupe": "Nenhuma matéria paulista repete título ou assunto das edições anteriores. Temas de verão tratados em 19/12 voltam com apuração nova e serviço atualizado."
+    },
+    "package_sha256": "3b3dc86d68597ca1c4f17cbcc011f6b3a99ff51ce28b3548bf0c8d585c5ab76d",
+    "metadata_sha256": "efc11cc86e80749fbfbb29747d03a29c1bb2f6addbcfc46a8070edb08958ab22"
+  }
 }

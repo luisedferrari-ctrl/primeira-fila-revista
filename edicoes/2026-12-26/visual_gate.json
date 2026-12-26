@@ -152,5 +152,29 @@
     "torres": true,
     "planeta": true
   },
-  "template_variant": "entressala-editorial-template-v1.1-verao"
+  "template_variant": "entressala-editorial-template-v1.1-verao",
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "Claude",
+    "checked_at": "2026-12-26T14:54:40Z",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/51963926277",
+    "browser_commit": "664ba2d8c136cdfad7b55b03dbe9504e5196c745",
+    "mobile_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/51963926277/artifacts/17917619257",
+    "desktop_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/51963926277/artifacts/17917619257",
+    "email_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/51963926281/artifacts/17918471588",
+    "package_sha256": "4d604327c86b22d00c915d1dea9adfe9bc99812f03d9491fa9ba72dbab46c600",
+    "metadata_sha256": "b0956b9a9a187e5658ba89dd4b5210c682b126bfa6dd0517f12b70899ca3155a",
+    "email_sha256": "ed0a0e891e941e2d3f7253248e61e8bfe6853e465bcb3e8622fa5389c14b39f0",
+    "findings": {
+      "cover": "A capa abre com os fogos sobre o palco da Paulista em moldura de arco, identificada como arquivo. A manchete de três linhas e o botão da matéria aparecem logo abaixo no celular.",
+      "density_rhythm": "Dezessete fotos principais e cinco de apoio alternam com linha do tempo, semana, cartazes de letra, listas e calendário. As cores mudam em degradê entre as seções, sem blocos longos só de texto.",
+      "hierarchy": "Título da capa acima de tudo, depois a hora a hora do dia 31 e a semana. O caderno Verão tem abertura própria e entrada direta no menu.",
+      "image_quality": "As fotos foram vistas em pranchas na produção. As da Turma do Pagode e de Tramandaí são escuras, mas mostram palco e fogos reais e trazem aviso de arquivo.",
+      "mobile": "Página inteira revista em 390 px, em execução local do mesmo commit. Texto dentro da coluna, sem rolagem lateral, com menu, cartazes e carrosséis tocáveis.",
+      "desktop": "Página inteira revista em 1440 px, em execução local do mesmo commit. Matérias alternam foto à esquerda e à direita, listas em duas ou três colunas, sem sobreposição.",
+      "email": "E-mail revisto em 390 px com seis fotos carregadas, crédito em cada legenda, semana, ingressos e caderno Verão. Duda aprovou esta versão em conversa em 26/12/2026.",
+      "template_fidelity": "Edição na direção de arte macia, pedida por Duda e aprovada por ele em 26/12/2026. Mantém a ordem canônica de capa, matérias, destaques, caderno Verão e lista com filtros, e troca fios, cantos retos e mosaico rígido por degradês, arcos e letra arredondada. Páginas internas conferidas por amostra, com verificação automática das dezessete."
+    }
+  }
 }
