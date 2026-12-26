@@ -3686,5 +3686,8 @@
     "intro": "O que já está em cartaz em Indaiatuba e o que estreia na virada."
   },
   "movies": [],
-  "qaPending": []
+  "qaPending": [],
+  "publishedVerifiedAt": "2026-12-26T14:57:31Z",
+  "publicationEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/51964423613",
+  "publicationVerification": "VERIFIED_PRODUCTION_SMOKE"
 }
