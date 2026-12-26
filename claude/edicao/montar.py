@@ -4,6 +4,32 @@ from pathlib import Path
 from PIL import Image
 R=Path(__file__).resolve().parents[2]; D="2026-12-26"; E=R/"edicoes"/D
 META=json.loads((R/"claude/fotos/meta.json").read_text(encoding="utf-8"))
+A19="edicoes/2026-12-19/assets/"
+PT="https://passaporte.torres.rs.gov.br/"
+CRS="https://corridasderuars.com.br/eventos/"
+SESCC="https://www.correiodoimbe.com.br/noticia/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes"
+PAL="https://litoralmania.com.br/maior-churrasco-mundo-paleta-atlantida-2027"
+# acervo da propria revista, ja publicado em 19/12. arquivo, credito, pagina de origem
+ACERVO={
+"torres":("torres.webp","Reprodução / Passaporte Torres",PT+"eventos/reveillon-de-torres-2026-2027"),
+"capao":("capao.png","Reprodução / Correio do Povo","https://www.correiodopovo.com.br/arteagenda/turma-do-pagode-apresenta-turne-mixturadin-na-kto-arena-"),
+"tramandai":("tramandai.webp","Prefeitura de Tramandaí","https://tramandai.rs.gov.br/evento/285"),
+"guarita":("guarita.webp","Reprodução / Passaporte Torres",PT+"locais/parque-da-guarita"),
+"ttt":("ttt.jpg","Reprodução / Trail Running Brasil","https://www.trailrunningbrasil.com.br/2026/12/ttt-2027-esgota-inscricoes-antecipadamente-e-vai-reuni"),
+"planeta":("planeta.webp","Nani ArtClub / Divulgação","https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/10/planeta-atlantida-anuncia-datas-pa"),
+"paleta":("paleta.jpg","Divulgação / Paleta Atlântida","https://paletaatlantida.com.br/xangri-la-2027"),
+"baloes":("baloes.webp","Reprodução / Passaporte Torres",PT+"eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"),
+"mazah":("mazah.webp","Reprodução / Litoral na Rede","https://litoralnarede.com.br/veja-a-programacao-do-show-da-virada-2027-de-arroio-do-sal/"),
+"dubdogz":("dubdogz.jpg","Reprodução / Atlântida","https://atlantidasc.com.br/dubdogz-conheca-a-historia-do-duo-de-musica-eletronica-mineiro/"),
+"placebo":("placebo.webp","Divulgação / Atlântida","https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/09/placebo-em-porto-alegre-datas-ingr"),
+"pescador":("mampituba.webp","Reprodução / Passaporte Torres",PT+"parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"),
+}
+# os enderecos completos vem do pacote publicado
+for _g in ("editorial_gate","visual_gate"):
+    _d=json.loads((R/f"edicoes/2026-12-19/{_g}.json").read_text(encoding="utf-8"))
+    for _u in _d.get("units",[])+_d.get("highlights",[]):
+        for _k,_v in list(ACERVO.items()):
+            if _u["final_file"]=="assets/"+_v[0]: ACERVO[_k]=(_v[0],_v[1],_u.get("source_page_url") or _v[2],_u.get("source_url") or _v[2])
 if E.exists(): shutil.rmtree(E)
 (E/"assets").mkdir(parents=True); (E/"dados").mkdir()
 
@@ -31,20 +57,29 @@ ADO="https://www.adorocinema.com/filmes/agenda/mes/"
 ARA="https://araujoviannaoficial.com.br/"
 BLUE="https://bluenotesp.com/shows/"
 IPI="https://museudoipiranga.org.br/en/visit/"
+def extra(chave,alt,legenda,rec=(0,0,1,1),lado=1000):
+    """Foto de apoio do acervo, copiada para a edicao."""
+    a=ACERVO[chave]; im=Image.open(R/A19/a[0]).convert("RGB"); W,H=im.size
+    im=im.crop((int(rec[0]*W),int(rec[1]*H),int(rec[2]*W),int(rec[3]*H))); im.thumbnail((lado,lado),Image.LANCZOS)
+    nome="apoio-"+chave+".jpg"; im.save(E/"assets"/nome,"JPEG",quality=82,optimize=True,progressive=True)
+    return dict(file="assets/"+nome,alt=alt,legenda=legenda,credito=a[1],pagina=a[2])
 def p(*a): return list(a)
 
 # id: (foto, recorte em fracoes x0 y0 x1 y1, descricao, legenda)
 FOTOS={
-"paulista":("paulista-f",(0.09,0,1,1),"Avenida Paulista à noite vista do alto, com rastros de luz dos carros e faixas de pedestres","Avenida Paulista, na altura da Consolação. Arquivo de 2010."),
+"paulista":("paulista-reveillon",(.12,0,.92,1),"Fogos sobre o palco e o público do Réveillon na Avenida Paulista, entre prédios","Réveillon na Paulista. Arquivo de edição anterior."),
 "primavera":("primavera-b",(0,0,1,.80),"Arquibancada vermelha do Estádio Ítalo Mário Limongi durante uma partida, com prédios ao fundo","Estádio Ítalo Mário Limongi num jogo da Série A3. Arquivo de 2018."),
 "campanha":("castro",(0,.02,1,.93),"Fachada amarela e cinza do Teatro Municipal Castro Mendes, em Campinas","Teatro Castro Mendes, na Vila Industrial. Arquivo de 2016."),
 "estadio":("nubank-a",(0,0,1,.80),"Nubank Parque iluminado à noite com público chegando","Nubank Parque em noite de jogo. Arquivo de setembro de 2026."),
 "masp":("paulista-c",(0,0,1,1),"Vista aérea do MASP, com os pórticos vermelhos sobre a Avenida Paulista","O MASP visto do alto. Arquivo de novembro de 2025."),
-"torres":("torres-e",(0,.12,1,1),"Faixa de areia e guarda-sóis na Praia Grande, em Torres","Praia Grande, em Torres. Arquivo de 2007."),
-"capao":("capao-a",(0,0,1,1),"Prédios de Capão da Canoa com o mar ao fundo","Capão da Canoa vista do alto. Arquivo de 2013."),
-"tramandai":("tramandai-a",(0,.1,1,1),"Foz do Rio Tramandaí com a cidade ao fundo","Tramandaí vista da foz do rio. Imagem de arquivo."),
+"torres":("@torres",(0,0,1,1),"Fogos de artifício sobre a orla de Torres à noite","Virada na orla de Torres. Arquivo de edição anterior."),
+"capao":("@capao",(.18,.12,.92,1),"Turma do Pagode no palco, com plateia em primeiro plano","Turma do Pagode ao vivo. Arquivo de outro show."),
+"tramandai":("@tramandai",(.2,0,1,1),"Fogos de artifício vistos do alto sobre a beira-mar de Tramandaí","Virada em Tramandaí. Arquivo de edição anterior."),
 "harmonia":("poa-b",(.2,0,.88,1),"Raios de sol entre nuvens sobre o Guaíba, em Porto Alegre","Fim de tarde no Guaíba. Imagem de arquivo."),
-"guarita":("torres-f",(0,0,1,1),"Paredões de rocha e mar no Parque da Guarita, em Torres","Parque da Guarita. Arquivo de 2012."),
+"guarita":("@guarita",(0,0,1,1),"Vista aérea do Parque da Guarita, com paredões de rocha e mar verde","Parque da Guarita, em Torres. Imagem de arquivo."),
+"corridas":("@ttt",(0,0,1,1),"Corredor na areia molhada à beira-mar, contra a luz da manhã","Travessia Torres Tramandaí. Arquivo de edição anterior."),
+"paleta":("@paleta",(0,0,1,1),"Tendas e público à beira-mar no Paleta Atlântida","Paleta Atlântida. Arquivo de edição anterior."),
+"planeta":("@planeta",(0,0,1,1),"Vista aérea noturna do palco e da plateia do Planeta Atlântida, com fogos","Planeta Atlântida. Arquivo de edição anterior."),
 "sao-silvestre":("paulista-a",(0,.08,1,1),"Avenida Paulista aberta para pedestres e ciclistas num dia de sol","Paulista aberta para pedestres. Arquivo de 2016."),
 "parque-indaiatuba":("lago-ind",(0,.1,1,.92),"Lago do Parque Ecológico de Indaiatuba com gramado e prédios ao fundo","Lago do Parque Ecológico. Arquivo de 2012."),
 "pinacoteca":("pina-b",(0,0,1,1),"Fachada de tijolos da Pinacoteca de São Paulo com lago e chafariz","Pina Luz vista do Jardim da Luz. Arquivo de 2016."),
@@ -113,7 +148,7 @@ dict(id="capao",verao=True,title="Virada em Capão da Canoa",category="Capão da
  references=p(LM),
  body=p("Em Capão a ordem é inversa à de quase todas as praias. Primeiro vêm os fogos, por 15 minutos. Só depois, a partir da 0h15, começam os shows.",
  "O palco principal fica no Largo do Baronda, com DJ Karine Larré e a Turma do Pagode. Outras localidades do município têm atrações próprias, uma boa saída para quem está em praia mais afastada e não quer pegar a avenida cheia.",
- "Se a ideia for jantar antes, reserve e confirme o cardápio da noite. No fim deste caderno há duas casas de Capão para começar a procura.")),
+ "Se a ideia for jantar antes, reserve e confirme o cardápio da noite. No fim do caderno Verão há duas casas de Capão para começar a procura.")),
 dict(id="tramandai",verao=True,title="Tramandaí na virada e em janeiro",category="Tramandaí",headline="Um mês inteiro na beira-mar",
  deck="A festa do dia 31 começa às 20h e emenda com a Estação Verão do Sesc e com dois dias de rock gaúcho na areia.",
  date="31/12/2026",time="A partir das 20h",city="Tramandaí",venue="Avenida Beira-Mar com Protásio Alves",
@@ -130,6 +165,31 @@ dict(id="harmonia",verao=True,title="Virada no Parque Harmonia",category="Porto 
  body=p("Nem todo mundo pega a freeway no dia 31. Porto Alegre faz a sua festa no Parque Harmonia, das 19h às 3h, com entrada gratuita.",
  "O elenco evita a monotonia. A Imperadores do Samba divide a noite com Dalaya, Tchê Guri, Projota e Os Travessos. É raro ver rap e tchê music no mesmo palco, e essa mistura é a melhor razão para ir.",
  "Chegue cedo e aproveite a orla antes da música. O parque fica a poucos passos do Guaíba, e o último pôr do sol do ano é de graça em qualquer cidade.")),
+dict(id="corridas",verao=True,title="Corridas de verão no litoral norte",category="Esporte na areia",headline="A areia vira pista",
+ deck="Tem corrida quase todo fim de semana até meados de março. A travessia mais famosa já esgotou, mas a etapa do dia 10, em Atlântida Sul, seguia com inscrições abertas.",
+ date="10/01/2027",time="7h15",city="Atlântida Sul, Osório",venue="Circuito Sesc de Corridas, Av. Beira-Mar, entre os quiosques 3 e 4",
+ service="3, 5 e 10 km, mais caminhada de 3 km. R$ 90 para o público geral, R$ 70 para comerciários e R$ 73,50 para empresários. Provas infantis de 1 e 2 km sem custo.",source=SESCC,sourceLabel="Correio do Imbé",
+ references=p(CRS,"https://www.esportif.com.br/evento/ttt","https://www.maniadecorrida.com.br/2026/12/ttt-2027-esgota-inscricoes.html",PAL,"https://corridasderuars.com.br/local/torres/"),
+ body=p("Quem corre na praia sabe que a melhor pista é a faixa molhada, logo depois que a onda volta. É nela que o litoral norte passa o verão em movimento, das provas de bairro à maior travessia do estado.",
+ "A primeira do Circuito Sesc é no domingo, 10 de janeiro, às 7h15, em Atlântida Sul, praia de Osório vizinha a Xangri-lá. São 3, 5 e 10 quilômetros, além de uma caminhada de 3. As crianças correm 1 ou 2 quilômetros sem pagar.",
+ "Uma semana depois vem a Travessia Torres Tramandaí, com 84,4 quilômetros de areia e cinco mil atletas. As inscrições acabaram em dezembro, então o programa é torcer. A chegada é na Barra de Imbé.",
+ "Prefere correr sem sol? No dia 9 há 2 quilômetros em Tramandaí, às 19h, e no dia 16 a Imbé Night Run larga às 20h30. No dia 23, o Paleta Atlântida estreia a sua corrida à beira-mar, com 5 e 10 quilômetros. E em 14 de fevereiro o Running Day leva 5 e 10 quilômetros para Atlântida no fim da tarde, às 16h.")),
+dict(id="paleta",verao=True,title="Paleta Atlântida",category="Xangri-lá",headline="Dez anos de brasa na areia",
+ deck="O churrasco à beira-mar de Atlântida comemora uma década com cozinha à la carte, corrida e torneios na areia.",
+ date="23/01/2027",time="A partir das 10h",city="Xangri-lá",venue="Beira-mar de Atlântida, entre a Av. Atlântida e a Rua Rio Divisa",
+ service="Visita grátis, com cadastro. Trios de assadores e corrida têm inscrição paga.",source=PAL,sourceLabel="Litoral Mania",ticketUrl="https://ticket.paletaatlantida.com.br/e/xangrila-2027",
+ references=p("https://poa24horas.com.br/noticias/2026/12/paleta-atlantida-anuncia-edicao-de-10-anos-com-novas-atracoes-e-parceria-com-a-opus/","https://jornaldacapital.com.br/jornal-da-capital/paleta-atlantida-celebra-10-anos-com-parceria-da-opus-e-novas-experiencias/"),
+ body=p("A ideia é simples e muito gaúcha. Trios de assadores levam a paleta para a beira da praia, acendem o fogo e disputam quem faz melhor. Em dez anos, virou um dos dias mais concorridos do verão em Xangri-lá.",
+ "Para quem não vai competir, a novidade é a área com serviço à la carte. Dá para passear entre as tendas, escolher e comer sem depender do trio de amigos.",
+ "O esporte também cresceu. Além do futevôlei e do beach tennis, estreia uma corrida na areia, com 5 e 10 quilômetros. A entrada de visitantes é gratuita, mas exige cadastro no site do evento.")),
+dict(id="planeta",verao=True,title="Planeta Atlântida",category="Xangri-lá",headline="Duas noites de Planeta",
+ deck="Anitta, Jorge & Mateus, Luan Santana, Jão, Marina Sena, Dominguinho e Armandinho. O festival volta à SABA no fim de janeiro.",
+ date="29 e 30/01/2027",time="Portões às 16h",city="Xangri-lá",venue="SABA, Atlântida",
+ service="A partir de R$ 365 na última consulta, pela Uhuu. Classificação de 14 anos.",source="https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",sourceLabel="Uhuu",
+ references=p("https://jurua24horas.com/noticia/planeta-atlantida-anuncia-line-up-com-anitta-dominguinho-e-marina-sena"),
+ body=p("Há quem marque as férias por ele. O Planeta Atlântida ocupa a SABA nas noites de sexta e sábado, 29 e 30 de janeiro, com portões abertos às 16h.",
+ "O elenco anunciado vai de Anitta a Jorge & Mateus, passa por Luan Santana, Jão e Marina Sena e guarda lugar para o sotaque da casa, com Armandinho e a Fresno ao lado de Di Ferrero.",
+ "Os ingressos estão na Uhuu e nas lojas Renner dos shoppings Iguatemi e Praia de Belas, em Porto Alegre. O preço muda por lote, então confira antes de decidir o dia. Para ir sem dirigir na volta, combine a carona com antecedência.")),
 dict(id="guarita",verao=True,title="Parque da Guarita",category="Passeio em Torres",headline="A manhã é da Guarita",
  deck="Os paredões de rocha à beira do mar pedem de duas a três horas, sapato firme e disposição para subir.",
  date="Durante a temporada",time="Reserve de 2 a 3 horas",city="Torres",venue="Parque José Lutzenberger",
@@ -214,9 +274,9 @@ radar=[
  z("Karol G","12 fev","2027-02-12","Pacaembu","Reggaeton de estádio",POP,1),
  z("Foo Fighters","20 fev","2027-02-20","MorumBIS","Ticketmaster",POP,2),
  z("Jack Johnson + Ben Harper","20 fev","2027-02-20","Nubank Parque","Eventim",POP,5,["Jack","Johnson","+ Ben","Harper"]),
- z("Placebo","20 fev","2027-02-20","Suhai Music Hall","Em Porto Alegre no dia 28",POP,7),
+ z("Placebo","20 fev","2027-02-20","Suhai Music Hall","Em Porto Alegre no dia 28",POP,7,foto=extra("placebo","Os dois integrantes do Placebo em retrato de divulgação","Placebo.",(.2,0,.8,1))),
  z("Laura Pausini","27 fev","2027-02-27","Pacaembu","Em Porto Alegre no dia 2/3",POP,4),
- z("Ludovico Einaudi","5 mar","2027-03-05","Vibra","Data extra. Dias 6 e 7 esgotados","https://istoe.com.br/ludovico-einaudi-anuncia-terceira-ultima-apresentacao-sao-paulo",7),
+ z("Ludovico Einaudi","5 mar","2027-03-05","Vibra","Data extra. Dias 6 e 7 esgotados","https://istoe.com.br/ludovico-einaudi-anuncia-terceira-ultima-apresentacao-sao-paulo",7,["Ludo","vico","Einaudi"]),
  z("U2","16 mar","2027-03-16","MorumBIS","Dias 10, 12 e 14 esgotados. Confira se ainda há ingresso para o 16",POP,8),
  z("Lollapalooza","19 a 21 mar","2027-03-19","Interlagos","Três dias de festival",POP,1,["Lolla","palooza"]),
  z("Jão","27 mar","2027-03-27","Nubank Parque","Segunda data, 20h","https://www.eventim.com.br/event/jao-turne-memorias-postumas-nubank-parque-22198087/?inApp=true",6),
@@ -251,7 +311,7 @@ sports=[
  g("Vôlei Renata x Norde Vôlei","2027-01-11","18h30","Superliga, Ginásio do Taquaral","Campinas","Ingressos pelo link na tabela do clube.","https://voleirenata.com.br/campeonatos"),
  g("Final da Copinha","2027-01-25","Horário a confirmar","Aniversário de São Paulo","São Paulo","128 clubes começam. Sobram dois.",COP),
  g("Primavera x Capivariano","2027-01-30","18h30","Paulistão, Ítalo Mário Limongi","Indaiatuba","Reta final da primeira fase.",PRI),
- g("Travessia Torres Tramandaí","2027-01-16","Ultra às 6h, maratona às 7h","Ponte do Passo de Torres até a Barra de Imbé","Torres","Inscrições esgotadas. Para torcer, a chegada na Barra de Imbé é o melhor ponto.","https://www.esportif.com.br/evento/TTT",verao=True,calendario=True),
+ g("Travessia Torres Tramandaí","2027-01-16","Ultra às 6h, maratona às 7h","Ponte do Passo de Torres até a Barra de Imbé","Torres","Inscrições esgotadas. Para torcer, a chegada na Barra de Imbé é o melhor ponto.","https://www.esportif.com.br/evento/ttt",verao=True),
 ]
 sports.sort(key=lambda r:r["iso"])
 def f(title,date,venue,service,source,**k): return dict(title=title,date=date,venue=venue,service=service,source=source,city=k.pop("city","Indaiatuba"),tema="Cinema",**k)
@@ -266,31 +326,39 @@ cinema=[
  f("Scarlet","Estreia em 31/12","Circuito, confira a sala","Animação de Mamoru Hosoda, para quem já cresceu.",ADO,city="São Paulo"),
  dict(title="Retrospectiva Aki Kaurismäki",iso="2027-01-14",selo="14/1",date="14 a 27/01/2027",time="14 a 27 de janeiro",venue="Cinemateca Capitólio",city="Porto Alegre",service="O humor seco do finlandês volta em sala de rua.",source="https://prefeitura.poa.br/smc/noticias/encerramento-do-ano-na-cinemateca-capitolio-tem-classicos-e-retrospectiva-de-filmes",verao=True,calendario=True,tema="Cinema"),
 ]
-def v(title,palco,service,source): return dict(title=title,palco=palco,service=service,source=source)
-veraoBloco=dict(titulo="Mar aberto",intro="Do Mampituba ao Guaíba, a virada, os shows, as mesas e um passeio que vale acordar cedo. Litoral norte gaúcho e Porto Alegre até abril.",
+def v(title,palco,service,source,**k): return dict(title=title,palco=palco,service=service,source=source,**k)
+veraoBloco=dict(titulo="Mar aberto",intro="Do Mampituba ao Guaíba, a virada, os festivais, as corridas na areia, as mesas e um passeio que vale acordar cedo.",
  tituloViradas="E também na virada",introViradas="Outras três festas da orla, para comparar antes de escolher.",viradas=[
- v("Arroio do Sal","Banda Mazah e convidados","Praça do Mar, a partir das 21h. Grátis.","https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/"),
- v("Xangri-lá","Dubdogz","Privilège Sul, das 23h às 9h. Ingressos na Sympla, 18 anos. A dupla toca de manhã na Paulista e à noite aqui.","https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842"),
+ v("Arroio do Sal","Banda Mazah e convidados","Praça do Mar, a partir das 21h. Grátis.","https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",foto=extra("mazah","Integrantes da Banda Mazah","Banda Mazah.",(.18,0,.82,1),500)),
+ v("Xangri-lá","Dubdogz","Privilège Sul, das 23h às 9h. Ingressos na Sympla, 18 anos. A dupla toca de manhã na Paulista e à noite aqui.","https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",foto=extra("dubdogz","A dupla Dubdogz","Dubdogz.",(.2,0,.8,1),500)),
  v("Cassino","Show de drones","Na praia de Rio Grande, para quem está mais ao sul. Confira horário e acesso.",RS)],
  tituloCalendario="Até a Páscoa e depois",introCalendario="Os grandes programas do litoral e da capital, em ordem de data.",
  tituloMesas="Depois da praia, a mesa",introMesas="Sete endereços entre Xangri-lá e Torres. Confirme o horário, que muda na temporada.")
-def k(title,iso,time,venue,city,service,source,**x): return dict(title=title,iso=iso,date=x.pop("date",iso[8:]+"/"+iso[5:7]+"/"+iso[:4]),time=time,venue=venue,city=city,service=service,source=source,verao=True,calendario=True,tema=x.pop("tema","Show"),**x)
+def cc(dia,nome,nota,source=CRS): return dict(dia=dia,nome=nome,nota=nota,source=source)
+veraoBloco["corridas"]=dict(titulo="Correr no litoral",intro="Doze datas para pôr na agenda, da rústica de bairro à maratona. Confirme percurso e inscrição com a organização.",itens=[
+ cc("3/1","Abertura de Temporada","Tramandaí, 6h."),cc("9/1","Corrida 6 Anos by Joy","Tramandaí, 19h. 2 km.","https://corridasderuars.com.br/evento/corrida-6-anos-by-joy/"),
+ cc("10/1","Circuito Sesc, 1ª etapa","Atlântida Sul, em Osório, 7h15. 3, 5 e 10 km.",SESCC),cc("16/1","Travessia Torres Tramandaí","Largada em Torres, 6h. Inscrições esgotadas.","https://www.esportif.com.br/evento/ttt"),
+ cc("16/1","Imbé Night Run","Imbé, 20h30. 2 e 5 km.","https://corridasderuars.com.br/evento/5-imbe-night-run/"),cc("17/1","Rústica Colorada do Litoral","Tramandaí, 6h."),
+ cc("23/1","Paleta Atlântida Run","Atlântida, 6h. 5 e 10 km.","https://corridasderuars.com.br/evento/paleta-atlantida-run/"),cc("24/1","Rústica Tricolor","Tramandaí, 7h. 3, 5 e 10 km, com prova infantil.","https://brasilquecorre.com/riograndedosul"),
+ cc("31/1","Day Run Tramandaí","Tramandaí, 8h."),cc("14/2","Running Day Oficial Brasil","Atlântida, 16h. 5 e 10 km.","https://corridasderuars.com.br/evento/running-day-oficial-brasil/"),
+ cc("14/2","Rústica do 42º BPM","Capão da Canoa, 7h."),cc("14/3","Maratona Internacional de Torres","Torres, 5h30.","https://corridasderuars.com.br/local/torres/")])
+def k(title,iso,time,venue,city,service,source,**x): return dict(title=title,iso=iso,date=x.pop("date",iso[8:]+"/"+iso[5:7]+"/"+iso[:4]),time=time,venue=venue,city=city,service=service,source=source,verao=True,calendario=x.pop("calendario",True),tema=x.pop("tema","Show"),**x)
 praia=[
  k("Estação Verão Sesc","2027-01-02","2 de janeiro a 9 de fevereiro","Av. Beira Mar e Praia Grande","Tramandaí e Torres","Esporte, recreação e shows. Grátis.",SESC),
  k("Tchê Rock na Beira-Mar","2027-01-08","Sexta e sábado","Beira-mar","Tramandaí","Pata de Elefante, Eternos Cascavelletes, Acústicos & Valvulados e Alemão Ronaldo. Aberto ao público.","https://tcherock.com.br/"),
  k("Golden Era Brasil","2027-01-21","21h","Auditório Araújo Vianna","Porto Alegre","Cacife Clandestino e Cartel MCs.",ARA+"programacao/golden-era-brasil/"),
  k("O que é IA","2027-01-22","20h","SABA, Atlântida","Xangri-lá","Palestra no clube. Acesso e valores ainda não divulgados.","https://saba-rs.com.br/agenda-saba/",tema="Palestra"),
- k("Paleta Atlântida","2027-01-23","A partir das 10h","Beira-mar de Atlântida","Xangri-lá","Dez anos do churrasco na areia. Visita grátis com cadastro.","https://paletaatlantida.com.br/xangri-la-2027",tema="Gastronomia"),
+ k("Paleta Atlântida","2027-01-23","A partir das 10h","Beira-mar de Atlântida","Xangri-lá","Dez anos do churrasco na areia. Visita grátis com cadastro.","https://paletaatlantida.com.br/xangri-la-2027",tema="Gastronomia",calendario=False),
  k("The Wailers e Pato Banton","2027-01-28","21h","Auditório Araújo Vianna","Porto Alegre","Dois shows completos de reggae.",ARA+"programacao/summer-reggae-the-wailers-pato-banton/"),
- k("Planeta Atlântida","2027-01-29","Dias 29 e 30, portões às 16h","SABA, Atlântida","Xangri-lá","Anitta, Luan Santana, Jão, Jorge & Mateus, Marina Sena, Armandinho e Fresno com Di Ferrero. A partir de R$ 365.","https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025"),
+ k("Planeta Atlântida","2027-01-29","Dias 29 e 30, portões às 16h","SABA, Atlântida","Xangri-lá","Anitta, Luan Santana, Jão, Jorge & Mateus, Marina Sena, Armandinho e Fresno com Di Ferrero. A partir de R$ 365.","https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",calendario=False),
  k("Sarau de Poesias","2027-02-17","Dia 17 às 15h, dia 19 às 18h","UCS Torres e Lagoa do Violão","Torres","Com Zuleica Marasca Klauck. Grátis, com inscrição.","https://www.ucs.br/site/eventos/sarau-de-poesias-encontro-cultural-e-artistico/",tema="Literatura"),
  k("Placebo","2027-02-28","20h","Auditório Araújo Vianna","Porto Alegre","A turnê RE:CREATED fora do circuito de estádios.",ARA+"programacao/placebo/"),
  k("Laura Pausini","2027-03-02","Confira o horário","Auditório Araújo Vianna","Porto Alegre","Uma casa menor do que a de São Paulo.",ARA),
  k("Pitty","2027-03-20","Confira o horário","Auditório Araújo Vianna","Porto Alegre","Rock no fim do verão.",ARA),
  k("Europe","2027-04-13","Confira o horário","Auditório Araújo Vianna","Porto Alegre","Sim, eles tocam The Final Countdown.",ARA),
- k("Festival de Balonismo","2027-04-21","21 a 25 de abril","Parque do Balonismo","Torres","37ª edição. Voos dependem do tempo.","https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR",tema="Festival"),
+ k("Festival de Balonismo","2027-04-21","21 a 25 de abril","Parque do Balonismo","Torres","37ª edição. Voos dependem do tempo.","https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR",tema="Festival",foto=extra("baloes","Balões coloridos em voo sobre a água, em Torres","Festival de Balonismo. Arquivo de edição anterior.")),
 ]
-def w(title,city,body,source): return dict(title=title,city=city,body=body,source=source,tipo="gastronomia",verao=True)
+def w(title,city,body,source,**k): return dict(title=title,city=city,body=body,source=source,tipo="gastronomia",verao=True,**k)
 routes=[
  w("Bottega del Mare","Atlântida, Av. Central, 1.830","Polvo e vieiras na brasa e massas para dividir. Jantar das 19h às 23h30, com reserva no site.","https://www.bottegadelmare.com.br/atlantida"),
  w("Cantina Pastasciutta","Atlântida, Ramblas","Massa depois de uma volta no calçadão. Abre todos os dias na temporada.","https://pastasciutta.com.br/nossas-casas/cantina-pastasciutta-atlantida/"),
@@ -298,11 +366,11 @@ routes=[
  w("Milenium","Capão da Canoa, centro","Linguado, merluza e um risoto de pesto com polvo que rende para dois.","https://vivaors.com.br/lugares/4e80d81f-434a-4b1e-ae41-9b767cb890d7"),
  w("Local Coffee Molhes","Torres, Rua Egídio Michaelsen, 222","Café antes da caminhada pelos molhes. Das 7h30 às 18h30, com extensão até as 20h no verão.","https://passaporte.torres.rs.gov.br/parceiros/local-coffee-molhes?idioma=pt-BR"),
  w("Restaurante Souza","Torres, Rua Egídio Michaelsen, 231","Peixe às margens do Mampituba, com mesas externas e brinquedoteca.","https://passaporte.torres.rs.gov.br/parceiros/restaurante-souza?idioma=pt-BR"),
- w("Cantinho do Pescador","Torres, Av. Beira Rio, 210","Frutos do mar o dia inteiro, das 11h à meia-noite.","https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"),
+ w("Cantinho do Pescador","Torres, Av. Beira Rio, 210","Frutos do mar o dia inteiro, das 11h à meia-noite.","https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR",foto=extra("pescador","Espetinhos de camarão servidos em abacaxi","Prato do Cantinho do Pescador.")),
 ]
 # ---------- lista completa ----------
 ONDE={"São Paulo":"São Paulo","Campinas":"Campinas","Indaiatuba":"Indaiatuba","Porto Alegre":"Porto Alegre"}
-PRAIA={"Torres","Tramandaí","Xangri-lá","Capão da Canoa","Arroio do Sal","Tramandaí e Torres"}
+PRAIA={"Imbé","Atlântida Sul","Torres","Tramandaí","Xangri-lá","Capão da Canoa","Arroio do Sal","Tramandaí e Torres"}
 def periodo(i): return "Até 3 de janeiro" if i<="2027-01-03" else "De 4 a 17 de janeiro" if i<="2027-01-17" else "De 18 a 31 de janeiro" if i<="2027-01-31" else "De fevereiro em diante"
 def onde(x): return ONDE.get(x) or ("Litoral gaúcho" if x in PRAIA else "Região de Campinas")
 lista=[]
@@ -347,6 +415,12 @@ L("Primavera x Palmeiras","2027-01-16","20h30","Paulistão, Ítalo Mário Limong
 L("Primavera x Guarani","2027-02-14","20h30","Paulistão, Ítalo Mário Limongi","Indaiatuba",PRI,"Esporte futebol")
 for r in praia+[x for x in cinema if x.get("verao")]:
     L(r["title"],r["iso"],r["time"],r["venue"],r["city"],r["source"],r["tema"],r["service"],verao=True)
+for c_ in veraoBloco["corridas"]["itens"]:
+    if c_["nome"].startswith("Travessia"): continue
+    d_,m_=c_["dia"].split("/"); lugar=c_["nota"].split(",")[0].replace("Atlântida Sul","Atlântida Sul"); cid={"Atlântida":"Xangri-lá"}.get(lugar,lugar)
+    L(c_["nome"],f"2027-{int(m_):02d}-{int(d_):02d}",c_["nota"].split(", ",1)[1].rstrip("."),"Corrida",cid,c_["source"],"Esporte corrida rústica")
+L("Teto no NUY","2027-01-09","Confira o horário","NUY, Av. Central, 2.060","Xangri-lá","https://www.vibeindex.com.br/events/xangri-la-rs","Show trap")
+L("Esbórnia Atlântida","2027-01-16","Confira o horário","NUY, Av. Central, 2.060","Xangri-lá","https://www.vibeindex.com.br/events/xangri-la-rs","Festa open bar")
 vistos=set(); 
 for r in lista:
     ch=(r["title"],r["iso"],r["city"]); assert ch not in vistos,ch; vistos.add(ch)
@@ -355,26 +429,30 @@ extras=[dict(r,onde=onde(r["city"]),period=periodo(r["iso"])) for r in praia]
 lista=[r for r in lista if not any(r["title"]==e["title"] and r["iso"]==e["iso"] for e in extras)]+extras
 
 email=dict(previa="A Paulista do dia 31 hora a hora, o Palmeiras em Indaiatuba e o caderno Verão com a virada no litoral gaúcho.",data="26 de dezembro de 2026 · Da virada ao fim de janeiro",
- semana=[dict(quando="hoje",nome="Presépio da família Curcio",nota="Sanasa, Campinas, das 8h às 11h. Também amanhã. Grátis."),dict(quando="ter 29",nome="MASP de graça",nota="Das 10h às 20h, com reserva no site."),dict(quando="qua 30",nome="Angry Birds 3",nota="Pré-estreia no Topázio, em Indaiatuba."),dict(quando="qui 31",nome="São Silvestre e Réveillon",nota="Corrida às 7h25, shows desde as 13h, fogos à meia-noite."),dict(quando="dom 3",nome="Copinha em Paulínia",nota="Paulinense x São José, 12h45.")],
+ semana=[dict(quando="dom 27",nome="Presépio da família Curcio",nota="Último dia, na Sanasa de Campinas, das 8h às 11h. Grátis."),dict(quando="ter 29",nome="MASP de graça",nota="Das 10h às 20h, com reserva no site."),dict(quando="qua 30",nome="Angry Birds 3",nota="Pré-estreia no Topázio, em Indaiatuba."),dict(quando="qui 31",nome="São Silvestre e Réveillon",nota="Corrida às 7h25, shows desde as 13h, fogos à meia-noite."),dict(quando="dom 3",nome="Copinha em Paulínia",nota="Paulinense x São José, 12h45.")],
  ingressos=[dict(quando="16 jan",nome="Lauryn Hill e Wyclef Jean",nota="Nubank Parque"),dict(quando="26 jan",nome="Rush",nota="Nubank Parque. O dia 24 esgotou"),dict(quando="20 fev",nome="Foo Fighters, Jack Johnson ou Placebo",nota="Três shows na mesma noite em São Paulo"),dict(quando="5 mar",nome="Ludovico Einaudi",nota="Vibra. Data extra, as outras duas esgotaram"),dict(quando="3 mai",nome="Damien Rice",nota="Sala São Paulo")],
- praia=[dict(quando="31/12",nome="Capão da Canoa",nota="Turma do Pagode no Baronda, depois dos fogos"),dict(quando="31/12",nome="Tramandaí e Porto Alegre",nota="Beira-mar desde as 20h, Harmonia desde as 19h"),dict(quando="8/1",nome="Tchê Rock na Beira-Mar",nota="Tramandaí, sexta e sábado"),dict(quando="23/1",nome="Paleta Atlântida",nota="Dez anos do churrasco na areia"),dict(quando="29/1",nome="Planeta Atlântida",nota="Dois dias na SABA")])
+ praia=[dict(quando="31/12",nome="Capão da Canoa",nota="Turma do Pagode no Baronda, depois dos fogos"),dict(quando="31/12",nome="Tramandaí e Porto Alegre",nota="Beira-mar desde as 20h, Harmonia desde as 19h"),dict(quando="8/1",nome="Tchê Rock na Beira-Mar",nota="Tramandaí, sexta e sábado"),dict(quando="10/1",nome="Circuito Sesc de Corridas",nota="Atlântida Sul, 7h15. 3, 5 e 10 km"),dict(quando="23/1",nome="Paleta Atlântida",nota="Dez anos do churrasco na areia")])
 
 def sha(x): return hashlib.sha256(x.read_bytes()).hexdigest()
 def foto(row,destaque=False):
-    ident=row["id"]; chave,rec,alt,ctx=FOTOS[ident]; mm=META[chave]
-    im=Image.open(R/f"claude/fotos/img/{chave}.jpg").convert("RGB"); W,H=im.size
+    ident=row["id"]; chave,rec,alt,ctx=FOTOS[ident]
+    if chave[0]=="@":
+        ac=ACERVO[chave[1:]]; arq0=R/A19/ac[0]; mm=dict(autor=ac[1],licenca="",licenca_url="",original=ac[3],pagina=ac[2],arquivo=ac[0],sha256=sha(arq0))
+    else: mm=META[chave]; arq0=R/f"claude/fotos/img/{chave}.jpg"; mm.setdefault("arquivo",chave)
+    im=Image.open(arq0).convert("RGB"); W,H=im.size
     im=im.crop((int(rec[0]*W),int(rec[1]*H),int(rec[2]*W),int(rec[3]*H))); im.thumbnail((1500,1500),Image.LANCZOS)
     arq=E/"assets"/(ident+".jpg"); im.save(arq,"JPEG",quality=80,optimize=True,progressive=True)
     autor=mm["autor"].replace("Photograph by ","").replace(" ( www.mikepeel.net ).","").replace("Wilfredo Rodríguez (Wilfredor)","Wilfredo Rodríguez")
     h=sha(arq); rel=f"assets/{ident}.jpg"
-    u=dict(id=ident,kind="photo",subject=row["title"],subject_specific=True,depicts=alt,context=ctx,source_url=mm["original"],source_key="commons:"+mm["arquivo"],source_page_url=mm["pagina"],source_file=rel,final_file=rel,source_sha256=h,final_sha256=h,
-      sources=list(dict.fromkeys([row["source"]]+row.get("references",[]))),checked_at=D,**{"class":"event"},service=" · ".join(row[x] for x in("date","time","venue","service")),credit=autor+", "+mm["licenca"].replace("Public domain","domínio público"),
-      license=mm["licenca"],license_url=mm["licenca_url"],crop=list(rec),original_sha256=mm["sha256"],venue_photo=True,venue_is_subject=True,archive=True,archive_reason="Fotografia de lugar em licença livre, com data de arquivo na legenda. Não representa o evento futuro.")
+    u=dict(id=ident,kind="photo",subject=row["title"],subject_specific=True,depicts=alt,context=ctx,source_url=mm["original"],source_key=("acervo:" if chave[0]=="@" else "divulgacao:" if mm.get("divulgacao") else "commons:")+mm["arquivo"],source_page_url=mm["pagina"],source_file=rel,final_file=rel,source_sha256=h,final_sha256=h,
+      sources=list(dict.fromkeys([row["source"]]+row.get("references",[]))),checked_at=D,**{"class":"event"},service=" · ".join(row[x] for x in("date","time","venue","service")),credit=autor+(", "+mm["licenca"].replace("Public domain","domínio público") if mm["licenca"] not in ("","divulgacao") else ""),
+      license=mm["licenca"],license_url=mm.get("licenca_url",""),crop=list(rec),original_sha256=mm["sha256"],venue_photo=True,venue_is_subject=True,archive=True,archive_reason="Fotografia de arquivo, identificada na legenda. Não representa o evento futuro.")
     if not destaque: u["page"]=f"materias/{ident}/index.html"
     row.update(editionId="EC-"+D,checkedAt=D,editorialStatus="PUBLISHED",type="evento",**{"class":"event"})
     row["image"]=dict(file=rel,sourceUrl=mm["original"],sourceKey=u["source_key"],sourceSha256=h,finalSha256=h,credit=u["credit"],license=mm["licenca"])
     if not destaque: row["relativeUrl"]=f"./materias/{ident}/"
     return u
+ordem=['paulista','primavera','campanha','estadio','masp','torres','corridas','capao','paleta','tramandai','guarita','planeta','harmonia']; features.sort(key=lambda r:ordem.index(r['id']))
 units=[foto(r) for r in features]; hl=[foto(r,True) for r in highlights]
 meta=dict(brand="ENTRESSALA",id="EC-"+D,editionId="EC-"+D,date=D,title="Da virada ao fim de janeiro",status="AGUARDANDO_APROVACAO",checkedAt=D,praca="São Paulo, Campinas, Indaiatuba e litoral gaúcho",
  lugares=["Indaiatuba","Campinas","Região de Campinas","São Paulo","Litoral gaúcho","Porto Alegre"],features=features,news=[],highlights=highlights,agenda=lista,cinema=cinema,sports=sports,radar=radar,routes=routes,
@@ -383,7 +461,7 @@ meta=dict(brand="ENTRESSALA",id="EC-"+D,editionId="EC-"+D,date=D,title="Da virad
  esporte=dict(titulo="Arquibancada",intro="A Copinha passa por Paulínia e Cosmópolis, e o Paulistão chega a Indaiatuba."),cinemaBloco=dict(titulo="Sala escura",intro="O que já está em cartaz em Indaiatuba e o que estreia na virada."),
  movies=[],qaPending=[])
 packet=dict(version="entressala-cor05-v1",id="EC-"+D,channel="revista",edition_manifest=f"dados/edicao-{D}.json",index="index.html",cover_id="paulista",units=units)
-visual=dict(version="entressala-cor09-v2",template_version="entressala-editorial-template-v1",id="EC-"+D,highlights=hl,email_units={x:True for x in("paulista","primavera","estadio","campanha","torres")})
+visual=dict(version="entressala-cor09-v2",template_version="entressala-editorial-template-v1",id="EC-"+D,highlights=hl,email_units={x:True for x in("paulista","primavera","estadio","campanha","torres","planeta")})
 def grava(pth,o): pth.write_text(json.dumps(o,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 grava(E/f"dados/edicao-{D}.json",meta); grava(E/"editorial_gate.json",packet); grava(E/"visual_gate.json",visual)
 txt=json.dumps(meta,ensure_ascii=False); assert "—" not in txt and "–" not in txt

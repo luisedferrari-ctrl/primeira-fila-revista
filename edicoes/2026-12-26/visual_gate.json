@@ -36,7 +36,7 @@
       "venue_photo": true,
       "venue_is_subject": true,
       "archive": true,
-      "archive_reason": "Fotografia de lugar em licença livre, com data de arquivo na legenda. Não representa o evento futuro."
+      "archive_reason": "Fotografia de arquivo, identificada na legenda. Não representa o evento futuro."
     },
     {
       "id": "sao-silvestre",
@@ -71,7 +71,7 @@
       "venue_photo": true,
       "venue_is_subject": true,
       "archive": true,
-      "archive_reason": "Fotografia de lugar em licença livre, com data de arquivo na legenda. Não representa o evento futuro."
+      "archive_reason": "Fotografia de arquivo, identificada na legenda. Não representa o evento futuro."
     },
     {
       "id": "pinacoteca",
@@ -106,7 +106,7 @@
       "venue_photo": true,
       "venue_is_subject": true,
       "archive": true,
-      "archive_reason": "Fotografia de lugar em licença livre, com data de arquivo na legenda. Não representa o evento futuro."
+      "archive_reason": "Fotografia de arquivo, identificada na legenda. Não representa o evento futuro."
     },
     {
       "id": "museu-do-ipiranga",
@@ -141,7 +141,7 @@
       "venue_photo": true,
       "venue_is_subject": true,
       "archive": true,
-      "archive_reason": "Fotografia de lugar em licença livre, com data de arquivo na legenda. Não representa o evento futuro."
+      "archive_reason": "Fotografia de arquivo, identificada na legenda. Não representa o evento futuro."
     }
   ],
   "email_units": {
@@ -149,7 +149,8 @@
     "primavera": true,
     "estadio": true,
     "campanha": true,
-    "torres": true
+    "torres": true,
+    "planeta": true
   },
   "template_variant": "entressala-editorial-template-v1.1-verao"
 }

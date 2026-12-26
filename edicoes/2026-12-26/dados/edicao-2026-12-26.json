@@ -47,12 +47,12 @@
       "class": "event",
       "image": {
         "file": "assets/paulista.jpg",
-        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Avenida_Paulista%2C_Consola%C3%A7%C3%A3o%2C_S%C3%A3o_Paulo%2C_Brasil_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "sourceKey": "commons:Avenida Paulista, Consolação, São Paulo, Brasil - panoramio.jpg",
-        "sourceSha256": "55ca1c1975056d4407552d4f6eb5348f68efba4e3ec44df023280f2fbe85d74d",
-        "finalSha256": "55ca1c1975056d4407552d4f6eb5348f68efba4e3ec44df023280f2fbe85d74d",
-        "credit": "Ricardo Migliani, CC BY 3.0",
-        "license": "CC BY 3.0"
+        "sourceUrl": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/12/ano-novo-avenida-paulista.jpeg",
+        "sourceKey": "divulgacao:paulista-reveillon",
+        "sourceSha256": "4f8097d50da7563f22f158e184e6850431e6b49a7f6fc8d09311d00427deb397",
+        "finalSha256": "4f8097d50da7563f22f158e184e6850431e6b49a7f6fc8d09311d00427deb397",
+        "credit": "Prefeitura de São Paulo / Divulgação",
+        "license": "divulgacao"
       },
       "relativeUrl": "./materias/paulista/"
     },
@@ -246,14 +246,57 @@
       "class": "event",
       "image": {
         "file": "assets/torres.jpg",
-        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Praia-grande-torres-RS-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "sourceKey": "commons:Praia-grande-torres-RS-2.JPG",
-        "sourceSha256": "435e3dfc35be4b241fe5f6baf0fe427a43cc2cc1a1cb4d006a87d84e8f77c79b",
-        "finalSha256": "435e3dfc35be4b241fe5f6baf0fe427a43cc2cc1a1cb4d006a87d84e8f77c79b",
-        "credit": "Leandro Kibisz, CC BY-SA 2.5",
-        "license": "CC BY-SA 2.5"
+        "sourceUrl": "https://passaporte.torres.rs.gov.br/uploads/admin/assistant-cover/2026-10/1792180007747-c396356af208-medium.webp",
+        "sourceKey": "acervo:torres.webp",
+        "sourceSha256": "4192d3b8c4f9d007c0128df281a766f36f67b60b481a1575b43088d724feb4dd",
+        "finalSha256": "4192d3b8c4f9d007c0128df281a766f36f67b60b481a1575b43088d724feb4dd",
+        "credit": "Reprodução / Passaporte Torres",
+        "license": ""
       },
       "relativeUrl": "./materias/torres/"
+    },
+    {
+      "id": "corridas",
+      "verao": true,
+      "title": "Corridas de verão no litoral norte",
+      "category": "Esporte na areia",
+      "headline": "A areia vira pista",
+      "deck": "Tem corrida quase todo fim de semana até meados de março. A travessia mais famosa já esgotou, mas a etapa do dia 10, em Atlântida Sul, seguia com inscrições abertas.",
+      "date": "10/01/2027",
+      "time": "7h15",
+      "city": "Atlântida Sul, Osório",
+      "venue": "Circuito Sesc de Corridas, Av. Beira-Mar, entre os quiosques 3 e 4",
+      "service": "3, 5 e 10 km, mais caminhada de 3 km. R$ 90 para o público geral, R$ 70 para comerciários e R$ 73,50 para empresários. Provas infantis de 1 e 2 km sem custo.",
+      "source": "https://www.correiodoimbe.com.br/noticia/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes",
+      "sourceLabel": "Correio do Imbé",
+      "references": [
+        "https://corridasderuars.com.br/eventos/",
+        "https://www.esportif.com.br/evento/ttt",
+        "https://www.maniadecorrida.com.br/2026/12/ttt-2027-esgota-inscricoes.html",
+        "https://litoralmania.com.br/maior-churrasco-mundo-paleta-atlantida-2027",
+        "https://corridasderuars.com.br/local/torres/"
+      ],
+      "body": [
+        "Quem corre na praia sabe que a melhor pista é a faixa molhada, logo depois que a onda volta. É nela que o litoral norte passa o verão em movimento, das provas de bairro à maior travessia do estado.",
+        "A primeira do Circuito Sesc é no domingo, 10 de janeiro, às 7h15, em Atlântida Sul, praia de Osório vizinha a Xangri-lá. São 3, 5 e 10 quilômetros, além de uma caminhada de 3. As crianças correm 1 ou 2 quilômetros sem pagar.",
+        "Uma semana depois vem a Travessia Torres Tramandaí, com 84,4 quilômetros de areia e cinco mil atletas. As inscrições acabaram em dezembro, então o programa é torcer. A chegada é na Barra de Imbé.",
+        "Prefere correr sem sol? No dia 9 há 2 quilômetros em Tramandaí, às 19h, e no dia 16 a Imbé Night Run larga às 20h30. No dia 23, o Paleta Atlântida estreia a sua corrida à beira-mar, com 5 e 10 quilômetros. E em 14 de fevereiro o Running Day leva 5 e 10 quilômetros para Atlântida no fim da tarde, às 16h."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/corridas.jpg",
+        "sourceUrl": "https://i0.wp.com/www.trailrunningbrasil.com.br/wp-content/uploads/2026/12/travessia-torres-tramandai-ttt.jpg?fit=1200%2C800&ssl=1",
+        "sourceKey": "acervo:ttt.jpg",
+        "sourceSha256": "3076f64e2704adcc95dcb854f83904acc40985e945b9dd10c3db0f207daeda9a",
+        "finalSha256": "3076f64e2704adcc95dcb854f83904acc40985e945b9dd10c3db0f207daeda9a",
+        "credit": "Reprodução / Trail Running Brasil",
+        "license": ""
+      },
+      "relativeUrl": "./materias/corridas/"
     },
     {
       "id": "capao",
@@ -275,7 +318,7 @@
       "body": [
         "Em Capão a ordem é inversa à de quase todas as praias. Primeiro vêm os fogos, por 15 minutos. Só depois, a partir da 0h15, começam os shows.",
         "O palco principal fica no Largo do Baronda, com DJ Karine Larré e a Turma do Pagode. Outras localidades do município têm atrações próprias, uma boa saída para quem está em praia mais afastada e não quer pegar a avenida cheia.",
-        "Se a ideia for jantar antes, reserve e confirme o cardápio da noite. No fim deste caderno há duas casas de Capão para começar a procura."
+        "Se a ideia for jantar antes, reserve e confirme o cardápio da noite. No fim do caderno Verão há duas casas de Capão para começar a procura."
       ],
       "editionId": "EC-2026-12-26",
       "checkedAt": "2026-12-26",
@@ -284,14 +327,54 @@
       "class": "event",
       "image": {
         "file": "assets/capao.jpg",
-        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cap%C3%A3o_Beach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "sourceKey": "commons:Capão Beach.JPG",
-        "sourceSha256": "79b4d6b3bad5268109cd8052e146e26c26864517b472ef8281afcff348a1fe09",
-        "finalSha256": "79b4d6b3bad5268109cd8052e146e26c26864517b472ef8281afcff348a1fe09",
-        "credit": "Py3cvs, CC BY-SA 3.0",
-        "license": "CC BY-SA 3.0"
+        "sourceUrl": "https://www.correiodopovo.com.br/image/contentid/policy:1.1650575:1758376497/turma%20do%20pagode.PNG?a=191%3A100&q=0.6&w=1200&$p$a$q$w=e573902",
+        "sourceKey": "acervo:capao.png",
+        "sourceSha256": "65137d234c2eb4d5ad5913ec45906544b8fbb79eda4b999ab445d489ee27b9e1",
+        "finalSha256": "65137d234c2eb4d5ad5913ec45906544b8fbb79eda4b999ab445d489ee27b9e1",
+        "credit": "Reprodução / Correio do Povo",
+        "license": ""
       },
       "relativeUrl": "./materias/capao/"
+    },
+    {
+      "id": "paleta",
+      "verao": true,
+      "title": "Paleta Atlântida",
+      "category": "Xangri-lá",
+      "headline": "Dez anos de brasa na areia",
+      "deck": "O churrasco à beira-mar de Atlântida comemora uma década com cozinha à la carte, corrida e torneios na areia.",
+      "date": "23/01/2027",
+      "time": "A partir das 10h",
+      "city": "Xangri-lá",
+      "venue": "Beira-mar de Atlântida, entre a Av. Atlântida e a Rua Rio Divisa",
+      "service": "Visita grátis, com cadastro. Trios de assadores e corrida têm inscrição paga.",
+      "source": "https://litoralmania.com.br/maior-churrasco-mundo-paleta-atlantida-2027",
+      "sourceLabel": "Litoral Mania",
+      "ticketUrl": "https://ticket.paletaatlantida.com.br/e/xangrila-2027",
+      "references": [
+        "https://poa24horas.com.br/noticias/2026/12/paleta-atlantida-anuncia-edicao-de-10-anos-com-novas-atracoes-e-parceria-com-a-opus/",
+        "https://jornaldacapital.com.br/jornal-da-capital/paleta-atlantida-celebra-10-anos-com-parceria-da-opus-e-novas-experiencias/"
+      ],
+      "body": [
+        "A ideia é simples e muito gaúcha. Trios de assadores levam a paleta para a beira da praia, acendem o fogo e disputam quem faz melhor. Em dez anos, virou um dos dias mais concorridos do verão em Xangri-lá.",
+        "Para quem não vai competir, a novidade é a área com serviço à la carte. Dá para passear entre as tendas, escolher e comer sem depender do trio de amigos.",
+        "O esporte também cresceu. Além do futevôlei e do beach tennis, estreia uma corrida na areia, com 5 e 10 quilômetros. A entrada de visitantes é gratuita, mas exige cadastro no site do evento."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/paleta.jpg",
+        "sourceUrl": "https://paletaatlantida.com.br/site/img/og.jpg",
+        "sourceKey": "acervo:paleta.jpg",
+        "sourceSha256": "0872707da95b57bcf7e52a9120e4fc25afae54621fb7de6946ca5886595f266b",
+        "finalSha256": "0872707da95b57bcf7e52a9120e4fc25afae54621fb7de6946ca5886595f266b",
+        "credit": "Divulgação / Paleta Atlântida",
+        "license": ""
+      },
+      "relativeUrl": "./materias/paleta/"
     },
     {
       "id": "tramandai",
@@ -324,14 +407,90 @@
       "class": "event",
       "image": {
         "file": "assets/tramandai.jpg",
-        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Cidade_de_Tramanda%C3%AD_vista_desde_a_foz_do_Rio_Tramanda%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "sourceKey": "commons:Cidade de Tramandaí vista desde a foz do Rio Tramandaí.jpg",
-        "sourceSha256": "d6be59f38470c669578b116b9b34668a513186fed1d73cfbee54fdb16d4e3d62",
-        "finalSha256": "d6be59f38470c669578b116b9b34668a513186fed1d73cfbee54fdb16d4e3d62",
-        "credit": "Ricardosdag, CC BY-SA 4.0",
-        "license": "CC BY-SA 4.0"
+        "sourceUrl": "https://tramandai.rs.gov.br/download/miniaturas/w1400_conteudos_imagens_5beff579b59de2c6bd8f2a7e.webp?v=1795639612",
+        "sourceKey": "acervo:tramandai.webp",
+        "sourceSha256": "8d6e855e648dd59df479cd07b9a46d648bd99d2e621dd6d16e0a97717669ed69",
+        "finalSha256": "8d6e855e648dd59df479cd07b9a46d648bd99d2e621dd6d16e0a97717669ed69",
+        "credit": "Prefeitura de Tramandaí",
+        "license": ""
       },
       "relativeUrl": "./materias/tramandai/"
+    },
+    {
+      "id": "guarita",
+      "verao": true,
+      "title": "Parque da Guarita",
+      "category": "Passeio em Torres",
+      "headline": "A manhã é da Guarita",
+      "deck": "Os paredões de rocha à beira do mar pedem de duas a três horas, sapato firme e disposição para subir.",
+      "date": "Durante a temporada",
+      "time": "Reserve de 2 a 3 horas",
+      "city": "Torres",
+      "venue": "Parque José Lutzenberger",
+      "service": "Estacionamento interno pago. Respeite a sinalização das trilhas e confira as condições de acesso no dia.",
+      "source": "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
+      "sourceLabel": "Guia de Torres",
+      "references": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "body": [
+        "Se houver um só passeio nestas férias, que seja este. O Parque da Guarita reúne as formações de rocha que dão nome a Torres, com o mar batendo embaixo e gramado em cima.",
+        "O guia municipal recomenda de duas a três horas. A nossa sugestão é ir logo cedo, com a luz baixa e o estacionamento ainda vazio, e deixar a praia para depois.",
+        "Siga a sinalização das trilhas e, com crianças, mão dada nos mirantes."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/guarita.jpg",
+        "sourceUrl": "https://passaporte.torres.rs.gov.br/uploads/admin/location/2026-10/1791390651352-61ac5d2fffb9-medium.webp",
+        "sourceKey": "acervo:guarita.webp",
+        "sourceSha256": "dcb27c5d1ebb636ec96fd55029c6d4f12d3ad81d91631566bc202b5a13d8e2aa",
+        "finalSha256": "dcb27c5d1ebb636ec96fd55029c6d4f12d3ad81d91631566bc202b5a13d8e2aa",
+        "credit": "Reprodução / Passaporte Torres",
+        "license": ""
+      },
+      "relativeUrl": "./materias/guarita/"
+    },
+    {
+      "id": "planeta",
+      "verao": true,
+      "title": "Planeta Atlântida",
+      "category": "Xangri-lá",
+      "headline": "Duas noites de Planeta",
+      "deck": "Anitta, Jorge & Mateus, Luan Santana, Jão, Marina Sena, Dominguinho e Armandinho. O festival volta à SABA no fim de janeiro.",
+      "date": "29 e 30/01/2027",
+      "time": "Portões às 16h",
+      "city": "Xangri-lá",
+      "venue": "SABA, Atlântida",
+      "service": "A partir de R$ 365 na última consulta, pela Uhuu. Classificação de 14 anos.",
+      "source": "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",
+      "sourceLabel": "Uhuu",
+      "references": [
+        "https://jurua24horas.com/noticia/planeta-atlantida-anuncia-line-up-com-anitta-dominguinho-e-marina-sena"
+      ],
+      "body": [
+        "Há quem marque as férias por ele. O Planeta Atlântida ocupa a SABA nas noites de sexta e sábado, 29 e 30 de janeiro, com portões abertos às 16h.",
+        "O elenco anunciado vai de Anitta a Jorge & Mateus, passa por Luan Santana, Jão e Marina Sena e guarda lugar para o sotaque da casa, com Armandinho e a Fresno ao lado de Di Ferrero.",
+        "Os ingressos estão na Uhuu e nas lojas Renner dos shoppings Iguatemi e Praia de Belas, em Porto Alegre. O preço muda por lote, então confira antes de decidir o dia. Para ir sem dirigir na volta, combine a carona com antecedência."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/planeta.jpg",
+        "sourceUrl": "https://www.rbsdirect.com.br/filestore/7/0/6/9/0/2/6_6fdc26a17ed5863/6209607_1090f6b68f1ca06.jpg?format=webp&w=1280",
+        "sourceKey": "acervo:planeta.webp",
+        "sourceSha256": "e7049d31eeb73aaa298a77a23efdc01fda7b5c761c40b7564afc4b1b0215ab90",
+        "finalSha256": "e7049d31eeb73aaa298a77a23efdc01fda7b5c761c40b7564afc4b1b0215ab90",
+        "credit": "Nani ArtClub / Divulgação",
+        "license": ""
+      },
+      "relativeUrl": "./materias/planeta/"
     },
     {
       "id": "harmonia",
@@ -370,44 +529,6 @@
         "license": "CC BY 2.0"
       },
       "relativeUrl": "./materias/harmonia/"
-    },
-    {
-      "id": "guarita",
-      "verao": true,
-      "title": "Parque da Guarita",
-      "category": "Passeio em Torres",
-      "headline": "A manhã é da Guarita",
-      "deck": "Os paredões de rocha à beira do mar pedem de duas a três horas, sapato firme e disposição para subir.",
-      "date": "Durante a temporada",
-      "time": "Reserve de 2 a 3 horas",
-      "city": "Torres",
-      "venue": "Parque José Lutzenberger",
-      "service": "Estacionamento interno pago. Respeite a sinalização das trilhas e confira as condições de acesso no dia.",
-      "source": "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
-      "sourceLabel": "Guia de Torres",
-      "references": [
-        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
-      ],
-      "body": [
-        "Se houver um só passeio nestas férias, que seja este. O Parque da Guarita reúne as formações de rocha que dão nome a Torres, com o mar batendo embaixo e gramado em cima.",
-        "O guia municipal recomenda de duas a três horas. A nossa sugestão é ir logo cedo, com a luz baixa e o estacionamento ainda vazio, e deixar a praia para depois.",
-        "Siga a sinalização das trilhas e, com crianças, mão dada nos mirantes."
-      ],
-      "editionId": "EC-2026-12-26",
-      "checkedAt": "2026-12-26",
-      "editorialStatus": "PUBLISHED",
-      "type": "evento",
-      "class": "event",
-      "image": {
-        "file": "assets/guarita.jpg",
-        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Parque_da_Guarita_Torres_-_Rs_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "sourceKey": "commons:Parque da Guarita Torres - Rs - panoramio.jpg",
-        "sourceSha256": "d3b8ede7cec5fc9fd65688031c37dfb0f85324c4a8f7774f402cddee45758376",
-        "finalSha256": "d3b8ede7cec5fc9fd65688031c37dfb0f85324c4a8f7774f402cddee45758376",
-        "credit": "Larissa Fraga, CC BY 3.0",
-        "license": "CC BY 3.0"
-      },
-      "relativeUrl": "./materias/guarita/"
     }
   ],
   "news": [],
@@ -1792,7 +1913,7 @@
       "time": "Ultra às 6h, maratona às 7h",
       "venue": "Ponte do Passo de Torres até a Barra de Imbé",
       "city": "Torres",
-      "source": "https://www.esportif.com.br/evento/TTT",
+      "source": "https://www.esportif.com.br/evento/ttt",
       "tema": "Esporte corrida",
       "service": "",
       "onde": "Litoral gaúcho",
@@ -1866,6 +1987,188 @@
       "verao": true
     },
     {
+      "title": "Abertura de Temporada",
+      "iso": "2027-01-03",
+      "date": "2027-01-03",
+      "time": "6h",
+      "venue": "Corrida",
+      "city": "Tramandaí",
+      "source": "https://corridasderuars.com.br/eventos/",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "Até 3 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Corrida 6 Anos by Joy",
+      "iso": "2027-01-09",
+      "date": "2027-01-09",
+      "time": "19h. 2 km",
+      "venue": "Corrida",
+      "city": "Tramandaí",
+      "source": "https://corridasderuars.com.br/evento/corrida-6-anos-by-joy/",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 4 a 17 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Circuito Sesc, 1ª etapa",
+      "iso": "2027-01-10",
+      "date": "2027-01-10",
+      "time": "em Osório, 7h15. 3, 5 e 10 km",
+      "venue": "Corrida",
+      "city": "Atlântida Sul",
+      "source": "https://www.correiodoimbe.com.br/noticia/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 4 a 17 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Imbé Night Run",
+      "iso": "2027-01-16",
+      "date": "2027-01-16",
+      "time": "20h30. 2 e 5 km",
+      "venue": "Corrida",
+      "city": "Imbé",
+      "source": "https://corridasderuars.com.br/evento/5-imbe-night-run/",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 4 a 17 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Rústica Colorada do Litoral",
+      "iso": "2027-01-17",
+      "date": "2027-01-17",
+      "time": "6h",
+      "venue": "Corrida",
+      "city": "Tramandaí",
+      "source": "https://corridasderuars.com.br/eventos/",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 4 a 17 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Paleta Atlântida Run",
+      "iso": "2027-01-23",
+      "date": "2027-01-23",
+      "time": "6h. 5 e 10 km",
+      "venue": "Corrida",
+      "city": "Xangri-lá",
+      "source": "https://corridasderuars.com.br/evento/paleta-atlantida-run/",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 18 a 31 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Rústica Tricolor",
+      "iso": "2027-01-24",
+      "date": "2027-01-24",
+      "time": "7h. 3, 5 e 10 km, com prova infantil",
+      "venue": "Corrida",
+      "city": "Tramandaí",
+      "source": "https://brasilquecorre.com/riograndedosul",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 18 a 31 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Day Run Tramandaí",
+      "iso": "2027-01-31",
+      "date": "2027-01-31",
+      "time": "8h",
+      "venue": "Corrida",
+      "city": "Tramandaí",
+      "source": "https://corridasderuars.com.br/eventos/",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 18 a 31 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Running Day Oficial Brasil",
+      "iso": "2027-02-14",
+      "date": "2027-02-14",
+      "time": "16h. 5 e 10 km",
+      "venue": "Corrida",
+      "city": "Xangri-lá",
+      "source": "https://corridasderuars.com.br/evento/running-day-oficial-brasil/",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De fevereiro em diante",
+      "verao": true
+    },
+    {
+      "title": "Rústica do 42º BPM",
+      "iso": "2027-02-14",
+      "date": "2027-02-14",
+      "time": "7h",
+      "venue": "Corrida",
+      "city": "Capão da Canoa",
+      "source": "https://corridasderuars.com.br/eventos/",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De fevereiro em diante",
+      "verao": true
+    },
+    {
+      "title": "Maratona Internacional de Torres",
+      "iso": "2027-03-14",
+      "date": "2027-03-14",
+      "time": "5h30",
+      "venue": "Corrida",
+      "city": "Torres",
+      "source": "https://corridasderuars.com.br/local/torres/",
+      "tema": "Esporte corrida rústica",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De fevereiro em diante",
+      "verao": true
+    },
+    {
+      "title": "Teto no NUY",
+      "iso": "2027-01-09",
+      "date": "2027-01-09",
+      "time": "Confira o horário",
+      "venue": "NUY, Av. Central, 2.060",
+      "city": "Xangri-lá",
+      "source": "https://www.vibeindex.com.br/events/xangri-la-rs",
+      "tema": "Show trap",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 4 a 17 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Esbórnia Atlântida",
+      "iso": "2027-01-16",
+      "date": "2027-01-16",
+      "time": "Confira o horário",
+      "venue": "NUY, Av. Central, 2.060",
+      "city": "Xangri-lá",
+      "source": "https://www.vibeindex.com.br/events/xangri-la-rs",
+      "tema": "Festa open bar",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 4 a 17 de janeiro",
+      "verao": true
+    },
+    {
       "title": "Estação Verão Sesc",
       "iso": "2027-01-02",
       "date": "02/01/2027",
@@ -1935,7 +2238,7 @@
       "service": "Dez anos do churrasco na areia. Visita grátis com cadastro.",
       "source": "https://paletaatlantida.com.br/xangri-la-2027",
       "verao": true,
-      "calendario": true,
+      "calendario": false,
       "tema": "Gastronomia",
       "onde": "Litoral gaúcho",
       "period": "De 18 a 31 de janeiro"
@@ -1965,7 +2268,7 @@
       "service": "Anitta, Luan Santana, Jão, Jorge & Mateus, Marina Sena, Armandinho e Fresno com Di Ferrero. A partir de R$ 365.",
       "source": "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",
       "verao": true,
-      "calendario": true,
+      "calendario": false,
       "tema": "Show",
       "onde": "Litoral gaúcho",
       "period": "De 18 a 31 de janeiro"
@@ -2057,6 +2360,13 @@
       "verao": true,
       "calendario": true,
       "tema": "Festival",
+      "foto": {
+        "file": "assets/apoio-baloes.jpg",
+        "alt": "Balões coloridos em voo sobre a água, em Torres",
+        "legenda": "Festival de Balonismo. Arquivo de edição anterior.",
+        "credito": "Reprodução / Passaporte Torres",
+        "pagina": "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      },
       "onde": "Litoral gaúcho",
       "period": "De fevereiro em diante"
     }
@@ -2225,10 +2535,9 @@
       "venue": "Ponte do Passo de Torres até a Barra de Imbé",
       "city": "Torres",
       "service": "Inscrições esgotadas. Para torcer, a chegada na Barra de Imbé é o melhor ponto.",
-      "source": "https://www.esportif.com.br/evento/TTT",
+      "source": "https://www.esportif.com.br/evento/ttt",
       "tema": "Esporte",
-      "verao": true,
-      "calendario": true
+      "verao": true
     },
     {
       "title": "Final da Copinha",
@@ -2344,7 +2653,14 @@
       "city": "São Paulo",
       "cartaz": true,
       "date": "20 fev",
-      "tema": "Show"
+      "tema": "Show",
+      "foto": {
+        "file": "assets/apoio-placebo.jpg",
+        "alt": "Os dois integrantes do Placebo em retrato de divulgação",
+        "legenda": "Placebo.",
+        "credito": "Divulgação / Atlântida",
+        "pagina": "https://atl.clicrbs.com.br/musica/shows-e-eventos/noticia/2026/09/placebo-em-porto-alegre-datas-ingressos-e-tudo-que-voce-precisa-saber-cmubec1e80054014xuuuy8njc.html"
+      }
     },
     {
       "title": "Laura Pausini",
@@ -2368,7 +2684,11 @@
       "service": "Data extra. Dias 6 e 7 esgotados",
       "source": "https://istoe.com.br/ludovico-einaudi-anuncia-terceira-ultima-apresentacao-sao-paulo",
       "arte": 7,
-      "linhas": null,
+      "linhas": [
+        "Ludo",
+        "vico",
+        "Einaudi"
+      ],
       "city": "São Paulo",
       "cartaz": true,
       "date": "5 mar",
@@ -2552,7 +2872,14 @@
       "body": "Frutos do mar o dia inteiro, das 11h à meia-noite.",
       "source": "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR",
       "tipo": "gastronomia",
-      "verao": true
+      "verao": true,
+      "foto": {
+        "file": "assets/apoio-pescador.jpg",
+        "alt": "Espetinhos de camarão servidos em abacaxi",
+        "legenda": "Prato do Cantinho do Pescador.",
+        "credito": "Reprodução / Passaporte Torres",
+        "pagina": "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      }
     }
   ],
   "linha": {
@@ -3136,7 +3463,7 @@
   },
   "veraoBloco": {
     "titulo": "Mar aberto",
-    "intro": "Do Mampituba ao Guaíba, a virada, os shows, as mesas e um passeio que vale acordar cedo. Litoral norte gaúcho e Porto Alegre até abril.",
+    "intro": "Do Mampituba ao Guaíba, a virada, os festivais, as corridas na areia, as mesas e um passeio que vale acordar cedo.",
     "tituloViradas": "E também na virada",
     "introViradas": "Outras três festas da orla, para comparar antes de escolher.",
     "viradas": [
@@ -3144,13 +3471,27 @@
         "title": "Arroio do Sal",
         "palco": "Banda Mazah e convidados",
         "service": "Praça do Mar, a partir das 21h. Grátis.",
-        "source": "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/"
+        "source": "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+        "foto": {
+          "file": "assets/apoio-mazah.jpg",
+          "alt": "Integrantes da Banda Mazah",
+          "legenda": "Banda Mazah.",
+          "credito": "Reprodução / Litoral na Rede",
+          "pagina": "https://litoralnarede.com.br/veja-a-programacao-do-show-da-virada-2027-de-arroio-do-sal/"
+        }
       },
       {
         "title": "Xangri-lá",
         "palco": "Dubdogz",
         "service": "Privilège Sul, das 23h às 9h. Ingressos na Sympla, 18 anos. A dupla toca de manhã na Paulista e à noite aqui.",
-        "source": "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842"
+        "source": "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+        "foto": {
+          "file": "assets/apoio-dubdogz.jpg",
+          "alt": "A dupla Dubdogz",
+          "legenda": "Dubdogz.",
+          "credito": "Reprodução / Atlântida",
+          "pagina": "https://atlantidasc.com.br/dubdogz-conheca-a-historia-do-duo-de-musica-eletronica-mineiro/"
+        }
       },
       {
         "title": "Cassino",
@@ -3162,16 +3503,94 @@
     "tituloCalendario": "Até a Páscoa e depois",
     "introCalendario": "Os grandes programas do litoral e da capital, em ordem de data.",
     "tituloMesas": "Depois da praia, a mesa",
-    "introMesas": "Sete endereços entre Xangri-lá e Torres. Confirme o horário, que muda na temporada."
+    "introMesas": "Sete endereços entre Xangri-lá e Torres. Confirme o horário, que muda na temporada.",
+    "corridas": {
+      "titulo": "Correr no litoral",
+      "intro": "Doze datas para pôr na agenda, da rústica de bairro à maratona. Confirme percurso e inscrição com a organização.",
+      "itens": [
+        {
+          "dia": "3/1",
+          "nome": "Abertura de Temporada",
+          "nota": "Tramandaí, 6h.",
+          "source": "https://corridasderuars.com.br/eventos/"
+        },
+        {
+          "dia": "9/1",
+          "nome": "Corrida 6 Anos by Joy",
+          "nota": "Tramandaí, 19h. 2 km.",
+          "source": "https://corridasderuars.com.br/evento/corrida-6-anos-by-joy/"
+        },
+        {
+          "dia": "10/1",
+          "nome": "Circuito Sesc, 1ª etapa",
+          "nota": "Atlântida Sul, em Osório, 7h15. 3, 5 e 10 km.",
+          "source": "https://www.correiodoimbe.com.br/noticia/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes"
+        },
+        {
+          "dia": "16/1",
+          "nome": "Travessia Torres Tramandaí",
+          "nota": "Largada em Torres, 6h. Inscrições esgotadas.",
+          "source": "https://www.esportif.com.br/evento/ttt"
+        },
+        {
+          "dia": "16/1",
+          "nome": "Imbé Night Run",
+          "nota": "Imbé, 20h30. 2 e 5 km.",
+          "source": "https://corridasderuars.com.br/evento/5-imbe-night-run/"
+        },
+        {
+          "dia": "17/1",
+          "nome": "Rústica Colorada do Litoral",
+          "nota": "Tramandaí, 6h.",
+          "source": "https://corridasderuars.com.br/eventos/"
+        },
+        {
+          "dia": "23/1",
+          "nome": "Paleta Atlântida Run",
+          "nota": "Atlântida, 6h. 5 e 10 km.",
+          "source": "https://corridasderuars.com.br/evento/paleta-atlantida-run/"
+        },
+        {
+          "dia": "24/1",
+          "nome": "Rústica Tricolor",
+          "nota": "Tramandaí, 7h. 3, 5 e 10 km, com prova infantil.",
+          "source": "https://brasilquecorre.com/riograndedosul"
+        },
+        {
+          "dia": "31/1",
+          "nome": "Day Run Tramandaí",
+          "nota": "Tramandaí, 8h.",
+          "source": "https://corridasderuars.com.br/eventos/"
+        },
+        {
+          "dia": "14/2",
+          "nome": "Running Day Oficial Brasil",
+          "nota": "Atlântida, 16h. 5 e 10 km.",
+          "source": "https://corridasderuars.com.br/evento/running-day-oficial-brasil/"
+        },
+        {
+          "dia": "14/2",
+          "nome": "Rústica do 42º BPM",
+          "nota": "Capão da Canoa, 7h.",
+          "source": "https://corridasderuars.com.br/eventos/"
+        },
+        {
+          "dia": "14/3",
+          "nome": "Maratona Internacional de Torres",
+          "nota": "Torres, 5h30.",
+          "source": "https://corridasderuars.com.br/local/torres/"
+        }
+      ]
+    }
   },
   "email": {
     "previa": "A Paulista do dia 31 hora a hora, o Palmeiras em Indaiatuba e o caderno Verão com a virada no litoral gaúcho.",
     "data": "26 de dezembro de 2026 · Da virada ao fim de janeiro",
     "semana": [
       {
-        "quando": "hoje",
+        "quando": "dom 27",
         "nome": "Presépio da família Curcio",
-        "nota": "Sanasa, Campinas, das 8h às 11h. Também amanhã. Grátis."
+        "nota": "Último dia, na Sanasa de Campinas, das 8h às 11h. Grátis."
       },
       {
         "quando": "ter 29",
@@ -3238,14 +3657,14 @@
         "nota": "Tramandaí, sexta e sábado"
       },
       {
+        "quando": "10/1",
+        "nome": "Circuito Sesc de Corridas",
+        "nota": "Atlântida Sul, 7h15. 3, 5 e 10 km"
+      },
+      {
         "quando": "23/1",
         "nome": "Paleta Atlântida",
         "nota": "Dez anos do churrasco na areia"
-      },
-      {
-        "quando": "29/1",
-        "nome": "Planeta Atlântida",
-        "nota": "Dois dias na SABA"
       }
     ]
   },
