@@ -13,9 +13,9 @@ from urllib.parse import urlsplit
 
 VERSION="entressala-editorial-template-v1"
 SUMMER_VERSION="entressala-editorial-template-v1.1-verao"
-DESIGN="claude-verao-1"
+DESIGN="claude-macia-1"
 ARTE=Path(__file__).resolve().parent/"arte"
-FONTES=("archivo.woff2","bodoni.woff2","bodoni-italico.woff2","texto.woff2","LICENCA-archivo.txt","LICENCA-bodoni-moda.txt","LICENCA-source-serif-4.txt")
+FONTES=("macia.woff2","macia-italico.woff2","redonda.woff2","LICENCA-fraunces.txt","LICENCA-nunito.txt")
 MESES=("","jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez")
 PHOTOS=("photo","authorized_photo","authentic_artwork")
 
@@ -72,14 +72,14 @@ def mast(meta,up=""):
     day=need(meta.get("date"),"edition date")
     if not re.fullmatch(r"20\d{2}-\d{2}-\d{2}",day):raise ValueError("invalid edition date")
     data=str(int(day[8:]))+" de "+("janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro")[int(day[5:7])-1]+" de "+day[:4]
-    return '<header class="mast"><div class="wrap"><a class="logo" href="'+(up or "./")+'">ENTRESSALA<em>.</em></a><div class="edition"><b>'+data+'</b> · '+esc(meta.get("praca") or "São Paulo, Campinas e Indaiatuba")+'</div></div></header>'
+    return '<header class="mast"><div class="wrap"><a class="logo" href="'+(up or "./")+'">Entressala<em>.</em></a><div class="edition"><b>'+data+'</b> · '+esc(meta.get("praca") or "São Paulo, Campinas e Indaiatuba")+'</div></div></header>'
 
 def footer():
-    return '<footer class="foot"><div class="wrap"><strong>ENTRESSALA.</strong><span>Curadoria independente. Horários, preços e lotação mudam. Confirme na fonte antes de sair.</span><a href="https://www.instagram.com/entressala_/">Siga @entressala_</a><small>Fotos de arquivo do Wikimedia Commons, recortadas para a página, com autor e licença em cada legenda. Os cartazes tipográficos foram desenhados para esta revista e não são material oficial dos artistas.</small></div></footer>'
+    return '<footer class="foot"><div class="wrap"><strong>Entressala.</strong><span>Curadoria independente. Horários, preços e lotação mudam. Confirme na fonte antes de sair.</span><a href="https://www.instagram.com/entressala_/">Siga @entressala_</a><small>Fotos de divulgação dos eventos e de arquivo do Wikimedia Commons, recortadas para a página, com crédito e licença em cada legenda. Os cartazes foram desenhados para esta revista e não são material oficial dos artistas.</small></div></footer>'
 
 def document(meta,caption,body,up=""):
     robo='' if meta.get("status")=="PUBLISHED" else '<meta name="robots" content="noindex">'
-    return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="entressala-template" content="'+version_for(meta)+'"><meta name="entressala-arte" content="'+DESIGN+'">'+robo+'<meta name="theme-color" content="#a52b1d"><title>'+esc(caption)+' | ENTRESSALA</title><link rel="stylesheet" href="'+up+'estilo.css"></head><body><a class="skip" href="#principal">Ir ao conteúdo</a>'+mast(meta,up)+body+footer()+'</body></html>\n'
+    return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="entressala-template" content="'+version_for(meta)+'"><meta name="entressala-arte" content="'+DESIGN+'">'+robo+'<meta name="theme-color" content="#5a2540"><title>'+esc(caption)+' | ENTRESSALA</title><link rel="stylesheet" href="'+up+'estilo.css"></head><body><a class="skip" href="#principal">Ir ao conteúdo</a>'+mast(meta,up)+body+footer()+'</body></html>\n'
 
 def photo(row,u,up="",cover=False,lazy=True):
     if u.get("kind") not in PHOTOS:raise ValueError("photo required "+idof(row))
@@ -103,8 +103,16 @@ def destaque(row,u):
 def head(name,intro=""):
     return '<header class="sectionhead"><h2>'+esc(name)+'</h2>'+('<p>'+esc(intro)+'</p>' if intro else '')+'</header>'
 
-def section(ident,name,intro,content):
-    return '<section id="'+ident+'"><div class="wrap">'+head(name,intro)+content+'</div></section>'
+def section(ident,name,intro,content,solto=""):
+    """solto fica fora da coluna, para trilhos que deslizam de ponta a ponta."""
+    return '<section id="'+ident+'"><div class="wrap">'+head(name,intro)+content+'</div>'+solto+'</section>'
+
+def foto_extra(row,classe=""):
+    """Foto de apoio fora do inventario principal. Exige arquivo local, texto alternativo, credito e origem."""
+    f=row.get("foto")
+    if not f:return '',''
+    img='<img loading="lazy"'+(' class="'+classe+'"' if classe else '')+' src="'+esc(local_asset(f["file"]))+'" alt="'+esc(need(f.get("alt"),"photo alt"))+'">'
+    return img,esc(need(f.get("legenda"),"photo context"))+' Foto <a href="'+esc(https(f["pagina"]))+'">'+esc(need(f.get("credito"),"photo credit"))+'</a>'
 
 def bloco(meta,key):
     b=meta.get(key) or {}
@@ -129,7 +137,7 @@ def semana(meta):
 def disputa(meta):
     b=bloco(meta,"disputa")
     if not b.get("itens"):return ''
-    return '<section class="disputa" id="disputa"><div class="wrap"><span class="num" aria-hidden="true">'+esc(b["numero"])+'</span><h2>'+esc(b["titulo"])+'</h2><p class="deck">'+esc(b["texto"])+'</p><ol>'+''.join('<li><time>'+esc(i["hora"])+'</time><div><b>'+esc(i["nome"])+'</b><span>'+esc(i["nota"])+'</span></div></li>' for i in b["itens"])+'</ol></div></section>'
+    return '<section class="disputa" id="disputa"><div class="wrap"><span class="num" aria-hidden="true">'+esc(b["numero"])+'</span><div class="copyd"><h2>'+esc(b["titulo"])+'</h2><p class="deck">'+esc(b["texto"])+'</p></div><ol>'+''.join('<li><time>'+esc(i["hora"])+'</time><div><b>'+esc(i["nome"])+'</b><span>'+esc(i["nota"])+'</span></div></li>' for i in b["itens"])+'</ol></div></section>'
 
 def regiao(meta):
     b=bloco(meta,"regiao")
@@ -143,20 +151,17 @@ def palco(meta):
     b=bloco(meta,"palco")
     if not b.get("itens"):return ''
     out=''.join('<article class="peca"><h3>'+esc(r["title"])+'</h3>'+('<p class="elenco">'+esc(r["elenco"])+'</p>' if r.get("elenco") else '')+'<p class="service"><strong>'+esc(r["date"])+'</strong> · '+esc(r["venue"])+'<br>'+esc(r["service"])+' '+fonte(r,"Fonte")+filhos(r)+'</p></article>' for r in b.get("itens",[]))
-    return section("palco",b.get("titulo","Palco"),b.get("intro"),'<div class="programa">'+out+'</div>'+('<p class="nota">'+esc(b["nota"])+'</p>' if b.get("nota") else ''))
+    return section("palco",b.get("titulo","Palco"),b.get("intro"),'','<div class="arcos" tabindex="0">'+out+'</div>'+('<div class="wrap"><p class="nota">'+esc(b["nota"])+'</p></div>' if b.get("nota") else ''))
 
 def cartaz(r,i):
-    """Cartaz so com letra e forma, desenhado para esta revista. Nenhuma foto de artista ou capa de disco."""
+    """Cartaz desenhado para esta revista, so com letra, cor e forma. Foto apenas quando ja existe no acervo."""
     arte=r.get("arte") or 1+i%8
     if arte not in range(1,9):raise ValueError("invalid poster art")
     nome=need(r.get("title"),"poster title")
     linhas=r.get("linhas") or nome.split()
-    maior=max(len(x) for x in linhas)
-    didone=arte==7
-    larg=100 if didone else 125 if maior<=4 else 100 if maior<=6 else 78 if maior<=8 else 62
-    fator={125:.86,100:.68,78:.55,62:.47}[larg] if not didone else .53
-    tam=min(88/(maior*fator),r.get("teto",40))
-    return '<a class="cartaz c'+str(arte)+'" aria-label="'+esc(nome+", "+r["quando"]+", "+r["venue"]+". "+r["service"])+'" href="'+esc(https(r.get("source")))+'"><span class="nome" style="font-stretch:'+str(larg)+'%;font-size:'+format(tam,".1f")+'cqw">'+'<br>'.join(esc(x) for x in linhas)+'</span><span class="pe"><b>'+esc(r["quando"])+'</b>'+esc(r["venue"])+'<br>'+esc(r["service"])+'</span></a>'
+    tam=min(84/(max(len(x) for x in linhas)*.56),33)
+    img,cred=foto_extra(r)
+    return '<a class="cartaz '+('com-foto' if img else 'c'+str(arte))+'" aria-label="'+esc(nome+", "+r["quando"]+", "+r["venue"]+". "+r["service"])+'" href="'+esc(https(r.get("source")))+'">'+img+'<span class="nome" style="font-size:'+format(tam,".1f")+'cqw">'+'<br>'.join(esc(x) for x in linhas)+'</span><span class="pe"><b>'+esc(r["quando"])+'</b>'+esc(r["venue"])+'<br>'+esc(r["service"])+('<br><small>Foto '+esc(r["foto"]["credito"])+'</small>' if img else '')+'</span></a>'
 
 def musica(meta):
     b=bloco(meta,"musica")
@@ -164,7 +169,7 @@ def musica(meta):
     j=b.get("jazz") or {}
     if not rows and not j.get("itens"):return ''
     jazz='<div class="jazz"><h3>'+esc(j["titulo"])+'</h3><p>'+esc(j["texto"])+'</p><ul>'+''.join('<li><b>'+esc(i["dia"])+'</b><div>'+esc(i["nome"])+'<span>'+esc(i["nota"])+'</span></div></li>' for i in j["itens"])+'</ul><p>'+fonte(j)+'</p></div>' if j.get("itens") else ''
-    return section("musica",b.get("titulo","Compre antes que acabe"),b.get("intro"),'<div class="cartazes" data-component="radar">'+''.join(cartaz(r,i) for i,r in enumerate(rows))+'</div>'+jazz)
+    return section("musica",b.get("titulo","Compre antes que acabe"),b.get("intro"),'','<div class="cartazes" data-component="radar" tabindex="0">'+''.join(cartaz(r,i) for i,r in enumerate(rows))+'</div><div class="wrap">'+jazz+'</div>')
 
 def museus(meta):
     b=bloco(meta,"museus")
@@ -186,21 +191,34 @@ def cinema(meta):
 
 def verao(meta,rows,by):
     b=bloco(meta,"veraoBloco")
-    fotos=''.join(card(r,by[r["id"]],"verao",("cor","","","cor agua","")[i%5]) for i,r in enumerate(rows))
-    viradas=''.join('<li><h3>'+esc(r["title"])+'</h3><p class="palco">'+esc(r["palco"])+'</p><p>'+esc(r["service"])+' '+fonte(r,"Fonte")+'</p></li>' for r in b.get("viradas",[]))
+    fotos=''.join(card(r,by[r["id"]],"verao","") for i,r in enumerate(rows))
+    lv=[]
+    for i,r in enumerate(b.get("viradas",[])):
+        img,cred=foto_extra(r,"bolha")
+        lv.append('<li>'+(img or '<span class="bolha'+(' mar' if i%2 else '')+'" aria-hidden="true"></span>')+'<div><h3>'+esc(r["title"])+'</h3><p class="palco">'+esc(r["palco"])+'</p><p>'+esc(r["service"])+' '+fonte(r,"Fonte")+'</p>'+('<figcaption style="padding:4px 0 0">'+cred+'</figcaption>' if cred else '')+'</div></li>')
+    viradas=''.join(lv)
     cal=[]
     for k in ("agenda","cinema","sports","radar"):
         cal+=[r for r in meta.get(k,[]) if r.get("verao") is True and r.get("calendario") is True]
     cal=sorted((completa(r) for r in cal),key=lambda r:(r["iso"],r["title"]))
-    mare=''.join('<li><time>'+esc(r.get("selo") or dia(r["iso"]))+'</time><div><b>'+esc(r["title"])+'</b><span>'+esc(" · ".join(x for x in (r.get("time"),r.get("venue"),r.get("city")) if x))+'</span><span>'+esc(r["service"])+' '+fonte(r,"Fonte")+'</span></div></li>' for r in cal)
+    lm=[]
+    for r in cal:
+        img,cred=foto_extra(r)
+        texto='<b>'+esc(r["title"])+'</b><span>'+esc(" · ".join(x for x in (r.get("time"),r.get("venue"),r.get("city")) if x))+'</span><span>'+esc(r["service"])+' '+fonte(r,"Fonte")+'</span>'
+        quando=esc(r.get("selo") or dia(r["iso"]))
+        lm.append('<li class="com-foto"><figure>'+img+'<figcaption>'+cred+'</figcaption></figure><div><span class="dataTexto">'+quando+'</span>'+texto+'</div></li>' if img else '<li><time class="quando">'+quando+'</time><div>'+texto+'</div></li>')
+    mare=''.join(lm)
+    cr=b.get("corridas") or {}
+    corridas='<div class="corridas" id="corridas"><h2>'+esc(cr["titulo"])+'</h2><p>'+esc(cr["intro"])+'</p><ol>'+''.join('<li><time>'+esc(i["dia"])+'</time><div><b>'+esc(i["nome"])+'</b><span>'+esc(i["nota"])+' '+fonte(i,"Fonte")+'</span></div></li>' for i in cr["itens"])+'</ol></div>' if cr.get("itens") else ''
     mesas=[]
     for r in meta.get("routes",[]):
         if r.get("verao") is not True:continue
         if r.get("tipo") not in ("gastronomia","roteiro"):raise ValueError("invalid summer route")
-        mesas.append('<article class="mesa"><h3>'+esc(need(r.get("title"),"route title"))+'</h3><span class="cidade">'+esc(need(r.get("city"),"route city"))+'</span><p>'+esc(need(r.get("body"),"route body"))+'</p>'+fonte(r)+'</article>')
+        img,cred=foto_extra(r)
+        mesas.append('<article class="mesa">'+('<figure>'+img+'<figcaption>'+cred+'</figcaption></figure>' if img else '')+'<h3>'+esc(need(r.get("title"),"route title"))+'</h3><span class="cidade">'+esc(need(r.get("city"),"route city"))+'</span><p>'+esc(need(r.get("body"),"route body"))+'</p>'+fonte(r)+'</article>')
     out='<section id="verao"><div class="abertura"><div class="wrap"><span class="marca">ENTRESSALA. Verão</span><h2>'+esc(b.get("titulo") or "Verão")+'</h2><p>'+esc(b.get("intro"))+'</p></div></div><div class="wrap"><div class="feature-mosaic">'+fotos+'</div>'
     if viradas:out+=head(b.get("tituloViradas","A virada na areia"),b.get("introViradas"))+'<ul class="viradas">'+viradas+'</ul>'
-    out+='</div>'
+    out+=corridas+'</div>'
     if mare:out+='<div class="calendario"><div class="wrap">'+head(b.get("tituloCalendario","De janeiro a abril"),b.get("introCalendario"))+'<ol class="mare">'+mare+'</ol></div></div>'
     if mesas:out+='<div class="wrap">'+head(b.get("tituloMesas","Depois da praia, a mesa"),b.get("introMesas"))+'<div class="mesas">'+''.join(mesas)+'</div></div>'
     return out+'</section>'
@@ -279,35 +297,34 @@ def email_html(meta,packet,visual):
     if len(rows)!=len(ids):raise ValueError("email inventory")
     site="https://primeira-fila-revista.pages.dev/edicoes/"+meta["date"]+"/"
     main_ids={r["id"] for r in main}
-    S="Georgia,'Times New Roman',serif";A="Arial,Helvetica,sans-serif"
+    S="Georgia,'Times New Roman',serif";A="'Trebuchet MS',Verdana,Arial,sans-serif"
     m=bloco(meta,"email")
-    def foto(r,cor):
+    def link(r):return site+article_path(r,r["id"] not in main_ids)
+    def foto(r,raio,cor="#7b5a62"):
         u=by[r["id"]]
         if u.get("kind") not in PHOTOS:raise ValueError("email image missing")
-        link=site+article_path(r,r["id"] not in main_ids)
-        return link,'<a href="'+esc(link)+'"><img src="'+site+esc(local_asset(u["final_file"]))+'" alt="'+esc(u["depicts"])+'" width="640" style="display:block;width:100%;height:auto;border:0"></a><p style="font:11px/1.45 '+A+';color:'+cor+';margin:0;padding:6px 20px 0">'+esc(u["context"])+' Foto '+esc(attribution(u)[0])+'</p>'
-    def linhas(items,cor,fio):
-        return ''.join('<tr><td width="86" valign="top" style="padding:11px 0;border-top:1px solid '+fio+';font:bold 20px/1.1 '+A+';color:'+cor+'">'+esc(i["quando"])+'</td><td valign="top" style="padding:11px 0;border-top:1px solid '+fio+';font:15px/1.42 '+A+'"><b style="font-size:16px">'+esc(i["nome"])+'</b><br>'+esc(i["nota"])+'</td></tr>' for i in items)
-    out='<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>ENTRESSALA | '+esc(meta["title"])+'</title></head><body style="margin:0;background:#f3e4c0;color:#1f2a22;font-family:'+S+'"><div style="display:none;max-height:0;overflow:hidden">'+esc(m.get("previa"))+'</div><table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr><td align="center"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:640px;background:#fff6e0">'
-    out+='<tr><td style="background:#a52b1d;color:#fff6e0;padding:20px 20px 14px;border-bottom:4px solid #e8b84a"><a href="'+site+'" style="font:bold 46px/1 '+S+';letter-spacing:-3px;color:#fff6e0;text-decoration:none">ENTRESSALA<span style="color:#e8b84a">.</span></a><div style="font:14px/1.4 '+A+';margin-top:8px">'+esc(m.get("data"))+'</div></td></tr>'
-    capa=rows[0];link,img=foto(capa,"#5b4b2a")
-    out+='<tr><td data-entressala-email-unit="'+idof(capa)+'">'+img+'<div style="padding:12px 20px 24px"><h1 style="font:italic bold 42px/1 '+S+';letter-spacing:-1px;color:#a52b1d;margin:0 0 12px">'+esc(title(capa))+'</h1><p style="font:18px/1.5 '+S+';margin:0 0 18px">'+esc(capa["deck"])+'</p><a href="'+site+'" style="display:inline-block;background:#073e2d;color:#fff6e0;font:bold 16px/1 '+A+';padding:15px 20px;text-decoration:none;border-radius:3px">Abrir a revista completa</a></div></td></tr>'
-    if m.get("semana"):
-        out+='<tr><td style="background:#f3e4c0;padding:22px 20px 14px"><h2 style="font:bold 31px/1 '+S+';letter-spacing:-1px;margin:0 0 12px">Sua semana</h2><table role="presentation" width="100%" cellspacing="0" cellpadding="0">'+linhas(m["semana"],"#a52b1d","#d9c48d")+'</table></td></tr>'
-    def materia(r,fundo,tinta,titulo_cor,leve):
-        link,img=foto(r,leve)
-        return '<tr><td data-entressala-email-unit="'+idof(r)+'" style="background:'+fundo+';color:'+tinta+'">'+img+'<div style="padding:12px 20px 26px"><h2 style="font:italic bold 32px/1.04 '+S+';letter-spacing:-.5px;margin:0 0 9px"><a href="'+esc(link)+'" style="color:'+titulo_cor+';text-decoration:none">'+esc(title(r))+'</a></h2><p style="font:17px/1.5 '+S+';margin:0 0 9px">'+esc(r["deck"])+'</p><p style="font:14px/1.45 '+A+';margin:0 0 10px"><b>'+esc(" · ".join(x for x in (r.get("date"),r.get("time")) if x))+'</b><br>'+esc(" · ".join(x for x in (r.get("venue"),r.get("city")) if x))+'</p><a href="'+esc(link)+'" style="font:bold 15px '+A+';color:'+titulo_cor+'">Ler a matéria</a></div></td></tr>'
+        return '<a href="'+esc(link(r))+'"><img src="'+site+esc(local_asset(u["final_file"]))+'" alt="'+esc(u["depicts"])+'" width="560" style="display:block;width:100%;height:auto;border:0;border-radius:'+raio+'"></a><p style="font:12px/1.5 '+A+';color:'+cor+';margin:0;padding:9px 10px 0">'+esc(u["context"])+' Foto '+esc(attribution(u)[0])+'</p>'
+    def botao(url,texto,fundo,tinta):return '<a href="'+esc(url)+'" style="display:inline-block;background:'+fundo+';color:'+tinta+';font:bold 17px/1.1 '+A+';padding:17px 28px;text-decoration:none;border-radius:40px">'+esc(texto)+'</a>'
+    def lista(items,cor,fundo):
+        return ''.join('<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:0 0 10px;background:'+fundo+';border-radius:28px"><tr><td width="84" align="center" valign="top" style="padding:15px 0 15px 12px;font:20px/1.25 '+S+';color:'+cor+'">'+esc(i["quando"])+'</td><td valign="top" style="padding:14px 20px 15px 12px;font:16px/1.45 '+A+'"><b>'+esc(i["nome"])+'</b><br>'+esc(i["nota"])+'</td></tr></table>' for i in items)
+    def titulo(texto,cor,tam=38):return '<h2 style="font:normal '+str(tam)+'px/1.04 '+S+';letter-spacing:-1px;color:'+cor+';margin:0 0 14px">'+esc(texto)+'</h2>'
+    def bloco_tr(conteudo,fundo,melt,unidade=""):
+        return '<tr><td'+(' data-entressala-email-unit="'+unidade+'"' if unidade else '')+' style="background:'+fundo+';background:linear-gradient(180deg,'+melt+');padding:34px 24px">'+conteudo+'</td></tr>'
+    def materia(r,raio,cor,fundo,melt):
+        return bloco_tr(foto(r,raio)+'<div style="padding:16px 6px 0"><h2 style="font:normal 36px/1.05 '+S+';letter-spacing:-1px;margin:0 0 10px"><a href="'+esc(link(r))+'" style="color:'+cor+';text-decoration:none">'+esc(title(r))+'</a></h2><p style="font:18px/1.55 '+A+';margin:0 0 10px">'+esc(r["deck"])+'</p><p style="font:15px/1.5 '+A+';margin:0 0 12px"><b>'+esc(" · ".join(x for x in (r.get("date"),r.get("time")) if x))+'</b><br>'+esc(" · ".join(x for x in (r.get("venue"),r.get("city")) if x))+'</p><a href="'+esc(link(r))+'" style="font:bold 16px '+A+';color:'+cor+'">Ler a matéria</a></div>',fundo,melt,idof(r))
+    out='<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>ENTRESSALA | '+esc(meta["title"])+'</title></head><body style="margin:0;background:#ffeed6;color:#4a2b35;font-family:'+A+'"><div style="display:none;max-height:0;overflow:hidden">'+esc(m.get("previa"))+'</div><table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr><td align="center"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:640px;background:#ffeed6">'
+    capa=rows[0]
+    out+='<tr><td data-entressala-email-unit="'+idof(capa)+'" style="background:#7a2f4a;background:linear-gradient(180deg,#5a2540 0,#7a2f4a 18%,#a63f57 52%,#e27d6b 80%,#ffb98f 94%,#ffeed6 100%);color:#fff6ea;padding:26px 24px 54px"><a href="'+site+'" style="font:52px/1 '+S+';letter-spacing:-3px;color:#fff3e4;text-decoration:none">Entressala<span style="color:#ffc79b">.</span></a><div style="font:15px/1.4 '+A+';margin:8px 0 22px">'+esc(m.get("data"))+'</div>'+foto(capa,"160px 160px 34px 34px","#ffe9d8")+'<h1 style="font:normal 50px/1 '+S+';letter-spacing:-2px;color:#fff6ea;margin:20px 0 14px">'+esc(title(capa))+'</h1><p style="font:19px/1.5 '+A+';margin:0 0 22px">'+esc(capa["deck"])+'</p>'+botao(site,"Abrir a revista","#fff6ea","#b43d56")+'</td></tr>'
+    if m.get("semana"):out+=bloco_tr(titulo("Sua semana","#4a2b35")+lista(m["semana"],"#c4566d","#fffaf0"),"#ffeebf","#ffeed6 0,#ffeebf 22%,#ffeebf 78%,#ffeed6 100%")
     cidade=[r for r in rows[1:] if r.get("verao") is not True];praia=[r for r in rows[1:] if r.get("verao") is True]
-    pal=[("#fff6e0","#1f2a22","#a52b1d","#5b4b2a"),("#073e2d","#fff6e0","#e8b84a","#cfd8c9")]
-    for i,r in enumerate(cidade):
-        out+=materia(r,*pal[i%2])
-    if m.get("ingressos"):
-        out+='<tr><td style="background:#131210;color:#fff6e0;padding:24px 20px 16px"><h2 style="font:bold 31px/1 '+S+';letter-spacing:-1px;margin:0 0 12px;color:#e8b84a">Compre antes que acabe</h2><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="color:#fff6e0">'+linhas(m["ingressos"],"#e8b84a","#4a463c")+'</table></td></tr>'
+    formas=("40px 110px 40px 110px","150px 40px 40px 40px","40px 40px 150px 40px")
+    for i,r in enumerate(cidade):out+=materia(r,formas[i%3],"#a93450","#fff7ec","#ffeed6 0,#fff7ec 25%,#fff7ec 75%,#ffeed6 100%")
+    if m.get("ingressos"):out+=bloco_tr(titulo("Compre antes que acabe","#5a2a63")+lista(m["ingressos"],"#8a4a86","#fbf5ff"),"#e9dcf2","#ffeed6 0,#e9dcf2 22%,#e9dcf2 78%,#ffeed6 100%")
     if summer(meta):
-        out+='<tr><td style="background:#073957;color:#fff8e9;padding:24px 20px 14px;border-top:8px solid #14b9b0"><a href="'+site+'#verao" style="font:italic bold 46px/1 '+S+';letter-spacing:-2px;color:#ffbb67;text-decoration:none">Caderno Verão</a><p style="font:17px/1.5 '+S+';margin:10px 0 4px">'+esc(bloco(meta,"veraoBloco").get("intro"))+'</p></td></tr>'
-        for r in praia:out+=materia(r,"#073957","#fff8e9","#ffbb67","#a9c8d6")
-        if m.get("praia"):out+='<tr><td style="background:#00645f;color:#fff8e9;padding:20px"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="color:#fff8e9">'+linhas(m["praia"],"#ffbb67","#3f8d88")+'</table><p style="margin:14px 0 4px"><a href="'+site+'#verao" style="display:inline-block;background:#ffbb67;color:#073957;font:bold 16px/1 '+A+';padding:15px 20px;text-decoration:none;border-radius:3px">Abrir o caderno Verão</a></p></td></tr>'
-    out+='<tr><td style="background:#05291f;color:#fff6e0;padding:22px 20px 28px;font:14px/1.6 '+A+'"><a href="'+site+'#agenda" style="color:#e8b84a;font-weight:bold">Ver a lista completa da edição</a><br>Horários, preços e lotação mudam. Confirme na fonte antes de sair.<br>Fotos de arquivo do Wikimedia Commons, recortadas, com autor e licença nas legendas.<br><a href="https://www.instagram.com/entressala_/" style="color:#fff6e0">Siga @entressala_</a></td></tr></table></td></tr></table></body></html>\n'
+        out+=bloco_tr('<a href="'+site+'#verao" style="font:62px/.95 '+S+';letter-spacing:-3px;color:#ef7b58;text-decoration:none">Caderno Verão</a><p style="font:18px/1.55 '+A+';color:#17424c;margin:14px 0 0">'+esc(bloco(meta,"veraoBloco").get("intro"))+'</p>',"#cdeaf0","#ffeed6 0,#cdeaf0 40%,#cdeaf0 100%")
+        for i,r in enumerate(praia):out+=materia(r,formas[(i+1)%3],"#127483","#cdeaf0" if i==0 else "#fff3dc","#cdeaf0 0,#fff3dc 100%" if i==0 else "#fff3dc 0,#fff3dc 100%")
+        if m.get("praia"):out+=bloco_tr(lista(m["praia"],"#17606f","#eef9f8")+'<p style="margin:18px 0 0;text-align:center">'+botao(site+"#verao","Abrir o caderno Verão","#17606f","#fff6ea")+'</p>',"#a9dcdf","#fff3dc 0,#a9dcdf 24%,#a9dcdf 76%,#ffeed6 100%")
+    out+='<tr><td style="background:#7a2f4a;background:linear-gradient(180deg,#ffeed6 0,#f3a083 14%,#a63f57 42%,#5a2540 100%);color:#fff3e4;padding:86px 28px 34px;font:15px/1.6 '+A+'"><a href="'+site+'#agenda" style="color:#ffd9ac;font-weight:bold">Ver a lista completa da edição</a><br>Horários, preços e lotação mudam. Confirme na fonte antes de sair.<br>Fotos de divulgação dos eventos e de arquivo do Wikimedia Commons, com crédito nas legendas.<br><a href="https://www.instagram.com/entressala_/" style="color:#fff3e4">Siga @entressala_</a></td></tr></table></td></tr></table></body></html>\n'
     return out
 
 def render_files(meta,packet,visual):

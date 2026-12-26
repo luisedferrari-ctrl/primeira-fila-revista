@@ -37,7 +37,7 @@ class TemplateTests(unittest.TestCase):
         self.assertIn("COR10_TEMPLATE_BYTES",self.check())
     def test_email_modification_rejected(self):
         self.write();p=self.root/"email-preview.html"
-        p.write_text(p.read_text().replace("Abrir a revista completa","Outro texto"))
+        p.write_text(p.read_text().replace("Abrir a revista","Outro texto"))
         self.assertIn("COR10_TEMPLATE_BYTES",self.check())
     def test_article_modification_rejected(self):
         self.write();p=self.root/"materias/a/index.html"
