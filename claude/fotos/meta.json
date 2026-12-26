@@ -558,5 +558,61 @@
   "descricao": "Lago Guaíba - Porto Alegre, RS",
   "restricoes": "",
   "sha256": "395ae0b21df469eb07d9d1a6601593facf01d6419ab4d053a03c45a06da4c5bf"
+ },
+ "primavera-a": {
+  "arquivo": "Estádio Ítalo Mário Limongi.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_%C3%8Dtalo_M%C3%A1rio_Limongi.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Est%C3%A1dio_%C3%8Dtalo_M%C3%A1rio_Limongi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "largura": 1600,
+  "altura": 1200,
+  "autor": "Renato Patinhas",
+  "licenca": "CC BY 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+  "data": "2010-02-01 14:55:46",
+  "descricao": "O Estádio Ítalo Mário Limongi, conhecido por Gigante da Vila Industrial, é um estádio de futebol que pertence ao Esporte Clube Primavera. Localizado na cidade de Indaiatuba, no estado de São Paulo e tem capacidade para 10.220 pessoas.",
+  "restricoes": "",
+  "sha256": "22eb2a8bb5d912845bd4b99d7ab36a9564e8f2f721b38d1b243f1ebd3745145d"
+ },
+ "primavera-b": {
+  "arquivo": "Atibaia x Noroeste em Indaiatuba 2018.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Atibaia_x_Noroeste_em_Indaiatuba_2018.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Atibaia_x_Noroeste_em_Indaiatuba_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "largura": 3264,
+  "altura": 1836,
+  "autor": "Richard Melo da Silva",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "data": "2018-04-07 15:01:54",
+  "descricao": "Partida entre Atibaia e Noroeste, válida pelas quartas-de-final do Campeonato Paulista de Futebol Série A3 de 2018, em Indaiatuba-SP.",
+  "restricoes": "",
+  "sha256": "bfbe7c8bd18823978e65c690a741d904b5fe7b7919c723fe5d646f5d7a7f855e"
+ },
+ "lago-ind": {
+  "arquivo": "Lago do Parque Ecológico - Indaiatuba - panoramio.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lago_do_Parque_Ecol%C3%B3gico_-_Indaiatuba_-_panoramio.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Lago_do_Parque_Ecol%C3%B3gico_-_Indaiatuba_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "largura": 4000,
+  "altura": 3000,
+  "autor": "Danilo Bertelli",
+  "licenca": "CC BY 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+  "data": "Taken on 31 January 2012",
+  "descricao": "Lago do Parque Ecológico - Indaiatuba",
+  "restricoes": "",
+  "sha256": "9e7553f74e01e60c33278618e403fa74d2f5c40ef5d81d5fd5d32307d8be0bf8"
+ },
+ "ind-noite": {
+  "arquivo": "Vista noturna de Indaiatuba SP.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vista_noturna_de_Indaiatuba_SP.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Vista_noturna_de_Indaiatuba_SP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "largura": 1024,
+  "altura": 685,
+  "autor": "Fabio Mincarelli Monfrin",
+  "licenca": "CC BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "data": "2010-04-14 21:19",
+  "descricao": "Partial nocturn view of Indaiatuba, São Paulo, Brazil.",
+  "restricoes": "",
+  "sha256": "a10ddb061622fdb84d04975a12768266633917a60768cf3d77ef6c49f61ee77a"
  }
 }
