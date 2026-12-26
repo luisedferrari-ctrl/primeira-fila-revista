@@ -77,3 +77,16 @@ Nenhum serviço pago novo, impulsionamento ou crédito extra. A pesquisa com cha
 ## 9. Pendências conhecidas em 26/12/2026
 - O publicador no Google Apps Script ainda exige o nome ChatGPT na revisão. A correção está em `instagram/ENTRESSALA_Publicador_V3.gs` desta branch e precisa ser instalada no projeto Google antes da produção.
 - Revista de 24/12 sem envio confirmado. Instagram de 24 e 25/12 sem publicação. Não recuperar com data retroativa.
+
+## Anexo A. Direção de arte de verão (26/12/2026)
+
+O modelo `controle/cor05/revista_template.py` lê `controle/cor05/arte/` (estilo, script e fontes livres) e aceita seções novas no arquivo de dados. O exemplo completo é `claude/edicao/montar.py`, na branch `claude-edicao-2026-12-26`. Copie, troque a apuração e rode. Nunca reaproveite fatos sem reler a fonte.
+
+- `linha`, `semana`, `disputa`, `regiao`, `palco`, `musica` (com `jazz`), `museus`, `veraoBloco`, `email`. Seção sem pauta não aparece.
+- `radar` com `cartaz: true` vira cartaz só de letra e forma. Nunca foto de artista nem imitação de capa ou logotipo.
+- `agenda` alimenta a lista com filtro. Cada item precisa de `iso`, `onde` e `period`.
+- Fotos. Peça os arquivos exatos do Commons em `claude/fotos/pedido.json` na branch da edição. O workflow `claude-fotos.yml` baixa e grava autor e licença em `meta.json`. Olhe cada imagem e confira a descrição, porque nomes iguais podem ser de outra cidade.
+- Ordem de geração. `montar.py`, depois `revista_template.py --render`, depois `editorial_origin.py --require-home-links`, depois `editorial_gate.py --preview`. Não corte a saída com `head`, porque isso interrompe as etapas seguintes.
+- Piso de curadoria. Capa mais 3 matérias paulistas, 4 destaques, uma história de Indaiatuba e uma de Campinas, lista com pelo menos 60 programas e caderno Verão até 20/03/2027.
+- E-mail pelo conector do Gmail. Imagens externas são removidas, então vão como anexos internos (`cid:attN`).
+- Enquanto Duda não aprovar em conversa, nenhuma edição sai desta área.
