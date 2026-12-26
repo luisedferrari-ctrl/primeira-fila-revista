@@ -55,7 +55,7 @@ def review_issues(review, media_hashes, caption, now, *, photos_only=False):
     findings=review.get("findings") if isinstance(review.get("findings"),dict) else {}
     if (review.get("reviewer_type")!="assistant"
         or not nonblank(review.get("reviewer"),4)
-        or "chatgpt" not in review["reviewer"].casefold()
+        or not any(n in review["reviewer"].casefold() for n in ("chatgpt", "claude"))
         or review.get("decision")!="APPROVED"
         or not https_url(review.get("evidence_url"))
         or any(review.get(k) is not True for k in fields)

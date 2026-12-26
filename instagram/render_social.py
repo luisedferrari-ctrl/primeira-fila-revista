@@ -201,6 +201,10 @@ def register_visual_hash(img, slide, post, number, history):
 
 
 def get_font(kind, size):
+    # Fontes da direcao de arte macia, com licenca SIL OFL 1.1 em instagram/fontes.
+    propria = {'macia': 'macia.ttf', 'redonda': 'redonda.ttf', 'redonda_forte': 'redonda-forte.ttf'}
+    if kind in propria:
+        return ImageFont.truetype(str(pathlib.Path(__file__).resolve().parent / 'fontes' / propria[kind]), size=size)
     fonts = {
         'serif': [
             '/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf',
@@ -615,7 +619,9 @@ def create_credits(post):
     for idx, slide in enumerate(post['slides'], start=1):
         if public_credits(post) and slide.get("asset_type","photo") in PHOTO_TYPES:
             credit = slide.get("photographer") or "autoria não informada"
-            out.append(f"{idx}. **{slide['title']}** — Foto: {credit}. Fonte: {image_credit_source(slide)}. Original: {image_source_url(slide)}. {slide.get('context', '')}")
+            out.append(f"{idx}. **{slide['title']}** — Foto: {credit}. Fonte: {image_credit_source(slide)}. Original: {image_source_url(slide)}. {slide.get('context', '')}"
+                       + (f" Licença: {slide['license']} ({slide.get('license_url', '')}). Adaptação: corte, moldura e texto." if slide.get('license') else "")
+                       + (f" Esta arte é distribuída sob {slide['license']}." if str(slide.get('license', '')).startswith('CC BY-SA') else ""))
             continue
         if slide.get('asset_type') == 'press_photo':
             rights = slide['press_rights']

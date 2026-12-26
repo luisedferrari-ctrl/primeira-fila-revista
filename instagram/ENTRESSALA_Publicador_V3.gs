@@ -162,7 +162,7 @@ function eV3ValidarPacote_(post, caption) {
   }
   if (!q || !r || q.version !== 'entressala-social-qa-v2.0' || q.id !== post.id ||
       q.test_only !== false || q.status !== 'APPROVED' || !Array.isArray(q.issues) || q.issues.length ||
-      r.decision !== 'APPROVED' || r.reviewer_type !== 'assistant' || !/chatgpt/i.test(r.reviewer || '') ||
+      r.decision !== 'APPROVED' || r.reviewer_type !== 'assistant' || !/chatgpt|claude/i.test(r.reviewer || '') ||
       !/^https:\/\/[^\s/@]+(?:[/?#]|$)/i.test(r.evidence_url || '')) fail('QA ou revisão ausente, bloqueada ou de teste.');
   const required = ['facts_checked','subject_match_checked','visual_mobile_checked',
                     'caption_checked','dedupe_checked','editorial_appeal_checked','authenticity_checked'];

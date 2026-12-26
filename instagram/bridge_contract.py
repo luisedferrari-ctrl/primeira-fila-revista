@@ -80,7 +80,8 @@ def timestamp(s, day, slot, *, final=False):
 def common(r, day, slot):
     require(isinstance(r,dict),"receipt object required")
     require(r.get("version")==VERSION and r.get("date")==day and r.get("slot")==slot and slot in SLOTS,"date/slot/version mismatch")
-    require(r.get("origin")=="AGENDADA" and timestamp(r.get("at"),day,slot,final=r.get("status")!="STARTED"),"scheduled origin/timestamp absent")
+    # SOB_DEMANDA registra com honestidade a rodada pedida por Duda em conversa. Mesma janela e mesmas provas.
+    require(r.get("origin") in ("AGENDADA","SOB_DEMANDA") and timestamp(r.get("at"),day,slot,final=r.get("status")!="STARTED"),"scheduled origin/timestamp absent")
     require(isinstance(r.get("attempt_id"),str) and re.fullmatch(r"[A-Za-z0-9_-]{8,100}",r["attempt_id"]), "attempt ID invalid")
 
 def validate_start(r, day, slot):

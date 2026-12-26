@@ -1,0 +1,32 @@
+{
+  "tarefa": "INSTAGRAM",
+  "hora": "2026-12-26T08:59:11-03:00",
+  "modo": "ENSAIO",
+  "pauta": "ENTRESSALA-IG-20261226-PARQUE-DA-GUARITA",
+  "etapas": {
+    "preparo": "add_repo não existe na sessão. O repositório já veio clonado e o push funcionou.",
+    "inicio": "ok, janela 09",
+    "apuracao": "ok com ressalva. Lidas a página do Passaporte Torres em inglês e a nota da prefeitura de 12/01/2026. A versão em português do guia e outras duas páginas da prefeitura não abriram.",
+    "foto": "ok com ressalva. As cinco páginas do Commons tentadas não abriram. Autor e licença conferidos no meta.json que o workflow claude-fotos gravou a partir da API do Commons, na branch claude-edicao-2026-12-26, somente leitura.",
+    "triagem": "success, run 51944233299",
+    "fechar": "success, run 51944317483",
+    "revisao": "APPROVED, run 51944404622"
+  },
+  "resultado": "PARCIAL",
+  "motivo_do_resultado": "A arte foi aprovada, mas a conferência de autor e licença na página do arquivo, como pede a seção 3 do manual, não pôde ser feita.",
+  "provas": {
+    "commit_pauta": "a5f42fee4a34fcbdbe524ea5f02af056ccdf6b9a",
+    "commit_revisao": "a4c27546321dd6f2efa994a792d088598d4572ee",
+    "arte": "instagram/assets/ENTRESSALA-IG-20261226-PARQUE-DA-GUARITA/01.jpg",
+    "foto": "https://commons.wikimedia.org/wiki/File:Parque_da_Guarita_-_Torres_-_RS.jpg",
+    "autor_e_licenca": "Alfredo hilario, CC BY-SA 4.0"
+  },
+  "publicado": false,
+  "chamadas_web": 20,
+  "pendencias": [
+    "O WebFetch não abre páginas do Commons nesta sessão. Fotos fora do acervo já baixado dependem do workflow claude-fotos, que não existe na branch claude-ensaio.",
+    "WebFetch direto não está disponível. A leitura só foi possível por subagente, e endereços que não vieram da busca pediram aprovação, com cerca de cinco minutos de espera.",
+    "Horário e condições de entrada do Parque da Guarita não foram encontrados na fonte lida. A legenda manda confirmar.",
+    "Planeta Atlântida ficou de fora por falta de foto livre."
+  ]
+}
