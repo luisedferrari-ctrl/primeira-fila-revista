@@ -1,0 +1,155 @@
+{
+  "version": "entressala-cor09-v2",
+  "template_version": "entressala-editorial-template-v1",
+  "id": "EC-2026-12-26",
+  "highlights": [
+    {
+      "id": "parque-indaiatuba",
+      "kind": "photo",
+      "subject": "De ônibus grátis ao Parque Ecológico",
+      "subject_specific": true,
+      "depicts": "Lago do Parque Ecológico de Indaiatuba com gramado e prédios ao fundo",
+      "context": "Lago do Parque Ecológico. Arquivo de 2012.",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Lago_do_Parque_Ecol%C3%B3gico_-_Indaiatuba_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_key": "commons:Lago do Parque Ecológico - Indaiatuba - panoramio.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Lago_do_Parque_Ecol%C3%B3gico_-_Indaiatuba_-_panoramio.jpg",
+      "source_file": "assets/parque-indaiatuba.jpg",
+      "final_file": "assets/parque-indaiatuba.jpg",
+      "source_sha256": "5de7482bbe5c92916651c2d192b700bb984491415132f862223ba4b29ba0a37a",
+      "final_sha256": "5de7482bbe5c92916651c2d192b700bb984491415132f862223ba4b29ba0a37a",
+      "sources": [
+        "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/344811-indaiatuba-amplia-a-tarifa-zero-e-renova-a-frota-de-onibus.html"
+      ],
+      "checked_at": "2026-12-26",
+      "class": "event",
+      "service": "Domingos e feriados · Consulte a linha · Parque Ecológico · Tarifa Zero desde abril de 2026. A ciclovia e a pista de caminhada do parque ganharam 2,3 km revitalizados neste ano.",
+      "credit": "Danilo Bertelli, CC BY 3.0",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": [
+        0,
+        0.1,
+        1,
+        0.92
+      ],
+      "original_sha256": "9e7553f74e01e60c33278618e403fa74d2f5c40ef5d81d5fd5d32307d8be0bf8",
+      "venue_photo": true,
+      "venue_is_subject": true,
+      "archive": true,
+      "archive_reason": "Fotografia de lugar em licença livre, com data de arquivo na legenda. Não representa o evento futuro."
+    },
+    {
+      "id": "sao-silvestre",
+      "kind": "photo",
+      "subject": "São Silvestre, da calçada",
+      "subject_specific": true,
+      "depicts": "Avenida Paulista aberta para pedestres e ciclistas num dia de sol",
+      "context": "Paulista aberta para pedestres. Arquivo de 2016.",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Avenida_Paulista%2C_S%C3%A3o_Paulo_2016_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_key": "commons:Avenida Paulista, São Paulo 2016 06.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Avenida_Paulista,_S%C3%A3o_Paulo_2016_06.jpg",
+      "source_file": "assets/sao-silvestre.jpg",
+      "final_file": "assets/sao-silvestre.jpg",
+      "source_sha256": "f2a466462574aed74b7eaec93f1a4af1be6fa3f9a8d66073430180c0a6254b11",
+      "final_sha256": "f2a466462574aed74b7eaec93f1a4af1be6fa3f9a8d66073430180c0a6254b11",
+      "sources": [
+        "https://www.acidadedesaopaulo.com.br/eventos/sao-silvestre-2026-percurso-horarios-bloqueios-ruas/"
+      ],
+      "checked_at": "2026-12-26",
+      "class": "event",
+      "service": "31/12/2026 · A partir das 7h25 · Avenida Paulista · 15 km. Grátis para assistir. Kits até 30/12 na Bienal, no Ibirapuera. A prova termina às 12h50.",
+      "credit": "Mike Peel, CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "crop": [
+        0,
+        0.08,
+        1,
+        1
+      ],
+      "original_sha256": "776be4f11a2708bb0d14ae9f23f1a4a7d663683c25a4ab49f7975a205ae6f377",
+      "venue_photo": true,
+      "venue_is_subject": true,
+      "archive": true,
+      "archive_reason": "Fotografia de lugar em licença livre, com data de arquivo na legenda. Não representa o evento futuro."
+    },
+    {
+      "id": "pinacoteca",
+      "kind": "photo",
+      "subject": "Última chamada para Ismael Nery",
+      "subject_specific": true,
+      "depicts": "Fachada de tijolos da Pinacoteca de São Paulo com lago e chafariz",
+      "context": "Pina Luz vista do Jardim da Luz. Arquivo de 2016.",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Pinacoteca_de_S%C3%A3o_Paulo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_key": "commons:Pinacoteca de São Paulo, Brazil.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Pinacoteca_de_S%C3%A3o_Paulo,_Brazil.jpg",
+      "source_file": "assets/pinacoteca.jpg",
+      "final_file": "assets/pinacoteca.jpg",
+      "source_sha256": "11e5b09e03b9d4ec2a50596ebda7f0d427010f7ecf44a3005d9de3b355fa4232",
+      "final_sha256": "11e5b09e03b9d4ec2a50596ebda7f0d427010f7ecf44a3005d9de3b355fa4232",
+      "sources": [
+        "https://pinacoteca.org.br/?pagid=exposicoes"
+      ],
+      "checked_at": "2026-12-26",
+      "class": "event",
+      "service": "Até 31/01/2027 · Qua a seg, 10h às 18h · Pina Luz, Praça da Luz, 2 · Entrada até 17h. Fecha às terças. Preço e funcionamento na virada devem ser conferidos no site.",
+      "credit": "Wilfredo Rodríguez, CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "original_sha256": "1742a4e25d56bd0c0a0062cdf522772868cbeafe0ab224ec07dd5ea615c892b5",
+      "venue_photo": true,
+      "venue_is_subject": true,
+      "archive": true,
+      "archive_reason": "Fotografia de lugar em licença livre, com data de arquivo na legenda. Não representa o evento futuro."
+    },
+    {
+      "id": "museu-do-ipiranga",
+      "kind": "photo",
+      "subject": "Domingo grátis no Ipiranga",
+      "subject_specific": true,
+      "depicts": "Fachada do Museu do Ipiranga entre ciprestes e flores",
+      "context": "Museu do Ipiranga. Arquivo de 2015.",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Museu_do_Ipiranga_-_Fachada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_key": "commons:Museu do Ipiranga - Fachada.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Museu_do_Ipiranga_-_Fachada.jpg",
+      "source_file": "assets/museu-do-ipiranga.jpg",
+      "final_file": "assets/museu-do-ipiranga.jpg",
+      "source_sha256": "4cc94e6bfb0db031e85f0a8365580592eac7c9a53c0c3c6cd818f90d9bf94f4f",
+      "final_sha256": "4cc94e6bfb0db031e85f0a8365580592eac7c9a53c0c3c6cd818f90d9bf94f4f",
+      "sources": [
+        "https://museudoipiranga.org.br/en/visit/"
+      ],
+      "checked_at": "2026-12-26",
+      "class": "event",
+      "service": "3, 6, 10, 13, 17, 20, 24, 25, 27 e 31/01/2027 · A partir das 10h · Museu do Ipiranga, Rua dos Patriotas, 100 · Fecha em 31/12, 1º/1, nas segundas 4, 11 e 18/1 e na terça 26/1. Nos dias grátis a bilheteria abre às 10h.",
+      "credit": "José Marcos Oliva, CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "original_sha256": "9ac2c321f1d6e95da0dcc06d0573ba5abe34ad43016ad1b44233cb7d09380a0d",
+      "venue_photo": true,
+      "venue_is_subject": true,
+      "archive": true,
+      "archive_reason": "Fotografia de lugar em licença livre, com data de arquivo na legenda. Não representa o evento futuro."
+    }
+  ],
+  "email_units": {
+    "paulista": true,
+    "primavera": true,
+    "estadio": true,
+    "campanha": true,
+    "torres": true
+  },
+  "template_variant": "entressala-editorial-template-v1.1-verao"
+}

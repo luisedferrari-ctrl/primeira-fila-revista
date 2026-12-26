@@ -1,0 +1,3270 @@
+{
+  "brand": "ENTRESSALA",
+  "id": "EC-2026-12-26",
+  "editionId": "EC-2026-12-26",
+  "date": "2026-12-26",
+  "title": "Da virada ao fim de janeiro",
+  "status": "AGUARDANDO_APROVACAO",
+  "checkedAt": "2026-12-26",
+  "praca": "São Paulo, Campinas, Indaiatuba e litoral gaúcho",
+  "lugares": [
+    "Indaiatuba",
+    "Campinas",
+    "Região de Campinas",
+    "São Paulo",
+    "Litoral gaúcho",
+    "Porto Alegre"
+  ],
+  "features": [
+    {
+      "id": "paulista",
+      "title": "Réveillon na Paulista",
+      "category": "Capa",
+      "headline": "Um dia inteiro na Paulista",
+      "deck": "No dia 31 a avenida acorda com a São Silvestre e só descansa depois de Baby do Brasil, já em 2027. Tudo de graça e quase sem intervalo.",
+      "date": "31/12/2026",
+      "time": "Das 7h25 à madrugada",
+      "city": "São Paulo",
+      "venue": "Avenida Paulista, palco na altura do nº 2.355",
+      "service": "Grátis. A avenida fecha para carros das 20h do dia 30 às 6h do dia 1º.",
+      "source": "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos",
+      "sourceLabel": "Prefeitura de São Paulo",
+      "references": [
+        "https://www.melhoresdestinos.com.br/reveillon-paulista-2027.html",
+        "https://billboard.com.br/reveillon-na-paulista-2027-atracoes/",
+        "https://www.acidadedesaopaulo.com.br/eventos/sao-silvestre-2026-percurso-horarios-bloqueios-ruas/"
+      ],
+      "body": [
+        "Poucas festas cabem num só endereço como esta. Às 7h25 do dia 31, os cadeirantes abrem a São Silvestre. À 1h40 do dia 1º, Baby do Brasil sobe ao palco para encerrar a noite. Entre uma coisa e outra passam mais de dezoito horas, e quem for esperto escolhe o seu pedaço.",
+        "A manhã é da corrida, com Dubdogz tocando desde as 7h. À tarde o palco vai do louvor ao sertanejo e ao calypso. Flavio Vitor entra às 13h, Frei Gilson às 14h30, Padre Marcelo Rossi às 15h45, Lauana Prado às 17h20 e Joelma às 18h40.",
+        "A noite tem três blocos bem diferentes. Jão canta às 20h, Alcione às 22h, e às 23h20 Péricles divide o palco com Márcio Art, Salgadinho e Netinho de Paula. À meia-noite são 16 minutos de fogos silenciosos.",
+        "Para uma programação mais calma, a nossa sugestão é ver a corrida cedo e voltar para casa antes do almoço. Para a virada, chegue a tempo de Alcione e já fique. O palco está perto da Consolação, o que ajuda quem vem de metrô, mas o horário especial das linhas não apareceu nas páginas que consultamos. No dia 1º, os ônibus municipais circulam de graça."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/paulista.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Avenida_Paulista%2C_Consola%C3%A7%C3%A3o%2C_S%C3%A3o_Paulo%2C_Brasil_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Avenida Paulista, Consolação, São Paulo, Brasil - panoramio.jpg",
+        "sourceSha256": "55ca1c1975056d4407552d4f6eb5348f68efba4e3ec44df023280f2fbe85d74d",
+        "finalSha256": "55ca1c1975056d4407552d4f6eb5348f68efba4e3ec44df023280f2fbe85d74d",
+        "credit": "Ricardo Migliani, CC BY 3.0",
+        "license": "CC BY 3.0"
+      },
+      "relativeUrl": "./materias/paulista/"
+    },
+    {
+      "id": "primavera",
+      "title": "Primavera x Palmeiras",
+      "category": "Futebol em Indaiatuba",
+      "headline": "Cem anos e o campeão em casa",
+      "deck": "O Primavera chega ao centenário na primeira divisão paulista e recebe o Palmeiras, atual campeão, num sábado à noite em Indaiatuba.",
+      "date": "16/01/2027",
+      "time": "20h30",
+      "city": "Indaiatuba",
+      "venue": "Estádio Ítalo Mário Limongi",
+      "service": "A estreia em casa é antes, dia 10, às 17h, contra o Botafogo de Ribeirão Preto. A venda de ingressos ainda não aparecia nas páginas consultadas.",
+      "source": "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/",
+      "sourceLabel": "Futebol Interior",
+      "references": [
+        "https://www.band.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-veja-tabela-datas-e-horarios-dos-jogos",
+        "https://en.wikipedia.org/wiki/Esporte_Clube_Primavera",
+        "https://botafogofutebolsa.com.br/fpf-desmembra-tabela-da-primeira-fase-do-campeonato-paulista"
+      ],
+      "body": [
+        "O Esporte Clube Primavera foi fundado em 27 de janeiro de 1927. Faz cem anos, portanto, no mesmo mês em que o Palmeiras vem jogar em Indaiatuba pelo Paulistão. É o tipo de coincidência que uma cidade guarda.",
+        "A temporada em casa começa no domingo, 10 de janeiro, às 17h, com o Botafogo de Ribeirão Preto. Seis dias depois vem o jogo grande. Ainda pela primeira fase, o time recebe o Capivariano no dia 30, às 18h30, e fecha a tabela contra o Guarani em 14 de fevereiro, às 20h30, num encontro de vizinhos.",
+        "O campeonato é curto e não perdoa. São oito rodadas em tabela única. Oito clubes avançam e dois caem. Em 2027 o Primavera também joga pela primeira vez a Série D do Brasileiro, e a Copa do Brasil começa fora de casa, contra o Marcílio Dias, no dia 5 de janeiro, em Itajaí.",
+        "O estádio é pequeno para a ocasião. Os sites de estatística indicam 7.820 lugares. Quem quiser ver o Palmeiras de perto deve acompanhar os canais do clube, porque até o fechamento desta edição a venda não tinha sido anunciada nas páginas que lemos."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/primavera.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Atibaia_x_Noroeste_em_Indaiatuba_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Atibaia x Noroeste em Indaiatuba 2018.jpg",
+        "sourceSha256": "e7576d0cba0a04f1ab4e5f7cef8adc0e80238e5483a3a5fc7025260bc5899151",
+        "finalSha256": "e7576d0cba0a04f1ab4e5f7cef8adc0e80238e5483a3a5fc7025260bc5899151",
+        "credit": "Richard Melo da Silva, CC BY-SA 4.0",
+        "license": "CC BY-SA 4.0"
+      },
+      "relativeUrl": "./materias/primavera/"
+    },
+    {
+      "id": "campanha",
+      "title": "Campanha de Popularização das Artes da Cena",
+      "category": "Teatro em Campinas",
+      "headline": "Trinta e nove peças até o fim de janeiro",
+      "deck": "Teatro adulto, infantil, dança e circo em dois palcos da cidade, com sessões anunciadas a partir de R$ 11,50.",
+      "date": "8 a 31/01/2027",
+      "time": "Horário por sessão",
+      "city": "Campinas",
+      "venue": "Teatro Castro Mendes e Centro de Convivência",
+      "service": "Sessões do Castro Mendes anunciadas entre R$ 11,50 e R$ 23, na Sympla. As do Centro de Convivência saem pela Astro Ingressos.",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "sourceLabel": "Programação",
+      "references": [
+        "https://diariocampineiro.com.br/campanha-de-popularizacao-das-artes-da-cena-2027-comeca-em-8-de-janeiro/",
+        "https://campinas.sp.gov.br/noticias/campanha-de-popularizacao-das-artes-da-cena-tera-39-espetaculos-em-campinas-no-mes-de-janeiro-de-2027-156448",
+        "https://campinas.sp.gov.br/eventos"
+      ],
+      "body": [
+        "Quem fica em Campinas em janeiro não fica sem teatro. A Campanha de Popularização põe 39 espetáculos em cartaz entre os dias 8 e 31, sendo 21 adultos, 14 infantis, três de dança e um de circo.",
+        "A abertura é com O Andante, no dia 8. No dia 10 vem Sonho de uma Noite de Verão em versão de comédia nordestina. Lugar Nenhum ocupa a noite do dia 14, às 20h, e Nany People traz Segunda Chance no dia 16, também às 20h. O Auto da Compadecida fica para o dia 17, Tropicália para o dia 22 e Grease para o dia 24.",
+        "Para ir com crianças há sessões às 14h, como Pinóquio no dia 9, Eu Acho que Vi o Lobo no dia 10 e Os 3 Porquinhos no dia 23. Quem já passou dessa fase aproveita mais o circo de Travessia, no dia 15, a dança de NTU, no dia 16, ou o próprio Auto da Compadecida.",
+        "O Castro Mendes fica na Rua Conselheiro Gomide, 62, na Vila Industrial. O Centro de Convivência fica no Cambuí. Confira na bilheteria o palco e o horário de cada sessão, porque nem todos apareciam na divulgação que consultamos."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/campanha.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Teatro_Castro_Mendes_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Teatro Castro Mendes (1).jpg",
+        "sourceSha256": "92b552e554086206bb8fdb74223e2741ba1f892eb8b994c012d0e01ce63d9f3b",
+        "finalSha256": "92b552e554086206bb8fdb74223e2741ba1f892eb8b994c012d0e01ce63d9f3b",
+        "credit": "Raphael Henrique Figueira, CC BY-SA 4.0",
+        "license": "CC BY-SA 4.0"
+      },
+      "relativeUrl": "./materias/campanha/"
+    },
+    {
+      "id": "estadio",
+      "title": "Janeiro no Nubank Parque",
+      "category": "Shows em São Paulo",
+      "headline": "Cinco noites, um estádio",
+      "deck": "Lauryn Hill e Wyclef Jean, Rush em dose dupla, Ney Matogrosso e Pitbull. O mês dos grandes shows cabe inteiro num endereço.",
+      "date": "16, 24, 26, 30 e 31/01/2027",
+      "time": "Horário por show",
+      "city": "São Paulo",
+      "venue": "Nubank Parque",
+      "service": "O Rush do dia 24 está esgotado e o do dia 26 seguia à venda na Eventim. Fugees na Ticketmaster e Ney na Eventim.",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "sourceLabel": "Agenda de janeiro",
+      "ticketUrl": "https://www.livenation.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-fugees-the-score-sao-paulo-tickets-edp1715900",
+      "references": [
+        "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+        "https://billboard.com.br/agenda-shows-internacionais-brasil-2027/"
+      ],
+      "body": [
+        "Comece pelo dia 16. Lauryn Hill e Wyclef Jean celebram os 30 anos de The Score, o disco que fez dos Fugees um nome mundial. Os portões abrem às 15h e o show está marcado para as 21h. Quem tem de 5 a 15 anos entra com responsável.",
+        "O Rush ocupa duas noites. A primeira, no dia 24, já esgotou. A segunda, no dia 26, ainda aparecia com ingressos na Eventim quando fechamos esta edição.",
+        "Ney Matogrosso sobe ao palco no sábado, dia 30, às 19h, com 85 Anos de Ousadia. O título dispensa explicação. No domingo, dia 31, Pitbull encerra o mês no mesmo gramado.",
+        "Se nenhuma dessas datas servir, o estádio segue cheio. Jack Johnson divide a noite com Ben Harper em 20 de fevereiro, Jão volta em 27 de março, Santana toca em 31 de agosto e Alanis Morissette tem uma segunda data em 19 de novembro."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/estadio.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nubank_Parque_-_Fachada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Nubank Parque - Fachada.jpg",
+        "sourceSha256": "6dd5d6c7e43cf83ba447c850bbea35be6d0d82123692a112413d2ec794819f7e",
+        "finalSha256": "6dd5d6c7e43cf83ba447c850bbea35be6d0d82123692a112413d2ec794819f7e",
+        "credit": "Leonef, CC BY-SA 4.0",
+        "license": "CC BY-SA 4.0"
+      },
+      "relativeUrl": "./materias/estadio/"
+    },
+    {
+      "id": "masp",
+      "title": "Últimas semanas no MASP",
+      "category": "Exposições em São Paulo",
+      "headline": "Três mostras se despedem",
+      "deck": "Histórias latino-americanas, Pablo Delano e Edgar Calel deixam as paredes do MASP em 31 de janeiro. Às terças, a entrada é livre o dia todo.",
+      "date": "Até 31/01/2027",
+      "time": "Ter 10h às 20h, qua a dom 10h às 18h, sex até 21h",
+      "city": "São Paulo",
+      "venue": "MASP, Avenida Paulista, 1.578",
+      "service": "R$ 85 e R$ 42. Grátis às terças e às sextas a partir das 18h, com reserva on-line. Fecha às segundas, em 31/12 e em 1º/1.",
+      "source": "https://www.masp.org.br/visite",
+      "sourceLabel": "Visite o MASP",
+      "references": [
+        "https://masp.org.br/exposicoes",
+        "https://fatopaulista.com.br/masp-programacao-exposicoes-2027-van-gogh/"
+      ],
+      "body": [
+        "Há uma pressa boa no MASP este mês. A coletiva Histórias latino-americanas sai de cartaz em 31 de janeiro. No mesmo dia terminam as individuais de Pablo Delano e Edgar Calel.",
+        "Quem não conseguir ir a tempo ainda encontra Jesús Soto, Rosa Elena Curruchich e Herreros & Manaure até 4 de abril. Dá para voltar em março com outro percurso.",
+        "A terça-feira é o melhor dia para o bolso. A entrada é gratuita das 10h às 20h, mas pede reserva no site. Às sextas o museu fica aberto até 21h e não cobra a partir das 18h. No dia 31 e no dia 1º, não abre.",
+        "Vale já marcar no calendário o segundo semestre. A programação de 2027 anuncia Van Gogh delirante, de 2 de julho a 3 de outubro."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/masp.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Vista aérea de la Avenida Paulista de São Paulo 05.jpg",
+        "sourceSha256": "10477434d1db62c786857d703a8b1085ad9a6028c1e25ecff824a3afbccc102e",
+        "finalSha256": "10477434d1db62c786857d703a8b1085ad9a6028c1e25ecff824a3afbccc102e",
+        "credit": "ProtoplasmaKid, CC BY-SA 4.0",
+        "license": "CC BY-SA 4.0"
+      },
+      "relativeUrl": "./materias/masp/"
+    },
+    {
+      "id": "torres",
+      "verao": true,
+      "title": "Os Paralamas do Sucesso em Torres",
+      "category": "Torres",
+      "headline": "Paralamas de frente para o mar",
+      "deck": "Um dos grandes repertórios do rock brasileiro abre 2027 na Praia Grande, de graça e com fogos sem estampido.",
+      "date": "31/12/2026",
+      "time": "Horário do show a confirmar",
+      "city": "Torres",
+      "venue": "Praia Grande",
+      "service": "Grátis. A prefeitura ainda não tinha fixado a hora do show.",
+      "source": "https://www.osparalamas.com.br/evento/torres-rs/",
+      "sourceLabel": "Agenda da banda",
+      "references": [
+        "https://litoralmania.com.br/reveillon-2027-litoral-gaucho-programacao",
+        "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html",
+        "https://dapraianews.com.br/noticia/10112/verao-2027--sesc-anuncia-programacao-de-esporte--lazer-e-cultura-nas-praias-gauchas"
+      ],
+      "body": [
+        "Torres escolheu bem. Os Paralamas do Sucesso têm refrão para três gerações, e a Praia Grande tem espaço para todas elas. O show é gratuito e a queima de fogos será sem estampido, o que os cães e os bebês agradecem.",
+        "Falta uma informação. O horário da apresentação não estava fechado nas páginas da cidade e da banda. Antes de sair, veja a grade da noite nos canais da prefeitura.",
+        "Quem ficar na praia encontra programa logo depois. A Estação Verão Sesc monta sua estrutura na Praia Grande de 2 de janeiro a 9 de fevereiro, com esporte, recreação e shows gratuitos. O circuito termina em março, na própria Torres, com Vitor Kley."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/torres.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Praia-grande-torres-RS-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Praia-grande-torres-RS-2.JPG",
+        "sourceSha256": "435e3dfc35be4b241fe5f6baf0fe427a43cc2cc1a1cb4d006a87d84e8f77c79b",
+        "finalSha256": "435e3dfc35be4b241fe5f6baf0fe427a43cc2cc1a1cb4d006a87d84e8f77c79b",
+        "credit": "Leandro Kibisz, CC BY-SA 2.5",
+        "license": "CC BY-SA 2.5"
+      },
+      "relativeUrl": "./materias/torres/"
+    },
+    {
+      "id": "capao",
+      "verao": true,
+      "title": "Virada em Capão da Canoa",
+      "category": "Capão da Canoa",
+      "headline": "Pagode no Baronda",
+      "deck": "A Turma do Pagode comanda a madrugada no Largo do Baronda. A festa oficial se espalha por cinco pontos do município.",
+      "date": "31/12/2026",
+      "time": "Shows a partir da 0h15",
+      "city": "Capão da Canoa",
+      "venue": "Largo do Baronda, beira-mar",
+      "service": "Grátis. São 15 minutos de fogos antes dos shows. No Baronda tocam DJ Karine Larré e Turma do Pagode.",
+      "source": "https://jplitoral.com.br/reveillon-em-capao-da-canoa-tera-atracoes-em-cinco-localidades/",
+      "sourceLabel": "JP Litoral",
+      "references": [
+        "https://litoralmania.com.br/reveillon-2027-litoral-gaucho-programacao"
+      ],
+      "body": [
+        "Em Capão a ordem é inversa à de quase todas as praias. Primeiro vêm os fogos, por 15 minutos. Só depois, a partir da 0h15, começam os shows.",
+        "O palco principal fica no Largo do Baronda, com DJ Karine Larré e a Turma do Pagode. Outras localidades do município têm atrações próprias, uma boa saída para quem está em praia mais afastada e não quer pegar a avenida cheia.",
+        "Se a ideia for jantar antes, reserve e confirme o cardápio da noite. No fim deste caderno há duas casas de Capão para começar a procura."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/capao.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cap%C3%A3o_Beach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Capão Beach.JPG",
+        "sourceSha256": "79b4d6b3bad5268109cd8052e146e26c26864517b472ef8281afcff348a1fe09",
+        "finalSha256": "79b4d6b3bad5268109cd8052e146e26c26864517b472ef8281afcff348a1fe09",
+        "credit": "Py3cvs, CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0"
+      },
+      "relativeUrl": "./materias/capao/"
+    },
+    {
+      "id": "tramandai",
+      "verao": true,
+      "title": "Tramandaí na virada e em janeiro",
+      "category": "Tramandaí",
+      "headline": "Um mês inteiro na beira-mar",
+      "deck": "A festa do dia 31 começa às 20h e emenda com a Estação Verão do Sesc e com dois dias de rock gaúcho na areia.",
+      "date": "31/12/2026",
+      "time": "A partir das 20h",
+      "city": "Tramandaí",
+      "venue": "Avenida Beira-Mar com Protásio Alves",
+      "service": "Grátis. Fogos silenciosos lançados da plataforma. Robson Almeida, Carlos de Luka, Grupo Doce Desejo e Rodrigo Phel.",
+      "source": "https://tramandai.rs.gov.br/evento/285",
+      "sourceLabel": "Prefeitura de Tramandaí",
+      "references": [
+        "https://dapraianews.com.br/noticia/10112/verao-2027--sesc-anuncia-programacao-de-esporte--lazer-e-cultura-nas-praias-gauchas",
+        "https://tcherock.com.br/",
+        "https://litoralmania.com.br/reveillon-2027-litoral-gaucho-programacao"
+      ],
+      "body": [
+        "Tramandaí começa cedo. Robson Almeida abre a noite às 20h, e a programação segue com Carlos de Luka, Grupo Doce Desejo e Rodrigo Phel. À meia-noite, os fogos saem da plataforma, sem barulho.",
+        "No sábado, 2 de janeiro, o Sesc inaugura a Estação Verão na Avenida Beira Mar, 2.015. A abertura tem Grupo do Bola e o Palco RecreArte, e a estrutura fica até 9 de fevereiro com esporte e lazer gratuitos.",
+        "Para quem gosta de guitarra, a data é 8 e 9 de janeiro. O Tchê Rock leva Pata de Elefante e Eternos Cascavelletes à beira-mar na sexta, e Acústicos & Valvulados e Alemão Ronaldo no sábado. O evento é aberto ao público, mas os horários ainda não tinham saído."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/tramandai.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Cidade_de_Tramanda%C3%AD_vista_desde_a_foz_do_Rio_Tramanda%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Cidade de Tramandaí vista desde a foz do Rio Tramandaí.jpg",
+        "sourceSha256": "d6be59f38470c669578b116b9b34668a513186fed1d73cfbee54fdb16d4e3d62",
+        "finalSha256": "d6be59f38470c669578b116b9b34668a513186fed1d73cfbee54fdb16d4e3d62",
+        "credit": "Ricardosdag, CC BY-SA 4.0",
+        "license": "CC BY-SA 4.0"
+      },
+      "relativeUrl": "./materias/tramandai/"
+    },
+    {
+      "id": "harmonia",
+      "verao": true,
+      "title": "Virada no Parque Harmonia",
+      "category": "Porto Alegre",
+      "headline": "Oito horas no Harmonia",
+      "deck": "Para quem fica na capital, a virada é ao lado do Guaíba e mistura samba, pagode, rap e música gaúcha.",
+      "date": "31/12/2026",
+      "time": "Das 19h às 3h",
+      "city": "Porto Alegre",
+      "venue": "Parque Harmonia, Avenida Edvaldo Pereira Paiva, 63",
+      "service": "Grátis. Imperadores do Samba, Dalaya, Tchê Guri, Projota e Os Travessos.",
+      "source": "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html",
+      "sourceLabel": "RS Notícias",
+      "references": [
+        "https://litoralmania.com.br/reveillon-2027-litoral-gaucho-programacao"
+      ],
+      "body": [
+        "Nem todo mundo pega a freeway no dia 31. Porto Alegre faz a sua festa no Parque Harmonia, das 19h às 3h, com entrada gratuita.",
+        "O elenco evita a monotonia. A Imperadores do Samba divide a noite com Dalaya, Tchê Guri, Projota e Os Travessos. É raro ver rap e tchê music no mesmo palco, e essa mistura é a melhor razão para ir.",
+        "Chegue cedo e aproveite a orla antes da música. O parque fica a poucos passos do Guaíba, e o último pôr do sol do ano é de graça em qualquer cidade."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/harmonia.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sun_striking_through_the_clouds_over_Guaiba_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Sun striking through the clouds over Guaiba river.jpg",
+        "sourceSha256": "6868fc7cd8d9293779b1cfbd532a59649915b5c1d0214d7a9e4400d859038597",
+        "finalSha256": "6868fc7cd8d9293779b1cfbd532a59649915b5c1d0214d7a9e4400d859038597",
+        "credit": "Felipe Valduga, CC BY 2.0",
+        "license": "CC BY 2.0"
+      },
+      "relativeUrl": "./materias/harmonia/"
+    },
+    {
+      "id": "guarita",
+      "verao": true,
+      "title": "Parque da Guarita",
+      "category": "Passeio em Torres",
+      "headline": "A manhã é da Guarita",
+      "deck": "Os paredões de rocha à beira do mar pedem de duas a três horas, sapato firme e disposição para subir.",
+      "date": "Durante a temporada",
+      "time": "Reserve de 2 a 3 horas",
+      "city": "Torres",
+      "venue": "Parque José Lutzenberger",
+      "service": "Estacionamento interno pago. Respeite a sinalização das trilhas e confira as condições de acesso no dia.",
+      "source": "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
+      "sourceLabel": "Guia de Torres",
+      "references": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "body": [
+        "Se houver um só passeio nestas férias, que seja este. O Parque da Guarita reúne as formações de rocha que dão nome a Torres, com o mar batendo embaixo e gramado em cima.",
+        "O guia municipal recomenda de duas a três horas. A nossa sugestão é ir logo cedo, com a luz baixa e o estacionamento ainda vazio, e deixar a praia para depois.",
+        "Siga a sinalização das trilhas e, com crianças, mão dada nos mirantes."
+      ],
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/guarita.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Parque_da_Guarita_Torres_-_Rs_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Parque da Guarita Torres - Rs - panoramio.jpg",
+        "sourceSha256": "d3b8ede7cec5fc9fd65688031c37dfb0f85324c4a8f7774f402cddee45758376",
+        "finalSha256": "d3b8ede7cec5fc9fd65688031c37dfb0f85324c4a8f7774f402cddee45758376",
+        "credit": "Larissa Fraga, CC BY 3.0",
+        "license": "CC BY 3.0"
+      },
+      "relativeUrl": "./materias/guarita/"
+    }
+  ],
+  "news": [],
+  "highlights": [
+    {
+      "id": "parque-indaiatuba",
+      "title": "De ônibus grátis ao Parque Ecológico",
+      "category": "Indaiatuba",
+      "familia": true,
+      "deck": "Aos domingos e feriados, os ônibus de Indaiatuba não cobram passagem. É um bom motivo para deixar o carro em casa e passar a manhã junto ao lago. Vale nos dias 27 de dezembro, 1º e 3 de janeiro.",
+      "date": "Domingos e feriados",
+      "time": "Consulte a linha",
+      "city": "Indaiatuba",
+      "venue": "Parque Ecológico",
+      "service": "Tarifa Zero desde abril de 2026. A ciclovia e a pista de caminhada do parque ganharam 2,3 km revitalizados neste ano.",
+      "source": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/344811-indaiatuba-amplia-a-tarifa-zero-e-renova-a-frota-de-onibus.html",
+      "sourceLabel": "Correio da Manhã",
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/parque-indaiatuba.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Lago_do_Parque_Ecol%C3%B3gico_-_Indaiatuba_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Lago do Parque Ecológico - Indaiatuba - panoramio.jpg",
+        "sourceSha256": "5de7482bbe5c92916651c2d192b700bb984491415132f862223ba4b29ba0a37a",
+        "finalSha256": "5de7482bbe5c92916651c2d192b700bb984491415132f862223ba4b29ba0a37a",
+        "credit": "Danilo Bertelli, CC BY 3.0",
+        "license": "CC BY 3.0"
+      }
+    },
+    {
+      "id": "sao-silvestre",
+      "title": "São Silvestre, da calçada",
+      "category": "São Paulo",
+      "deck": "A 101ª edição sai e chega na Paulista. Nem precisa correr. A largada das cadeiras de rodas é às 7h25, a elite feminina sai às 7h40, a masculina às 8h05 e o pelotão geral às 8h08.",
+      "date": "31/12/2026",
+      "time": "A partir das 7h25",
+      "city": "São Paulo",
+      "venue": "Avenida Paulista",
+      "service": "15 km. Grátis para assistir. Kits até 30/12 na Bienal, no Ibirapuera. A prova termina às 12h50.",
+      "source": "https://www.acidadedesaopaulo.com.br/eventos/sao-silvestre-2026-percurso-horarios-bloqueios-ruas/",
+      "sourceLabel": "Percurso e bloqueios",
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/sao-silvestre.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Avenida_Paulista%2C_S%C3%A3o_Paulo_2016_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Avenida Paulista, São Paulo 2016 06.jpg",
+        "sourceSha256": "f2a466462574aed74b7eaec93f1a4af1be6fa3f9a8d66073430180c0a6254b11",
+        "finalSha256": "f2a466462574aed74b7eaec93f1a4af1be6fa3f9a8d66073430180c0a6254b11",
+        "credit": "Mike Peel, CC BY-SA 4.0",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "pinacoteca",
+      "title": "Última chamada para Ismael Nery",
+      "category": "São Paulo",
+      "deck": "A mostra do pintor paraense fica na Pina Luz até 31 de janeiro. Paulo Pedro Leal sai antes, no dia 25. Aproveite que a Pinacoteca abre às segundas, quando quase todo museu fecha.",
+      "date": "Até 31/01/2027",
+      "time": "Qua a seg, 10h às 18h",
+      "city": "São Paulo",
+      "venue": "Pina Luz, Praça da Luz, 2",
+      "service": "Entrada até 17h. Fecha às terças. Preço e funcionamento na virada devem ser conferidos no site.",
+      "source": "https://pinacoteca.org.br/?pagid=exposicoes",
+      "sourceLabel": "Pinacoteca",
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/pinacoteca.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Pinacoteca_de_S%C3%A3o_Paulo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Pinacoteca de São Paulo, Brazil.jpg",
+        "sourceSha256": "11e5b09e03b9d4ec2a50596ebda7f0d427010f7ecf44a3005d9de3b355fa4232",
+        "finalSha256": "11e5b09e03b9d4ec2a50596ebda7f0d427010f7ecf44a3005d9de3b355fa4232",
+        "credit": "Wilfredo Rodríguez, CC BY-SA 4.0",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "museu-do-ipiranga",
+      "title": "Domingo grátis no Ipiranga",
+      "category": "São Paulo",
+      "familia": true,
+      "deck": "Em janeiro o museu abre de graça em todos os domingos, em todas as quartas e na segunda, dia 25, aniversário da cidade. Nesses dias o ingresso é retirado na bilheteria, então chegue cedo.",
+      "date": "3, 6, 10, 13, 17, 20, 24, 25, 27 e 31/01/2027",
+      "time": "A partir das 10h",
+      "city": "São Paulo",
+      "venue": "Museu do Ipiranga, Rua dos Patriotas, 100",
+      "service": "Fecha em 31/12, 1º/1, nas segundas 4, 11 e 18/1 e na terça 26/1. Nos dias grátis a bilheteria abre às 10h.",
+      "source": "https://museudoipiranga.org.br/en/visit/",
+      "sourceLabel": "Museu do Ipiranga",
+      "editionId": "EC-2026-12-26",
+      "checkedAt": "2026-12-26",
+      "editorialStatus": "PUBLISHED",
+      "type": "evento",
+      "class": "event",
+      "image": {
+        "file": "assets/museu-do-ipiranga.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Museu_do_Ipiranga_-_Fachada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceKey": "commons:Museu do Ipiranga - Fachada.jpg",
+        "sourceSha256": "4cc94e6bfb0db031e85f0a8365580592eac7c9a53c0c3c6cd818f90d9bf94f4f",
+        "finalSha256": "4cc94e6bfb0db031e85f0a8365580592eac7c9a53c0c3c6cd818f90d9bf94f4f",
+        "credit": "José Marcos Oliva, CC BY-SA 4.0",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "agenda": [
+    {
+      "title": "Presépio da família Curcio",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "26 e 27/12, 8h às 11h",
+      "venue": "Sanasa",
+      "city": "Campinas",
+      "source": "https://campinas.sp.gov.br/noticia/156018",
+      "tema": "Família grátis",
+      "service": "",
+      "onde": "Campinas",
+      "period": "Até 3 de janeiro",
+      "selo": "26/12"
+    },
+    {
+      "title": "BTS ao vivo de Jacarta",
+      "iso": "2026-12-29",
+      "date": "2026-12-29",
+      "time": "No cinema",
+      "venue": "Topázio, Polo Shopping",
+      "city": "Indaiatuba",
+      "source": "https://www.topaziocinemas.com.br/polo-shopping",
+      "tema": "Cinema show",
+      "service": "",
+      "onde": "Indaiatuba",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "Angry Birds 3, pré-estreia",
+      "iso": "2026-12-30",
+      "date": "2026-12-30",
+      "time": "Horário no site",
+      "venue": "Topázio, Polo Shopping",
+      "city": "Indaiatuba",
+      "source": "https://www.topaziocinemas.com.br/polo-shopping",
+      "tema": "Cinema família",
+      "service": "",
+      "onde": "Indaiatuba",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "Réveillon Laroc",
+      "iso": "2026-12-30",
+      "date": "2026-12-30",
+      "time": "30 e 31/12 e 2/1",
+      "venue": "Rod. Dom Pedro I, km 118",
+      "city": "Valinhos",
+      "source": "https://www.laroc.club/valinhos/agenda/reveillon/",
+      "tema": "Festa eletrônica",
+      "service": "",
+      "onde": "Região de Campinas",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "São Silvestre",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "7h25",
+      "venue": "Avenida Paulista",
+      "city": "São Paulo",
+      "source": "https://www.acidadedesaopaulo.com.br/eventos/sao-silvestre-2026-percurso-horarios-bloqueios-ruas/",
+      "tema": "Esporte grátis corrida",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "Réveillon na Paulista",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "13h",
+      "venue": "Avenida Paulista",
+      "city": "São Paulo",
+      "source": "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos",
+      "tema": "Show grátis virada",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "Réveillon no Indaiatuba Clube",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "21h",
+      "venue": "Indaiatuba Clube",
+      "city": "Indaiatuba",
+      "source": "https://indaiatubaclube.com.br/social/noticias/594-reveillon-2027",
+      "tema": "Festa virada",
+      "service": "",
+      "onde": "Indaiatuba",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "Réveillon Blue Note",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "20h",
+      "venue": "Conjunto Nacional",
+      "city": "São Paulo",
+      "source": "https://bluenotesp.com/shows/reveillon-2027/",
+      "tema": "Jazz festa virada",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "Os Paralamas do Sucesso",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "Horário a confirmar",
+      "venue": "Praia Grande",
+      "city": "Torres",
+      "source": "https://www.osparalamas.com.br/evento/torres-rs/",
+      "tema": "Show rock grátis virada",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "Até 3 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Turma do Pagode",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "A partir da 0h15",
+      "venue": "Largo do Baronda",
+      "city": "Capão da Canoa",
+      "source": "https://jplitoral.com.br/reveillon-em-capao-da-canoa-tera-atracoes-em-cinco-localidades/",
+      "tema": "Show pagode grátis virada",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "Até 3 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Virada na plataforma",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "20h",
+      "venue": "Avenida Beira-Mar",
+      "city": "Tramandaí",
+      "source": "https://tramandai.rs.gov.br/evento/285",
+      "tema": "Show grátis virada",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "Até 3 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Banda Mazah",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "21h",
+      "venue": "Praça do Mar",
+      "city": "Arroio do Sal",
+      "source": "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+      "tema": "Show grátis virada",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "Até 3 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Dubdogz",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "23h",
+      "venue": "Privilège Sul",
+      "city": "Xangri-lá",
+      "source": "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+      "tema": "Festa eletrônica virada",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "Até 3 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Virada no Parque Harmonia",
+      "iso": "2026-12-31",
+      "date": "2026-12-31",
+      "time": "19h às 3h",
+      "venue": "Parque Harmonia",
+      "city": "Porto Alegre",
+      "source": "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html",
+      "tema": "Show grátis virada",
+      "service": "",
+      "onde": "Porto Alegre",
+      "period": "Até 3 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Museu do Ipiranga de graça",
+      "iso": "2027-01-03",
+      "date": "2027-01-03",
+      "time": "Todos os domingos e quartas de janeiro",
+      "venue": "Museu do Ipiranga",
+      "city": "São Paulo",
+      "source": "https://museudoipiranga.org.br/en/visit/",
+      "tema": "Museu família grátis",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "Super Férias no SESI",
+      "iso": "2027-01-04",
+      "date": "2027-01-04",
+      "time": "",
+      "venue": "De segunda a sexta, a partir das 13h",
+      "city": "Indaiatuba",
+      "source": "https://www.indaiatubafacil.com.br/agenda/",
+      "tema": "Festa família show esporte",
+      "service": "De segunda a sexta, a partir das 13h. O tema é Estrelas em Campo. Consulte vagas e idades.",
+      "onde": "Indaiatuba",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Uma Noite no Museu",
+      "iso": "2027-01-08",
+      "date": "2027-01-08",
+      "time": "",
+      "venue": "Jantar e atividades no MAAS, no Pico das Cabras, das 19h30 às 23h30",
+      "city": "Campinas",
+      "source": "https://www.sympla.com.br/evento/uma-noite-no-museu-7a-edicao/3663367",
+      "tema": "Festa família show esporte",
+      "service": "Jantar e atividades no MAAS, no Pico das Cabras, das 19h30 às 23h30. R$ 190 mais taxa. Repete no dia 22.",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Guarani x Red Bull Bragantino",
+      "iso": "2027-01-13",
+      "date": "2027-01-13",
+      "time": "",
+      "venue": "Estreia do Guarani em casa no Paulistão, às 19h",
+      "city": "Campinas",
+      "source": "https://www.band.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-veja-tabela-datas-e-horarios-dos-jogos",
+      "tema": "Festa família show esporte",
+      "service": "Estreia do Guarani em casa no Paulistão, às 19h.",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "24º Feijão com Samba",
+      "iso": "2027-01-16",
+      "date": "2027-01-16",
+      "time": "",
+      "venue": "A partir das 12h",
+      "city": "Indaiatuba",
+      "source": "https://indaiatubaclube.com.br/social/noticias/591-24-feijao-com-samba-vem-ai",
+      "tema": "Festa família show esporte",
+      "service": "A partir das 12h. R$ 250 para associados e R$ 330 para convidados no segundo lote. 14 anos.",
+      "onde": "Indaiatuba",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "EP Games 2027",
+      "iso": "2027-01-21",
+      "date": "2027-01-21",
+      "time": "",
+      "venue": "Videogame e cultura geek no Shopping Iguatemi, das 12h às 21h",
+      "city": "Campinas",
+      "source": "https://www.epgames.com.br/",
+      "tema": "Festa família show esporte",
+      "service": "Videogame e cultura geek no Shopping Iguatemi, das 12h às 21h. A partir de R$ 26,27 na divulgação.",
+      "onde": "Campinas",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Ensaios da Anitta",
+      "iso": "2027-01-23",
+      "date": "2027-01-23",
+      "time": "",
+      "venue": "Red Eventos, portões às 14h",
+      "city": "Jaguariúna",
+      "source": "https://www.ingresse.com/ensaios-daanitta27campinas/",
+      "tema": "Festa família show esporte",
+      "service": "Red Eventos, portões às 14h. De R$ 250 a R$ 590 na Ingresse. 18 anos.",
+      "onde": "Região de Campinas",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Renato Russo, uma noite para viver sua história",
+      "iso": "2027-01-30",
+      "date": "2027-01-30",
+      "time": "",
+      "venue": "Tributo no The Hops",
+      "city": "Indaiatuba",
+      "source": "https://www.indaiatubafacil.com.br/agenda/",
+      "tema": "Festa família show esporte",
+      "service": "Tributo no The Hops. O horário ainda não aparecia na agenda.",
+      "onde": "Indaiatuba",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Ensaios técnicos das escolas de samba",
+      "iso": "2027-01-08",
+      "date": "2027-01-08",
+      "time": "8 a 24 de janeiro",
+      "venue": "Sambódromo do Anhembi",
+      "city": "São Paulo",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "tema": "Samba carnaval grátis",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "O Andante",
+      "iso": "2027-01-08",
+      "date": "2027-01-08",
+      "time": "Abertura",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Pinóquio",
+      "iso": "2027-01-09",
+      "date": "2027-01-09",
+      "time": "14h",
+      "venue": "Teatro Castro Mendes",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro família infantil",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Sonho de uma Noite de Verão",
+      "iso": "2027-01-10",
+      "date": "2027-01-10",
+      "time": "Comédia nordestina",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Eu Acho que Vi o Lobo",
+      "iso": "2027-01-10",
+      "date": "2027-01-10",
+      "time": "14h",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro família infantil",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Lugar Nenhum",
+      "iso": "2027-01-14",
+      "date": "2027-01-14",
+      "time": "20h",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Travessia",
+      "iso": "2027-01-15",
+      "date": "2027-01-15",
+      "time": "Circo",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Circo família",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Segunda Chance, com Nany People",
+      "iso": "2027-01-16",
+      "date": "2027-01-16",
+      "time": "20h",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro comédia",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "NTU",
+      "iso": "2027-01-16",
+      "date": "2027-01-16",
+      "time": "Dança",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Dança",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "O Auto da Compadecida",
+      "iso": "2027-01-17",
+      "date": "2027-01-17",
+      "time": "Teatro",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro família",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Tropicália",
+      "iso": "2027-01-22",
+      "date": "2027-01-22",
+      "time": "Teatro",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro música",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Os 3 Porquinhos",
+      "iso": "2027-01-23",
+      "date": "2027-01-23",
+      "time": "14h",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro família infantil",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Grease",
+      "iso": "2027-01-24",
+      "date": "2027-01-24",
+      "time": "Musical",
+      "venue": "Campanha de Popularização",
+      "city": "Campinas",
+      "source": "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+      "tema": "Teatro musical família",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Avatar",
+      "iso": "2027-01-10",
+      "date": "2027-01-10",
+      "time": "Confira o horário",
+      "venue": "Carioca Club",
+      "city": "São Paulo",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "tema": "Show metal",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Lauryn Hill e Wyclef Jean",
+      "iso": "2027-01-16",
+      "date": "2027-01-16",
+      "time": "21h, portões às 15h",
+      "venue": "Nubank Parque",
+      "city": "São Paulo",
+      "source": "https://www.livenation.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-fugees-the-score-sao-paulo-tickets-edp1715900",
+      "tema": "Show hip hop",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Rush, segunda noite",
+      "iso": "2027-01-26",
+      "date": "2027-01-26",
+      "time": "Dia 24 esgotado",
+      "venue": "Nubank Parque",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show rock",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Ney Matogrosso",
+      "iso": "2027-01-30",
+      "date": "2027-01-30",
+      "time": "19h",
+      "venue": "Nubank Parque",
+      "city": "São Paulo",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "tema": "Show MPB",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Pitbull",
+      "iso": "2027-01-31",
+      "date": "2027-01-31",
+      "time": "Confira o horário",
+      "venue": "Nubank Parque",
+      "city": "São Paulo",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "tema": "Show pop",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Ensaios da Anitta",
+      "iso": "2027-01-31",
+      "date": "2027-01-31",
+      "time": "Confira o horário",
+      "venue": "Pacaembu",
+      "city": "São Paulo",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "tema": "Show pop carnaval",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Dominic Miller",
+      "iso": "2027-01-05",
+      "date": "2027-01-05",
+      "time": "20h",
+      "venue": "Blue Note",
+      "city": "São Paulo",
+      "source": "https://bluenotesp.com/shows/",
+      "tema": "Jazz blues show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Indiana Nomma",
+      "iso": "2027-01-06",
+      "date": "2027-01-06",
+      "time": "20h",
+      "venue": "Blue Note",
+      "city": "São Paulo",
+      "source": "https://bluenotesp.com/shows/",
+      "tema": "Jazz blues show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Jay Vaquer",
+      "iso": "2027-01-07",
+      "date": "2027-01-07",
+      "time": "20h",
+      "venue": "Blue Note",
+      "city": "São Paulo",
+      "source": "https://bluenotesp.com/shows/",
+      "tema": "Jazz blues show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Otto",
+      "iso": "2027-01-15",
+      "date": "2027-01-15",
+      "time": "20h",
+      "venue": "Blue Note",
+      "city": "São Paulo",
+      "source": "https://bluenotesp.com/shows/",
+      "tema": "Jazz blues show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Mark Lambert",
+      "iso": "2027-01-22",
+      "date": "2027-01-22",
+      "time": "20h",
+      "venue": "Blue Note",
+      "city": "São Paulo",
+      "source": "https://bluenotesp.com/shows/",
+      "tema": "Jazz blues show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "MusicMan Jazz",
+      "iso": "2027-01-28",
+      "date": "2027-01-28",
+      "time": "20h",
+      "venue": "Blue Note",
+      "city": "São Paulo",
+      "source": "https://bluenotesp.com/shows/",
+      "tema": "Jazz blues show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Levitation",
+      "iso": "2027-01-23",
+      "date": "2027-01-23",
+      "time": "Melvins, Osees e Boris",
+      "venue": "Komplexo Tempo",
+      "city": "São Paulo",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Geoff Tate",
+      "iso": "2027-01-27",
+      "date": "2027-01-27",
+      "time": "A voz original do Queensrÿche",
+      "venue": "Teatro Bradesco",
+      "city": "São Paulo",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Karol G",
+      "iso": "2027-02-12",
+      "date": "2027-02-12",
+      "time": "Reggaeton de estádio",
+      "venue": "Pacaembu",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Foo Fighters",
+      "iso": "2027-02-20",
+      "date": "2027-02-20",
+      "time": "Ticketmaster",
+      "venue": "MorumBIS",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Jack Johnson + Ben Harper",
+      "iso": "2027-02-20",
+      "date": "2027-02-20",
+      "time": "Eventim",
+      "venue": "Nubank Parque",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Placebo",
+      "iso": "2027-02-20",
+      "date": "2027-02-20",
+      "time": "Em Porto Alegre no dia 28",
+      "venue": "Suhai Music Hall",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Laura Pausini",
+      "iso": "2027-02-27",
+      "date": "2027-02-27",
+      "time": "Em Porto Alegre no dia 2/3",
+      "venue": "Pacaembu",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Ludovico Einaudi",
+      "iso": "2027-03-05",
+      "date": "2027-03-05",
+      "time": "Data extra. Dias 6 e 7 esgotados",
+      "venue": "Vibra",
+      "city": "São Paulo",
+      "source": "https://istoe.com.br/ludovico-einaudi-anuncia-terceira-ultima-apresentacao-sao-paulo",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "U2",
+      "iso": "2027-03-16",
+      "date": "2027-03-16",
+      "time": "Dias 10, 12 e 14 esgotados. Confira se ainda há ingresso para o 16",
+      "venue": "MorumBIS",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Lollapalooza",
+      "iso": "2027-03-19",
+      "date": "2027-03-19",
+      "time": "Três dias de festival",
+      "venue": "Interlagos",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Jão",
+      "iso": "2027-03-27",
+      "date": "2027-03-27",
+      "time": "Segunda data, 20h",
+      "venue": "Nubank Parque",
+      "city": "São Paulo",
+      "source": "https://www.eventim.com.br/event/jao-turne-memorias-postumas-nubank-parque-22198087/?inApp=true",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Pixies",
+      "iso": "2027-04-09",
+      "date": "2027-04-09",
+      "time": "Indie de primeira hora",
+      "venue": "Espaço Unimed",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Deep Purple",
+      "iso": "2027-04-17",
+      "date": "2027-04-17",
+      "time": "Hard rock de origem",
+      "venue": "Suhai Music Hall",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Damien Rice",
+      "iso": "2027-05-03",
+      "date": "2027-05-03",
+      "time": "Voz e violão numa sala de concerto",
+      "venue": "Sala São Paulo",
+      "city": "São Paulo",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Santana",
+      "iso": "2027-08-31",
+      "date": "2027-08-31",
+      "time": "Abertura às 16h",
+      "venue": "Nubank Parque",
+      "city": "São Paulo",
+      "source": "https://www.eventim.com.br/event/santana-planet-of-free-will-global-tour-nubank-parque-22498574/",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Alanis Morissette",
+      "iso": "2027-11-19",
+      "date": "2027-11-19",
+      "time": "Segunda data, 20h30",
+      "venue": "Nubank Parque",
+      "city": "São Paulo",
+      "source": "https://www.eventim.com.br/event/alanis-morissette-nubank-parque-22530238/?inApp=true",
+      "tema": "Show",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Segunda Chance",
+      "iso": "2027-01-08",
+      "date": "2027-01-08",
+      "time": "Sextas, 8 a 29/1, 20h30",
+      "venue": "Teatro Mooca",
+      "city": "São Paulo",
+      "source": "https://infoteatro.com.br/",
+      "tema": "Teatro",
+      "service": "A partir de R$ 60.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "8/1"
+    },
+    {
+      "title": "O Neguinho da Beija-Flor, o Musical",
+      "iso": "2027-01-07",
+      "date": "2027-01-07",
+      "time": "A partir de 7/1",
+      "venue": "Teatro Claro Mais SP",
+      "city": "São Paulo",
+      "source": "https://teatroclaromaissp.com.br/programacao",
+      "tema": "Teatro musical dança",
+      "service": "A história do intérprete que é a voz da Beija-Flor desde os anos 1970.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "7/1"
+    },
+    {
+      "title": "Drácula, o Musical",
+      "iso": "2027-01-12",
+      "date": "2027-01-12",
+      "time": "Terças, 12/1 a 23/2",
+      "venue": "Teatro das Artes",
+      "city": "São Paulo",
+      "source": "https://infoteatro.com.br/",
+      "tema": "Teatro musical dança",
+      "service": "Para quem prefere vampiro a férias na praia.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "12/1"
+    },
+    {
+      "title": "Toc Toc",
+      "iso": "2027-01-09",
+      "date": "2027-01-09",
+      "time": "Sábados e domingos, 9/1 a 14/2, 17h",
+      "venue": "Teatro das Artes",
+      "city": "São Paulo",
+      "source": "https://infoteatro.com.br/",
+      "tema": "Teatro",
+      "service": "Comédia passada na sala de espera de um psiquiatra.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "9/1"
+    },
+    {
+      "title": "Água Fresca para Flores",
+      "iso": "2027-01-09",
+      "date": "2027-01-09",
+      "time": "Sábados e domingos, 9/1 a 28/2, 18h",
+      "venue": "Teatro UOL",
+      "city": "São Paulo",
+      "source": "https://infoteatro.com.br/",
+      "tema": "Teatro",
+      "service": "Do romance de Valérie Perrin. A partir de R$ 75.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "9/1"
+    },
+    {
+      "title": "Morra, Amor",
+      "iso": "2027-01-08",
+      "date": "2027-01-08",
+      "time": "8/1 a 28/2",
+      "venue": "Teatro UOL",
+      "city": "São Paulo",
+      "source": "https://infoteatro.com.br/",
+      "tema": "Teatro",
+      "service": "Do romance de Ariana Harwicz. Confira dias e horários.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "8/1"
+    },
+    {
+      "title": "Mande Notícias do Mundo de Lá",
+      "iso": "2027-01-15",
+      "date": "2027-01-15",
+      "time": "15 a 31/1",
+      "venue": "Teatro Renaissance",
+      "city": "São Paulo",
+      "source": "https://infoteatro.com.br/",
+      "tema": "Teatro",
+      "service": "A partir de R$ 75.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "15/1"
+    },
+    {
+      "title": "Anatomia Frozen",
+      "iso": "2027-01-14",
+      "date": "2027-01-14",
+      "time": "14/1 a 7/2",
+      "venue": "Teatro Arthur Azevedo",
+      "city": "São Paulo",
+      "source": "https://infoteatro.com.br/",
+      "tema": "Teatro",
+      "service": "Grátis.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "14/1"
+    },
+    {
+      "title": "15 Anos de Lamira",
+      "iso": "2027-01-07",
+      "date": "2027-01-07",
+      "time": "7/1 a 13/2",
+      "venue": "CCBB São Paulo",
+      "city": "São Paulo",
+      "source": "https://infoteatro.com.br/",
+      "tema": "Teatro musical dança",
+      "service": "Dança e teatro. A partir de R$ 15.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "7/1"
+    },
+    {
+      "title": "Edifício Solar",
+      "iso": "2027-01-27",
+      "date": "2027-01-27",
+      "time": "27/1 a 29/4",
+      "venue": "Teatro FAAP",
+      "city": "São Paulo",
+      "source": "https://infoteatro.com.br/",
+      "tema": "Teatro",
+      "service": "Temporada longa, sem pressa.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "27/1"
+    },
+    {
+      "title": "Gal, o Musical",
+      "iso": "2027-02-12",
+      "date": "2027-02-12",
+      "time": "Estreia em 12/2",
+      "venue": "Teatro Porto",
+      "city": "São Paulo",
+      "source": "https://entretetizei.com.br/musicais-que-chegam-em-2027/",
+      "tema": "Teatro musical dança",
+      "service": "O repertório de Gal Costa em cena.",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "O Diabo Veste Prada",
+      "iso": "2027-02-25",
+      "date": "2027-02-25",
+      "time": "Estreia em 25/2",
+      "venue": "Teatro Santander",
+      "city": "São Paulo",
+      "source": "https://entretetizei.com.br/musicais-que-chegam-em-2027/",
+      "tema": "Teatro",
+      "service": "Versão musical do filme.",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Hadestown",
+      "iso": "2027-03-04",
+      "date": "2027-03-04",
+      "time": "Estreia em 4/3",
+      "venue": "Teatro Renault",
+      "city": "São Paulo",
+      "source": "https://entretetizei.com.br/musicais-que-chegam-em-2027/",
+      "tema": "Teatro",
+      "service": "O mito de Orfeu e Eurídice em ritmo de Nova Orleans.",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Into the Woods",
+      "iso": "2027-03-05",
+      "date": "2027-03-05",
+      "time": "Estreia em 5/3",
+      "venue": "São Paulo",
+      "city": "São Paulo",
+      "source": "https://entretetizei.com.br/musicais-que-chegam-em-2027/",
+      "tema": "Teatro",
+      "service": "Os contos de fada de Stephen Sondheim. Confira o teatro.",
+      "onde": "São Paulo",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Paulo Pedro Leal",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 25 de janeiro",
+      "venue": "Pina Luz, Praça da Luz, 2",
+      "city": "São Paulo",
+      "source": "https://pinacoteca.org.br/?pagid=exposicoes",
+      "tema": "Museu exposição arte",
+      "service": "Pina Luz, Praça da Luz, 2. Qua a seg, 10h às 18h.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Fernando Lemos",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 7 de fevereiro",
+      "venue": "IMS Paulista",
+      "city": "São Paulo",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "tema": "Museu exposição arte",
+      "service": "IMS Paulista. Consulte horários de fim de ano.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Luana Vitra",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 7 de março",
+      "venue": "Pina Luz, Praça da Luz, 2",
+      "city": "São Paulo",
+      "source": "https://pinacoteca.org.br/?pagid=exposicoes",
+      "tema": "Museu exposição arte",
+      "service": "Pina Luz, Praça da Luz, 2.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Ara Güler",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 7 de março",
+      "venue": "IMS Paulista",
+      "city": "São Paulo",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "tema": "Museu exposição arte",
+      "service": "IMS Paulista.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Beatriz Milhazes",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 14 de março",
+      "venue": "Pina Estação",
+      "city": "São Paulo",
+      "source": "https://pinacoteca.org.br/?pagid=exposicoes",
+      "tema": "Museu exposição arte",
+      "service": "Pina Estação.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Diálogos com Nam June Paik",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 14 de março e 18 de abril",
+      "venue": "Pina Contemporânea",
+      "city": "São Paulo",
+      "source": "https://pinacoteca.org.br/?pagid=exposicoes",
+      "tema": "Museu exposição arte família ciência",
+      "service": "Pina Contemporânea.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Jesús Soto",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 4 de abril",
+      "venue": "MASP",
+      "city": "São Paulo",
+      "source": "https://www.masp.org.br/visite",
+      "tema": "Museu exposição arte família ciência",
+      "service": "MASP. Terças grátis, com reserva.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "As Sete Voltas do Tamanduateí",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 18 de julho",
+      "venue": "Sesc Parque Dom Pedro II",
+      "city": "São Paulo",
+      "source": "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/",
+      "tema": "Museu exposição arte",
+      "service": "Sesc Parque Dom Pedro II. Grátis. Ter a sáb 9h30 às 19h30, dom até 17h30.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Museu Catavento",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Permanente",
+      "venue": "Ter a dom, 9h às 17h",
+      "city": "São Paulo",
+      "source": "https://www.museucatavento.org.br/horarios-e-precos",
+      "tema": "Museu exposição arte família ciência",
+      "service": "Ter a dom, 9h às 17h. R$ 20, grátis às terças. Confira os dias de festa.",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Histórias latino-americanas",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 31 de janeiro",
+      "venue": "MASP",
+      "city": "São Paulo",
+      "source": "https://www.masp.org.br/visite",
+      "tema": "Museu exposição arte",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Ismael Nery",
+      "iso": "2026-12-26",
+      "date": "2026-12-26",
+      "time": "Até 31 de janeiro",
+      "venue": "Pina Luz",
+      "city": "São Paulo",
+      "source": "https://pinacoteca.org.br/?pagid=exposicoes",
+      "tema": "Museu exposição arte",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "Em cartaz por várias semanas",
+      "selo": "em cartaz",
+      "fim": true
+    },
+    {
+      "title": "Paulinense x São José",
+      "iso": "2027-01-03",
+      "date": "2027-01-03",
+      "time": "12h45",
+      "venue": "Copinha",
+      "city": "Paulínia",
+      "source": "https://www.paulinianews.com.br/noticia/sc-paulinense-estreia-na-copinha-2027-contra-o-sao-jose-rs-dia-3-de-janeiro-jogando-em-casa",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "Região de Campinas",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "Cosmopolitano x Madureira",
+      "iso": "2027-01-04",
+      "date": "2027-01-04",
+      "time": "12h45",
+      "venue": "Copinha, Estádio Thelmo de Almeida",
+      "city": "Cosmópolis",
+      "source": "https://www.futebolinterior.com.br/fpf-divulga-tabela-copinha-2027/",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "Região de Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Paulinense x Noroeste",
+      "iso": "2027-01-06",
+      "date": "2027-01-06",
+      "time": "12h45",
+      "venue": "Copinha",
+      "city": "Paulínia",
+      "source": "https://www.diariodepaulinia.com.br/2026/12/copinha-paulinense-estreia-na-copinha.html",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "Região de Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Paulinense x Avaí",
+      "iso": "2027-01-09",
+      "date": "2027-01-09",
+      "time": "15h",
+      "venue": "Copinha",
+      "city": "Paulínia",
+      "source": "https://www.diariodepaulinia.com.br/2026/12/copinha-paulinense-estreia-na-copinha.html",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "Região de Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Primavera x Botafogo",
+      "iso": "2027-01-10",
+      "date": "2027-01-10",
+      "time": "17h",
+      "venue": "Paulistão, Ítalo Mário Limongi",
+      "city": "Indaiatuba",
+      "source": "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "Indaiatuba",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Vôlei Renata x Norde Vôlei",
+      "iso": "2027-01-11",
+      "date": "2027-01-11",
+      "time": "18h30",
+      "venue": "Superliga, Ginásio do Taquaral",
+      "city": "Campinas",
+      "source": "https://voleirenata.com.br/campeonatos",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "Campinas",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Travessia Torres Tramandaí",
+      "iso": "2027-01-16",
+      "date": "2027-01-16",
+      "time": "Ultra às 6h, maratona às 7h",
+      "venue": "Ponte do Passo de Torres até a Barra de Imbé",
+      "city": "Torres",
+      "source": "https://www.esportif.com.br/evento/TTT",
+      "tema": "Esporte corrida",
+      "service": "",
+      "onde": "Litoral gaúcho",
+      "period": "De 4 a 17 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Final da Copinha",
+      "iso": "2027-01-25",
+      "date": "2027-01-25",
+      "time": "Horário a confirmar",
+      "venue": "Aniversário de São Paulo",
+      "city": "São Paulo",
+      "source": "https://www.futebolinterior.com.br/fpf-divulga-tabela-copinha-2027/",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "São Paulo",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Primavera x Capivariano",
+      "iso": "2027-01-30",
+      "date": "2027-01-30",
+      "time": "18h30",
+      "venue": "Paulistão, Ítalo Mário Limongi",
+      "city": "Indaiatuba",
+      "source": "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "Indaiatuba",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Primavera x Palmeiras",
+      "iso": "2027-01-16",
+      "date": "2027-01-16",
+      "time": "20h30",
+      "venue": "Paulistão, Ítalo Mário Limongi",
+      "city": "Indaiatuba",
+      "source": "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "Indaiatuba",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Primavera x Guarani",
+      "iso": "2027-02-14",
+      "date": "2027-02-14",
+      "time": "20h30",
+      "venue": "Paulistão, Ítalo Mário Limongi",
+      "city": "Indaiatuba",
+      "source": "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/",
+      "tema": "Esporte futebol",
+      "service": "",
+      "onde": "Indaiatuba",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Retrospectiva Aki Kaurismäki",
+      "iso": "2027-01-14",
+      "date": "2027-01-14",
+      "time": "14 a 27 de janeiro",
+      "venue": "Cinemateca Capitólio",
+      "city": "Porto Alegre",
+      "source": "https://prefeitura.poa.br/smc/noticias/encerramento-do-ano-na-cinemateca-capitolio-tem-classicos-e-retrospectiva-de-filmes",
+      "tema": "Cinema",
+      "service": "O humor seco do finlandês volta em sala de rua.",
+      "onde": "Porto Alegre",
+      "period": "De 4 a 17 de janeiro",
+      "verao": true
+    },
+    {
+      "title": "Estação Verão Sesc",
+      "iso": "2027-01-02",
+      "date": "02/01/2027",
+      "time": "2 de janeiro a 9 de fevereiro",
+      "venue": "Av. Beira Mar e Praia Grande",
+      "city": "Tramandaí e Torres",
+      "service": "Esporte, recreação e shows. Grátis.",
+      "source": "https://dapraianews.com.br/noticia/10112/verao-2027--sesc-anuncia-programacao-de-esporte--lazer-e-cultura-nas-praias-gauchas",
+      "verao": true,
+      "calendario": true,
+      "tema": "Show",
+      "onde": "Litoral gaúcho",
+      "period": "Até 3 de janeiro"
+    },
+    {
+      "title": "Tchê Rock na Beira-Mar",
+      "iso": "2027-01-08",
+      "date": "08/01/2027",
+      "time": "Sexta e sábado",
+      "venue": "Beira-mar",
+      "city": "Tramandaí",
+      "service": "Pata de Elefante, Eternos Cascavelletes, Acústicos & Valvulados e Alemão Ronaldo. Aberto ao público.",
+      "source": "https://tcherock.com.br/",
+      "verao": true,
+      "calendario": true,
+      "tema": "Show",
+      "onde": "Litoral gaúcho",
+      "period": "De 4 a 17 de janeiro"
+    },
+    {
+      "title": "Golden Era Brasil",
+      "iso": "2027-01-21",
+      "date": "21/01/2027",
+      "time": "21h",
+      "venue": "Auditório Araújo Vianna",
+      "city": "Porto Alegre",
+      "service": "Cacife Clandestino e Cartel MCs.",
+      "source": "https://araujoviannaoficial.com.br/programacao/golden-era-brasil/",
+      "verao": true,
+      "calendario": true,
+      "tema": "Show",
+      "onde": "Porto Alegre",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "O que é IA",
+      "iso": "2027-01-22",
+      "date": "22/01/2027",
+      "time": "20h",
+      "venue": "SABA, Atlântida",
+      "city": "Xangri-lá",
+      "service": "Palestra no clube. Acesso e valores ainda não divulgados.",
+      "source": "https://saba-rs.com.br/agenda-saba/",
+      "verao": true,
+      "calendario": true,
+      "tema": "Palestra",
+      "onde": "Litoral gaúcho",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Paleta Atlântida",
+      "iso": "2027-01-23",
+      "date": "23/01/2027",
+      "time": "A partir das 10h",
+      "venue": "Beira-mar de Atlântida",
+      "city": "Xangri-lá",
+      "service": "Dez anos do churrasco na areia. Visita grátis com cadastro.",
+      "source": "https://paletaatlantida.com.br/xangri-la-2027",
+      "verao": true,
+      "calendario": true,
+      "tema": "Gastronomia",
+      "onde": "Litoral gaúcho",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "The Wailers e Pato Banton",
+      "iso": "2027-01-28",
+      "date": "28/01/2027",
+      "time": "21h",
+      "venue": "Auditório Araújo Vianna",
+      "city": "Porto Alegre",
+      "service": "Dois shows completos de reggae.",
+      "source": "https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/",
+      "verao": true,
+      "calendario": true,
+      "tema": "Show",
+      "onde": "Porto Alegre",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Planeta Atlântida",
+      "iso": "2027-01-29",
+      "date": "29/01/2027",
+      "time": "Dias 29 e 30, portões às 16h",
+      "venue": "SABA, Atlântida",
+      "city": "Xangri-lá",
+      "service": "Anitta, Luan Santana, Jão, Jorge & Mateus, Marina Sena, Armandinho e Fresno com Di Ferrero. A partir de R$ 365.",
+      "source": "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",
+      "verao": true,
+      "calendario": true,
+      "tema": "Show",
+      "onde": "Litoral gaúcho",
+      "period": "De 18 a 31 de janeiro"
+    },
+    {
+      "title": "Sarau de Poesias",
+      "iso": "2027-02-17",
+      "date": "17/02/2027",
+      "time": "Dia 17 às 15h, dia 19 às 18h",
+      "venue": "UCS Torres e Lagoa do Violão",
+      "city": "Torres",
+      "service": "Com Zuleica Marasca Klauck. Grátis, com inscrição.",
+      "source": "https://www.ucs.br/site/eventos/sarau-de-poesias-encontro-cultural-e-artistico/",
+      "verao": true,
+      "calendario": true,
+      "tema": "Literatura",
+      "onde": "Litoral gaúcho",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Placebo",
+      "iso": "2027-02-28",
+      "date": "28/02/2027",
+      "time": "20h",
+      "venue": "Auditório Araújo Vianna",
+      "city": "Porto Alegre",
+      "service": "A turnê RE:CREATED fora do circuito de estádios.",
+      "source": "https://araujoviannaoficial.com.br/programacao/placebo/",
+      "verao": true,
+      "calendario": true,
+      "tema": "Show",
+      "onde": "Porto Alegre",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Laura Pausini",
+      "iso": "2027-03-02",
+      "date": "02/03/2027",
+      "time": "Confira o horário",
+      "venue": "Auditório Araújo Vianna",
+      "city": "Porto Alegre",
+      "service": "Uma casa menor do que a de São Paulo.",
+      "source": "https://araujoviannaoficial.com.br/",
+      "verao": true,
+      "calendario": true,
+      "tema": "Show",
+      "onde": "Porto Alegre",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Pitty",
+      "iso": "2027-03-20",
+      "date": "20/03/2027",
+      "time": "Confira o horário",
+      "venue": "Auditório Araújo Vianna",
+      "city": "Porto Alegre",
+      "service": "Rock no fim do verão.",
+      "source": "https://araujoviannaoficial.com.br/",
+      "verao": true,
+      "calendario": true,
+      "tema": "Show",
+      "onde": "Porto Alegre",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Europe",
+      "iso": "2027-04-13",
+      "date": "13/04/2027",
+      "time": "Confira o horário",
+      "venue": "Auditório Araújo Vianna",
+      "city": "Porto Alegre",
+      "service": "Sim, eles tocam The Final Countdown.",
+      "source": "https://araujoviannaoficial.com.br/",
+      "verao": true,
+      "calendario": true,
+      "tema": "Show",
+      "onde": "Porto Alegre",
+      "period": "De fevereiro em diante"
+    },
+    {
+      "title": "Festival de Balonismo",
+      "iso": "2027-04-21",
+      "date": "21/04/2027",
+      "time": "21 a 25 de abril",
+      "venue": "Parque do Balonismo",
+      "city": "Torres",
+      "service": "37ª edição. Voos dependem do tempo.",
+      "source": "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR",
+      "verao": true,
+      "calendario": true,
+      "tema": "Festival",
+      "onde": "Litoral gaúcho",
+      "period": "De fevereiro em diante"
+    }
+  ],
+  "cinema": [
+    {
+      "title": "Vingadores, Doutor Destino",
+      "date": "Em cartaz",
+      "venue": "Topázio, Indaiatuba",
+      "service": "Heróis e um vilão à altura. Horários na página do cinema.",
+      "source": "https://www.topaziocinemas.com.br/polo-shopping",
+      "city": "Indaiatuba",
+      "tema": "Cinema"
+    },
+    {
+      "title": "Duna, Parte Três",
+      "date": "Em cartaz",
+      "venue": "Topázio, Indaiatuba",
+      "service": "Paul Atreides já é imperador e paga o preço disso.",
+      "source": "https://www.topaziocinemas.com.br/polo-shopping",
+      "city": "Indaiatuba",
+      "tema": "Cinema"
+    },
+    {
+      "title": "BTS ao vivo de Jacarta",
+      "date": "29/12",
+      "venue": "Topázio, Polo Shopping",
+      "service": "Transmissão do show da turnê Arirang.",
+      "source": "https://www.topaziocinemas.com.br/polo-shopping",
+      "city": "Indaiatuba",
+      "tema": "Cinema"
+    },
+    {
+      "title": "Angry Birds 3",
+      "date": "Pré-estreia em 30/12",
+      "venue": "Topázio, Polo Shopping",
+      "service": "Animação para abrir a temporada de férias.",
+      "source": "https://www.topaziocinemas.com.br/polo-shopping",
+      "city": "Indaiatuba",
+      "tema": "Cinema",
+      "familia": true
+    },
+    {
+      "title": "Cinco Júlias",
+      "date": "Estreou em 24/12",
+      "venue": "Circuito, confira a sala",
+      "service": "De Matheus Souza, com Jade Picon, Ayomi Domenica e Sanny Feijó.",
+      "source": "https://www.adorocinema.com/filmes/agenda/mes/",
+      "city": "São Paulo",
+      "tema": "Cinema"
+    },
+    {
+      "title": "Victor, como Hugo",
+      "date": "Estreou em 24/12",
+      "venue": "Circuito, confira a sala",
+      "service": "De Pascal Bonitzer, com Fabrice Luchini e Chiara Mastroianni.",
+      "source": "https://www.adorocinema.com/filmes/agenda/mes/",
+      "city": "São Paulo",
+      "tema": "Cinema"
+    },
+    {
+      "title": "Covarde",
+      "date": "Estreia em 31/12",
+      "venue": "Circuito, confira a sala",
+      "service": "O novo filme de Lukas Dhont, diretor de Close.",
+      "source": "https://www.adorocinema.com/filmes/agenda/mes/",
+      "city": "São Paulo",
+      "tema": "Cinema"
+    },
+    {
+      "title": "Scarlet",
+      "date": "Estreia em 31/12",
+      "venue": "Circuito, confira a sala",
+      "service": "Animação de Mamoru Hosoda, para quem já cresceu.",
+      "source": "https://www.adorocinema.com/filmes/agenda/mes/",
+      "city": "São Paulo",
+      "tema": "Cinema"
+    },
+    {
+      "title": "Retrospectiva Aki Kaurismäki",
+      "iso": "2027-01-14",
+      "selo": "14/1",
+      "date": "14 a 27/01/2027",
+      "time": "14 a 27 de janeiro",
+      "venue": "Cinemateca Capitólio",
+      "city": "Porto Alegre",
+      "service": "O humor seco do finlandês volta em sala de rua.",
+      "source": "https://prefeitura.poa.br/smc/noticias/encerramento-do-ano-na-cinemateca-capitolio-tem-classicos-e-retrospectiva-de-filmes",
+      "verao": true,
+      "calendario": true,
+      "tema": "Cinema"
+    }
+  ],
+  "sports": [
+    {
+      "title": "Paulinense x São José",
+      "iso": "2027-01-03",
+      "date": "03/01/2027",
+      "time": "12h45",
+      "venue": "Copinha",
+      "city": "Paulínia",
+      "service": "Avaí x Noroeste joga em seguida, às 15h.",
+      "source": "https://www.paulinianews.com.br/noticia/sc-paulinense-estreia-na-copinha-2027-contra-o-sao-jose-rs-dia-3-de-janeiro-jogando-em-casa",
+      "tema": "Esporte"
+    },
+    {
+      "title": "Cosmopolitano x Madureira",
+      "iso": "2027-01-04",
+      "date": "04/01/2027",
+      "time": "12h45",
+      "venue": "Copinha, Estádio Thelmo de Almeida",
+      "city": "Cosmópolis",
+      "service": "Remo x Água Santa vem às 15h.",
+      "source": "https://www.futebolinterior.com.br/fpf-divulga-tabela-copinha-2027/",
+      "tema": "Esporte"
+    },
+    {
+      "title": "Paulinense x Noroeste",
+      "iso": "2027-01-06",
+      "date": "06/01/2027",
+      "time": "12h45",
+      "venue": "Copinha",
+      "city": "Paulínia",
+      "service": "Segunda rodada do grupo 16.",
+      "source": "https://www.diariodepaulinia.com.br/2026/12/copinha-paulinense-estreia-na-copinha.html",
+      "tema": "Esporte"
+    },
+    {
+      "title": "Paulinense x Avaí",
+      "iso": "2027-01-09",
+      "date": "09/01/2027",
+      "time": "15h",
+      "venue": "Copinha",
+      "city": "Paulínia",
+      "service": "Fecha a primeira fase na cidade.",
+      "source": "https://www.diariodepaulinia.com.br/2026/12/copinha-paulinense-estreia-na-copinha.html",
+      "tema": "Esporte"
+    },
+    {
+      "title": "Primavera x Botafogo",
+      "iso": "2027-01-10",
+      "date": "10/01/2027",
+      "time": "17h",
+      "venue": "Paulistão, Ítalo Mário Limongi",
+      "city": "Indaiatuba",
+      "service": "Primeira partida em casa no ano do centenário.",
+      "source": "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/",
+      "tema": "Esporte"
+    },
+    {
+      "title": "Vôlei Renata x Norde Vôlei",
+      "iso": "2027-01-11",
+      "date": "11/01/2027",
+      "time": "18h30",
+      "venue": "Superliga, Ginásio do Taquaral",
+      "city": "Campinas",
+      "service": "Ingressos pelo link na tabela do clube.",
+      "source": "https://voleirenata.com.br/campeonatos",
+      "tema": "Esporte"
+    },
+    {
+      "title": "Travessia Torres Tramandaí",
+      "iso": "2027-01-16",
+      "date": "16/01/2027",
+      "time": "Ultra às 6h, maratona às 7h",
+      "venue": "Ponte do Passo de Torres até a Barra de Imbé",
+      "city": "Torres",
+      "service": "Inscrições esgotadas. Para torcer, a chegada na Barra de Imbé é o melhor ponto.",
+      "source": "https://www.esportif.com.br/evento/TTT",
+      "tema": "Esporte",
+      "verao": true,
+      "calendario": true
+    },
+    {
+      "title": "Final da Copinha",
+      "iso": "2027-01-25",
+      "date": "25/01/2027",
+      "time": "Horário a confirmar",
+      "venue": "Aniversário de São Paulo",
+      "city": "São Paulo",
+      "service": "128 clubes começam. Sobram dois.",
+      "source": "https://www.futebolinterior.com.br/fpf-divulga-tabela-copinha-2027/",
+      "tema": "Esporte"
+    },
+    {
+      "title": "Primavera x Capivariano",
+      "iso": "2027-01-30",
+      "date": "30/01/2027",
+      "time": "18h30",
+      "venue": "Paulistão, Ítalo Mário Limongi",
+      "city": "Indaiatuba",
+      "service": "Reta final da primeira fase.",
+      "source": "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/",
+      "tema": "Esporte"
+    }
+  ],
+  "radar": [
+    {
+      "title": "Levitation",
+      "quando": "23 jan",
+      "iso": "2027-01-23",
+      "venue": "Komplexo Tempo",
+      "service": "Melvins, Osees e Boris",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "arte": 6,
+      "linhas": [
+        "Levi",
+        "tation"
+      ],
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "23 jan",
+      "tema": "Show"
+    },
+    {
+      "title": "Geoff Tate",
+      "quando": "27 jan",
+      "iso": "2027-01-27",
+      "venue": "Teatro Bradesco",
+      "service": "A voz original do Queensrÿche",
+      "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "arte": 3,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "27 jan",
+      "tema": "Show"
+    },
+    {
+      "title": "Karol G",
+      "quando": "12 fev",
+      "iso": "2027-02-12",
+      "venue": "Pacaembu",
+      "service": "Reggaeton de estádio",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 1,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "12 fev",
+      "tema": "Show"
+    },
+    {
+      "title": "Foo Fighters",
+      "quando": "20 fev",
+      "iso": "2027-02-20",
+      "venue": "MorumBIS",
+      "service": "Ticketmaster",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 2,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "20 fev",
+      "tema": "Show"
+    },
+    {
+      "title": "Jack Johnson + Ben Harper",
+      "quando": "20 fev",
+      "iso": "2027-02-20",
+      "venue": "Nubank Parque",
+      "service": "Eventim",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 5,
+      "linhas": [
+        "Jack",
+        "Johnson",
+        "+ Ben",
+        "Harper"
+      ],
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "20 fev",
+      "tema": "Show"
+    },
+    {
+      "title": "Placebo",
+      "quando": "20 fev",
+      "iso": "2027-02-20",
+      "venue": "Suhai Music Hall",
+      "service": "Em Porto Alegre no dia 28",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 7,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "20 fev",
+      "tema": "Show"
+    },
+    {
+      "title": "Laura Pausini",
+      "quando": "27 fev",
+      "iso": "2027-02-27",
+      "venue": "Pacaembu",
+      "service": "Em Porto Alegre no dia 2/3",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 4,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "27 fev",
+      "tema": "Show"
+    },
+    {
+      "title": "Ludovico Einaudi",
+      "quando": "5 mar",
+      "iso": "2027-03-05",
+      "venue": "Vibra",
+      "service": "Data extra. Dias 6 e 7 esgotados",
+      "source": "https://istoe.com.br/ludovico-einaudi-anuncia-terceira-ultima-apresentacao-sao-paulo",
+      "arte": 7,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "5 mar",
+      "tema": "Show"
+    },
+    {
+      "title": "U2",
+      "quando": "16 mar",
+      "iso": "2027-03-16",
+      "venue": "MorumBIS",
+      "service": "Dias 10, 12 e 14 esgotados. Confira se ainda há ingresso para o 16",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 8,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "16 mar",
+      "tema": "Show"
+    },
+    {
+      "title": "Lollapalooza",
+      "quando": "19 a 21 mar",
+      "iso": "2027-03-19",
+      "venue": "Interlagos",
+      "service": "Três dias de festival",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 1,
+      "linhas": [
+        "Lolla",
+        "palooza"
+      ],
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "19 a 21 mar",
+      "tema": "Show"
+    },
+    {
+      "title": "Jão",
+      "quando": "27 mar",
+      "iso": "2027-03-27",
+      "venue": "Nubank Parque",
+      "service": "Segunda data, 20h",
+      "source": "https://www.eventim.com.br/event/jao-turne-memorias-postumas-nubank-parque-22198087/?inApp=true",
+      "arte": 6,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "27 mar",
+      "tema": "Show"
+    },
+    {
+      "title": "Pixies",
+      "quando": "9 abr",
+      "iso": "2027-04-09",
+      "venue": "Espaço Unimed",
+      "service": "Indie de primeira hora",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 2,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "9 abr",
+      "tema": "Show"
+    },
+    {
+      "title": "Deep Purple",
+      "quando": "17 abr",
+      "iso": "2027-04-17",
+      "venue": "Suhai Music Hall",
+      "service": "Hard rock de origem",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 5,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "17 abr",
+      "tema": "Show"
+    },
+    {
+      "title": "Damien Rice",
+      "quando": "3 mai",
+      "iso": "2027-05-03",
+      "venue": "Sala São Paulo",
+      "service": "Voz e violão numa sala de concerto",
+      "source": "https://portalpopline.com.br/agenda-shows-internacionais-brasil/",
+      "arte": 3,
+      "linhas": [
+        "Damien",
+        "Rice"
+      ],
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "3 mai",
+      "tema": "Show"
+    },
+    {
+      "title": "Santana",
+      "quando": "31 ago",
+      "iso": "2027-08-31",
+      "venue": "Nubank Parque",
+      "service": "Abertura às 16h",
+      "source": "https://www.eventim.com.br/event/santana-planet-of-free-will-global-tour-nubank-parque-22498574/",
+      "arte": 4,
+      "linhas": null,
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "31 ago",
+      "tema": "Show"
+    },
+    {
+      "title": "Alanis Morissette",
+      "quando": "19 nov",
+      "iso": "2027-11-19",
+      "venue": "Nubank Parque",
+      "service": "Segunda data, 20h30",
+      "source": "https://www.eventim.com.br/event/alanis-morissette-nubank-parque-22530238/?inApp=true",
+      "arte": 8,
+      "linhas": [
+        "Alanis",
+        "Moris",
+        "sette"
+      ],
+      "city": "São Paulo",
+      "cartaz": true,
+      "date": "19 nov",
+      "tema": "Show"
+    }
+  ],
+  "routes": [
+    {
+      "title": "Bottega del Mare",
+      "city": "Atlântida, Av. Central, 1.830",
+      "body": "Polvo e vieiras na brasa e massas para dividir. Jantar das 19h às 23h30, com reserva no site.",
+      "source": "https://www.bottegadelmare.com.br/atlantida",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "title": "Cantina Pastasciutta",
+      "city": "Atlântida, Ramblas",
+      "body": "Massa depois de uma volta no calçadão. Abre todos os dias na temporada.",
+      "source": "https://pastasciutta.com.br/nossas-casas/cantina-pastasciutta-atlantida/",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "title": "Petiskos",
+      "city": "Capão da Canoa, Av. Paraguassú",
+      "body": "Camarão crocante, moranga recheada e vinho sem pressa. Tem opções vegetarianas.",
+      "source": "https://vivaors.com.br/lugares/petiskos-bar-e-restaurante",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "title": "Milenium",
+      "city": "Capão da Canoa, centro",
+      "body": "Linguado, merluza e um risoto de pesto com polvo que rende para dois.",
+      "source": "https://vivaors.com.br/lugares/4e80d81f-434a-4b1e-ae41-9b767cb890d7",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "title": "Local Coffee Molhes",
+      "city": "Torres, Rua Egídio Michaelsen, 222",
+      "body": "Café antes da caminhada pelos molhes. Das 7h30 às 18h30, com extensão até as 20h no verão.",
+      "source": "https://passaporte.torres.rs.gov.br/parceiros/local-coffee-molhes?idioma=pt-BR",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "title": "Restaurante Souza",
+      "city": "Torres, Rua Egídio Michaelsen, 231",
+      "body": "Peixe às margens do Mampituba, com mesas externas e brinquedoteca.",
+      "source": "https://passaporte.torres.rs.gov.br/parceiros/restaurante-souza?idioma=pt-BR",
+      "tipo": "gastronomia",
+      "verao": true
+    },
+    {
+      "title": "Cantinho do Pescador",
+      "city": "Torres, Av. Beira Rio, 210",
+      "body": "Frutos do mar o dia inteiro, das 11h à meia-noite.",
+      "source": "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR",
+      "tipo": "gastronomia",
+      "verao": true
+    }
+  ],
+  "linha": {
+    "titulo": "Dia 31, hora a hora",
+    "itens": [
+      {
+        "hora": "7h25",
+        "nome": "Largam os cadeirantes",
+        "nota": "Dubdogz toca desde as 7h"
+      },
+      {
+        "hora": "8h08",
+        "nome": "Pelotão geral da São Silvestre",
+        "nota": "Elite sai às 7h40 e às 8h05",
+        "forte": true
+      },
+      {
+        "hora": "13h",
+        "nome": "Flavio Vitor",
+        "nota": "Começa a festa"
+      },
+      {
+        "hora": "14h30",
+        "nome": "Frei Gilson",
+        "nota": "Depois, Padre Marcelo Rossi às 15h45"
+      },
+      {
+        "hora": "17h20",
+        "nome": "Lauana Prado",
+        "nota": "Sertanejo"
+      },
+      {
+        "hora": "18h40",
+        "nome": "Joelma",
+        "nota": "Calypso"
+      },
+      {
+        "hora": "20h",
+        "nome": "Jão",
+        "nota": "Pop"
+      },
+      {
+        "hora": "22h",
+        "nome": "Alcione",
+        "nota": "Samba"
+      },
+      {
+        "hora": "23h20",
+        "nome": "Péricles e convidados",
+        "nota": "Márcio Art, Salgadinho e Netinho de Paula"
+      },
+      {
+        "hora": "0h",
+        "nome": "Fogos silenciosos",
+        "nota": "16 minutos",
+        "forte": true
+      },
+      {
+        "hora": "1h40",
+        "nome": "Baby do Brasil",
+        "nota": "Encerramento"
+      }
+    ]
+  },
+  "semana": {
+    "intro": "O que dá para fazer de hoje até o primeiro domingo do ano.",
+    "dias": [
+      {
+        "dia": "26",
+        "nome": "sábado",
+        "itens": [
+          {
+            "nome": "Presépio da família Curcio",
+            "nota": "Peças que se mexem, na Sanasa de Campinas. Das 8h às 11h, grátis.",
+            "source": "https://campinas.sp.gov.br/noticia/156018"
+          },
+          {
+            "nome": "MASP até as 18h",
+            "nota": "Três mostras em contagem regressiva.",
+            "source": "https://www.masp.org.br/visite"
+          }
+        ]
+      },
+      {
+        "dia": "27",
+        "nome": "domingo",
+        "itens": [
+          {
+            "nome": "Parque Ecológico, com ônibus grátis",
+            "nota": "Tarifa Zero em Indaiatuba.",
+            "source": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/344811-indaiatuba-amplia-a-tarifa-zero-e-renova-a-frota-de-onibus.html"
+          },
+          {
+            "nome": "Último dia do presépio",
+            "nota": "Campinas, das 8h às 11h.",
+            "source": "https://campinas.sp.gov.br/noticia/156018"
+          }
+        ]
+      },
+      {
+        "dia": "28",
+        "nome": "segunda",
+        "itens": [
+          {
+            "nome": "Pinacoteca aberta",
+            "nota": "Das 10h às 18h. É dos poucos museus que abrem às segundas.",
+            "source": "https://pinacoteca.org.br/?pagid=exposicoes"
+          },
+          {
+            "nome": "Blockbuster sem fila de sábado",
+            "nota": "Vingadores e Duna seguem em Indaiatuba.",
+            "source": "https://www.topaziocinemas.com.br/polo-shopping"
+          }
+        ]
+      },
+      {
+        "dia": "29",
+        "nome": "terça",
+        "itens": [
+          {
+            "nome": "MASP de graça",
+            "nota": "Das 10h às 20h, com reserva no site.",
+            "source": "https://www.masp.org.br/visite"
+          },
+          {
+            "nome": "BTS ao vivo no cinema",
+            "nota": "Transmissão da turnê Arirang no Topázio, Polo Shopping.",
+            "source": "https://www.topaziocinemas.com.br/polo-shopping"
+          }
+        ]
+      },
+      {
+        "dia": "30",
+        "nome": "quarta",
+        "itens": [
+          {
+            "nome": "Angry Birds 3 antes da estreia",
+            "nota": "Pré-estreia no Topázio, em Indaiatuba.",
+            "source": "https://www.topaziocinemas.com.br/polo-shopping"
+          },
+          {
+            "nome": "Fim da retirada de kits",
+            "nota": "São Silvestre, na Bienal do Ibirapuera.",
+            "source": "https://www.acidadedesaopaulo.com.br/eventos/sao-silvestre-2026-percurso-horarios-bloqueios-ruas/"
+          }
+        ]
+      },
+      {
+        "dia": "31",
+        "nome": "quinta",
+        "festa": true,
+        "itens": [
+          {
+            "nome": "Paulista o dia inteiro",
+            "nota": "Corrida às 7h25, shows às 13h, fogos à meia-noite.",
+            "source": "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos"
+          },
+          {
+            "nome": "Réveillon no Indaiatuba Clube",
+            "nota": "21h, noite espanhola com Banda Medley.",
+            "source": "https://indaiatubaclube.com.br/social/noticias/594-reveillon-2027"
+          },
+          {
+            "nome": "Praias do litoral gaúcho",
+            "nota": "Paralamas em Torres, Turma do Pagode em Capão. Veja o caderno Verão."
+          }
+        ]
+      },
+      {
+        "dia": "1º",
+        "nome": "sexta",
+        "itens": [
+          {
+            "nome": "Ônibus grátis",
+            "nota": "Em São Paulo e em Indaiatuba.",
+            "source": "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos"
+          },
+          {
+            "nome": "Museus fechados",
+            "nota": "MASP e Museu do Ipiranga não abrem. Fique com o parque."
+          }
+        ]
+      },
+      {
+        "dia": "2",
+        "nome": "sábado",
+        "itens": [
+          {
+            "nome": "Começa a Copinha",
+            "nota": "Final marcada para 25 de janeiro.",
+            "source": "https://www.futebolinterior.com.br/fpf-divulga-tabela-copinha-2027/"
+          },
+          {
+            "nome": "MASP reabre",
+            "nota": "Das 10h às 18h.",
+            "source": "https://www.masp.org.br/visite"
+          }
+        ]
+      },
+      {
+        "dia": "3",
+        "nome": "domingo",
+        "itens": [
+          {
+            "nome": "Paulínia estreia na Copinha",
+            "nota": "Paulinense x São José, 12h45. Avaí x Noroeste, 15h.",
+            "source": "https://www.paulinianews.com.br/noticia/sc-paulinense-estreia-na-copinha-2027-contra-o-sao-jose-rs-dia-3-de-janeiro-jogando-em-casa"
+          },
+          {
+            "nome": "Museu do Ipiranga de graça",
+            "nota": "Retire o ingresso na bilheteria.",
+            "source": "https://museudoipiranga.org.br/en/visit/"
+          }
+        ]
+      }
+    ]
+  },
+  "disputa": {
+    "numero": "16",
+    "titulo": "O sábado mais disputado de janeiro",
+    "texto": "No dia 16 a região tem samba, futebol, teatro e um reencontro histórico, todos com hora marcada. Dá para fazer dois. Três, só com helicóptero.",
+    "itens": [
+      {
+        "hora": "6h",
+        "nome": "Travessia Torres Tramandaí",
+        "nota": "A ultramaratona larga da divisa com Santa Catarina. Inscrições esgotadas, mas a praia é livre para torcer."
+      },
+      {
+        "hora": "12h",
+        "nome": "Feijão com Samba no Indaiatuba Clube",
+        "nota": "Neguinho da Beija-Flor, Samba de Dandara e Mocidade Alegre. Convidados pagam R$ 330 no segundo lote."
+      },
+      {
+        "hora": "20h",
+        "nome": "Nany People em Campinas",
+        "nota": "Segunda Chance, na Campanha de Popularização. 60 minutos, 16 anos."
+      },
+      {
+        "hora": "20h30",
+        "nome": "Primavera x Palmeiras",
+        "nota": "Paulistão no Ítalo Mário Limongi, em Indaiatuba."
+      },
+      {
+        "hora": "21h",
+        "nome": "Lauryn Hill e Wyclef Jean",
+        "nota": "Trinta anos de The Score, no Nubank Parque."
+      }
+    ]
+  },
+  "regiao": {
+    "titulo": "Perto de casa",
+    "intro": "Campinas, Indaiatuba e vizinhança, da virada ao fim de janeiro.",
+    "itens": [
+      {
+        "selo": "30",
+        "mes": "30 e 31/12, 2/1",
+        "city": "Valinhos",
+        "title": "Réveillon Laroc",
+        "service": "Três datas de música eletrônica na Rod. Dom Pedro I, km 118. Só para maiores de 18.",
+        "source": "https://www.laroc.club/valinhos/agenda/reveillon/"
+      },
+      {
+        "selo": "31",
+        "mes": "dezembro",
+        "city": "Indaiatuba",
+        "title": "Réveillon no Indaiatuba Clube",
+        "service": "21h. Tema Espanha, Banda Medley e bufê de Alessandra Beltrame. Aberto a não associados.",
+        "source": "https://indaiatubaclube.com.br/social/noticias/594-reveillon-2027"
+      },
+      {
+        "selo": "4",
+        "mes": "a 22 de janeiro",
+        "city": "Indaiatuba",
+        "title": "Super Férias no SESI",
+        "service": "De segunda a sexta, a partir das 13h. O tema é Estrelas em Campo. Consulte vagas e idades.",
+        "source": "https://www.indaiatubafacil.com.br/agenda/",
+        "familia": true
+      },
+      {
+        "selo": "5",
+        "mes": "depois de 4/1",
+        "city": "Campinas",
+        "title": "Observatório Jean Nicolini",
+        "service": "Volta do recesso após 4 de janeiro. Antes da pausa cobrava R$ 10, em dinheiro. Confirme dias e horários.",
+        "source": "https://www.campinas.sp.gov.br/noticias/de-eclipses-a-superluas-veja-os-fenomenos-que-iluminaram-o-ceu-de-campinas-em-2026-156311",
+        "familia": true
+      },
+      {
+        "selo": "8",
+        "mes": "janeiro",
+        "city": "Campinas",
+        "title": "Uma Noite no Museu",
+        "service": "Jantar e atividades no MAAS, no Pico das Cabras, das 19h30 às 23h30. R$ 190 mais taxa. Repete no dia 22.",
+        "source": "https://www.sympla.com.br/evento/uma-noite-no-museu-7a-edicao/3663367",
+        "familia": true
+      },
+      {
+        "selo": "11",
+        "mes": "janeiro",
+        "city": "Campinas",
+        "title": "Vôlei Renata x Norde Vôlei",
+        "service": "Superliga masculina no Ginásio do Taquaral, às 18h30.",
+        "source": "https://voleirenata.com.br/campeonatos",
+        "familia": true
+      },
+      {
+        "selo": "13",
+        "mes": "janeiro",
+        "city": "Campinas",
+        "title": "Guarani x Red Bull Bragantino",
+        "service": "Estreia do Guarani em casa no Paulistão, às 19h.",
+        "source": "https://www.band.com.br/esportes/futebol/campeonato-paulista/paulistao-2027-veja-tabela-datas-e-horarios-dos-jogos"
+      },
+      {
+        "selo": "16",
+        "mes": "janeiro",
+        "city": "Indaiatuba",
+        "title": "24º Feijão com Samba",
+        "service": "A partir das 12h. R$ 250 para associados e R$ 330 para convidados no segundo lote. 14 anos.",
+        "source": "https://indaiatubaclube.com.br/social/noticias/591-24-feijao-com-samba-vem-ai"
+      },
+      {
+        "selo": "21",
+        "mes": "a 24 de janeiro",
+        "city": "Campinas",
+        "title": "EP Games 2027",
+        "service": "Videogame e cultura geek no Shopping Iguatemi, das 12h às 21h. A partir de R$ 26,27 na divulgação.",
+        "source": "https://www.epgames.com.br/",
+        "familia": true
+      },
+      {
+        "selo": "23",
+        "mes": "janeiro",
+        "city": "Jaguariúna",
+        "title": "Ensaios da Anitta",
+        "service": "Red Eventos, portões às 14h. De R$ 250 a R$ 590 na Ingresse. 18 anos.",
+        "source": "https://www.ingresse.com/ensaios-daanitta27campinas/"
+      },
+      {
+        "selo": "30",
+        "mes": "janeiro",
+        "city": "Indaiatuba",
+        "title": "Renato Russo, uma noite para viver sua história",
+        "service": "Tributo no The Hops. O horário ainda não aparecia na agenda.",
+        "source": "https://www.indaiatubafacil.com.br/agenda/"
+      }
+    ]
+  },
+  "palco": {
+    "titulo": "Em cena",
+    "intro": "Teatro, dança e musicais em São Paulo. Os quatro últimos ainda vão estrear e já vendem ou anunciam ingressos.",
+    "nota": "Quando o elenco não aparece aqui, é porque não constava nas páginas consultadas até 26 de dezembro.",
+    "itens": [
+      {
+        "title": "Segunda Chance",
+        "date": "Sextas, 8 a 29/1, 20h30",
+        "venue": "Teatro Mooca",
+        "service": "A partir de R$ 60.",
+        "source": "https://infoteatro.com.br/",
+        "elenco": "Com Nany People"
+      },
+      {
+        "title": "O Neguinho da Beija-Flor, o Musical",
+        "date": "A partir de 7/1",
+        "venue": "Teatro Claro Mais SP",
+        "service": "A história do intérprete que é a voz da Beija-Flor desde os anos 1970.",
+        "source": "https://teatroclaromaissp.com.br/programacao",
+        "elenco": null
+      },
+      {
+        "title": "Drácula, o Musical",
+        "date": "Terças, 12/1 a 23/2",
+        "venue": "Teatro das Artes",
+        "service": "Para quem prefere vampiro a férias na praia.",
+        "source": "https://infoteatro.com.br/",
+        "elenco": null
+      },
+      {
+        "title": "Toc Toc",
+        "date": "Sábados e domingos, 9/1 a 14/2, 17h",
+        "venue": "Teatro das Artes",
+        "service": "Comédia passada na sala de espera de um psiquiatra.",
+        "source": "https://infoteatro.com.br/",
+        "elenco": null
+      },
+      {
+        "title": "Água Fresca para Flores",
+        "date": "Sábados e domingos, 9/1 a 28/2, 18h",
+        "venue": "Teatro UOL",
+        "service": "Do romance de Valérie Perrin. A partir de R$ 75.",
+        "source": "https://infoteatro.com.br/",
+        "elenco": null
+      },
+      {
+        "title": "Morra, Amor",
+        "date": "8/1 a 28/2",
+        "venue": "Teatro UOL",
+        "service": "Do romance de Ariana Harwicz. Confira dias e horários.",
+        "source": "https://infoteatro.com.br/",
+        "elenco": null
+      },
+      {
+        "title": "Mande Notícias do Mundo de Lá",
+        "date": "15 a 31/1",
+        "venue": "Teatro Renaissance",
+        "service": "A partir de R$ 75.",
+        "source": "https://infoteatro.com.br/",
+        "elenco": null
+      },
+      {
+        "title": "Anatomia Frozen",
+        "date": "14/1 a 7/2",
+        "venue": "Teatro Arthur Azevedo",
+        "service": "Grátis.",
+        "source": "https://infoteatro.com.br/",
+        "elenco": null
+      },
+      {
+        "title": "15 Anos de Lamira",
+        "date": "7/1 a 13/2",
+        "venue": "CCBB São Paulo",
+        "service": "Dança e teatro. A partir de R$ 15.",
+        "source": "https://infoteatro.com.br/",
+        "elenco": null
+      },
+      {
+        "title": "Edifício Solar",
+        "date": "27/1 a 29/4",
+        "venue": "Teatro FAAP",
+        "service": "Temporada longa, sem pressa.",
+        "source": "https://infoteatro.com.br/",
+        "elenco": null
+      },
+      {
+        "title": "Gal, o Musical",
+        "date": "Estreia em 12/2",
+        "venue": "Teatro Porto",
+        "service": "O repertório de Gal Costa em cena.",
+        "source": "https://entretetizei.com.br/musicais-que-chegam-em-2027/",
+        "elenco": null
+      },
+      {
+        "title": "O Diabo Veste Prada",
+        "date": "Estreia em 25/2",
+        "venue": "Teatro Santander",
+        "service": "Versão musical do filme.",
+        "source": "https://entretetizei.com.br/musicais-que-chegam-em-2027/",
+        "elenco": null
+      },
+      {
+        "title": "Hadestown",
+        "date": "Estreia em 4/3",
+        "venue": "Teatro Renault",
+        "service": "O mito de Orfeu e Eurídice em ritmo de Nova Orleans.",
+        "source": "https://entretetizei.com.br/musicais-que-chegam-em-2027/",
+        "elenco": "Com Rodrigo Lombardi, Amanda Vicente e Daniel Garcia"
+      },
+      {
+        "title": "Into the Woods",
+        "date": "Estreia em 5/3",
+        "venue": "São Paulo",
+        "service": "Os contos de fada de Stephen Sondheim. Confira o teatro.",
+        "source": "https://entretetizei.com.br/musicais-que-chegam-em-2027/",
+        "elenco": null
+      }
+    ]
+  },
+  "musica": {
+    "titulo": "Compre antes que acabe",
+    "intro": "Dezesseis shows que ainda dão tempo de planejar. Repare em 20 de fevereiro, quando Foo Fighters, Jack Johnson e Placebo tocam na mesma noite. Toque no cartaz para abrir a fonte.",
+    "jazz": {
+      "titulo": "Janeiro é azul na Paulista",
+      "texto": "O Blue Note fica no segundo andar do Conjunto Nacional e abre o ano com uma sequência boa para quem prefere mesa, luz baixa e som de perto. Todos começam às 20h.",
+      "source": "https://bluenotesp.com/shows/",
+      "sourceLabel": "Programação do Blue Note",
+      "itens": [
+        {
+          "dia": "5/1",
+          "nome": "Dominic Miller",
+          "nota": "Guitarrista e parceiro de Sting"
+        },
+        {
+          "dia": "6/1",
+          "nome": "Indiana Nomma",
+          "nota": "Divas do jazz"
+        },
+        {
+          "dia": "7/1",
+          "nome": "Jay Vaquer",
+          "nota": "Voz e piano"
+        },
+        {
+          "dia": "15/1",
+          "nome": "Otto",
+          "nota": "Acústico"
+        },
+        {
+          "dia": "22/1",
+          "nome": "Mark Lambert",
+          "nota": "Tributo a Marvin Gaye e Al Green"
+        },
+        {
+          "dia": "28/1",
+          "nome": "MusicMan Jazz",
+          "nota": "Tributo a Milton Nascimento, 50 anos de Geraes"
+        }
+      ]
+    }
+  },
+  "museus": {
+    "titulo": "Na parede",
+    "intro": "Exposições por ordem de despedida. A primeira da lista é a que você não deve adiar.",
+    "itens": [
+      {
+        "title": "Paulo Pedro Leal",
+        "prazo": "Até 25 de janeiro",
+        "texto": "Individual do pintor carioca, conhecido por naufrágios, batalhas e cenas de rua.",
+        "service": "Pina Luz, Praça da Luz, 2. Qua a seg, 10h às 18h.",
+        "source": "https://pinacoteca.org.br/?pagid=exposicoes"
+      },
+      {
+        "title": "Fernando Lemos",
+        "prazo": "Até 7 de fevereiro",
+        "texto": "Fotografia do artista luso-brasileiro, que passou pelo surrealismo.",
+        "service": "IMS Paulista. Consulte horários de fim de ano.",
+        "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos"
+      },
+      {
+        "title": "Luana Vitra",
+        "prazo": "Até 7 de março",
+        "texto": "Artista mineira que trabalha com ferro e outros minerais.",
+        "service": "Pina Luz, Praça da Luz, 2.",
+        "source": "https://pinacoteca.org.br/?pagid=exposicoes"
+      },
+      {
+        "title": "Ara Güler",
+        "prazo": "Até 7 de março",
+        "texto": "O fotógrafo que deu rosto a Istambul.",
+        "service": "IMS Paulista.",
+        "source": "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos"
+      },
+      {
+        "title": "Beatriz Milhazes",
+        "prazo": "Até 14 de março",
+        "texto": "Cor em camadas, para ver de longe e depois de perto.",
+        "service": "Pina Estação.",
+        "source": "https://pinacoteca.org.br/?pagid=exposicoes"
+      },
+      {
+        "title": "Diálogos com Nam June Paik",
+        "prazo": "Até 14 de março e 18 de abril",
+        "texto": "O pioneiro da videoarte na conversa com outros artistas. São duas mostras, com prazos diferentes.",
+        "service": "Pina Contemporânea.",
+        "source": "https://pinacoteca.org.br/?pagid=exposicoes",
+        "familia": true
+      },
+      {
+        "title": "Jesús Soto",
+        "prazo": "Até 4 de abril",
+        "texto": "Arte cinética. A obra muda quando você anda.",
+        "service": "MASP. Terças grátis, com reserva.",
+        "source": "https://www.masp.org.br/visite",
+        "familia": true
+      },
+      {
+        "title": "As Sete Voltas do Tamanduateí",
+        "prazo": "Até 18 de julho",
+        "texto": "O rio que a cidade escondeu, contado por artistas.",
+        "service": "Sesc Parque Dom Pedro II. Grátis. Ter a sáb 9h30 às 19h30, dom até 17h30.",
+        "source": "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/"
+      },
+      {
+        "title": "Museu Catavento",
+        "prazo": "Permanente",
+        "texto": "Ciência para mexer com as mãos, num palácio do começo do século 20.",
+        "service": "Ter a dom, 9h às 17h. R$ 20, grátis às terças. Confira os dias de festa.",
+        "source": "https://www.museucatavento.org.br/horarios-e-precos",
+        "familia": true
+      }
+    ]
+  },
+  "veraoBloco": {
+    "titulo": "Mar aberto",
+    "intro": "Do Mampituba ao Guaíba, a virada, os shows, as mesas e um passeio que vale acordar cedo. Litoral norte gaúcho e Porto Alegre até abril.",
+    "tituloViradas": "E também na virada",
+    "introViradas": "Outras três festas da orla, para comparar antes de escolher.",
+    "viradas": [
+      {
+        "title": "Arroio do Sal",
+        "palco": "Banda Mazah e convidados",
+        "service": "Praça do Mar, a partir das 21h. Grátis.",
+        "source": "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/"
+      },
+      {
+        "title": "Xangri-lá",
+        "palco": "Dubdogz",
+        "service": "Privilège Sul, das 23h às 9h. Ingressos na Sympla, 18 anos. A dupla toca de manhã na Paulista e à noite aqui.",
+        "source": "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842"
+      },
+      {
+        "title": "Cassino",
+        "palco": "Show de drones",
+        "service": "Na praia de Rio Grande, para quem está mais ao sul. Confira horário e acesso.",
+        "source": "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html"
+      }
+    ],
+    "tituloCalendario": "Até a Páscoa e depois",
+    "introCalendario": "Os grandes programas do litoral e da capital, em ordem de data.",
+    "tituloMesas": "Depois da praia, a mesa",
+    "introMesas": "Sete endereços entre Xangri-lá e Torres. Confirme o horário, que muda na temporada."
+  },
+  "email": {
+    "previa": "A Paulista do dia 31 hora a hora, o Palmeiras em Indaiatuba e o caderno Verão com a virada no litoral gaúcho.",
+    "data": "26 de dezembro de 2026 · Da virada ao fim de janeiro",
+    "semana": [
+      {
+        "quando": "hoje",
+        "nome": "Presépio da família Curcio",
+        "nota": "Sanasa, Campinas, das 8h às 11h. Também amanhã. Grátis."
+      },
+      {
+        "quando": "ter 29",
+        "nome": "MASP de graça",
+        "nota": "Das 10h às 20h, com reserva no site."
+      },
+      {
+        "quando": "qua 30",
+        "nome": "Angry Birds 3",
+        "nota": "Pré-estreia no Topázio, em Indaiatuba."
+      },
+      {
+        "quando": "qui 31",
+        "nome": "São Silvestre e Réveillon",
+        "nota": "Corrida às 7h25, shows desde as 13h, fogos à meia-noite."
+      },
+      {
+        "quando": "dom 3",
+        "nome": "Copinha em Paulínia",
+        "nota": "Paulinense x São José, 12h45."
+      }
+    ],
+    "ingressos": [
+      {
+        "quando": "16 jan",
+        "nome": "Lauryn Hill e Wyclef Jean",
+        "nota": "Nubank Parque"
+      },
+      {
+        "quando": "26 jan",
+        "nome": "Rush",
+        "nota": "Nubank Parque. O dia 24 esgotou"
+      },
+      {
+        "quando": "20 fev",
+        "nome": "Foo Fighters, Jack Johnson ou Placebo",
+        "nota": "Três shows na mesma noite em São Paulo"
+      },
+      {
+        "quando": "5 mar",
+        "nome": "Ludovico Einaudi",
+        "nota": "Vibra. Data extra, as outras duas esgotaram"
+      },
+      {
+        "quando": "3 mai",
+        "nome": "Damien Rice",
+        "nota": "Sala São Paulo"
+      }
+    ],
+    "praia": [
+      {
+        "quando": "31/12",
+        "nome": "Capão da Canoa",
+        "nota": "Turma do Pagode no Baronda, depois dos fogos"
+      },
+      {
+        "quando": "31/12",
+        "nome": "Tramandaí e Porto Alegre",
+        "nota": "Beira-mar desde as 20h, Harmonia desde as 19h"
+      },
+      {
+        "quando": "8/1",
+        "nome": "Tchê Rock na Beira-Mar",
+        "nota": "Tramandaí, sexta e sábado"
+      },
+      {
+        "quando": "23/1",
+        "nome": "Paleta Atlântida",
+        "nota": "Dez anos do churrasco na areia"
+      },
+      {
+        "quando": "29/1",
+        "nome": "Planeta Atlântida",
+        "nota": "Dois dias na SABA"
+      }
+    ]
+  },
+  "materiasBloco": {
+    "titulo": "Em primeiro plano",
+    "intro": "Quatro histórias para começar o ano, uma delas no quintal de casa."
+  },
+  "destaquesBloco": {
+    "titulo": "Vale a saída",
+    "intro": "Programas de graça ou quase, para um dia sem ingresso na mão."
+  },
+  "esporte": {
+    "titulo": "Arquibancada",
+    "intro": "A Copinha passa por Paulínia e Cosmópolis, e o Paulistão chega a Indaiatuba."
+  },
+  "cinemaBloco": {
+    "titulo": "Sala escura",
+    "intro": "O que já está em cartaz em Indaiatuba e o que estreia na virada."
+  },
+  "movies": [],
+  "qaPending": []
+}

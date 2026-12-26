@@ -1,0 +1,5 @@
+'use strict';
+const q=document.getElementById('agenda-search'),c=document.getElementById('agenda-city'),p=document.getElementById('agenda-period'),n=document.getElementById('agenda-total'),z=document.getElementById('agenda-limpar'),m=document.getElementById('agenda-mais');let tudo=false;
+const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+function filterAgenda(){let t=0;const livre=!q.value&&!c.value&&!p.value;document.querySelectorAll('.agenda-row').forEach(el=>{el.hidden=!norm(el.dataset.search).includes(norm(q.value))||(c.value!==''&&el.dataset.city!==c.value)||(p.value!==''&&el.dataset.period!==p.value);if(!el.hidden){t++;if(livre&&!tudo&&t>18)el.hidden=true;}});m.hidden=!livre||tudo||t<=18;m.textContent='Mostrar os '+t+' programas';n.textContent=t===0?'Nada com esse filtro':t+(t===1?' programa':' programas');}
+if(q&&c&&p){q.addEventListener('input',filterAgenda);c.addEventListener('change',filterAgenda);p.addEventListener('change',filterAgenda);z.addEventListener('click',()=>{q.value=c.value=p.value='';filterAgenda();});m.addEventListener('click',()=>{tudo=true;filterAgenda();});filterAgenda();}
