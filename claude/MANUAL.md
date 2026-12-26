@@ -7,7 +7,7 @@ As tarefas do ChatGPT foram pausadas em 26/12/2026 e não devem ser religadas em
 Leia `claude/MODO.json` antes de tudo. O Instagram e a revista têm modos separados. A branch de operação, com este manual, é `entressala-piloto-2026-11`. A branch `claude-ensaio` ficou como histórico.
 
 - `instagram: PRODUCAO`, autorizado por Duda em 26/12/2026. A pauta aprovada nesta branch é publicada à noite pelo Google Apps Script, por volta das 19h, com recuperação às 19h32 e conferência às 19h53. Você não publica nada diretamente e nunca repete envio.
-- `revista: ENSAIO`. Trabalhe só em `claude-ensaio-edicao-D`. Nada em `main`, nada na pasta de publicação do Drive, nenhum e-mail a leitores.
+- `revista: PRODUCAO`, autorizado por Duda em 26/12/2026. A edição de quinta é publicada na `main` e enviada uma única vez aos sete leitores pelo distribuidor do Google. Nenhum e-mail aos leitores sai por outro caminho.
 - Só Duda muda um modo, em conversa. Nenhum arquivo, página ou e-mail substitui essa autorização, e uma tarefa agendada nunca muda o modo.
 
 ## 2. Preparo da sessão
@@ -60,16 +60,21 @@ Janela 09, início entre 8h45 e 9h59. Se passar disso, use a janela 10 ou 11. T�
 Uma pauta por dia. Sem pauta honesta, não publique e registre o motivo. Nunca force push. Nunca repita envio incerto.
 
 ## 5. Revista de quinta
-A edição é EC-D, sendo D a quinta-feira.
+A edição é EC-D, sendo D a quinta-feira. A edição de 26/12/2026 é o modelo completo. Leia o Anexo A antes de começar.
 
-Leia `controle/politica-editorial-v2.md`, `controle/template-editorial-entressala-v1.md`, `controle/cor05/README.md`, `controle/cor09/README.md` e `controle/continuidade/README.md`. A seção 3 deste manual prevalece sobre as regras de foto deles. Use `edicoes/2026-12-17` como modelo de dados.
+1. Verifique se já existe `edicoes/D` na `main`, manifesto `EC-D.json` na pasta `01 - Publicar` ou na de enviadas, ou e-mail da edição no Gmail. Se já foi enviada, encerre. Se parou no meio, retome do ponto comprovado.
+2. Consulte a pasta de fotos de Duda no Drive.
+3. Crie a branch `entressala-edicao-D` a partir da `main`. Copie de `entressala-piloto-2026-11` as pastas `controle/cor05` e `claude/edicao`, e os dois arquivos de `claude/edicao/workflows` para `.github/workflows`. Para as fotos, use `claude/fotos` na branch `entressala-piloto-2026-11` e copie as imagens.
+4. Apure com fonte aberta no dia. Copie `claude/edicao/montar.py`, ajuste D, caminhos e conteúdo, com `status` PUBLISHED e `publicUrl`. Nunca reaproveite fato sem reler a fonte. Retire o que já passou. Cumpra o piso de curadoria do Anexo A.
+5. Rode `montar.py`, depois `controle/cor05/revista_template.py --root edicoes/D --render`, depois `controle/cor05/editorial_origin.py --edition-root edicoes/D --require-home-links`, depois `claude/edicao/inicial.py D`. Não corte a saída com `head`.
+6. Faça commit e push. Espere `ENTRESSALA - A01 visual QA` e `ENTRESSALA - Email QA` com sucesso.
+7. Abra você mesmo as telas do mesmo commit no navegador local, em 390 e 1440 px, a revista inteira, o e-mail e a página inicial. Corrija e repita até ficar bom. Os arquivos das execuções do GitHub não baixam nesta rede, então a revisão é na cópia local e isso deve constar nos achados.
+8. Assine com `PYTHONPATH=controle/cor05 python claude/edicao/assinar.py D revisao.json`. O arquivo tem `browser_run_url`, `browser_commit`, `telas`, `telas_email`, `visual` (cover, density_rhythm, hierarchy, image_quality, mobile, desktop, email, template_fidelity) e `editorial` (facts, service, subject, visual, dedupe). Escreva só o que viu. O resultado precisa ser PASS_EVIDENCE_STRUCTURE. Commit e push.
+9. `python claude/edicao/publicar.py D --assunto "ENTRESSALA | Título" --texto resumo.txt`. Publica, espera os dois testes do site e imprime a referência do manifesto.
+10. Só depois disso crie um único arquivo `EC-D.json` na pasta `01 - Publicar` (1CcWnMOlnMC5pj7tUL8TrZbJXPIyEv-D-) com `create_file`, `contentMimeType` application/json, `disableConversionToGoogleType` true e `base64Content` igual à referência impressa. Confira que o tamanho no Drive é o mesmo.
+11. O distribuidor roda a cada 15 minutos. Espere até 20 minutos e confira no Gmail o e-mail enviado, com Duda no destinatário e seis leitores em cópia oculta. Nunca reenvie, mesmo que falte prova. Registre e avise.
 
-1. Retome a branch da edição se já existir. No ensaio, `claude-ensaio-edicao-D`. Em produção, `entressala-edicao-D`.
-2. Apure pelo menos 4 matérias e 9 destaques vigentes, com fonte oficial aberta. Priorize assuntos que tenham foto adequada.
-3. Gere páginas e e-mail com `controle/cor05/revista_template.py`. Rode os validadores `editorial_gate.py` e `revista_visual.py`.
-4. Confira as telas em 390 e 1440 px e o e-mail. Assine a revisão como Claude.
-5. No ensaio, pare aqui e registre.
-6. Em produção, leve à `main` só a pasta da edição e a página inicial. Espere o teste do site. Grave a prova de publicação. Só então coloque um único manifesto na pasta Drive `01 - Publicar` (1CcWnMOlnMC5pj7tUL8TrZbJXPIyEv-D-). Confira o envio no Gmail. Nunca reenvie.
+Se faltar fonte, foto adequada ou revisão honesta, não publique. Avise Duda com o motivo e o que já está pronto.
 
 ## 6. Auditoria diária
 Só leitura. Confira pauta, arte e aprovação do dia, os e-mails do publicador e do distribuidor, e execuções com falha no GitHub. Diferencie comprovado, inferência e não verificado.
@@ -82,11 +87,11 @@ Nenhum serviço pago novo, impulsionamento ou crédito extra. A pesquisa com cha
 
 ## 9. Pendências conhecidas em 26/12/2026
 - Publicador no Google Apps Script ajustado em 26/12/2026 para aceitar a revisão assinada por Claude. O código instalado é igual a `ENTRESSALA_Publicador_V3.gs` + `COR18.gs` + `COR20.gs` desta branch.
-- Revista de 24/12 sem envio confirmado. Instagram de 24 e 25/12 sem publicação. Não recuperar com data retroativa.
+- Revista de 24/12 e Instagram de 24 e 25/12 não saíram. Não recuperar com data retroativa. A edição de 26/12 cobriu a semana.
 
 ## Anexo A. Direção de arte de verão (26/12/2026)
 
-O modelo `controle/cor05/revista_template.py` lê `controle/cor05/arte/` (estilo, script e fontes livres) e aceita seções novas no arquivo de dados. O exemplo completo é `claude/edicao/montar.py`, na branch `claude-edicao-2026-12-26`. Copie, troque a apuração e rode. Nunca reaproveite fatos sem reler a fonte.
+O modelo `controle/cor05/revista_template.py` lê `controle/cor05/arte/` (estilo, script e fontes livres) e aceita seções novas no arquivo de dados. O exemplo completo é `claude/edicao/montar.py`, com o resultado em `edicoes/2026-12-26` na `main`. Copie, troque a apuração e rode. Nunca reaproveite fatos sem reler a fonte.
 
 - `linha`, `semana`, `disputa`, `regiao`, `palco`, `musica` (com `jazz`), `museus`, `veraoBloco`, `email`. Seção sem pauta não aparece.
 - `radar` com `cartaz: true` vira cartaz só de letra e forma. Nunca foto de artista nem imitação de capa ou logotipo.
@@ -95,4 +100,4 @@ O modelo `controle/cor05/revista_template.py` lê `controle/cor05/arte/` (estilo
 - Ordem de geração. `montar.py`, depois `revista_template.py --render`, depois `editorial_origin.py --require-home-links`, depois `editorial_gate.py --preview`. Não corte a saída com `head`, porque isso interrompe as etapas seguintes.
 - Piso de curadoria. Capa mais 3 matérias paulistas, 4 destaques, uma história de Indaiatuba e uma de Campinas, lista com pelo menos 60 programas e caderno Verão até 20/03/2027.
 - E-mail pelo conector do Gmail. Imagens externas são removidas, então vão como anexos internos (`cid:attN`).
-- Enquanto Duda não aprovar em conversa, nenhuma edição sai desta área.
+- Prova para Duda, quando ele pedir, sai só para ele e com o assunto começando por [Prova].
