@@ -1714,6 +1714,70 @@
         "reviewed_candidate_sha256": "bd6ccb3bdb1558bf74daa8e3b5e961c4727f063262624ab4045caca9aaea666f",
         "reviewed_credits_sha256": "cddee2a7d83ee18eaf6e21e39206335faea2cdf54131877898a646c8dcd71b4d"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261226-PARQUE-DA-GUARITA",
+      "publish_local_date": "2026-12-26",
+      "valid_through_local_date": "2027-03-20",
+      "verified_at": "2026-12-26",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Roteiro de verão no Parque da Guarita, em Torres, com tempo sugerido, paradas oficiais e regra para rapel e escalada.",
+      "source_edition_id": "EC-2026-12-19",
+      "source_item_kind": "highlight",
+      "source_item_id": "guarita",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/destaque-guarita/",
+      "factual_sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita?idioma=en",
+        "https://torres.rs.gov.br/2026/01/12/rapel-e-escalada-no-parque-da-guarita-so-podem-ser-realizados-com-autorizacao-da-prefeitura/"
+      ],
+      "caption": "PARQUE DA GUARITA, BASALTO À BEIRA-MAR\n\nEm Torres, no litoral norte gaúcho, falésias de basalto chegam até o mar. O guia oficial da cidade, o Passaporte Torres, sugere reservar de 2 a 3 horas e ir ao amanhecer ou ao pôr do sol.\n\nO roteiro oficial tem quatro paradas: Parque da Guarita, Torre do Meio (Morro das Furnas), Praia da Guarita e Torre Sul. O parque é apresentado como geossítio do Geoparque Cânions do Sul.\n\nRespeite a sinalização. Rapel e escalada só com autorização da Secretaria Municipal de Turismo, e a Torre da Guarita é área proibida para essas atividades.\n\nQUANDO: Verão 2026/2027; horário de funcionamento a confirmar com a prefeitura\nONDE: Parque da Guarita (Parque José Lutzenberger), Torres, RS\nENTRADA: Estacionamento interno pago; valores e condições de entrada a confirmar\nLINK OFICIAL: https://passaporte.torres.rs.gov.br/locais/parque-da-guarita?idioma=en\n\nSiga @entressala_ para receber roteiros de verão com serviço conferido na fonte.\n\nFoto de arquivo, 2014: Alfredo hilario, Wikimedia Commons, CC BY-SA 4.0, com corte e texto sobrepostos. Esta arte segue a mesma licença.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "Verão 2026/2027; horário de funcionamento a confirmar com a prefeitura",
+          "where": "Parque da Guarita (Parque José Lutzenberger), Torres, RS",
+          "admission": "Estacionamento interno pago; valores e condições de entrada a confirmar",
+          "official_url": "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita?idioma=en"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Guarita, basalto à beira-mar",
+          "eyebrow": "PAISAGEM · VERÃO GAÚCHO",
+          "subtitle": "Falésias de basalto, praia e mar em um passeio de 2 a 3 horas.",
+          "asset_type": "photo",
+          "file": "Parque da Guarita - Torres - RS.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Parque_da_Guarita_-_Torres_-_RS.jpg",
+          "photographer": "Alfredo hilario",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "year": "2014",
+          "identifiable_people": false,
+          "context": "Fotografia de arquivo de 2014, do próprio parque.",
+          "is_archival": true,
+          "depicts": "Torre rochosa de basalto e praia no Parque da Guarita, em Torres, com mar em primeiro plano e céu com nuvens.",
+          "specific_to_subject": true,
+          "venue_is_subject": true,
+          "date_label": "VERÃO 2026/2027",
+          "city": "TORRES · RS",
+          "venue_label": "PARQUE DA GUARITA",
+          "ticket_label": "ESTACIONAMENTO PAGO · CONFIRME HORÁRIO E ENTRADA",
+          "link_label": "passaporte.torres.rs.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para roteiros de verão.",
+          "photo_check": {
+            "width": 4608,
+            "height": 3168,
+            "bytes": 7980667,
+            "sha256": "c1f1878dc782efff78417ff9aeb038cd70901ea8c5f2e4e1ac460b129cf394eb",
+            "run_id": "51944233299"
+          }
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,365 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-26",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-26T08:57:36-03:00",
+  "attempt_id": "CLAUDE-20261226-09-A01",
+  "status": "READY",
+  "edition_id": "EC-2026-12-19",
+  "edition_ids": [
+    "EC-2026-12-19",
+    "EC-2026-12-17"
+  ],
+  "evaluations": [
+    {
+      "decision": "ALTERNATIVE",
+      "reason": "Evento de 23/01/2027, ainda futuro. A página oficial não abriu hoje. Foto livre não pesquisada.",
+      "key": "EC-2026-12-19:article:paleta",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "IMAGE",
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Festival de dois dias com Anitta e Jorge & Mateus na sexta, segundo a edição de 19/12.",
+      "reason": "Sem foto de licença livre do festival localizada em duas buscas. A foto da edição é de divulgação e mostra a plateia.",
+      "attempts": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:Music_festivals_in_Brazil",
+          "finding": "Busca restrita ao Wikimedia Commons não trouxe arquivo do festival. Esta categoria foi o resultado mais próximo e a página não abriu."
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Planeta_Atl%C3%A2ntida",
+          "finding": "Verbete aberto em cópia antiga. A única imagem identificada foi o logotipo, sem foto do palco ou do local."
+        }
+      ],
+      "key": "EC-2026-12-19:article:planeta",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "A mesma matéria já teve pauta no Instagram em 2026-12-21.",
+      "key": "EC-2026-12-19:article:torres",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ]
+    },
+    {
+      "decision": "ALTERNATIVE",
+      "reason": "Show de 31/12/2026, ainda futuro. Fonte não relida e foto livre não pesquisada nesta rodada.",
+      "key": "EC-2026-12-19:article:mazah",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "A mesma matéria já teve pauta no Instagram em 2026-12-20.",
+      "key": "EC-2026-12-19:article:placebo",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 20/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-19:highlight:pipa",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "A mesma matéria já teve pauta no Instagram em 2026-12-22.",
+      "key": "EC-2026-12-19:highlight:capao",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "A mesma matéria já teve pauta no Instagram em 2026-12-23.",
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842"
+      ]
+    },
+    {
+      "decision": "ALTERNATIVE",
+      "reason": "Prova de 16/01/2027, ainda futura. Fonte não relida e foto livre não pesquisada nesta rodada.",
+      "key": "EC-2026-12-19:highlight:ttt",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ]
+    },
+    {
+      "decision": "SELECTED",
+      "reason": "Passeio válido durante todo o verão, guia oficial lido hoje e foto livre que mostra o próprio parque.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita?idioma=en",
+        "https://torres.rs.gov.br/2026/01/12/rapel-e-escalada-no-parque-da-guarita-so-podem-ser-realizados-com-autorizacao-da-prefeitura/"
+      ],
+      "key": "EC-2026-12-19:highlight:guarita",
+      "editorial_priority": "OTHER"
+    },
+    {
+      "decision": "ALTERNATIVE",
+      "reason": "Restaurante aberto durante a temporada. Fonte não relida e foto livre não pesquisada nesta rodada.",
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ]
+    },
+    {
+      "decision": "ALTERNATIVE",
+      "reason": "Virada de 31/12/2026, ainda futura. A fonte não foi relida nesta rodada.",
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285"
+      ]
+    },
+    {
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de abril de 2027, ainda sem programação. Pode esperar uma data mais próxima.",
+      "key": "EC-2026-12-19:highlight:baloes",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "A mesma matéria já teve pauta no Instagram em 2026-12-18.",
+      "key": "EC-2026-12-17:article:quebra-nozes",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/cia-de-danca-de-campinas-apresenta-o-quebra-nozes-no-centro-de-convivencia-156597"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 17/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:article:roupa-nova",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/16/show-do-roupa-nova-na-praca-a-poderosa-sera-nesta-quinta-feira-17-12/"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 19/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:article:lucas-mamede",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://campinasamoreiras.sesisp.org.br/noticia/lucas-mamede-encerra-a-programacao-cultural-do-ano-no-centro-cultural-sesi-campinas"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 20/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:article:grafrica",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/feira-grafrica-latina-reune-51-expositores-em-campinas-em-dezembro-155411"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "DUPLICATE",
+      "reason": "A mesma matéria já teve pauta no Instagram em 2026-12-19.",
+      "key": "EC-2026-12-17:article:sesc-inauguracao",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.sescsp.org.br/editorial/sesc-parque-dom-pedro-ii-celebra-inauguracao-com-mais-de-80-atividades-gratuitas/"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 17/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:highlight:karanda",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.sescsp.org.br/programacao/luccas-martins-e-quarteto-canada/"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 19/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:highlight:petisco-joe",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/petisco-musical-chega-ao-centro-de-campinas-pela-primeira-vez-com-edicao-no-mercado-municipal-156405"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 20/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:highlight:bale",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://prefeitura.sp.gov.br/web/cultura/w/bal%C3%A9-da-cidade-de-s%C3%A3o-paulo-apresenta-adeus-deus-e-laborat%C3%B3rio-de-cria%C3%A7%C3%A3o-no-centro-cultural-s%C3%A3o-paulo"
+      ]
+    },
+    {
+      "decision": "ALTERNATIVE",
+      "reason": "Última data em 27/12/2026, ainda vigente. Fonte não relida e foto livre não pesquisada nesta rodada.",
+      "key": "EC-2026-12-17:highlight:presepio",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://campinas.sp.gov.br/noticia/156018"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 20/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:highlight:hortolandia-natal",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.hortolandia.sp.gov.br/2026/12/14/natal-em-hortolandia-centenas-de-pessoas-curtem-vila-de-natal-do-pq-lago-da-fe/"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 19/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:highlight:parada",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://campinas.sp.gov.br/noticias/tradicional-parada-de-natal-sera-neste-sabado-19-no-centro-de-campinas-156591"
+      ]
+    },
+    {
+      "decision": "ALTERNATIVE",
+      "reason": "Evento de 21 a 24/01/2027, ainda futuro. Fonte não relida e foto livre não pesquisada nesta rodada.",
+      "key": "EC-2026-12-17:highlight:epgames",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.epgames.com.br/"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 17/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:highlight:vira-lata",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://www.agendadedanca.com.br/centro-cultural-casarao-recebe-o-espetaculo-vira-lata-do-lixo/"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 20/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:highlight:trem-natal",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://mariafumacacampinas.com.br/passagens"
+      ]
+    },
+    {
+      "decision": "REJECTED",
+      "code": "EXPIRED",
+      "reason": "Programação encerrada em 20/12/2026, conforme a data registrada na edição.",
+      "key": "EC-2026-12-17:highlight:noelverso",
+      "editorial_priority": "OTHER",
+      "sources": [
+        "https://campinas.com.br/agenda/evento-gratuito-noelverso-une-cultura-geek-e-cosplay-no-ceu-florence-em-campinas/"
+      ]
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261226-PARQUE-DA-GUARITA",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261226-PARQUE-DA-GUARITA",
+    "publish_local_date": "2026-12-26",
+    "valid_through_local_date": "2027-03-20",
+    "verified_at": "2026-12-26",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Roteiro de verão no Parque da Guarita, em Torres, com tempo sugerido, paradas oficiais e regra para rapel e escalada.",
+    "source_edition_id": "EC-2026-12-19",
+    "source_item_kind": "highlight",
+    "source_item_id": "guarita",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/destaque-guarita/",
+    "factual_sources": [
+      "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
+      "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita?idioma=en",
+      "https://torres.rs.gov.br/2026/01/12/rapel-e-escalada-no-parque-da-guarita-so-podem-ser-realizados-com-autorizacao-da-prefeitura/"
+    ],
+    "caption": "PARQUE DA GUARITA, BASALTO À BEIRA-MAR\n\nEm Torres, no litoral norte gaúcho, falésias de basalto chegam até o mar. O guia oficial da cidade, o Passaporte Torres, sugere reservar de 2 a 3 horas e ir ao amanhecer ou ao pôr do sol.\n\nO roteiro oficial tem quatro paradas: Parque da Guarita, Torre do Meio (Morro das Furnas), Praia da Guarita e Torre Sul. O parque é apresentado como geossítio do Geoparque Cânions do Sul.\n\nRespeite a sinalização. Rapel e escalada só com autorização da Secretaria Municipal de Turismo, e a Torre da Guarita é área proibida para essas atividades.\n\nQUANDO: Verão 2026/2027; horário de funcionamento a confirmar com a prefeitura\nONDE: Parque da Guarita (Parque José Lutzenberger), Torres, RS\nENTRADA: Estacionamento interno pago; valores e condições de entrada a confirmar\nLINK OFICIAL: https://passaporte.torres.rs.gov.br/locais/parque-da-guarita?idioma=en\n\nSiga @entressala_ para receber roteiros de verão com serviço conferido na fonte.\n\nFoto de arquivo, 2014: Alfredo hilario, Wikimedia Commons, CC BY-SA 4.0, com corte e texto sobrepostos. Esta arte segue a mesma licença.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "Verão 2026/2027; horário de funcionamento a confirmar com a prefeitura",
+        "where": "Parque da Guarita (Parque José Lutzenberger), Torres, RS",
+        "admission": "Estacionamento interno pago; valores e condições de entrada a confirmar",
+        "official_url": "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita?idioma=en"
+      }
+    ],
+    "slides": [
+      {
+        "title": "Guarita, basalto à beira-mar",
+        "eyebrow": "PAISAGEM · VERÃO GAÚCHO",
+        "subtitle": "Falésias de basalto, praia e mar em um passeio de 2 a 3 horas.",
+        "asset_type": "photo",
+        "file": "Parque da Guarita - Torres - RS.jpg",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Parque_da_Guarita_-_Torres_-_RS.jpg",
+        "photographer": "Alfredo hilario",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "year": "2014",
+        "identifiable_people": false,
+        "context": "Fotografia de arquivo de 2014, do próprio parque.",
+        "is_archival": true,
+        "depicts": "Torre rochosa de basalto e praia no Parque da Guarita, em Torres, com mar em primeiro plano e céu com nuvens.",
+        "specific_to_subject": true,
+        "venue_is_subject": true,
+        "date_label": "VERÃO 2026/2027",
+        "city": "TORRES · RS",
+        "venue_label": "PARQUE DA GUARITA",
+        "ticket_label": "ESTACIONAMENTO PAGO · CONFIRME HORÁRIO E ENTRADA",
+        "link_label": "passaporte.torres.rs.gov.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para roteiros de verão.",
+        "photo_check": {
+          "width": 4608,
+          "height": 3168,
+          "bytes": 7980667,
+          "sha256": "c1f1878dc782efff78417ff9aeb038cd70901ea8c5f2e4e1ac460b129cf394eb",
+          "run_id": "51944233299"
+        }
+      }
+    ]
+  }
+}
