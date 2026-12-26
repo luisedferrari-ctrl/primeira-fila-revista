@@ -1,7 +1,7 @@
 """Fixtures are structural tests only, not editorial approvals."""
 import json,tempfile,unittest
 from pathlib import Path
-from revista_template import render_files,check_template,VERSION
+from revista_template import render_files,check_template,em_bytes,VERSION
 
 class TemplateTests(unittest.TestCase):
     def setUp(self):
@@ -19,7 +19,7 @@ class TemplateTests(unittest.TestCase):
         self.visual=dict(template_version=VERSION,highlights=[unit(i) for i in "efghij"],email_units={i:"Base de teste, nao constitui autorizacao" for i in "abcd"})
     def write(self):
         for rel,body in render_files(self.meta,self.packet,self.visual).items():
-            path=self.root/rel;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(body.encode())
+            path=self.root/rel;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(em_bytes(body))
         (self.root/"visual_gate.json").write_text(json.dumps(self.visual))
     def check(self,review=False):
         return [e["code"] for e in check_template(self.root,self.meta,self.packet,review)]
@@ -33,11 +33,11 @@ class TemplateTests(unittest.TestCase):
         self.assertIn("COR10_TEMPLATE_BYTES",self.check())
     def test_markup_removal_rejected(self):
         self.write();p=self.root/"index.html"
-        p.write_text(p.read_text().replace("feature-spotlight","story"))
+        p.write_text(p.read_text().replace("highlight-mosaic","story"))
         self.assertIn("COR10_TEMPLATE_BYTES",self.check())
     def test_email_modification_rejected(self):
         self.write();p=self.root/"email-preview.html"
-        p.write_text(p.read_text().replace("ABRIR A REVISTA COMPLETA","Outro texto"))
+        p.write_text(p.read_text().replace("Abrir a revista completa","Outro texto"))
         self.assertIn("COR10_TEMPLATE_BYTES",self.check())
     def test_article_modification_rejected(self):
         self.write();p=self.root/"materias/a/index.html"
@@ -56,13 +56,13 @@ class TemplateTests(unittest.TestCase):
         with self.assertRaises(ValueError):render_files(self.meta,self.packet,self.visual)
     def test_distinct_variants_and_all_units(self):
         h=render_files(self.meta,self.packet,self.visual)["index.html"]
-        for v in ("hero","feature-spotlight","feature-split","feature-banner","wide","side","thumbnail","medium"):
+        for v in ("hero","feature"):
             self.assertIn('data-layout="'+v+'"',h)
         for r in self.meta["features"]+self.meta["highlights"]:
             self.assertEqual(h.count('data-entressala-unit="'+r["id"]+'"'),1)
-        self.assertIn('data-component="secondary-calls"',h)
+        self.assertIn('data-component="primary-mosaic"',h)
         self.assertIn('data-component="highlight-mosaic"',h)
-        self.assertIn('data-component="editorial-ribbon"',h)
+        self.assertNotIn('id="palco"',h)  # secao sem pauta nao aparece vazia
     def test_escaping(self):
         self.meta["features"][0]["headline"]='<script>alert(1)</script>'
         h=render_files(self.meta,self.packet,self.visual)["index.html"]
