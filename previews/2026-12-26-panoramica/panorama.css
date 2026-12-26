@@ -1,0 +1,96 @@
+html{scroll-padding-top:72px}
+.hero{display:flex;flex-direction:column;align-items:stretch;gap:30px;padding-top:38px;background:linear-gradient(#7a2f4a,#a03f56 30%,#fcaaa0 68%,#ffeed6)}
+.hero .copy{order:0;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:8px 7%;color:#fff6ec}
+.hero h1{font-size:clamp(60px,8.9vw,135px);grid-row:span 2;max-width:7em;color:#fff6ec}
+.hero .deck{color:inherit;font-weight:650;font-size:clamp(19px,1.75vw,25px);margin:0;align-self:end}
+.hero .botao{margin-top:10px;place-self:start}
+.hero figure,#torres .article-foto,.campFig,.theatre,#regiao .ferias,.program,.festival,.sesc{width:100%;max-width:none}
+.hero img{aspect-ratio:auto;object-fit:contain;height:auto;border-radius:12% 12% 6% 6% / 16% 16% 8% 8%}
+.hero figcaption.covercredit{color:#61233a}
+.story.feature,.story.feature:nth-child(2n),#destaques .highlight-mosaic{display:block}
+.story.feature>figure{margin-bottom:25px}
+.story.feature>figure img,#verao .story.feature>figure img,#destaques .highlight img{width:100%;height:auto;aspect-ratio:auto;border-radius:clamp(40px,9vw,136px) clamp(28px,4vw,64px);animation:none}
+.story.feature>figure.fischer img{aspect-ratio:1.85;object-position:50% 19%}
+.story.feature>.copy,.headline,.sesc>div,.stadium .showtext{display:grid;grid-template-columns:1.05fr 1fr;column-gap:6%;align-content:start;align-items:start}
+.story.feature>.copy .kicker,.stadium .kicker{grid-column:1/-1}
+.story.feature>.copy h2,.stadium h3{grid-row:span 4}
+.story.feature>.copy .read{justify-self:start}
+#virada{--cor:#fdc9a7}
+.nights,.poashows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,3vw,52px)}
+.nights h3,.showtext h3,.sesc h3,.headline h3{font-size:clamp(33px,3.3vw,54px);line-height:1.03;margin:10px 0 18px;letter-spacing:-.03em}
+.nights article:nth-child(2){color:#762d47}
+.nights p,.headline p,.showtext p,.sesc p{margin-bottom:16px}
+#virada .flash{padding:0;margin-top:56px}
+#virada .escolha{background:var(--leite)}
+#virada .escolha p,.palco27 .escolha p{max-width:44em}
+.sesc{margin-top:55px}
+.sesc>div{margin-top:16px}
+.sesc h3{grid-row:span 2}
+.palco27{margin-bottom:66px}
+.headline{margin:28px 0 40px}
+.headline h3{font-size:clamp(43px,5.1vw,78px)}
+.palco27 .escolha{background:linear-gradient(135deg,#fff7ec,#ffd7ab)}
+.stadium{display:grid;gap:64px;margin-top:55px}
+.stadium .showtext{margin-top:16px}
+.stadium h3{font-size:clamp(43px,5.2vw,74px)}
+.poashows .showtext{margin-top:15px}
+.poashows h3{margin:5px 0 9px}
+#musica .poster img{border-radius:clamp(18px,3vw,44px)}
+#musica .poashows img{border-radius:34px}
+#musica .photoRow.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.mesa img{aspect-ratio:1.6;object-fit:cover;border-radius:28px}
+.mesa figure{margin-bottom:14px}
+#destaques .highlight-mosaic .highlight{margin:0;max-width:none}
+#destaques .highlight .copy{margin-top:18px;max-width:760px}
+#miranda.molde.ensaio{padding:56px 0 140px;background:linear-gradient(#7a2f4a,#27466f 270px,#305283 calc(100% - 145px),#ffeed6)}
+.molde.ensaio .article-head h1{color:#ffdfa9}
+#miranda .texto,#miranda .longo{margin-inline:auto}
+#miranda .escolha{max-width:730px;margin-inline:auto}
+.casting{display:grid;grid-template-columns:52% 48%;align-items:center;border-radius:74px 130px 74px 42px;overflow:hidden;background:linear-gradient(120deg,#fff,#fffcf6);color:var(--ameixa);margin-bottom:20px}
+.casting>div{padding:32px 34px 32px 0;z-index:1}
+.casting h3{color:#a42548;font-size:clamp(42px,5.5vw,90px);line-height:.95;margin:13px 0 24px;letter-spacing:-.04em}
+.casting p{font-size:clamp(17px,1.55vw,24px);line-height:1.5;font-weight:800;margin-bottom:13px}
+.casting em{font-style:normal;color:#7d5260;font-weight:500;margin-left:7px}
+.casting small{font-size:16px}
+#miranda .casting .kicker,.casting .kicker{color:#913451}
+.casting figure{width:100%;align-self:stretch;overflow:hidden}
+#miranda .casting figure img,.prada.story .casting figure img{width:120%;max-width:none;height:100%;object-fit:cover;object-position:10% 40%;border-radius:0;animation:none;aspect-ratio:auto;mask-image:linear-gradient(to right,#fff 70%,transparent 84%)}
+#palco .pradaArc{padding-top:0;background:linear-gradient(#fff 30%,#ffe1de);overflow:hidden}
+.pradaArc img{width:calc(100% + 48px);margin:0 -24px 15px;aspect-ratio:1.56;object-fit:cover;object-position:left 40%}
+.nextread{padding:18px var(--borda) 58px;background:var(--creme);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+.nextread a{background:#763049;color:#fff7ec;border-radius:35px;text-decoration:none;padding:15px 22px;font-weight:800}
+@media(max-width:850px){
+ .hero .copy,.story.feature>.copy,.headline,.sesc>div,.stadium .showtext,.nights,.poashows{display:block}
+ .nights article+article,.poashows article+article{margin-top:44px}
+ .hero{padding-top:25px;gap:20px}
+ .hero h1{font-size:clamp(55px,15.4vw,105px);margin:0 0 14px}
+ .hero .deck{margin:0 0 12px;line-height:1.4;font-size:19px}
+ .hero .botao{margin-top:0}
+ .hero figure{width:calc(100% + var(--lado)*2 - 16px)}
+ .hero img{border-radius:48px 48px 28px 28px}
+ .feature-mosaic .story>figure,#torres .article-foto,.campFig,#materias .casting,.palco27>figure,.stadium figure,.theatre,.sesc>figure{margin-inline:calc(8px - var(--lado));width:calc(100% + var(--lado)*2 - 16px)}
+ .casting{display:block;border-radius:40px;overflow:hidden}
+ .casting>div{padding:15px 22px 24px}
+ .casting h3 br{display:none}
+ .casting h3{margin:7px 0 16px;font-size:clamp(33px,9vw,53px)}
+ #miranda .casting figure img,.prada.story .casting figure img{width:100%;height:auto;aspect-ratio:1.36;object-position:left 40%;mask-image:linear-gradient(#fff 87%,transparent)}
+ .story.feature>figure.fischer img{aspect-ratio:1.32}
+ #musica .photoRow.four{display:grid;grid-template-columns:1fr;overflow:visible}
+ .poashows article{max-width:530px;margin-inline:auto}
+ #virada .flash figure{max-width:none}
+ .nights h3{max-width:14em}
+ .headline>div+div{margin-top:18px}
+ .palco27 .escolha,.escolha{padding:32px 26px;border-radius:46px}
+}
+@media(min-width:851px){#palco .arcos{justify-content:center;gap:28px}#palco .peca{width:min(28vw,348px)}}
+
+.fonte{white-space:normal;overflow-wrap:anywhere}
+#palco .peca:not(.pradaArc){display:flex;flex-direction:column;justify-content:center;align-items:center;padding:44px 22px}
+#palco .pradaArc img{width:calc(125% + 56px);max-width:none;object-position:left 48%;margin-right:-80px}
+#palco .pradaArc{border-radius:65px 65px 40px 40px}
+#destaques .highlight{display:block}
+#destaques .highlight figure{width:100%}
+@media(max-width:850px){
+#miranda .casting figure img,.prada.story .casting figure img{width:125%;max-width:none;aspect-ratio:1.75;object-position:0 42%}
+.casting>div{padding-top:5px}
+}
