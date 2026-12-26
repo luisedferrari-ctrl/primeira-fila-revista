@@ -78,24 +78,35 @@ def validate_option_b_slide(post, slide, number):
     return True
 
 
-def _one_line(draw, text, y, get_font, color, max_width=950, size=28, min_size=18, bold=False):
+# Direcao de arte macia. Fundo cremoso, foto em forma organica, letra de cantos suaves, sem fio e sem preto.
+PALETAS = (
+    ((255, 241, 219), (255, 205, 176), (150, 42, 72), (90, 37, 64)),
+    ((255, 244, 208), (255, 219, 150), (160, 62, 30), (84, 42, 38)),
+    ((255, 244, 224), (176, 223, 230), (16, 104, 118), (20, 62, 74)),
+    ((255, 240, 228), (246, 190, 196), (156, 40, 76), (86, 34, 60)),
+)
+MAR = ("RS", "TORRES", "XANGRI", "CAPAO", "CAPÃO", "TRAMANDA", "IMB", "ARROIO DO SAL", "ATLANTIDA", "ATLÂNTIDA", "PORTO ALEGRE")
+
+
+def _one_line(draw, text, xy, get_font, color, max_width=950, size=30, min_size=20, bold=False, right=False):
     value = str(text).strip()
     if not value:
         raise ValueError("News-first visual has a blank service line")
     for sz in range(size, min_size - 1, -1):
-        font = get_font("sans_bold" if bold else "sans", sz)
+        font = get_font("redonda_forte" if bold else "redonda", sz)
         bb = draw.textbbox((0, 0), value, font=font)
         if bb[2] - bb[0] <= max_width:
-            draw.text((65, y), value, font=font, fill=color)
+            x, y = xy
+            draw.text((x - bb[2] if right else x, y), value, font=font, fill=color)
             return
     raise ValueError("News-first line cannot fit at readable size: " + value[:100])
 
 
-def _headline_lines(draw, text, get_font, max_width=950):
-    for sz in range(82, 49, -2):
-        font = get_font("sans_bold", sz)
+def _headline_lines(draw, text, get_font, max_width=950, room=248):
+    for sz in range(94, 51, -2):
+        font = get_font("macia", sz)
         lines, current = [], ""
-        for word in str(text).strip().upper().split():
+        for word in str(text).strip().split():
             trial = (current + " " + word).strip()
             if current and draw.textbbox((0, 0), trial, font=font)[2] > max_width:
                 lines.append(current)
@@ -105,68 +116,72 @@ def _headline_lines(draw, text, get_font, max_width=950):
         if current:
             lines.append(current)
         if len(lines) <= 3 and all(draw.textbbox((0, 0), l, font=font)[2] <= max_width for l in lines):
-            if 720 + len(lines) * int(sz * 1.12) <= 1030:
+            if len(lines) * int(sz * 1.02) <= room:
                 return font, lines
     raise ValueError("News-first headline too long to fit image: " + str(text)[:90])
 
 
+def _organico(size, raios):
+    """Mascara com quatro cantos de raios diferentes, desenhada em dobro para borda lisa."""
+    w, h = size[0] * 2, size[1] * 2
+    m = Image.new("L", (w, h), 0)
+    d = ImageDraw.Draw(m)
+    tl, tr, br, bl = [2 * r for r in raios]
+    d.polygon([(tl, 0), (w - tr, 0), (w, tr), (w, h - br), (w - br, h), (bl, h), (0, h - bl), (0, tl)], fill=255)
+    for r, cx, cy, a0 in ((tl, tl, tl, 180), (tr, w - tr, tr, 270), (br, w - br, h - br, 0), (bl, bl, h - bl, 90)):
+        d.pieslice((cx - r, cy - r, cx + r, cy + r), a0, a0 + 90, fill=255)
+    return m.resize(size, Image.Resampling.LANCZOS)
+
+
 def draw_news_first_card(photo, post, slide, number, total, get_font):
-    """Use authentic source images, strong original typography and compact service."""
+    """Foto autentica em forma organica, titulo grande e servico compacto."""
     service = slide_service(post, slide)
     kind = service["kind"]
     w, h = 1080, 1350
-    if slide.get('asset_type') in ('web_photo', 'press_photo'):
-        im = Image.new('RGBA', (w,h), (15,26,25,255))
-        intact = ImageOps.contain(photo.convert('RGB'), (950,485), Image.Resampling.LANCZOS)
-        im.paste(intact, ((w-intact.width)//2, 177+(485-intact.height)//2))
+    chave = sum(map(ord, str(post["id"]))) + number
+    praia = any(m in str(slide.get("city") or "").upper() for m in MAR)
+    claro, fundo, forte, tinta = PALETAS[2] if praia else PALETAS[(0, 1, 3)[chave % 3]]
+    im = Image.linear_gradient("L").resize((w, h))
+    im = Image.composite(Image.new("RGB", (w, h), fundo), Image.new("RGB", (w, h), claro), im).convert("RGBA")
+    if slide.get("asset_type") in ("web_photo", "press_photo"):
+        # Foto de imprensa entra inteira, sem corte nem mascara.
+        intact = ImageOps.contain(photo.convert("RGB"), (950, 485), Image.Resampling.LANCZOS)
+        im.paste(intact, ((w - intact.width) // 2, 177 + (485 - intact.height) // 2))
     else:
-        im = ImageOps.fit(photo, (w, h), method=Image.Resampling.LANCZOS,
-                          centering=(0.5, 0.42)).convert("RGBA")
-        shade = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-        grad = ImageDraw.Draw(shade)
-        for y in range(145):
-            grad.line((0, y, w, y), fill=(8, 13, 20, int(112 * (1 - y / 145))))
-        for y in range(550, h):
-            amount = (y - 550) / 800
-            grad.line((0, y, w, y), fill=(9, 16, 25, int(242 * (amount ** 0.68))))
-        im = Image.alpha_composite(im, shade)
+        caixa = (970, 600)
+        recorte = ImageOps.fit(photo.convert("RGB"), caixa, method=Image.Resampling.LANCZOS, centering=(0.5, 0.45))
+        raios = ((300, 90, 300, 90), (90, 300, 90, 300), (300, 300, 80, 80), (80, 80, 300, 80))[chave % 4]
+        im.paste(recorte, (55, 122), _organico(caixa, raios))
     d = ImageDraw.Draw(im)
-    cream, gold = (255, 252, 244), (238, 189, 96)
-    d.text((65, 48), "E N T R E S S A L A", font=get_font("sans_bold", 28), fill=cream)
-    d.text((878, 54), "{:02d}/{:02d}".format(number, total), font=get_font("sans", 25), fill=cream)
-    d.line((65, 108, 1015, 108), fill=gold, width=3)
-    _one_line(d, str(slide["eyebrow"]).upper(), 136, get_font, cream, size=25)
-    _one_line(d, "{}  ·  {}".format(slide["date_label"], slide["city"]).upper(),
-              680, get_font, gold, size=28, bold=True)
+    logo = get_font("macia", 54)
+    d.text((62, 34), "Entressala", font=logo, fill=tinta)
+    d.text((62 + d.textlength("Entressala", font=logo), 34), ".", font=logo, fill=forte)
+    olho = str(slide["eyebrow"]).strip() + ("  {}/{}".format(number, total) if total > 1 else "")
+    _one_line(d, olho, (1018, 56), get_font, tinta, max_width=560, size=26, min_size=19, right=True)
+    _one_line(d, "{} · {}".format(slide["date_label"], slide["city"]), (65, 740), get_font, forte, size=31, min_size=22, bold=True)
     font, lines = _headline_lines(d, slide["title"], get_font)
-    cursor = 720
+    cursor = 778
     for line in lines:
-        d.text((65, cursor), line, font=font, fill=cream, stroke_width=1, stroke_fill=(5, 13, 18))
-        cursor += int(font.size * 1.12)
-    sub_y = max(955, cursor + 4)
-    if sub_y + 44 > 1092:
+        d.text((62, cursor), line, font=font, fill=tinta)
+        cursor += int(font.size * 1.02)
+    sub_y = max(960, cursor + 16)
+    if sub_y + 40 > 1088:
         raise ValueError("Headline/subtitle overlap with service area: " + post["id"])
-    _one_line(d, slide["subtitle"], sub_y, get_font, cream, size=28, min_size=21)
-    d.line((65, 1085, 1015, 1085), fill=(170, 161, 144), width=2)
+    _one_line(d, slide["subtitle"], (65, sub_y), get_font, tinta, size=30, min_size=22)
     if kind == "news":
-        row1 = "ASSUNTO: " + str(slide["subject_label"])
-        row2 = str(slide["news_deck"])
-        row3 = "FONTE: " + str(slide["link_label"])
+        rows = (str(slide["subject_label"]), str(slide["news_deck"]), str(slide["link_label"]))
     else:
-        row1 = "LOCAL: " + str(slide["venue_label"])
-        row2 = str(slide["ticket_label"])
-        row3 = "SITE: " + str(slide["link_label"])
-    _one_line(d, row1, 1102, get_font, gold, size=25, min_size=19)
-    _one_line(d, row2, 1145, get_font, cream, size=25, min_size=19)
-    _one_line(d, row3, 1188, get_font, cream, size=23, min_size=19)
-    if number == total:
-        _one_line(d, slide["cta_label"], 1234, get_font, gold, size=26, min_size=20, bold=True)
-    else:
-        _one_line(d, "ENTRESSALA  ·  CULTURA EM FOCO", 1234, get_font, gold, size=23)
-    d.line((65, 1293, 1015, 1293), fill=(170, 161, 144), width=2)
+        rows = (str(slide["venue_label"]), str(slide["ticket_label"]), str(slide["link_label"]))
+    painel = Image.new("RGBA", (980, 158), (255, 252, 245, 178))
+    im.paste(Image.alpha_composite(im.crop((50, 1092, 1030, 1250)), painel), (50, 1092), _organico((980, 158), (60, 60, 60, 60)))
+    d = ImageDraw.Draw(im)
+    _one_line(d, rows[0], (88, 1106), get_font, forte, max_width=905, size=30, min_size=20, bold=True)
+    _one_line(d, rows[1], (88, 1149), get_font, tinta, max_width=905, size=28, min_size=20)
+    _one_line(d, rows[2], (88, 1192), get_font, tinta, max_width=905, size=28, min_size=20)
+    _one_line(d, slide["cta_label"] if number == total else "Deslize para ver mais", (65, 1262), get_font, forte, size=28, min_size=20, bold=True)
     label = "Arte" if slide.get("asset_type") == "official_poster" else "Foto"
-    credit = "{}: {}".format(label, slide.get("photographer") or "autoria não informada")
+    credit = "{} {}".format(label, slide.get("photographer") or "autoria não informada")
     if "ARQUIVO" in str(slide.get("context") or "").upper() or slide.get("is_archival"):
         credit += " · arquivo"
-    _one_line(d, credit, 1305, get_font, cream, size=18, min_size=17)
+    _one_line(d, credit, (65, 1306), get_font, tinta, size=20, min_size=17)
     return im.convert("RGB")
