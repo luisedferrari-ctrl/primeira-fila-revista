@@ -156,7 +156,7 @@ def cartaz(r,i):
     larg=100 if didone else 125 if maior<=4 else 100 if maior<=6 else 78 if maior<=8 else 62
     fator={125:.86,100:.68,78:.55,62:.47}[larg] if not didone else .53
     tam=min(88/(maior*fator),r.get("teto",40))
-    return '<a class="cartaz c'+str(arte)+'" href="'+esc(https(r.get("source")))+'"><span class="nome" style="font-stretch:'+str(larg)+'%;font-size:'+format(tam,".1f")+'cqw">'+'<br>'.join(esc(x) for x in linhas)+'</span><span class="pe"><b>'+esc(r["quando"])+'</b>'+esc(r["venue"])+'<br>'+esc(r["service"])+'</span></a>'
+    return '<a class="cartaz c'+str(arte)+'" aria-label="'+esc(nome+", "+r["quando"]+", "+r["venue"]+". "+r["service"])+'" href="'+esc(https(r.get("source")))+'"><span class="nome" style="font-stretch:'+str(larg)+'%;font-size:'+format(tam,".1f")+'cqw">'+'<br>'.join(esc(x) for x in linhas)+'</span><span class="pe"><b>'+esc(r["quando"])+'</b>'+esc(r["venue"])+'<br>'+esc(r["service"])+'</span></a>'
 
 def musica(meta):
     b=bloco(meta,"musica")
