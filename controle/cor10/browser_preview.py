@@ -41,7 +41,7 @@ try:
             errors=[]
             page.on("pageerror",lambda e:errors.append(str(e)))
             page.goto(url)
-            page.evaluate("Promise.allSettled([...document.images].map(i=>i.decode()))")
+            page.evaluate("Promise.allSettled([...document.images].map(i=>{i.loading='eager';return i.decode()}))")
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             assert page.evaluate("[...document.images].every(i=>i.complete&&i.naturalWidth>0&&i.getBoundingClientRect().width>0)")
             assert page.locator("[data-entressala-unit]").count()==b["denominator"]
@@ -66,14 +66,14 @@ try:
             for link in set(local):assert page.request.get(link.split("#")[0]).ok,link
             for i,rel in enumerate(sorted(root.glob("materias/*/index.html"))):
                 page.goto(url+rel.relative_to(root).as_posix())
-                page.evaluate("Promise.allSettled([...document.images].map(i=>i.decode()))")
+                page.evaluate("Promise.allSettled([...document.images].map(i=>{i.loading='eager';return i.decode()}))")
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
                 assert page.evaluate("[...document.images].every(i=>i.naturalWidth>0)")
                 if "destaque-" not in str(rel):page.screenshot(path=str(out/f"{rel.parent.name}-{w}.png"),full_page=True)
             public="https://primeira-fila-revista.pages.dev/edicoes/"+meta["date"]+"/"
             page.route(public+"assets/**",lambda r:r.fulfill(path=str(root/"assets"/r.request.url.rsplit("/",1)[-1])))
             page.goto(url+"email-preview.html")
-            page.evaluate("Promise.allSettled([...document.images].map(i=>i.decode()))")
+            page.evaluate("Promise.allSettled([...document.images].map(i=>{i.loading='eager';return i.decode()}))")
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             assert page.evaluate("[...document.images].every(i=>i.naturalWidth>0)")
             assert not errors,errors
