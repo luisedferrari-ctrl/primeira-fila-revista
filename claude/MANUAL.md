@@ -73,7 +73,7 @@ A edição é EC-D, sendo D a quinta-feira. A edição de 26/12/2026 é o modelo
 8. Assine com `PYTHONPATH=controle/cor05 python claude/edicao/assinar.py D revisao.json`. O arquivo tem `browser_run_url`, `browser_commit`, `telas`, `telas_email`, `visual` (cover, density_rhythm, hierarchy, image_quality, mobile, desktop, email, template_fidelity) e `editorial` (facts, service, subject, visual, dedupe). Escreva só o que viu. O resultado precisa ser PASS_EVIDENCE_STRUCTURE. Commit e push.
 9. Só com a revista em PRODUCAO, ou com a aprovação de Duda para aquela edição. `python claude/edicao/publicar.py D --assunto "ENTRESSALA | Título" --texto resumo.txt`. Publica, espera os dois testes do site e imprime a referência do manifesto.
 10. Só depois disso crie um único arquivo `EC-D.json` na pasta `01 - Publicar` (1CcWnMOlnMC5pj7tUL8TrZbJXPIyEv-D-) com `create_file`, `contentMimeType` application/json, `disableConversionToGoogleType` true e `base64Content` igual à referência impressa. Confira que o tamanho no Drive é o mesmo.
-11. O distribuidor roda a cada 15 minutos. Espere até 20 minutos e confira no Gmail o e-mail enviado, com Duda no destinatário e seis leitores em cópia oculta. Nunca reenvie, mesmo que falte prova. Registre e avise.
+11. O distribuidor roda a cada 15 minutos. Espere até 20 minutos e confira no Gmail o e-mail enviado para Duda. O conector não mostra a cópia oculta, então a segunda prova é o manifesto movido para a pasta de enviadas (1RKjbudYsEWPw99ZdG-DcAkqw4yd20vtj). Nunca reenvie, mesmo que falte prova. Registre e avise.
 
 Se faltar fonte, foto adequada ou revisão honesta, não publique. Avise Duda com o motivo e o que já está pronto.
 

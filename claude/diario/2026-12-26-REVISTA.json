@@ -7,8 +7,11 @@
     "revisao": "Assinada por Claude, PASS_EVIDENCE_STRUCTURE",
     "publicacao": "main 2f7ae9b, teste público 51964423613, 52 rotas",
     "prova": "main ac734c4, teste público 51964564717, 52 rotas",
-    "manifesto": "Um único EC-2026-12-26.json na fila do distribuidor às 11h58"
+    "manifesto": "Um único EC-2026-12-26.json na fila do distribuidor às 11h58",
+    "envio": "Distribuidor às 12h02, registro ENVIADO com 7 destinatários, manifesto arquivado, e-mail 1a2b2dfef8ff949f no Gmail"
   },
-  "resultado": "PARCIAL",
-  "pendencias": ["Confirmar o envio no Gmail"]
+  "resultado": "COMPLETO",
+  "pendencias": [
+    "Duda decide se o envio semanal passa a ser automático"
+  ]
 }
