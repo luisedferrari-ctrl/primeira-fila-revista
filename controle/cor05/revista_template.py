@@ -82,7 +82,9 @@ def document(meta,caption,body,up=""):
     return '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="entressala-template" content="'+version_for(meta)+'"><meta name="entressala-arte" content="'+DESIGN+'">'+robo+'<meta name="theme-color" content="#5a2540"><title>'+esc(caption)+' | ENTRESSALA</title><link rel="stylesheet" href="'+up+'estilo.css"></head><body><a class="skip" href="#principal">Ir ao conteúdo</a>'+mast(meta,up)+body+footer()+'</body></html>\n'
 
 def photo(row,u,up="",cover=False,lazy=True):
-    if u.get("kind") not in PHOTOS:raise ValueError("photo required "+idof(row))
+    if u.get("kind") not in PHOTOS:
+        if cover:raise ValueError("cover photo required")
+        return '<div class="typecard" aria-hidden="true">'+esc(title(row))+'</div>'
     credit,origin=attribution(u)
     context=need(u.get("context"),"photo context")
     return '<figure><img '+('data-entressala-cover ' if cover else 'loading="lazy" ' if lazy else '')+'src="'+up+esc(local_asset(u["final_file"]))+'" alt="'+esc(need(u.get("depicts"),"photo alt"))+'"><figcaption>'+esc(context)+' Foto <a href="'+esc(https(origin))+'">'+esc(need(credit,"credit"))+'</a></figcaption></figure>'
