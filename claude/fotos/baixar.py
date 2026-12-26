@@ -24,4 +24,14 @@ for k, nome in json.loads((R/"pedido.json").read_text(encoding="utf-8")).items()
     except Exception as x:
         meta[k] = dict(arquivo=nome, erro=type(x).__name__+" "+str(x)[:160]); print("ERRO", k, meta[k]["erro"])
     time.sleep(3)
+for k, d in (json.loads((R/"divulgacao.json").read_text(encoding="utf-8")) if (R/"divulgacao.json").exists() else {}).items():
+    if (R/"img"/(k+".jpg")).exists(): continue
+    try:
+        q = S.get(d["url"], timeout=60); q.raise_for_status()
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(q.content))).convert("RGB"); tam = im.size; im.thumbnail((1920, 1920))
+        im.save(R/"img"/(k+".jpg"), "JPEG", quality=90, progressive=True)
+        meta[k] = dict(divulgacao=True, original=d["url"], pagina=d["pagina"], autor=d["credito"], licenca="divulgacao", largura=tam[0], altura=tam[1], sha256=hashlib.sha256((R/"img"/(k+".jpg")).read_bytes()).hexdigest())
+        print("OK", k, tam)
+    except Exception as x:
+        meta[k] = dict(divulgacao=True, original=d["url"], erro=type(x).__name__+" "+str(x)[:160]); print("ERRO", k, meta[k]["erro"])
 (R/"meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -2,7 +2,7 @@ name: Claude - fotos livres do Commons
 on:
   push:
     branches: ['claude-edicao-*']
-    paths: ['claude/fotos/pedido.json']
+    paths: ['claude/fotos/pedido.json','claude/fotos/divulgacao.json']
 permissions:
   contents: write
 jobs:
