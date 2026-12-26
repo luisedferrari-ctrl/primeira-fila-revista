@@ -2,7 +2,7 @@ name: ENTRESSALA - Imagens reais do Instagram
 on:
   workflow_dispatch:
   push:
-    branches: [main, entressala-piloto-2026-11]
+    branches: [claude-ensaio]
     paths:
       - '.github/workflows/entressala-imagens.yml'
       - 'instagram/fila-editorial.json'
@@ -39,7 +39,7 @@ jobs:
       - name: Usar branch editorial sem alterar o site publico
         uses: actions/checkout@v4
         with:
-          ref: entressala-piloto-2026-11
+          ref: claude-ensaio
           persist-credentials: true
           fetch-depth: 2
       - name: Bloquear agendamento nativo residual (COR19)
@@ -53,7 +53,7 @@ jobs:
           echo '::error::SCHEDULE_BLOCKED - relogio nativo desativado. Usar o push da fila ou COR16.'
           exit 1
       - name: Validar sinal COR16 antes do preflight
-        if: github.event_name == 'push' && github.ref_name == 'entressala-piloto-2026-11'
+        if: github.event_name == 'push' && github.ref_name == 'claude-ensaio'
         env:
           BEFORE: ${{ github.event.before }}
           COR16_MARKED: ${{ startsWith(github.event.head_commit.message, 'COR16 render ') }}
@@ -114,7 +114,7 @@ jobs:
           fi
           # Production is triggered by the queue or the authenticated COR16 signal.
           # A code-only change must not render a previously failed candidate out of window.
-          if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_NAME" == entressala-piloto-2026-11 ]]; then
+          if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_NAME" == claude-ensaio ]]; then
             if [[ "$(git rev-parse HEAD)" != "$GITHUB_SHA" || "$(git rev-parse HEAD^)" != "$BEFORE" ]]; then
               echo '::error::PILOT_REVISION_CHANGED - nova execucao deve usar a versao atual'
               exit 1
@@ -139,13 +139,13 @@ jobs:
           source_sha=$(git rev-parse HEAD)
           git add instagram/assets instagram/fila-publicavel.json instagram/image-history.json
           if ! git diff --cached --quiet; then
-            git fetch origin entressala-piloto-2026-11
-            if [ "$(git rev-parse origin/entressala-piloto-2026-11)" != "$source_sha" ]; then
+            git fetch origin claude-ensaio
+            if [ "$(git rev-parse origin/claude-ensaio)" != "$source_sha" ]; then
               echo '::error::A pauta mudou durante a renderizacao. Saida nao gravada; nova execucao deve usar o estado atual.'
               exit 1
             fi
             git commit -m 'build(entressala): render verified editorial candidate'
-            git push origin HEAD:entressala-piloto-2026-11
+            git push origin HEAD:claude-ensaio
           fi
       - name: Registrar resultado auditavel
         if: always()

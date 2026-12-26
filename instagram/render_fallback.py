@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 
 TZ = ZoneInfo('America/Sao_Paulo')
 PREFIX = 'instagram/contingencia/'
-BRANCH = 'entressala-piloto-2026-11'
+BRANCH = 'claude-ensaio'
 
 
 def git(*args):

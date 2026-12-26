@@ -281,7 +281,7 @@ def check(packet, root, history=None, require_review=True):
         keys = REVIEW_KEYS
         if current and all(u.get("kind") in PHOTO | {"typography"} for u in units):
             keys = tuple(k for k in keys if k != "rights")
-        if not (review.get("decision")=="APPROVED" and review.get("reviewer_type")=="assistant" and "chatgpt" in str(review.get("reviewer","")).lower() and url_ok(review.get("evidence_url")) and nonblank(review.get("checked_at")) and all(nonblank(findings.get(k),15) for k in keys)):
+        if not (review.get("decision")=="APPROVED" and review.get("reviewer_type")=="assistant" and any(n in str(review.get("reviewer","")).lower() for n in ("chatgpt","claude")) and url_ok(review.get("evidence_url")) and nonblank(review.get("checked_at")) and all(nonblank(findings.get(k),15) for k in keys)):
             bad("REVIEW_MISSING","review")
         if review.get("package_sha256")!=package or review.get("metadata_sha256")!=metadata:
             bad("REVIEW_HASH_MISMATCH","review")

@@ -44,7 +44,7 @@ USER_AGENT = 'ENTRESSALACulturalEditorialBot/0.1 (https://github.com/luisedferra
 PHOTO_CACHE = {}
 NEXT_FETCH_EARLIEST = 0.0
 OWNER = 'luisedferrari-ctrl/primeira-fila-revista'
-BRANCH = 'entressala-piloto-2026-11'
+BRANCH = 'claude-ensaio'
 W, H = 1080, 1350
 COLOR_CREAM = (248, 244, 231)
 COLOR_YELLOW = (224, 181, 99)
@@ -615,7 +615,9 @@ def create_credits(post):
     for idx, slide in enumerate(post['slides'], start=1):
         if public_credits(post) and slide.get("asset_type","photo") in PHOTO_TYPES:
             credit = slide.get("photographer") or "autoria não informada"
-            out.append(f"{idx}. **{slide['title']}** — Foto: {credit}. Fonte: {image_credit_source(slide)}. Original: {image_source_url(slide)}. {slide.get('context', '')}")
+            out.append(f"{idx}. **{slide['title']}** — Foto: {credit}. Fonte: {image_credit_source(slide)}. Original: {image_source_url(slide)}. {slide.get('context', '')}"
+                       + (f" Licença: {slide['license']} ({slide.get('license_url', '')}). Adaptação: corte, vinheta e texto." if slide.get('license') else "")
+                       + (f" Esta arte é distribuída sob {slide['license']}." if str(slide.get('license', '')).startswith('CC BY-SA') else ""))
             continue
         if slide.get('asset_type') == 'press_photo':
             rights = slide['press_rights']

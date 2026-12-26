@@ -168,4 +168,4 @@ class WorkflowWiringTests(unittest.TestCase):
         self.assertIn('cancel-in-progress: false', yml)
         self.assertIn('qa_only', yml)
         self.assertIn('SCHEDULE_BLOCKED', yml)
-        self.assertIn('git push origin HEAD:entressala-piloto-2026-11', yml)
+        self.assertIn('git push origin HEAD:claude-ensaio', yml)
