@@ -614,5 +614,25 @@
   "descricao": "Partial nocturn view of Indaiatuba, São Paulo, Brazil.",
   "restricoes": "",
   "sha256": "a10ddb061622fdb84d04975a12768266633917a60768cf3d77ef6c49f61ee77a"
+ },
+ "paulista-reveillon": {
+  "divulgacao": true,
+  "original": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/12/ano-novo-avenida-paulista.jpeg",
+  "pagina": "https://www.melhoresdestinos.com.br/reveillon-paulista-2027.html",
+  "autor": "Prefeitura de São Paulo / Divulgação",
+  "licenca": "divulgacao",
+  "largura": 1200,
+  "altura": 800,
+  "sha256": "307de6d9f27f03f8af11dd0f11e650cfe900caf5548e588b963089a24dd9e02c"
+ },
+ "sesc-corridas": {
+  "divulgacao": true,
+  "original": "https://www.correiodoimbe.com.br/uploads/images/2026/12/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes.jpg",
+  "pagina": "https://www.correiodoimbe.com.br/noticia/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes",
+  "autor": "Reprodução / Correio do Imbé",
+  "licenca": "divulgacao",
+  "largura": 799,
+  "altura": 533,
+  "sha256": "dfc6695c68c278970150cfe693c66d8660923c2c18a75e77788617a33eda3731"
  }
 }
