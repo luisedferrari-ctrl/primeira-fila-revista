@@ -1,0 +1,14 @@
+{
+  "tarefa": "REVISTA",
+  "edicao": "EC-2026-12-26",
+  "modo": "Aprovação de Duda para esta edição, em conversa, 26/12/2026 11h50",
+  "etapas": {
+    "conferencia_visual": "A01 51963926277 e Email QA 51963926281, sucesso. Telas revistas em execução local do mesmo commit.",
+    "revisao": "Assinada por Claude, PASS_EVIDENCE_STRUCTURE",
+    "publicacao": "main 2f7ae9b, teste público 51964423613, 52 rotas",
+    "prova": "main ac734c4, teste público 51964564717, 52 rotas",
+    "manifesto": "Um único EC-2026-12-26.json na fila do distribuidor às 11h58"
+  },
+  "resultado": "PARCIAL",
+  "pendencias": ["Confirmar o envio no Gmail"]
+}

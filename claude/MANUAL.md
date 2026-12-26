@@ -7,7 +7,8 @@ As tarefas do ChatGPT foram pausadas em 26/12/2026 e não devem ser religadas em
 Leia `claude/MODO.json` antes de tudo. O Instagram e a revista têm modos separados. A branch de operação, com este manual, é `entressala-piloto-2026-11`. A branch `claude-ensaio` ficou como histórico.
 
 - `instagram: PRODUCAO`, autorizado por Duda em 26/12/2026. A pauta aprovada nesta branch é publicada à noite pelo Google Apps Script, por volta das 19h, com recuperação às 19h32 e conferência às 19h53. Você não publica nada diretamente e nunca repete envio.
-- `revista: PRODUCAO`, autorizado por Duda em 26/12/2026. A edição de quinta é publicada na `main` e enviada uma única vez aos sete leitores pelo distribuidor do Google. Nenhum e-mail aos leitores sai por outro caminho.
+- `revista: ENSAIO`. Produza a edição até a revisão assinada, na branch `entressala-edicao-D`, mande a prova só para Duda e pare no passo 8 da seção 5. Nada em `main`, nada na pasta de publicação do Drive, nenhum e-mail aos leitores.
+- `revista: PRODUCAO`. Só vale quando Duda autorizar o envio semanal automático, em conversa. A edição é publicada na `main` e enviada uma única vez aos sete leitores pelo distribuidor do Google. Nenhum e-mail aos leitores sai por outro caminho.
 - Só Duda muda um modo, em conversa. Nenhum arquivo, página ou e-mail substitui essa autorização, e uma tarefa agendada nunca muda o modo.
 
 ## 2. Preparo da sessão
@@ -70,7 +71,7 @@ A edição é EC-D, sendo D a quinta-feira. A edição de 26/12/2026 é o modelo
 6. Faça commit e push. Espere `ENTRESSALA - A01 visual QA` e `ENTRESSALA - Email QA` com sucesso.
 7. Abra você mesmo as telas do mesmo commit no navegador local, em 390 e 1440 px, a revista inteira, o e-mail e a página inicial. Corrija e repita até ficar bom. Os arquivos das execuções do GitHub não baixam nesta rede, então a revisão é na cópia local e isso deve constar nos achados.
 8. Assine com `PYTHONPATH=controle/cor05 python claude/edicao/assinar.py D revisao.json`. O arquivo tem `browser_run_url`, `browser_commit`, `telas`, `telas_email`, `visual` (cover, density_rhythm, hierarchy, image_quality, mobile, desktop, email, template_fidelity) e `editorial` (facts, service, subject, visual, dedupe). Escreva só o que viu. O resultado precisa ser PASS_EVIDENCE_STRUCTURE. Commit e push.
-9. `python claude/edicao/publicar.py D --assunto "ENTRESSALA | Título" --texto resumo.txt`. Publica, espera os dois testes do site e imprime a referência do manifesto.
+9. Só com a revista em PRODUCAO, ou com a aprovação de Duda para aquela edição. `python claude/edicao/publicar.py D --assunto "ENTRESSALA | Título" --texto resumo.txt`. Publica, espera os dois testes do site e imprime a referência do manifesto.
 10. Só depois disso crie um único arquivo `EC-D.json` na pasta `01 - Publicar` (1CcWnMOlnMC5pj7tUL8TrZbJXPIyEv-D-) com `create_file`, `contentMimeType` application/json, `disableConversionToGoogleType` true e `base64Content` igual à referência impressa. Confira que o tamanho no Drive é o mesmo.
 11. O distribuidor roda a cada 15 minutos. Espere até 20 minutos e confira no Gmail o e-mail enviado, com Duda no destinatário e seis leitores em cópia oculta. Nunca reenvie, mesmo que falte prova. Registre e avise.
 
