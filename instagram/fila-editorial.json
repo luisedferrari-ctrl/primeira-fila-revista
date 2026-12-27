@@ -1807,6 +1807,65 @@
         "editorial_appeal_checked": true,
         "authenticity_checked": true
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261227-REVEILLON-PAULISTA",
+      "publish_local_date": "2026-12-27",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-27",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Programação gratuita de grande porte com artistas nacionais e serviço de horários para planejar a virada na Avenida Paulista.",
+      "source_edition_id": "EC-2026-12-26",
+      "source_item_kind": "article",
+      "source_item_id": "paulista",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/paulista/",
+      "factual_sources": [
+        "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos",
+        "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais",
+        "https://prefeitura.sp.gov.br/web/cultura/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos-1"
+      ],
+      "caption": "RÉVEILLON NA PAULISTA\n\nA virada reúne grandes nomes da música brasileira em uma programação gratuita. Às 13h, Flavio Vitor abre os shows; Frei Gilson às 14h30, Padre Marcelo Rossi às 15h45, Lauana Prado às 17h20, Joelma às 18h40, Jão às 20h, Alcione às 22h e Péricles com convidados às 23h20. À meia-noite, fogos de baixa emissão sonora. Baby do Brasil encerra a festa às 1h40 de 1º de janeiro.\n\nQUANDO: 31 DEZ 2026, a partir das 13h, até a madrugada de 1º JAN 2027\nONDE: Avenida Paulista, altura do nº 2.355, São Paulo, SP\nINGRESSOS: Entrada gratuita\nLINK OFICIAL: https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Prefeitura de São Paulo / Divulgação (via Melhores Destinos).",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 DEZ 2026, a partir das 13h, até a madrugada de 1º JAN 2027",
+          "where": "Avenida Paulista, altura do nº 2.355, São Paulo, SP",
+          "admission": "Entrada gratuita",
+          "official_url": "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Réveillon na Paulista",
+          "eyebrow": "MÚSICA · RÉVEILLON",
+          "subtitle": "Jão, Joelma, Alcione e Péricles na virada gratuita.",
+          "asset_type": "web_photo",
+          "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/12/ano-novo-avenida-paulista.jpeg",
+          "source_page_url": "https://www.melhoresdestinos.com.br/reveillon-paulista-2027.html",
+          "photographer": "Prefeitura de São Paulo / Divulgação",
+          "context": "Foto de arquivo de edição anterior do Réveillon na Avenida Paulista, publicada pelo Melhores Destinos; não representa a edição futura.",
+          "is_archival": true,
+          "depicts": "Vista elevada da multidão e do palco da festa de Réveillon na Avenida Paulista, com fogos entre os edifícios.",
+          "specific_to_subject": true,
+          "date_label": "31 DEZ 2026 · 13H",
+          "city": "SÃO PAULO · SP",
+          "venue_label": "AVENIDA PAULISTA, 2.355",
+          "ticket_label": "ENTRADA GRATUITA",
+          "link_label": "prefeitura.sp.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para grandes shows.",
+          "photo_check": {
+            "width": 960,
+            "height": 800,
+            "bytes": 142156,
+            "sha256": "4f8097d50da7563f22f158e184e6850431e6b49a7f6fc8d09311d00427deb397",
+            "run_id": "52105783382"
+          }
+        }
+      ]
     }
   ]
 }
