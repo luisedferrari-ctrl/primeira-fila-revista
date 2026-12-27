@@ -225,6 +225,12 @@
       "publish_local_date": "2026-12-26",
       "source_image_sha256": "c1f1878dc782efff78417ff9aeb038cd70901ea8c5f2e4e1ac460b129cf394eb",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://www.melhoresdestinos.com.br/wp-content/uploads/2026/12/ano-novo-avenida-paulista.jpeg": {
+      "post_id": "ENTRESSALA-IG-20261227-REVEILLON-PAULISTA",
+      "publish_local_date": "2026-12-27",
+      "source_image_sha256": "4f8097d50da7563f22f158e184e6850431e6b49a7f6fc8d09311d00427deb397",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -335,6 +341,12 @@
       "slide_number": 1,
       "image_key": "commons:parque da guarita - torres - rs.jpg",
       "publish_local_date": "2026-12-26"
+    },
+    "60dd11ed99fb29fc27b6067a337e23ff217e01f7017e01ff09bf0b9f0b774b3f": {
+      "post_id": "ENTRESSALA-IG-20261227-REVEILLON-PAULISTA",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://www.melhoresdestinos.com.br/wp-content/uploads/2026/12/ano-novo-avenida-paulista.jpeg",
+      "publish_local_date": "2026-12-27"
     }
   }
 }

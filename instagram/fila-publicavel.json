@@ -676,6 +676,84 @@
       "date_city_visible": true,
       "image_uniqueness_checked": true,
       "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261227-REVEILLON-PAULISTA",
+      "publish_local_date": "2026-12-27",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-27",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Programação gratuita de grande porte com artistas nacionais e serviço de horários para planejar a virada na Avenida Paulista.",
+      "source_edition_id": "EC-2026-12-26",
+      "source_item_kind": "article",
+      "source_item_id": "paulista",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/paulista/",
+      "factual_sources": [
+        "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos",
+        "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais",
+        "https://prefeitura.sp.gov.br/web/cultura/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos-1"
+      ],
+      "caption": "RÉVEILLON NA PAULISTA\n\nA virada reúne grandes nomes da música brasileira em uma programação gratuita. Às 13h, Flavio Vitor abre os shows; Frei Gilson às 14h30, Padre Marcelo Rossi às 15h45, Lauana Prado às 17h20, Joelma às 18h40, Jão às 20h, Alcione às 22h e Péricles com convidados às 23h20. À meia-noite, fogos de baixa emissão sonora. Baby do Brasil encerra a festa às 1h40 de 1º de janeiro.\n\nQUANDO: 31 DEZ 2026, a partir das 13h, até a madrugada de 1º JAN 2027\nONDE: Avenida Paulista, altura do nº 2.355, São Paulo, SP\nINGRESSOS: Entrada gratuita\nLINK OFICIAL: https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Prefeitura de São Paulo / Divulgação (via Melhores Destinos).",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 DEZ 2026, a partir das 13h, até a madrugada de 1º JAN 2027",
+          "where": "Avenida Paulista, altura do nº 2.355, São Paulo, SP",
+          "admission": "Entrada gratuita",
+          "official_url": "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261227-REVEILLON-PAULISTA/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261227-REVEILLON-PAULISTA/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261227-REVEILLON-PAULISTA/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261227-REVEILLON-PAULISTA",
+        "test_only": false,
+        "candidate_sha256": "94dd6e4093f18ae0e257483dfe73b92f38ae92c57c6f27fea0a51de9f32e4896",
+        "media_sha256": [
+          "c53da09abfccaf228f8cda23145edf61db886cbabdf017ddbc291cf23598cc5d"
+        ],
+        "source_sha256": [
+          "4f8097d50da7563f22f158e184e6850431e6b49a7f6fc8d09311d00427deb397"
+        ],
+        "caption_sha256": "3c99fa20cbb28061ab299e9cf92c960f7b2504a2ed7a05cdfe549a349a11c173",
+        "credits_sha256": "3804e1b4765e91ff366f43ec7beb9d26df50c41e31b866051c67e1ae5f73f466",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261227-REVEILLON-PAULISTA/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
     }
   ],
   "notice": "Publishing must verify images, factual validity and idempotency. Auto-publish only after verified assets; no synthesized event photography."
