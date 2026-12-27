@@ -1,0 +1,381 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-27",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-27T09:04:22-03:00",
+  "attempt_id": "bridge-20261227-09-090422",
+  "status": "READY",
+  "edition_id": "EC-2026-12-26",
+  "edition_ids": [
+    "EC-2026-12-26",
+    "EC-2026-12-19"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-26:article:paulista",
+      "decision": "SELECTED",
+      "reason": "Programação gratuita nacional em quatro dias, horários oficiais completos e foto específica inédita aprovada pelo COR21.",
+      "sources": [
+        "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos",
+        "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirma Jão, Joelma, Alcione, Péricles e outros artistas nacionais em 14 horas de música gratuita."
+    },
+    {
+      "key": "EC-2026-12-26:article:primavera",
+      "decision": "ALTERNATIVE",
+      "reason": "Paulistão em janeiro, serviço de ingressos ainda não publicado; foto inicial não atingiu tamanho mínimo.",
+      "sources": [
+        "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:campanha",
+      "decision": "ALTERNATIVE",
+      "reason": "Temporada de teatro em Campinas de 8 a 31 de janeiro, fotografia medida e serviço de bilheteria na edição.",
+      "sources": [
+        "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:estadio",
+      "decision": "ALTERNATIVE",
+      "reason": "Shows internacionais em janeiro; Rush extra e Lauryn Hill com bilheterias oficiais; fachada inicial não serve como foto de artista.",
+      "sources": [
+        "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+        "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/",
+        "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?promo_id=188304&promopage=1"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Ticketmaster confirma show único de Lauryn Hill e Wyclef Jean; Eventim confirma segunda data de Rush."
+    },
+    {
+      "key": "EC-2026-12-26:article:masp",
+      "decision": "ALTERNATIVE",
+      "reason": "Mostras com prazo até janeiro e serviço de visitação, fotografia inicial medida; atração não musical.",
+      "sources": [
+        "https://www.masp.org.br/visite"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:torres",
+      "decision": "REJECTED",
+      "reason": "Mesmo show dos Paralamas já selecionado e aprovado no Instagram de 21/12, sem novidade comprovada nesta triagem.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda da banda confirma Os Paralamas do Sucesso na virada de Torres; grupo de projeção nacional.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:corridas",
+      "decision": "ALTERNATIVE",
+      "reason": "Circuito de janeiro com provas e inscrições, foto de corrida medida, mas pauta esportiva não prioritária.",
+      "sources": [
+        "https://www.correiodoimbe.com.br/noticia/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:capao",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon com Turma do Pagode já coberto no candidato aprovado de 22/12, sem novo ângulo confirmado.",
+      "sources": [
+        "https://jplitoral.com.br/reveillon-em-capao-da-canoa-tera-atracoes-em-cinco-localidades/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turma do Pagode é atração nacional contratada para a virada no Baronda.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento gastronômico de 23 de janeiro com cadastro gratuito confirmado; foto inicial abaixo do mínimo.",
+      "sources": [
+        "https://litoralmania.com.br/maior-churrasco-mundo-paleta-atlantida-2027",
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:tramandai",
+      "decision": "ALTERNATIVE",
+      "reason": "Virada gratuita a partir das 20h, grade regional confirmada e foto de origem medida, menor mérito editorial que Paulista.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285",
+        "https://tramandai.rs.gov.br/noticia/18650"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:guarita",
+      "decision": "REJECTED",
+      "reason": "Parque da Guarita já foi pauta regular aprovada em 26/12; nenhuma mudança factual identificada.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Festival já registrado no histórico extraordinário de 19/12; sem novidade demonstrada e foto inicial repetida.",
+      "sources": [
+        "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",
+        "https://planetaatlantida.com.br/informacoes"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador descreve maior festival musical do Sul, com edição de 31 anos em 29 e 30 de janeiro.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:harmonia",
+      "decision": "ALTERNATIVE",
+      "reason": "Virada gratuita com Projota e Os Travessos confirmada em 26/12; imagem inicial de paisagem não específica, exige outra foto.",
+      "sources": [
+        "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html",
+        "https://prefeitura.poa.br/gp/noticias/parque-harmonia-recebera-o-reveillon-2027-com-oito-horas-de-programacao-gratuita"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura de Porto Alegre confirma atrações nacionais Projota e Os Travessos na festa de oito horas."
+    },
+    {
+      "key": "EC-2026-12-26:highlight:parque-indaiatuba",
+      "decision": "ALTERNATIVE",
+      "reason": "Passeio dominical com transporte gratuito, foto do parque medida; pauta de lazer não musical.",
+      "sources": [
+        "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/344811-indaiatuba-amplia-a-tarifa-zero-e-renova-a-frota-de-onibus.html"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:sao-silvestre",
+      "decision": "ALTERNATIVE",
+      "reason": "Corrida de 31/12 com serviço de acesso para espectadores, distinta da programação musical da tarde.",
+      "sources": [
+        "https://www.acidadedesaopaulo.com.br/eventos/sao-silvestre-2026-percurso-horarios-bloqueios-ruas/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:pinacoteca",
+      "decision": "ALTERNATIVE",
+      "reason": "Exposição ainda vigente em janeiro, com foto de fachada medida; arte visual não musical.",
+      "sources": [
+        "https://pinacoteca.org.br/?pagid=exposicoes"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:museu-do-ipiranga",
+      "decision": "ALTERNATIVE",
+      "reason": "Calendário de visitas gratuitas de janeiro consta no destaque, foto do museu medida; opção cultural não musical.",
+      "sources": [
+        "https://museudoipiranga.org.br/en/visit/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento também presente na edição regular de 26/12; deduplicado em favor da matéria mais recente do inventário.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Festival já registrado no histórico extraordinário de 19/12; sem novidade demonstrada e foto inicial repetida.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador descreve maior festival musical do Sul, com edição de 31 anos em 29 e 30 de janeiro.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "REJECTED",
+      "reason": "Mesmo show dos Paralamas já selecionado e aprovado no Instagram de 21/12, sem novidade comprovada nesta triagem.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda da banda confirma Os Paralamas do Sucesso na virada de Torres; grupo de projeção nacional.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "ALTERNATIVE",
+      "reason": "Virada gratuita confirmada às 21h com três vocalistas convidados; foto inicial insuficiente, exige alternativa.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+        "https://arroiodosal.rs.gov.br/2026/12/08/contrato-no-195-2026/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirma vocalistas de Acústicos & Valvulados, Bidê ou Balde e Vera Loka no mesmo palco."
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "REJECTED",
+      "reason": "Mesma apresentação de Porto Alegre já selecionada no Instagram de 20/12; foto também repetida no COR21.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turnê internacional RE:CREATED de Placebo anunciada pela casa de espetáculos.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Evento publicado para 20 de dezembro, já encerrado antes da data atual de 27/12.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon com Turma do Pagode já coberto no candidato aprovado de 22/12, sem novo ângulo confirmado.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turma do Pagode é atração nacional contratada para a virada no Baronda.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento do Privilège Sul já selecionado e aprovado no Instagram de 23/12, sem fato novo demonstrado.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+        "https://metropole.agency/dubdogz"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Dupla brasileira de projeção internacional, passagem por Tomorrowland e Rock in Rio documentada na agência.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Travessia de 16 de janeiro com inscrições esgotadas e possibilidade de assistir; foto de corrida medida.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "REJECTED",
+      "reason": "Parque da Guarita já foi pauta regular aprovada em 26/12; nenhuma mudança factual identificada.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Restaurante turístico em funcionamento na temporada, foto medida; pauta gastronômica não prioritária.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento também presente na edição regular de 26/12; deduplicado em favor da matéria mais recente do inventário.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285",
+        "https://tramandai.rs.gov.br/noticia/18650"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de abril com data municipal, atrações e bilhetes ainda não divulgados; foto medida.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261227-REVEILLON-PAULISTA",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261227-REVEILLON-PAULISTA",
+    "publish_local_date": "2026-12-27",
+    "valid_through_local_date": "2026-12-31",
+    "verified_at": "2026-12-27",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Programação gratuita de grande porte com artistas nacionais e serviço de horários para planejar a virada na Avenida Paulista.",
+    "source_edition_id": "EC-2026-12-26",
+    "source_item_kind": "article",
+    "source_item_id": "paulista",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/paulista/",
+    "factual_sources": [
+      "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos",
+      "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais",
+      "https://prefeitura.sp.gov.br/web/cultura/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos-1"
+    ],
+    "caption": "RÉVEILLON NA PAULISTA\n\nA virada reúne grandes nomes da música brasileira em uma programação gratuita. Às 13h, Flavio Vitor abre os shows; Frei Gilson às 14h30, Padre Marcelo Rossi às 15h45, Lauana Prado às 17h20, Joelma às 18h40, Jão às 20h, Alcione às 22h e Péricles com convidados às 23h20. À meia-noite, fogos de baixa emissão sonora. Baby do Brasil encerra a festa às 1h40 de 1º de janeiro.\n\nQUANDO: 31 DEZ 2026, a partir das 13h, até a madrugada de 1º JAN 2027\nONDE: Avenida Paulista, altura do nº 2.355, São Paulo, SP\nINGRESSOS: Entrada gratuita\nLINK OFICIAL: https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Prefeitura de São Paulo / Divulgação (via Melhores Destinos).",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "31 DEZ 2026, a partir das 13h, até a madrugada de 1º JAN 2027",
+        "where": "Avenida Paulista, altura do nº 2.355, São Paulo, SP",
+        "admission": "Entrada gratuita",
+        "official_url": "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais"
+      }
+    ],
+    "slides": [
+      {
+        "title": "Réveillon na Paulista",
+        "eyebrow": "MÚSICA · RÉVEILLON",
+        "subtitle": "Jão, Joelma, Alcione e Péricles na virada gratuita.",
+        "asset_type": "web_photo",
+        "image_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/12/ano-novo-avenida-paulista.jpeg",
+        "source_page_url": "https://www.melhoresdestinos.com.br/reveillon-paulista-2027.html",
+        "photographer": "Prefeitura de São Paulo / Divulgação",
+        "context": "Foto de arquivo de edição anterior do Réveillon na Avenida Paulista, publicada pelo Melhores Destinos; não representa a edição futura.",
+        "is_archival": true,
+        "depicts": "Vista elevada da multidão e do palco da festa de Réveillon na Avenida Paulista, com fogos entre os edifícios.",
+        "specific_to_subject": true,
+        "date_label": "31 DEZ 2026 · 13H",
+        "city": "SÃO PAULO · SP",
+        "venue_label": "AVENIDA PAULISTA, 2.355",
+        "ticket_label": "ENTRADA GRATUITA",
+        "link_label": "prefeitura.sp.gov.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para grandes shows.",
+        "photo_check": {
+          "width": 960,
+          "height": 800,
+          "bytes": 142156,
+          "sha256": "4f8097d50da7563f22f158e184e6850431e6b49a7f6fc8d09311d00427deb397",
+          "run_id": "52105783382"
+        }
+      }
+    ]
+  }
+}
