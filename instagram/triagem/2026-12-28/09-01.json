@@ -1,0 +1,15 @@
+{
+  "attempt_id": "ENTRESSALA-20261228-09",
+  "photos": [
+    {
+      "key": "EC-2026-12-26:article:estadio",
+      "url": "https://billboard-com-br.s3.amazonaws.com/wp-content/uploads/2026/08/07144241/1200px-x-630-px-6-1024x538.jpg",
+      "page": "https://billboard.com.br/fugees-lauryn-hill-wyclef-jean-show-sao-paulo/"
+    },
+    {
+      "key": "EC-2026-12-26:article:estadio",
+      "url": "https://media.pitchfork.com/photos/62c4364a6bdc9d097ae44272/16%3A9/w_2480%2Ch_1395%2Cc_limit/Ms-Lauryn-Hill-Wyclef-Jean.jpg",
+      "page": "https://pitchfork.com/news/ms-lauryn-hill-reunites-with-wyclef-jean-to-perform-fugees-songs-at-essence-festival-watch/"
+    }
+  ]
+}
