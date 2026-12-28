@@ -1954,7 +1954,36 @@
             "run_id": "52290692127"
           }
         }
-      ]
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-28T09:57:15-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/6a66d401228e2d6009fd731a0731781712e6d45a/instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/QA-PREVIEW.json",
+        "facts_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Ticketmaster e Live Nation reconsultadas em 28/12 confirmam show de 16/01/2027, portões 15h, show 21h, local, endereço, atrações de abertura e convidados, classificação e taxa online. Tabela divulgada pelo Onstage confirma R$ 200 meia e R$ 400 inteira na cadeira superior, sujeitos à disponibilidade. Recording Academy confirma os dois Grammys associados ao disco e à faixa Killing Me Softly (um para o álbum e outro para a faixa).",
+          "subject_match_checked": "Prévia e JPEG final mostram Lauryn Hill em azul e Wyclef Jean em preto no palco; matéria Pitchfork de 02/07/2022 identifica os dois artistas e a apresentação do Essence Festival, origem pertinente e explicitamente de arquivo.",
+          "visual_mobile_checked": "Prévia móvel 390x488 e JPEG de 1080x1350 abertos efetivamente; título completo, data, hora, cidade, local, valor inicial, domínio, CTA e crédito legíveis, sem cortes de texto; composição preserva os dois artistas.",
+          "caption_checked": "Legenda final integral conferida com serviço, link Ticketmaster, classificação, convidados, CTA, identificação de arquivo e link automático de créditos. SHA-256 da legenda recalculado e coincidente; preço anunciado não equivale a disponibilidade de setor em tempo real.",
+          "dedupe_checked": "Fila editorial tem exatamente um candidato de 28/12, FINAL READY e snapshot coincidentes; nenhuma outra entrada menciona Lauryn, Wyclef ou Fugees. Histórico vincula URL, SHA original e hash visual exclusivamente a este ID; render SUCCESS com verificação de unicidade.",
+          "editorial_appeal_checked": "Show internacional único em estádio, com artistas de ampla projeção e turnê comemorativa; fontes oficiais registram apresentações esgotadas em Lisboa e Paris. Inventário de 30 itens das edições regular e Verão, seleção MAJOR_SHOW com serviço acionável. Artigo e manifestos PUBLISHED confirmados em main, embora o acesso público direto ao permalink não tenha funcionado nesta consulta.",
+          "authenticity_checked": "Pitchfork identifica fotografia real de julho de 2022, autoria Erika Goldring/Getty Images; crédito e arquivo constam do JPEG, legenda e CREDITOS.md. Recalculados os quatro SHA-256 do JPEG final, legenda, snapshot canônico e créditos, todos idênticos à prévia."
+        },
+        "reviewed_media_sha256": [
+          "218bd6ce3de234031d1e3ee47321907e68240e7a2e5e5683ba5d96c7fee2c0cc"
+        ],
+        "reviewed_caption_sha256": "653a23ea9a85ad3e9c003ef8937e7c659ff07edecca7e0e46234a3b35ce10231",
+        "reviewed_candidate_sha256": "3872d306cad67996a33c91a8c89c00ec00b3a35ade2ee01fd5ff7cd8ea772145",
+        "reviewed_credits_sha256": "51402716ddf6bfafb22ca0967ad14afeb353ffc454494a5711b944ea402abe6a"
+      }
     }
   ]
 }
