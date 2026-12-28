@@ -1,0 +1,387 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-28",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-28T08:59:41-03:00",
+  "attempt_id": "ENTRESSALA-20261228-09",
+  "status": "READY",
+  "edition_id": "EC-2026-12-26",
+  "edition_ids": [
+    "EC-2026-12-26",
+    "EC-2026-12-19"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-26:article:paulista",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon da Paulista já aprovado na fila regular de 27/12, e COR21 de hoje registra foto duplicada.",
+      "sources": [
+        "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos",
+        "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirma Jão, Joelma, Alcione, Péricles e outros artistas nacionais em 14 horas de música gratuita.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:primavera",
+      "decision": "ALTERNATIVE",
+      "reason": "Paulistão de janeiro, ingresso a confirmar e foto abaixo do mínimo na triagem de hoje; alternativa esportiva.",
+      "sources": [
+        "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:campanha",
+      "decision": "ALTERNATIVE",
+      "reason": "Artigo confirma 39 espetáculos de 8 a 31 de janeiro e bilheterias; foto medida hoje, prioridade inferior ao show internacional.",
+      "sources": [
+        "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:estadio",
+      "decision": "SELECTED",
+      "reason": "Show único de Lauryn Hill e Wyclef Jean confirmado na bilheteria e produtora, com data e valores publicados; fotografia dos dois medida hoje após falha da fachada e do arquivo Billboard.",
+      "sources": [
+        "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+        "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/",
+        "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?promo_id=188304&promopage=1",
+        "https://www.livenation.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-fugees-the-score-sao-paulo-tickets-edp1715900",
+        "https://pitchfork.com/news/ms-lauryn-hill-reunites-with-wyclef-jean-to-perform-fugees-songs-at-essence-festival-watch/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "A produtora e o estádio confirmam show único de artistas internacionais celebrando álbum vencedor de dois Grammys, com abertura de Damian Marley, Chance the Rapper e Criolo."
+    },
+    {
+      "key": "EC-2026-12-26:article:masp",
+      "decision": "ALTERNATIVE",
+      "reason": "Mostras vigentes até janeiro conforme edição, foto medida hoje; opção cultural não musical.",
+      "sources": [
+        "https://www.masp.org.br/visite"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:torres",
+      "decision": "REJECTED",
+      "reason": "Mesmo show dos Paralamas já selecionado e aprovado no Instagram de 21/12, sem novidade comprovada nesta triagem.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda da banda confirma Os Paralamas do Sucesso na virada de Torres; grupo de projeção nacional.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:corridas",
+      "decision": "ALTERNATIVE",
+      "reason": "Circuito de janeiro com datas publicadas e foto de corrida medida hoje; opção esportiva.",
+      "sources": [
+        "https://www.correiodoimbe.com.br/noticia/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:capao",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon com Turma do Pagode já coberto no candidato aprovado de 22/12, sem novo ângulo confirmado.",
+      "sources": [
+        "https://jplitoral.com.br/reveillon-em-capao-da-canoa-tera-atracoes-em-cinco-localidades/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turma do Pagode é atração nacional contratada para a virada no Baronda.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento gastronômico previsto para 23/01; original abaixo do mínimo na triagem de hoje, alternativa para nova foto.",
+      "sources": [
+        "https://litoralmania.com.br/maior-churrasco-mundo-paleta-atlantida-2027",
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:tramandai",
+      "decision": "ALTERNATIVE",
+      "reason": "Grade municipal regional sem Raça Negra, festa gratuita de 31/12 e foto medida hoje; opção não prioritária perante show internacional.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285",
+        "https://tramandai.rs.gov.br/noticia/18650"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:guarita",
+      "decision": "REJECTED",
+      "reason": "Parque da Guarita já foi pauta regular aprovada em 26/12; nenhuma mudança factual identificada.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Festival já coberto em extraordinário de 19/12, fontes oficiais consultadas hoje não evidenciam novidade posterior; COR21 detectou foto repetida.",
+      "sources": [
+        "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",
+        "https://planetaatlantida.com.br/informacoes"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador descreve maior festival musical do Sul, com edição de 31 anos em 29 e 30 de janeiro.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:harmonia",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura publicou confirmação de Projota e Os Travessos em 27/12; foto inicial do Guaíba medida hoje, mas não retrata os artistas; alternativa para pesquisa de imagem.",
+      "sources": [
+        "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html",
+        "https://prefeitura.poa.br/gp/noticias/parque-harmonia-recebera-o-reveillon-2027-com-oito-horas-de-programacao-gratuita"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura de Porto Alegre confirma atrações nacionais Projota e Os Travessos na festa de oito horas."
+    },
+    {
+      "key": "EC-2026-12-26:highlight:parque-indaiatuba",
+      "decision": "ALTERNATIVE",
+      "reason": "Transporte gratuito aos domingos e feriados e foto do parque medida hoje; alternativa de lazer.",
+      "sources": [
+        "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/344811-indaiatuba-amplia-a-tarifa-zero-e-renova-a-frota-de-onibus.html"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:sao-silvestre",
+      "decision": "ALTERNATIVE",
+      "reason": "Corrida de 31/12 vigente, distinta dos shows e foto medida hoje; opção esportiva.",
+      "sources": [
+        "https://www.acidadedesaopaulo.com.br/eventos/sao-silvestre-2026-percurso-horarios-bloqueios-ruas/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:pinacoteca",
+      "decision": "ALTERNATIVE",
+      "reason": "Exposição indicada até 31/01, foto medida hoje; alternativa de artes visuais.",
+      "sources": [
+        "https://pinacoteca.org.br/?pagid=exposicoes"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:museu-do-ipiranga",
+      "decision": "ALTERNATIVE",
+      "reason": "Destaque informa datas gratuitas de janeiro; foto medida hoje, atração não musical.",
+      "sources": [
+        "https://museudoipiranga.org.br/en/visit/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento também presente na edição regular de 26/12; deduplicado em favor da matéria mais recente do inventário.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Festival já coberto em extraordinário de 19/12, fontes oficiais consultadas hoje não evidenciam novidade posterior; COR21 detectou foto repetida.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes",
+        "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador descreve maior festival musical do Sul, com edição de 31 anos em 29 e 30 de janeiro.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "REJECTED",
+      "reason": "Mesmo show dos Paralamas já selecionado e aprovado no Instagram de 21/12, sem novidade comprovada nesta triagem.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda da banda confirma Os Paralamas do Sucesso na virada de Torres; grupo de projeção nacional.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura confirma três vocalistas do rock gaúcho; agenda atual indica 21h30 e COR21 de hoje registra tamanho insuficiente, requer foto alternativa.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+        "https://arroiodosal.rs.gov.br/2026/12/08/contrato-no-195-2026/",
+        "https://arroiodosal.rs.gov.br/noticias/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirma vocalistas de Acústicos & Valvulados, Bidê ou Balde e Vera Loka no mesmo palco."
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "REJECTED",
+      "reason": "Mesma apresentação de Porto Alegre já selecionada no Instagram de 20/12; foto também repetida no COR21.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turnê internacional RE:CREATED de Placebo anunciada pela casa de espetáculos.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Evento publicado para 20 de dezembro, encerrado antes de 28/12, embora foto tenha sido medida hoje.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon com Turma do Pagode já coberto no candidato aprovado de 22/12, sem novo ângulo confirmado.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turma do Pagode é atração nacional contratada para a virada no Baronda.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento do Privilège Sul já selecionado e aprovado no Instagram de 23/12, sem fato novo demonstrado.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
+        "https://metropole.agency/dubdogz"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Dupla brasileira de projeção internacional, passagem por Tomorrowland e Rock in Rio documentada na agência.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Travessia em 16/01 e foto medida hoje; opção esportiva para espectadores, não show.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "REJECTED",
+      "reason": "Parque da Guarita já foi pauta regular aprovada em 26/12; nenhuma mudança factual identificada.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Restaurante turístico para a temporada e foto medida hoje; alternativa gastronômica.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento também presente na edição regular de 26/12; deduplicado em favor da matéria mais recente do inventário.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285",
+        "https://tramandai.rs.gov.br/noticia/18650"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival previsto de 21 a 25/04, foto medida hoje, atrações musicais não identificadas no destaque.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP",
+    "publish_local_date": "2026-12-28",
+    "valid_through_local_date": "2027-01-16",
+    "verified_at": "2026-12-28",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Show único em São Paulo celebra três décadas de The Score com Lauryn Hill e Wyclef Jean e convidados internacionais, com venda oficial aberta.",
+    "source_edition_id": "EC-2026-12-26",
+    "source_item_kind": "article",
+    "source_item_id": "estadio",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/estadio/",
+    "factual_sources": [
+      "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/",
+      "https://www.livenation.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-fugees-the-score-sao-paulo-tickets-edp1715900",
+      "https://nubankparque.com/fugees/",
+      "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos"
+    ],
+    "caption": "LAURYN HILL E WYCLEF JEAN EM SÃO PAULO\n\nUma noite para celebrar os 30 anos de The Score, álbum dos Fugees premiado com dois Grammys. Damian Marley, Chance the Rapper e Criolo fazem a abertura; YG Marley e Zion Marley são convidados especiais.\n\nQUANDO: 16 JAN 2027, portões às 15h e show às 21h\nONDE: Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP\nINGRESSOS: Ingressos de R$ 200 (meia) e R$ 400 (inteira), mais taxa online; conforme disponibilidade\nLINK OFICIAL: https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/\nClassificação: 16 anos; de 5 a 15 anos, somente com pais ou responsáveis legais.\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo (2022): Erika Goldring/Getty Images, via Pitchfork.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "16 JAN 2027, portões às 15h e show às 21h",
+        "where": "Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP",
+        "admission": "Ingressos de R$ 200 (meia) e R$ 400 (inteira), mais taxa online; conforme disponibilidade",
+        "official_url": "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/"
+      }
+    ],
+    "slides": [
+      {
+        "title": "Lauryn Hill e Wyclef Jean",
+        "eyebrow": "MÚSICA · SHOW INTERNACIONAL",
+        "subtitle": "30 anos de The Score, dos Fugees.",
+        "asset_type": "web_photo",
+        "image_url": "https://media.pitchfork.com/photos/62c4364a6bdc9d097ae44272/16%3A9/w_2480%2Ch_1395%2Cc_limit/Ms-Lauryn-Hill-Wyclef-Jean.jpg",
+        "source_page_url": "https://pitchfork.com/news/ms-lauryn-hill-reunites-with-wyclef-jean-to-perform-fugees-songs-at-essence-festival-watch/",
+        "photographer": "Erika Goldring/Getty Images",
+        "context": "Foto de arquivo de julho de 2022, apresentação conjunta no Essence Festival, em Nova Orleans. Não retrata o show futuro em São Paulo.",
+        "is_archival": true,
+        "depicts": "Lauryn Hill de roupa azul e Wyclef Jean de preto cantam frente a frente com microfones no palco do Essence Festival.",
+        "specific_to_subject": true,
+        "date_label": "16 JAN 2027 · 21H",
+        "city": "SÃO PAULO · SP",
+        "venue_label": "NUBANK PARQUE",
+        "ticket_label": "A PARTIR DE R$ 200 (MEIA) + TAXA ONLINE",
+        "link_label": "ticketmaster.com.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para grandes shows.",
+        "photo_check": {
+          "width": 2480,
+          "height": 1395,
+          "bytes": 625902,
+          "sha256": "d59d75a98af39ed36f8c33c7c2739f7b5f15dfcc194bcc3a3f58ae9f6cfa75be",
+          "run_id": "52290692127"
+        }
+      }
+    ]
+  }
+}
