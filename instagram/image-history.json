@@ -231,6 +231,12 @@
       "publish_local_date": "2026-12-27",
       "source_image_sha256": "4f8097d50da7563f22f158e184e6850431e6b49a7f6fc8d09311d00427deb397",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://media.pitchfork.com/photos/62c4364a6bdc9d097ae44272/16%3A9/w_2480%2Ch_1395%2Cc_limit/Ms-Lauryn-Hill-Wyclef-Jean.jpg": {
+      "post_id": "ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP",
+      "publish_local_date": "2026-12-28",
+      "source_image_sha256": "d59d75a98af39ed36f8c33c7c2739f7b5f15dfcc194bcc3a3f58ae9f6cfa75be",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -347,6 +353,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://www.melhoresdestinos.com.br/wp-content/uploads/2026/12/ano-novo-avenida-paulista.jpeg",
       "publish_local_date": "2026-12-27"
+    },
+    "a537e5b7edad4eed6ae6489827dc27ec068d1a9d3bdd2db54d9c6cdc4edc5f5c": {
+      "post_id": "ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://media.pitchfork.com/photos/62c4364a6bdc9d097ae44272/16%3A9/w_2480%2Ch_1395%2Cc_limit/Ms-Lauryn-Hill-Wyclef-Jean.jpg",
+      "publish_local_date": "2026-12-28"
     }
   }
 }

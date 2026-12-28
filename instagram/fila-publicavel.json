@@ -762,6 +762,85 @@
       "date_city_visible": true,
       "image_uniqueness_checked": true,
       "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP",
+      "publish_local_date": "2026-12-28",
+      "valid_through_local_date": "2027-01-16",
+      "verified_at": "2026-12-28",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Show único em São Paulo celebra três décadas de The Score com Lauryn Hill e Wyclef Jean e convidados internacionais, com venda oficial aberta.",
+      "source_edition_id": "EC-2026-12-26",
+      "source_item_kind": "article",
+      "source_item_id": "estadio",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/estadio/",
+      "factual_sources": [
+        "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/",
+        "https://www.livenation.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-fugees-the-score-sao-paulo-tickets-edp1715900",
+        "https://nubankparque.com/fugees/",
+        "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos"
+      ],
+      "caption": "LAURYN HILL E WYCLEF JEAN EM SÃO PAULO\n\nUma noite para celebrar os 30 anos de The Score, álbum dos Fugees premiado com dois Grammys. Damian Marley, Chance the Rapper e Criolo fazem a abertura; YG Marley e Zion Marley são convidados especiais.\n\nQUANDO: 16 JAN 2027, portões às 15h e show às 21h\nONDE: Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP\nINGRESSOS: Ingressos de R$ 200 (meia) e R$ 400 (inteira), mais taxa online; conforme disponibilidade\nLINK OFICIAL: https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/\nClassificação: 16 anos; de 5 a 15 anos, somente com pais ou responsáveis legais.\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo (2022): Erika Goldring/Getty Images, via Pitchfork.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "16 JAN 2027, portões às 15h e show às 21h",
+          "where": "Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP",
+          "admission": "Ingressos de R$ 200 (meia) e R$ 400 (inteira), mais taxa online; conforme disponibilidade",
+          "official_url": "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP",
+        "test_only": false,
+        "candidate_sha256": "3872d306cad67996a33c91a8c89c00ec00b3a35ade2ee01fd5ff7cd8ea772145",
+        "media_sha256": [
+          "218bd6ce3de234031d1e3ee47321907e68240e7a2e5e5683ba5d96c7fee2c0cc"
+        ],
+        "source_sha256": [
+          "d59d75a98af39ed36f8c33c7c2739f7b5f15dfcc194bcc3a3f58ae9f6cfa75be"
+        ],
+        "caption_sha256": "653a23ea9a85ad3e9c003ef8937e7c659ff07edecca7e0e46234a3b35ce10231",
+        "credits_sha256": "51402716ddf6bfafb22ca0967ad14afeb353ffc454494a5711b944ea402abe6a",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
     }
   ],
   "notice": "Publishing must verify images, factual validity and idempotency. Auto-publish only after verified assets; no synthesized event photography."
