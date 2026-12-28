@@ -1895,6 +1895,66 @@
         "reviewed_candidate_sha256": "94dd6e4093f18ae0e257483dfe73b92f38ae92c57c6f27fea0a51de9f32e4896",
         "reviewed_credits_sha256": "3804e1b4765e91ff366f43ec7beb9d26df50c41e31b866051c67e1ae5f73f466"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP",
+      "publish_local_date": "2026-12-28",
+      "valid_through_local_date": "2027-01-16",
+      "verified_at": "2026-12-28",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Show único em São Paulo celebra três décadas de The Score com Lauryn Hill e Wyclef Jean e convidados internacionais, com venda oficial aberta.",
+      "source_edition_id": "EC-2026-12-26",
+      "source_item_kind": "article",
+      "source_item_id": "estadio",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/estadio/",
+      "factual_sources": [
+        "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/",
+        "https://www.livenation.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-fugees-the-score-sao-paulo-tickets-edp1715900",
+        "https://nubankparque.com/fugees/",
+        "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos"
+      ],
+      "caption": "LAURYN HILL E WYCLEF JEAN EM SÃO PAULO\n\nUma noite para celebrar os 30 anos de The Score, álbum dos Fugees premiado com dois Grammys. Damian Marley, Chance the Rapper e Criolo fazem a abertura; YG Marley e Zion Marley são convidados especiais.\n\nQUANDO: 16 JAN 2027, portões às 15h e show às 21h\nONDE: Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP\nINGRESSOS: Ingressos de R$ 200 (meia) e R$ 400 (inteira), mais taxa online; conforme disponibilidade\nLINK OFICIAL: https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/\nClassificação: 16 anos; de 5 a 15 anos, somente com pais ou responsáveis legais.\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo (2022): Erika Goldring/Getty Images, via Pitchfork.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "16 JAN 2027, portões às 15h e show às 21h",
+          "where": "Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP",
+          "admission": "Ingressos de R$ 200 (meia) e R$ 400 (inteira), mais taxa online; conforme disponibilidade",
+          "official_url": "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees/"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Lauryn Hill e Wyclef Jean",
+          "eyebrow": "MÚSICA · SHOW INTERNACIONAL",
+          "subtitle": "30 anos de The Score, dos Fugees.",
+          "asset_type": "web_photo",
+          "image_url": "https://media.pitchfork.com/photos/62c4364a6bdc9d097ae44272/16%3A9/w_2480%2Ch_1395%2Cc_limit/Ms-Lauryn-Hill-Wyclef-Jean.jpg",
+          "source_page_url": "https://pitchfork.com/news/ms-lauryn-hill-reunites-with-wyclef-jean-to-perform-fugees-songs-at-essence-festival-watch/",
+          "photographer": "Erika Goldring/Getty Images",
+          "context": "Foto de arquivo de julho de 2022, apresentação conjunta no Essence Festival, em Nova Orleans. Não retrata o show futuro em São Paulo.",
+          "is_archival": true,
+          "depicts": "Lauryn Hill de roupa azul e Wyclef Jean de preto cantam frente a frente com microfones no palco do Essence Festival.",
+          "specific_to_subject": true,
+          "date_label": "16 JAN 2027 · 21H",
+          "city": "SÃO PAULO · SP",
+          "venue_label": "NUBANK PARQUE",
+          "ticket_label": "A PARTIR DE R$ 200 (MEIA) + TAXA ONLINE",
+          "link_label": "ticketmaster.com.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para grandes shows.",
+          "photo_check": {
+            "width": 2480,
+            "height": 1395,
+            "bytes": 625902,
+            "sha256": "d59d75a98af39ed36f8c33c7c2739f7b5f15dfcc194bcc3a3f58ae9f6cfa75be",
+            "run_id": "52290692127"
+          }
+        }
+      ]
     }
   ]
 }
