@@ -654,7 +654,7 @@
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261226-PARQUE-DA-GUARITA/CREDITOS.md",
       "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261226-PARQUE-DA-GUARITA/CREDITOS.md",
-      "assetsReady": true,
+      "assetsReady": false,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261226-PARQUE-DA-GUARITA",
@@ -669,8 +669,14 @@
         "caption_sha256": "9a7b8e758639667b8b6c90be44ef1698c554290df0a48098ea6146d0a0a2728e",
         "credits_sha256": "50926c00acaf3b6bb5b1382d2e565d5c901c41a926adbfa6929dcfc8c4666fa5",
         "photo_source_policy": "public",
-        "status": "APPROVED",
-        "issues": [],
+        "status": "BLOCKED_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          }
+        ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261226-PARQUE-DA-GUARITA/QA-PREVIEW.json"
       },
       "date_city_visible": true,
@@ -845,6 +851,85 @@
         "status": "APPROVED",
         "issues": [],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261229-REVEILLON-HARMONIA",
+      "publish_local_date": "2026-12-29",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-29",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Oito horas de música gratuita na virada oficial de Porto Alegre, com Projota e Os Travessos; a prefeitura detalhou também os acessos e o transporte em 28/12.",
+      "source_edition_id": "EC-2026-12-26",
+      "source_item_kind": "article",
+      "source_item_id": "harmonia",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/harmonia/",
+      "factual_sources": [
+        "https://prefeitura.poa.br/reveillonpoa",
+        "https://prefeitura.poa.br/gp/noticias/parque-harmonia-recebera-o-reveillon-2027-com-oito-horas-de-programacao-gratuita",
+        "https://prefeitura.poa.br/eptc/noticias/confira-o-esquema-de-transito-e-transporte-para-o-reveillon-2027-no-parque-harmonia",
+        "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html"
+      ],
+      "caption": "PROJOTA E OS TRAVESSOS NA VIRADA DE PORTO ALEGRE\n\nO Parque Harmonia recebe oito horas de programação musical gratuita. Imperadores do Samba abre a festa, seguida de Dalaya, Tchê Guri, Projota e Os Travessos. À meia-noite, fogos de baixo ruído. O horário individual dos shows não foi divulgado nas páginas oficiais consultadas.\n\nQUANDO: 31 DEZ 2026, 19h, até 1 JAN 2027, 3h\nONDE: Parque Harmonia, Avenida Edvaldo Pereira Paiva, 63, Praia de Belas, Porto Alegre, RS\nINGRESSOS: Entrada gratuita na área geral; VIP e camarote pagos\nLINK OFICIAL: https://prefeitura.poa.br/reveillonpoa\n\nConfira as orientações de trânsito e os itens permitidos no site da prefeitura.\n\nSiga @entressala_ para descobrir grandes shows e festivais no Sul e em São Paulo.\n\nFoto de arquivo: Projota na Virada Cultural Paulista, 2017. ASCOM Prefeitura de Votuporanga, via Wikimedia Commons.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 DEZ 2026, 19h, até 1 JAN 2027, 3h",
+          "where": "Parque Harmonia, Avenida Edvaldo Pereira Paiva, 63, Praia de Belas, Porto Alegre, RS",
+          "admission": "Entrada gratuita na área geral; VIP e camarote pagos",
+          "official_url": "https://prefeitura.poa.br/reveillonpoa"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261229-REVEILLON-HARMONIA",
+        "test_only": false,
+        "candidate_sha256": "24edc3a82d0c7e8f94ce612185bf8f1b64e94b5f9f087e57a477b1384e17b7ef",
+        "media_sha256": [
+          "11a39503ce420991a637661d90e6a3fe44260793f704fa87d0158b8d6181453d"
+        ],
+        "source_sha256": [
+          "17d6936aa3021555328b4f51156b966d198ac40c5bad62c1c0d52609275b2d6c"
+        ],
+        "caption_sha256": "1ac4f3d570210cd974348eae4d78d68589725922d8cb569bf9181ae0849e938c",
+        "credits_sha256": "7dde215fb1b9dbefbdeb20bd3bbba9736464dc136f56fbcf5ce80497640fb6a2",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,

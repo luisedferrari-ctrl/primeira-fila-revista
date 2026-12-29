@@ -237,6 +237,12 @@
       "publish_local_date": "2026-12-28",
       "source_image_sha256": "d59d75a98af39ed36f8c33c7c2739f7b5f15dfcc194bcc3a3f58ae9f6cfa75be",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/e/e4/VIRADA_CULTURAL_-_Projota2_28-05-17_%2843%29_%2834126342544%29.jpg": {
+      "post_id": "ENTRESSALA-IG-20261229-REVEILLON-HARMONIA",
+      "publish_local_date": "2026-12-29",
+      "source_image_sha256": "17d6936aa3021555328b4f51156b966d198ac40c5bad62c1c0d52609275b2d6c",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -359,6 +365,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://media.pitchfork.com/photos/62c4364a6bdc9d097ae44272/16%3A9/w_2480%2Ch_1395%2Cc_limit/Ms-Lauryn-Hill-Wyclef-Jean.jpg",
       "publish_local_date": "2026-12-28"
+    },
+    "1e6724531a971b34397c38666a163a1e32b8365431562b1b32ab312da27dab17": {
+      "post_id": "ENTRESSALA-IG-20261229-REVEILLON-HARMONIA",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/e/e4/VIRADA_CULTURAL_-_Projota2_28-05-17_%2843%29_%2834126342544%29.jpg",
+      "publish_local_date": "2026-12-29"
     }
   }
 }
