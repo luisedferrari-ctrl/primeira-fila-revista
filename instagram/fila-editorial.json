@@ -1984,6 +1984,66 @@
         "reviewed_candidate_sha256": "3872d306cad67996a33c91a8c89c00ec00b3a35ade2ee01fd5ff7cd8ea772145",
         "reviewed_credits_sha256": "51402716ddf6bfafb22ca0967ad14afeb353ffc454494a5711b944ea402abe6a"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261229-REVEILLON-HARMONIA",
+      "publish_local_date": "2026-12-29",
+      "valid_through_local_date": "2026-12-31",
+      "verified_at": "2026-12-29",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Oito horas de música gratuita na virada oficial de Porto Alegre, com Projota e Os Travessos; a prefeitura detalhou também os acessos e o transporte em 28/12.",
+      "source_edition_id": "EC-2026-12-26",
+      "source_item_kind": "article",
+      "source_item_id": "harmonia",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/harmonia/",
+      "factual_sources": [
+        "https://prefeitura.poa.br/reveillonpoa",
+        "https://prefeitura.poa.br/gp/noticias/parque-harmonia-recebera-o-reveillon-2027-com-oito-horas-de-programacao-gratuita",
+        "https://prefeitura.poa.br/eptc/noticias/confira-o-esquema-de-transito-e-transporte-para-o-reveillon-2027-no-parque-harmonia",
+        "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html"
+      ],
+      "caption": "PROJOTA E OS TRAVESSOS NA VIRADA DE PORTO ALEGRE\n\nO Parque Harmonia recebe oito horas de programação musical gratuita. Imperadores do Samba abre a festa, seguida de Dalaya, Tchê Guri, Projota e Os Travessos. À meia-noite, fogos de baixo ruído. O horário individual dos shows não foi divulgado nas páginas oficiais consultadas.\n\nQUANDO: 31 DEZ 2026, 19h, até 1 JAN 2027, 3h\nONDE: Parque Harmonia, Avenida Edvaldo Pereira Paiva, 63, Praia de Belas, Porto Alegre, RS\nINGRESSOS: Entrada gratuita na área geral; VIP e camarote pagos\nLINK OFICIAL: https://prefeitura.poa.br/reveillonpoa\n\nConfira as orientações de trânsito e os itens permitidos no site da prefeitura.\n\nSiga @entressala_ para descobrir grandes shows e festivais no Sul e em São Paulo.\n\nFoto de arquivo: Projota na Virada Cultural Paulista, 2017. ASCOM Prefeitura de Votuporanga, via Wikimedia Commons.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 DEZ 2026, 19h, até 1 JAN 2027, 3h",
+          "where": "Parque Harmonia, Avenida Edvaldo Pereira Paiva, 63, Praia de Belas, Porto Alegre, RS",
+          "admission": "Entrada gratuita na área geral; VIP e camarote pagos",
+          "official_url": "https://prefeitura.poa.br/reveillonpoa"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Projota e Os Travessos",
+          "eyebrow": "MÚSICA · RÉVEILLON",
+          "subtitle": "Oito horas de música na virada do Harmonia.",
+          "asset_type": "web_photo",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/VIRADA_CULTURAL_-_Projota2_28-05-17_%2843%29_%2834126342544%29.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:VIRADA_CULTURAL_-_Projota2_28-05-17_(43)_(34126342544).jpg",
+          "photographer": "ASCOM Prefeitura de Votuporanga",
+          "context": "Foto de arquivo da Virada Cultural Paulista em Votuporanga, publicada em maio de 2017. Não retrata o evento futuro em Porto Alegre.",
+          "is_archival": true,
+          "depicts": "Projota canta com microfone no palco, de camiseta escura, diante do público.",
+          "specific_to_subject": true,
+          "date_label": "31 DEZ 2026 · 19H",
+          "city": "PORTO ALEGRE · RS",
+          "venue_label": "PARQUE HARMONIA",
+          "ticket_label": "ÁREA GERAL GRATUITA",
+          "link_label": "prefeitura.poa.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para grandes shows.",
+          "photo_check": {
+            "width": 4288,
+            "height": 2848,
+            "bytes": 4168685,
+            "sha256": "17d6936aa3021555328b4f51156b966d198ac40c5bad62c1c0d52609275b2d6c",
+            "run_id": "52516560306"
+          }
+        }
+      ]
     }
   ]
 }

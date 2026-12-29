@@ -1,0 +1,382 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-29",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-29T09:04:07-03:00",
+  "attempt_id": "COR23-20261229-09-090158",
+  "status": "READY",
+  "edition_id": "EC-2026-12-26",
+  "edition_ids": [
+    "EC-2026-12-26",
+    "EC-2026-12-19"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-26:article:paulista",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon da Paulista na fila regular aprovada de 27/12; a triagem atual detectou novamente a foto repetida.",
+      "sources": [
+        "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirma programação de 14 horas com Jão, Joelma, Alcione e outros artistas nacionais.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:primavera",
+      "decision": "ALTERNATIVE",
+      "reason": "Paulistão de 16/01 ainda futuro no manifesto; imagem do estádio reprovada por resolução na triagem atual, requer outra foto.",
+      "sources": [
+        "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:campanha",
+      "decision": "ALTERNATIVE",
+      "reason": "Campanha teatral de 8 a 31/01 com serviço na edição e foto do Castro Mendes medida hoje; não é grande show musical.",
+      "sources": [
+        "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:estadio",
+      "decision": "ALTERNATIVE",
+      "reason": "Rush em 26/01 é assunto distinto de Fugees; Eventim reconfirma a data extra, portões às 16h e tabela de preços. Foto da fachada insuficiente, exige foto dos artistas.",
+      "sources": [
+        "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+        "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?inApp=true",
+        "https://www.eventim.com.br/campaign/rush"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Eventim anuncia turnê internacional Fifty Something e data extra em estádio de São Paulo, após a primeira data."
+    },
+    {
+      "key": "EC-2026-12-26:article:masp",
+      "decision": "ALTERNATIVE",
+      "reason": "Exposições até 31/01 no artigo; COR21 mediu foto do MASP. Alternativa de artes visuais, não show.",
+      "sources": [
+        "https://www.masp.org.br/visite"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:torres",
+      "decision": "REJECTED",
+      "reason": "Paralamas já cobertos na fila de 21/12; agenda oficial confirma mesmo show gratuito e a grade ampliada não informa horário individual do trio.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/",
+        "https://afolhatorres.com.br/reveillon-2027-em-torres-tera-queima-de-fogos-night-glow-e-show-com-os-paralamas-do-sucesso/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda oficial da banda registra show gratuito em Torres; turnê também inclui arenas na Argentina.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:corridas",
+      "decision": "ALTERNATIVE",
+      "reason": "Circuito Sesc de janeiro ainda futuro no manifesto; foto medida da TTT requer conferência de especificidade para o evento escolhido.",
+      "sources": [
+        "https://www.correiodoimbe.com.br/noticia/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:capao",
+      "decision": "REJECTED",
+      "reason": "Mesmo show da Turma do Pagode já aprovado na fila de 22/12; original da edição reprovado por resolução.",
+      "sources": [
+        "https://jplitoral.com.br/reveillon-em-capao-da-canoa-tera-atracoes-em-cinco-localidades/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Contratação e programação de atração nacional na virada municipal do Baronda.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento gastronômico de 23/01 permanece futuro; foto original insuficiente na medição atual, precisa de alternativa.",
+      "sources": [
+        "https://litoralmania.com.br/maior-churrasco-mundo-paleta-atlantida-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:tramandai",
+      "decision": "ALTERNATIVE",
+      "reason": "Festa municipal de 31/12 ainda vigente, grade regional sem Raça Negra e foto medida hoje; prioridade musical inferior.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:guarita",
+      "decision": "REJECTED",
+      "reason": "Mesmo roteiro do Parque da Guarita aprovado na fila de 26/12, sem fato novo apurado.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Extraordinário de 19/12 publicado no Metricool, lineup oficial e FAQ reconfirmados sem novidade relevante identificada; foto repetida.",
+      "sources": [
+        "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",
+        "https://planetaatlantida.com.br/informacoes",
+        "https://planetaatlantida.com.br/line-up"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador identifica o maior festival de música do Sul, em sua edição de 31 anos.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:harmonia",
+      "decision": "SELECTED",
+      "reason": "Festa iminente, oito horas gratuitas e duas atrações nacionais confirmadas em fontes municipais; nova foto específica de Projota inspecionada e medida hoje. Maior utilidade imediata do que show de janeiro e alternativa regional.",
+      "sources": [
+        "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html",
+        "https://prefeitura.poa.br/reveillonpoa",
+        "https://prefeitura.poa.br/gp/noticias/parque-harmonia-recebera-o-reveillon-2027-com-oito-horas-de-programacao-gratuita",
+        "https://prefeitura.poa.br/eptc/noticias/confira-o-esquema-de-transito-e-transporte-para-o-reveillon-2027-no-parque-harmonia"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura de Porto Alegre confirma Projota e Os Travessos como atrações nacionais da festa oficial de oito horas."
+    },
+    {
+      "key": "EC-2026-12-26:highlight:parque-indaiatuba",
+      "decision": "ALTERNATIVE",
+      "reason": "Tarifa zero em domingos e feriados e foto do parque medida hoje; pauta de lazer local para 01/01 e 03/01.",
+      "sources": [
+        "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/344811-indaiatuba-amplia-a-tarifa-zero-e-renova-a-frota-de-onibus.html"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:sao-silvestre",
+      "decision": "ALTERNATIVE",
+      "reason": "Prova de 31/12 ainda futura e imagem da avenida medida hoje; assunto esportivo distinto dos shows.",
+      "sources": [
+        "https://www.acidadedesaopaulo.com.br/eventos/sao-silvestre-2026-percurso-horarios-bloqueios-ruas/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:pinacoteca",
+      "decision": "ALTERNATIVE",
+      "reason": "Mostra de Ismael Nery até 31/01 segundo destaque, foto da Pinacoteca medida hoje; alternativa visual.",
+      "sources": [
+        "https://pinacoteca.org.br/?pagid=exposicoes"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:museu-do-ipiranga",
+      "decision": "ALTERNATIVE",
+      "reason": "Calendário de gratuidade em janeiro publicado e foto medida hoje; opção cultural não musical.",
+      "sources": [
+        "https://museudoipiranga.org.br/en/visit/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "REJECTED",
+      "reason": "Mesmo Paleta Atlântida publicado também na edição de 26/12; manter apenas a matéria mais recente como alternativa.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Mesmo festival de 29 e 30/01 já publicado em extraordinário de 19/12 e duplicado na edição regular; FAQ e lineup atuais não revelaram fato novo.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes",
+        "https://planetaatlantida.com.br/line-up"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador confirma 31 anos do festival de música do Sul, com atrações nacionais.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "REJECTED",
+      "reason": "Mesmo show de 31/12 publicado na fila aprovada de 21/12 e na edição regular; sem horário individual novo confirmado.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda oficial confirma banda nacional e show gratuito à beira-mar.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura reconfirma 31/12 às 21h, entrada gratuita e três convidados; foto original abaixo da resolução mínima na triagem atual.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Reúne vocalistas de Acústicos & Valvulados, Bidê ou Balde e Vera Loka conforme prefeitura."
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "REJECTED",
+      "reason": "Mesmo show de Porto Alegre aprovado na fila de 20/12 e fotografia apontada como duplicada no COR21 atual.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Casa de espetáculos confirma turnê internacional comemorativa de Placebo.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Evento de 20/12 já encerrado nove dias antes da data atual, ainda que a foto tenha passado na triagem.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "REJECTED",
+      "reason": "Mesma atração aprovada em 22/12, também na edição de 26/12; foto insuficiente na medição atual.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turma do Pagode é atração nacional contratada pelo município.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento de Réveillon do Privilège aprovado na fila de 23/12; foto atual de edição abaixo do mínimo.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Dupla de música eletrônica de projeção internacional anunciada na bilheteria do evento.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Travessia de 16/01 permanece futura, foto medida hoje; pauta esportiva voltada a espectadores.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "REJECTED",
+      "reason": "Mesmo parque já aprovado em 26/12 e repetido na edição regular, sem novidade editorial.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Restaurante da temporada com serviço no destaque e foto medida hoje; alternativa gastronômica.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon está na edição regular de 26/12; deduplicar em favor da versão mais recente.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de 21 a 25/04, foto medida hoje; destaque ainda não traz programação de shows musicais.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261229-REVEILLON-HARMONIA",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261229-REVEILLON-HARMONIA",
+    "publish_local_date": "2026-12-29",
+    "valid_through_local_date": "2026-12-31",
+    "verified_at": "2026-12-29",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Oito horas de música gratuita na virada oficial de Porto Alegre, com Projota e Os Travessos; a prefeitura detalhou também os acessos e o transporte em 28/12.",
+    "source_edition_id": "EC-2026-12-26",
+    "source_item_kind": "article",
+    "source_item_id": "harmonia",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/harmonia/",
+    "factual_sources": [
+      "https://prefeitura.poa.br/reveillonpoa",
+      "https://prefeitura.poa.br/gp/noticias/parque-harmonia-recebera-o-reveillon-2027-com-oito-horas-de-programacao-gratuita",
+      "https://prefeitura.poa.br/eptc/noticias/confira-o-esquema-de-transito-e-transporte-para-o-reveillon-2027-no-parque-harmonia",
+      "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html"
+    ],
+    "caption": "PROJOTA E OS TRAVESSOS NA VIRADA DE PORTO ALEGRE\n\nO Parque Harmonia recebe oito horas de programação musical gratuita. Imperadores do Samba abre a festa, seguida de Dalaya, Tchê Guri, Projota e Os Travessos. À meia-noite, fogos de baixo ruído. O horário individual dos shows não foi divulgado nas páginas oficiais consultadas.\n\nQUANDO: 31 DEZ 2026, 19h, até 1 JAN 2027, 3h\nONDE: Parque Harmonia, Avenida Edvaldo Pereira Paiva, 63, Praia de Belas, Porto Alegre, RS\nINGRESSOS: Entrada gratuita na área geral; VIP e camarote pagos\nLINK OFICIAL: https://prefeitura.poa.br/reveillonpoa\n\nConfira as orientações de trânsito e os itens permitidos no site da prefeitura.\n\nSiga @entressala_ para descobrir grandes shows e festivais no Sul e em São Paulo.\n\nFoto de arquivo: Projota na Virada Cultural Paulista, 2017. ASCOM Prefeitura de Votuporanga, via Wikimedia Commons.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "31 DEZ 2026, 19h, até 1 JAN 2027, 3h",
+        "where": "Parque Harmonia, Avenida Edvaldo Pereira Paiva, 63, Praia de Belas, Porto Alegre, RS",
+        "admission": "Entrada gratuita na área geral; VIP e camarote pagos",
+        "official_url": "https://prefeitura.poa.br/reveillonpoa"
+      }
+    ],
+    "slides": [
+      {
+        "title": "Projota e Os Travessos",
+        "eyebrow": "MÚSICA · RÉVEILLON",
+        "subtitle": "Oito horas de música na virada do Harmonia.",
+        "asset_type": "web_photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/VIRADA_CULTURAL_-_Projota2_28-05-17_%2843%29_%2834126342544%29.jpg",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:VIRADA_CULTURAL_-_Projota2_28-05-17_(43)_(34126342544).jpg",
+        "photographer": "ASCOM Prefeitura de Votuporanga",
+        "context": "Foto de arquivo da Virada Cultural Paulista em Votuporanga, publicada em maio de 2017. Não retrata o evento futuro em Porto Alegre.",
+        "is_archival": true,
+        "depicts": "Projota canta com microfone no palco, de camiseta escura, diante do público.",
+        "specific_to_subject": true,
+        "date_label": "31 DEZ 2026 · 19H",
+        "city": "PORTO ALEGRE · RS",
+        "venue_label": "PARQUE HARMONIA",
+        "ticket_label": "ÁREA GERAL GRATUITA",
+        "link_label": "prefeitura.poa.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para grandes shows.",
+        "photo_check": {
+          "width": 4288,
+          "height": 2848,
+          "bytes": 4168685,
+          "sha256": "17d6936aa3021555328b4f51156b966d198ac40c5bad62c1c0d52609275b2d6c",
+          "run_id": "52516560306"
+        }
+      }
+    ]
+  }
+}
