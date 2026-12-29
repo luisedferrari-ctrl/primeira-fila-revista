@@ -2043,7 +2043,36 @@
             "run_id": "52516560306"
           }
         }
-      ]
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-29T10:02:04-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/1b4ad4d0e98f9637a5fa9ed81a8bda068bdc01c7/instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/QA-PREVIEW.json",
+        "facts_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Prefeitura e Zig confirmam 31/12/2026 19h a 01/01/2027 03h, artistas, endereço e área geral gratuita; VIP/camarote pagos; horários individuais não anunciados.",
+          "subject_match_checked": "Prévia mostra Projota cantando ao microfone, assunto principal; o título inclui Os Travessos como segunda atração, sem afirmar que ambos aparecem na foto.",
+          "visual_mobile_checked": "Prévia JPEG aberta: título, data, cidade, local, gratuidade, domínio, CTA e crédito de arquivo legíveis; composição íntegra, sem corte de texto.",
+          "caption_checked": "Legenda final lida: serviço, URL oficial, CTA, crédito de arquivo e link de créditos presentes; concorda com a arte e fontes primárias.",
+          "dedupe_checked": "Histórico de URL e SHA256 original conferido: registro pertence apenas ao ID de hoje; candidato único e snapshot coincidente, render confirmou unicidade.",
+          "editorial_appeal_checked": "Duas atrações nacionais em programação municipal gratuita e iminente; inventário COR23 de 30 itens com seleção MAJOR_SHOW, regular e Verão publicados.",
+          "authenticity_checked": "Foto de arquivo específica de Projota, fonte Commons/ASCOM Prefeitura de Votuporanga com publicação em maio de 2017, identificada como arquivo na arte e legenda; sem mídia sintética."
+        },
+        "reviewed_media_sha256": [
+          "11a39503ce420991a637661d90e6a3fe44260793f704fa87d0158b8d6181453d"
+        ],
+        "reviewed_caption_sha256": "1ac4f3d570210cd974348eae4d78d68589725922d8cb569bf9181ae0849e938c",
+        "reviewed_candidate_sha256": "24edc3a82d0c7e8f94ce612185bf8f1b64e94b5f9f087e57a477b1384e17b7ef",
+        "reviewed_credits_sha256": "7dde215fb1b9dbefbdeb20bd3bbba9736464dc136f56fbcf5ce80497640fb6a2"
+      }
     }
   ]
 }
