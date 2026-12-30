@@ -243,6 +243,12 @@
       "publish_local_date": "2026-12-29",
       "source_image_sha256": "17d6936aa3021555328b4f51156b966d198ac40c5bad62c1c0d52609275b2d6c",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/7/7b/Rush_in_Philly%21_2012_%288095284314%29.jpg": {
+      "post_id": "ENTRESSALA-IG-20261230-RUSH-SP",
+      "publish_local_date": "2026-12-30",
+      "source_image_sha256": "73eb0bf53a1297799669e59ef3ee9171cf665fa30d3bfa19999650774f63a91b",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -371,6 +377,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/e/e4/VIRADA_CULTURAL_-_Projota2_28-05-17_%2843%29_%2834126342544%29.jpg",
       "publish_local_date": "2026-12-29"
+    },
+    "24ff219f219f65cf648fe4cd60cb62cfbc4d58497145396130ab325d3a5bba6e": {
+      "post_id": "ENTRESSALA-IG-20261230-RUSH-SP",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/7/7b/Rush_in_Philly%21_2012_%288095284314%29.jpg",
+      "publish_local_date": "2026-12-30"
     }
   }
 }

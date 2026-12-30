@@ -948,6 +948,88 @@
       "date_city_visible": true,
       "image_uniqueness_checked": true,
       "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261230-RUSH-SP",
+      "publish_local_date": "2026-12-30",
+      "valid_through_local_date": "2027-01-26",
+      "verified_at": "2026-12-30",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A data extra do Rush em São Paulo, na turnê internacional Fifty Something, continua anunciada na bilheteria oficial, com Geddy Lee, Alex Lifeson e Anika Nilles.",
+      "source_edition_id": "EC-2026-12-26",
+      "source_item_kind": "article",
+      "source_item_id": "estadio",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/estadio/",
+      "factual_sources": [
+        "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+        "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?inApp=true",
+        "https://www.eventim.com.br/campaign/rush",
+        "https://www.eventim.com.br/artist/rush2027/rush-fifty-something-tour-4093125/?promo_id=128245",
+        "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?promo_id=188304&promopage=1",
+        "https://news.livenationentertainment.com/news/rush-announce-2026-tour",
+        "https://www.eventim.com.br/headliner/musica/rush-2027"
+      ],
+      "caption": "RUSH EM SÃO PAULO: DATA EXTRA\n\nGeddy Lee e Alex Lifeson retornam aos palcos com a turnê Fifty Something, celebrando mais de 50 anos de música e o legado de Neil Peart. Anika Nilles assume a bateria. A data extra na capital paulista está anunciada para 26 de janeiro.\n\nQUANDO: 26 JAN 2027, portões às 16h e show listado às 20h\nONDE: Nubank Parque, Av. Francisco Matarazzo, 1705, São Paulo, SP\nINGRESSOS: Ingressos anunciados a partir de R$ 222,50 (meia) e R$ 445 (inteira), mais taxas; conforme disponibilidade\nLINK OFICIAL: https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?inApp=true\nA ficha de venda indica 20h; a produção informa que o horário do show será confirmado mais perto da data.\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Alex Lifeson e Geddy Lee na Filadélfia, 2012. Mark Taylor, via Wikimedia Commons.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "26 JAN 2027, portões às 16h e show listado às 20h",
+          "where": "Nubank Parque, Av. Francisco Matarazzo, 1705, São Paulo, SP",
+          "admission": "Ingressos anunciados a partir de R$ 222,50 (meia) e R$ 445 (inteira), mais taxas; conforme disponibilidade",
+          "official_url": "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?inApp=true"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261230-RUSH-SP",
+        "test_only": false,
+        "candidate_sha256": "7f714f2c08e1f425f8bfb7bf0ad961c1fc955f6261c924ed424a7fceffc7abcf",
+        "media_sha256": [
+          "d4516bcece48bce3c162f0544ecbb69ea948ec0528d40e436e1409fe7b7706de"
+        ],
+        "source_sha256": [
+          "73eb0bf53a1297799669e59ef3ee9171cf665fa30d3bfa19999650774f63a91b"
+        ],
+        "caption_sha256": "b43423d722264300abda301c70fcfc8335a23fc50d26ae804ff12328787d04fe",
+        "credits_sha256": "8129829bdd6b61d77b5a5f498d7645747dfe9b3902dec3850edb3996e5da78ad",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
     }
   ],
   "notice": "Publishing must verify images, factual validity and idempotency. Auto-publish only after verified assets; no synthesized event photography."
