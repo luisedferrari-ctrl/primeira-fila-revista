@@ -839,7 +839,7 @@
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/CREDITOS.md",
       "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/CREDITOS.md",
-      "assetsReady": true,
+      "assetsReady": false,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP",
@@ -854,8 +854,14 @@
         "caption_sha256": "653a23ea9a85ad3e9c003ef8937e7c659ff07edecca7e0e46234a3b35ce10231",
         "credits_sha256": "51402716ddf6bfafb22ca0967ad14afeb353ffc454494a5711b944ea402abe6a",
         "photo_source_policy": "public",
-        "status": "APPROVED",
-        "issues": [],
+        "status": "BLOCKED_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          }
+        ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/QA-PREVIEW.json"
       },
       "date_city_visible": true,
@@ -982,12 +988,41 @@
           "official_url": "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?inApp=true"
         }
       ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-30T09:57:55-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/8eab3bcd9fb8626963774c9e1a75bafa0bf2d715/instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/QA-PREVIEW.json",
+        "facts_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Site do Rush e Eventim confirmam 26/01/2027 em São Paulo; bilheteria usa Nubank Parque, lista 20h e portões 16h, com horário do show sujeito a confirmação; preços anunciados R$222,50 meia e R$445 inteira.",
+          "subject_match_checked": "Prévia aberta mostra Alex Lifeson e Geddy Lee juntos tocando no palco; imagem específica da banda e identificada como arquivo, sem alegar retratar a turnê atual.",
+          "visual_mobile_checked": "Prévia JPEG aberta: título, data e ano, cidade, horário previsto, local, valor, domínio, CTA e crédito legíveis; enquadramento preserva os dois músicos e não corta texto.",
+          "caption_checked": "Legenda final lida com serviço, URL Eventim, ressalva de horário, preço sujeito a disponibilidade, CTA, crédito de arquivo e link de créditos; hash recalculado coincide.",
+          "dedupe_checked": "Fila contém um único candidato de hoje, snapshot coincide com FINAL READY; histórico da URL e SHA original aponta exclusivamente ao mesmo ID; nenhuma outra pauta Rush na fila.",
+          "editorial_appeal_checked": "Turnê internacional de banda de grande projeção, duas datas em estádio de São Paulo, retorno sul-americano após 17 anos; inventário COR23 com 30 avaliações e seleção MAJOR_SHOW; dois manifestos PUBLISHED em main.",
+          "authenticity_checked": "Commons confirma foto de Alex Lifeson e Geddy Lee em 12/10/2012, autoria Mark Taylor e 4320 x 3240; arquivo explicitado na arte, legenda e créditos, sem mídia sintética."
+        },
+        "reviewed_media_sha256": [
+          "d4516bcece48bce3c162f0544ecbb69ea948ec0528d40e436e1409fe7b7706de"
+        ],
+        "reviewed_caption_sha256": "b43423d722264300abda301c70fcfc8335a23fc50d26ae804ff12328787d04fe",
+        "reviewed_candidate_sha256": "7f714f2c08e1f425f8bfb7bf0ad961c1fc955f6261c924ed424a7fceffc7abcf",
+        "reviewed_credits_sha256": "8129829bdd6b61d77b5a5f498d7645747dfe9b3902dec3850edb3996e5da78ad"
+      },
       "images": [
         "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/01.jpg"
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/CREDITOS.md",
       "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/CREDITOS.md",
-      "assetsReady": false,
+      "assetsReady": true,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261230-RUSH-SP",
@@ -1002,29 +1037,8 @@
         "caption_sha256": "b43423d722264300abda301c70fcfc8335a23fc50d26ae804ff12328787d04fe",
         "credits_sha256": "8129829bdd6b61d77b5a5f498d7645747dfe9b3902dec3850edb3996e5da78ad",
         "photo_source_policy": "public",
-        "status": "PENDING_REVIEW",
-        "issues": [
-          {
-            "code": "REVIEW_MISSING",
-            "field": "editorial_review",
-            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
-          },
-          {
-            "code": "REVIEW_STALE",
-            "field": "editorial_review.checked_at",
-            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
-          },
-          {
-            "code": "REVIEW_CONTENT_MISMATCH",
-            "field": "editorial_review",
-            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
-          },
-          {
-            "code": "REVIEW_CONTENT_MISMATCH",
-            "field": "editorial_review",
-            "finding": "Pauta ou creditos mudaram depois da revisao."
-          }
-        ],
+        "status": "APPROVED",
+        "issues": [],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/QA-PREVIEW.json"
       },
       "date_city_visible": true,
