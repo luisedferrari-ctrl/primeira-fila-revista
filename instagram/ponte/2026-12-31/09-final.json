@@ -1,0 +1,416 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2026-12-31",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2026-12-31T08:59:10-03:00",
+  "attempt_id": "bridge-20261231-09-085910",
+  "status": "READY",
+  "edition_id": "EC-2026-12-26",
+  "edition_ids": [
+    "EC-2026-12-26",
+    "EC-2026-12-19"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-26:article:paulista",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento já aprovado em 27/12; COR21 de hoje confirma duplicidade da foto. A matéria não oferece outro evento musical distinto.",
+      "sources": [
+        "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirma programação de 14 horas com Jão, Joelma, Alcione e outros artistas nacionais.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:primavera",
+      "decision": "ALTERNATIVE",
+      "reason": "Partida em 16/01 ainda futura no manifesto; COR21 de hoje informa foto original abaixo do tamanho mínimo; alternativa esportiva que exigiria nova foto.",
+      "sources": [
+        "https://www.futebolinterior.com.br/primavera-conhece-tabela-do-paulistao/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:campanha",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura reconfirma 39 espetáculos entre 8 e 31/01 com venda disponível; foto do teatro medida no COR21 de hoje.",
+      "sources": [
+        "https://portalhortolandia.com.br/noticias/campinas/campanha-reune-39-espetaculos-em-campinas-em-janeiro-de-2027-250732/",
+        "https://campinas.sp.gov.br/noticias/campanha-de-popularizacao-das-artes-da-cena-2027-comeca-em-8-de-janeiro-ingressos-ja-estao-disponiveis-157487"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:estadio",
+      "decision": "SELECTED",
+      "reason": "Pitbull é show distinto dos eventos de Rush e Fugees já cobertos. Ticketmaster confirma 31/01, 20h30, ingressos online e foto específica inédita medida no COR21 de hoje.",
+      "sources": [
+        "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+        "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?inApp=true",
+        "https://www.eventim.com.br/campaign/rush",
+        "https://www.eventim.com.br/artist/rush2027/rush-fifty-something-tour-4093125/?promo_id=128245",
+        "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/?promo_id=188304&promopage=1",
+        "https://news.livenationentertainment.com/news/rush-announce-2026-tour",
+        "https://www.eventim.com.br/headliner/musica/rush-2027",
+        "https://www.ticketmaster.com.br/event/pitbull-vg",
+        "https://www.nubankparque.com/pitbull/",
+        "https://www.ticketmaster.com.br/event/pitbull"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Local e Ticketmaster confirmam turnê de oito shows em seis países latino-americanos, retorno à região após uma década e apresentação em estádio paulista."
+    },
+    {
+      "key": "EC-2026-12-26:article:masp",
+      "decision": "ALTERNATIVE",
+      "reason": "MASP reconfirma exposições Pablo Delano e Edgar Calel até 31/01; foto da Paulista medida hoje, alternativa de artes visuais.",
+      "sources": [
+        "https://www.masp.org.br/visite",
+        "https://www.masp.org.br/exposicoes"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:torres",
+      "decision": "REJECTED",
+      "reason": "Show de Paralamas aprovado em 21/12; Prefeitura divulga horário atualizado, mas é a mesma apresentação já coberta, sem outro assunto na matéria.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/",
+        "https://afolhatorres.com.br/reveillon-2027-em-torres-tera-queima-de-fogos-night-glow-e-show-com-os-paralamas-do-sucesso/",
+        "https://torres.rs.gov.br/2026/12/30/reveillon-torres-2027-confira-a-programacao-completa-de-shows-a-beira-mar-para-celebrar-a-chegada-do-novo-ano/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda oficial da banda registra show gratuito em Torres; turnê também inclui arenas na Argentina.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:corridas",
+      "decision": "ALTERNATIVE",
+      "reason": "Etapa de 10/01 às 7h15 permanece com inscrição anunciada; foto de outra corrida foi medida hoje e precisaria de alternativa específica.",
+      "sources": [
+        "https://www.correiodoimbe.com.br/noticia/primeira-etapa-do-circuito-sesc-de-corridas-2027-na-praia-de-atlantida-sul-recebe-inscricoes",
+        "https://litoralnarede.com.br/atlantida-sul-recebe-primeira-etapa-do-circuito-sesc-de-corridas-2027/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:capao",
+      "decision": "REJECTED",
+      "reason": "Mesmo show da Turma do Pagode já aprovado em 22/12; programação atual confirma a mesma atração e foto da edição não atingiu tamanho mínimo hoje.",
+      "sources": [
+        "https://jplitoral.com.br/reveillon-em-capao-da-canoa-tera-atracoes-em-cinco-localidades/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Contratação e programação de atração nacional na virada municipal do Baronda.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Organizador confirma 23/01 às 10h, acesso gratuito com cadastro; COR21 de hoje reprovou dimensão da foto original, alternativa gastronômica.",
+      "sources": [
+        "https://litoralmania.com.br/maior-churrasco-mundo-paleta-atlantida-2027",
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:tramandai",
+      "decision": "ALTERNATIVE",
+      "reason": "Prefeitura confirma festa de hoje às 20h após cancelamento de Raça Negra; foto medida no COR21, atrações regionais sem escala nacional comprovada.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285",
+        "https://tramandai.rs.gov.br/noticia/18650"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:article:guarita",
+      "decision": "REJECTED",
+      "reason": "Roteiro já aprovado em 26/12, mesmo parque e sem notícia distinta no manifesto.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Extraordinário de 19/12 confirmado no histórico; bilheteria e lineup seguem o mesmo festival, sem notícia substancial nova; imagem duplicada hoje.",
+      "sources": [
+        "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",
+        "https://planetaatlantida.com.br/informacoes",
+        "https://planetaatlantida.com.br/line-up"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador identifica o maior festival de música do Sul, em sua edição de 31 anos.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:article:harmonia",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento já aprovado em 29/12; nenhuma atração distinta da matéria que justifique repetir o Réveillon.",
+      "sources": [
+        "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html",
+        "https://prefeitura.poa.br/reveillonpoa",
+        "https://prefeitura.poa.br/gp/noticias/parque-harmonia-recebera-o-reveillon-2027-com-oito-horas-de-programacao-gratuita",
+        "https://prefeitura.poa.br/eptc/noticias/confira-o-esquema-de-transito-e-transporte-para-o-reveillon-2027-no-parque-harmonia"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura de Porto Alegre confirma Projota e Os Travessos como atrações nacionais da festa oficial de oito horas.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:parque-indaiatuba",
+      "decision": "ALTERNATIVE",
+      "reason": "Destaque de tarifa zero em domingos e feriados segue útil para 01/01; COR21 de hoje mediu foto do parque.",
+      "sources": [
+        "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/344811-indaiatuba-amplia-a-tarifa-zero-e-renova-a-frota-de-onibus.html"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:sao-silvestre",
+      "decision": "REJECTED",
+      "reason": "Prova da manhã de 31/12 não oferece serviço acionável na publicação regular noturna de hoje.",
+      "sources": [
+        "https://www.acidadedesaopaulo.com.br/eventos/sao-silvestre-2026-percurso-horarios-bloqueios-ruas/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:pinacoteca",
+      "decision": "ALTERNATIVE",
+      "reason": "Mostra de Ismael Nery até 31/01 segundo destaque PUBLISHED; foto do museu medida hoje, opção de artes visuais.",
+      "sources": [
+        "https://pinacoteca.org.br/?pagid=exposicoes"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-26:highlight:museu-do-ipiranga",
+      "decision": "ALTERNATIVE",
+      "reason": "Calendário de acesso gratuito em janeiro permanece futuro no destaque PUBLISHED; foto do museu medida hoje.",
+      "sources": [
+        "https://museudoipiranga.org.br/en/visit/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento de 23/01 já representado pela edição regular mais recente, deduplicado.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Extraordinário confirmado de 19/12 e evento repetido na edição regular, sem novidade substancial na consulta ao lineup e bilheteria.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes",
+        "https://planetaatlantida.com.br/line-up",
+        "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador confirma 31 anos do festival de música do Sul, com atrações nacionais.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "REJECTED",
+      "reason": "Mesmo show de Paralamas já aprovado em 21/12 e presente na edição regular; atualização de horário não muda o evento.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/",
+        "https://torres.rs.gov.br/2026/12/30/reveillon-torres-2027-confira-a-programacao-completa-de-shows-a-beira-mar-para-celebrar-a-chegada-do-novo-ano/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda oficial confirma banda nacional e show gratuito à beira-mar.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "REJECTED",
+      "reason": "Festa gratuita confirmada para hoje às 21h30; três alternativas fotográficas além da original foram medidas e reprovadas por dimensão no COR21 de hoje.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/",
+        "https://arroiodosal.rs.gov.br/2026/12/21/verao-2027-turismo-divulga-programacao-oficial-de-shows-e-eventos-em-arroio-do-sal/",
+        "https://arroiodosal.rs.gov.br/2026/12/30/dj-urso-animara-reveillon-2027-do-balneario-atlantico/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Reúne vocalistas de Acústicos & Valvulados, Bidê ou Balde e Vera Loka conforme prefeitura.",
+      "code": "IMAGE",
+      "attempts": [
+        {
+          "url": "https://controle.litoralnarede.com.br/wp-content/uploads/2026/12/Mazah.webp",
+          "finding": "COR21 run 52960814488: imagem abaixo da resolução mínima."
+        },
+        {
+          "url": "https://dropsdocotidiano.com/wp-content/uploads/2019/10/mazah.jpg",
+          "finding": "COR21 run 52960814488: imagem abaixo da resolução mínima."
+        },
+        {
+          "url": "https://www.rapadurarockweb.com.br/admin/assets/img/news/8069-2023-02-11.jpg",
+          "finding": "COR21 run 52960814488: imagem abaixo da resolução mínima."
+        }
+      ]
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "REJECTED",
+      "reason": "Mesmo show de Placebo aprovado em 20/12; COR21 de hoje informa duplicidade de foto.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Casa de espetáculos confirma turnê internacional comemorativa de Placebo.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Evento de 20/12 já encerrado, ainda que foto tenha sido medida hoje.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "REJECTED",
+      "reason": "Mesmo show de Turma do Pagode aprovado em 22/12 e repetido na edição regular; foto abaixo do mínimo hoje.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turma do Pagode é atração nacional contratada pelo município.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "REJECTED",
+      "reason": "Mesmo evento de Dubdogz aprovado em 23/12, sem novidade de assunto e foto abaixo do tamanho mínimo hoje.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Dupla de música eletrônica de projeção internacional anunciada na bilheteria do evento.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Travessia de 16/01 futura, inscrições esgotadas conforme destaque; foto de arquivo medida hoje, opção para espectadores.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "REJECTED",
+      "reason": "Parque já aprovado em 26/12 e representado na edição regular, sem novo assunto.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Restaurante de temporada conforme destaque publicado; COR21 de hoje mediu foto de prato.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "REJECTED",
+      "reason": "Mesmo Réveillon de hoje consta na matéria regular mais recente; deduplicado em favor dela.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de 21 a 25/04 futuro no destaque, com foto medida hoje; programação musical não detalhada.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20261231-PITBULL-SP",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20261231-PITBULL-SP",
+    "publish_local_date": "2026-12-31",
+    "valid_through_local_date": "2027-01-31",
+    "verified_at": "2026-12-31",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Pitbull retorna à América Latina com turnê internacional e show em São Paulo com Pedro Sampaio como convidado especial; bilheteria divulga horários e preços.",
+    "source_edition_id": "EC-2026-12-26",
+    "source_item_kind": "article",
+    "source_item_id": "estadio",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/estadio/",
+    "factual_sources": [
+      "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+      "https://www.ticketmaster.com.br/event/pitbull-vg",
+      "https://www.nubankparque.com/pitbull/",
+      "https://www.ticketmaster.com.br/event/pitbull"
+    ],
+    "caption": "PITBULL EM SÃO PAULO\n\nMr. Worldwide volta à América Latina em turnê por seis países, com apresentação no Nubank Parque e Pedro Sampaio como convidado especial.\n\nQUANDO: 31 JAN 2027, portões às 16h e show às 20h30\nONDE: Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP\nINGRESSOS: Ingressos anunciados a partir de R$ 270 (meia) e R$ 540 (inteira) online, com taxa inclusa; conforme disponibilidade\nLINK OFICIAL: https://www.ticketmaster.com.br/event/pitbull-vg\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Pitbull em Las Vegas, 2018. slgckgc, via Wikimedia Commons.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "31 JAN 2027, portões às 16h e show às 20h30",
+        "where": "Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP",
+        "admission": "Ingressos anunciados a partir de R$ 270 (meia) e R$ 540 (inteira) online, com taxa inclusa; conforme disponibilidade",
+        "official_url": "https://www.ticketmaster.com.br/event/pitbull-vg"
+      }
+    ],
+    "slides": [
+      {
+        "title": "Pitbull em São Paulo",
+        "eyebrow": "MÚSICA · SHOW INTERNACIONAL",
+        "subtitle": "Turnê latina com Pedro Sampaio.",
+        "asset_type": "web_photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Pitbull_in_Concert_in_Las_Vegas_%2826904123617%29.jpg",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Pitbull_in_Concert_in_Las_Vegas_(26904123617).jpg",
+        "photographer": "slgckgc",
+        "context": "Foto de arquivo de 28/04/2018, show de residência no Zappos Theater, Planet Hollywood, Las Vegas. Não retrata a turnê atual.",
+        "is_archival": true,
+        "depicts": "Pitbull de óculos escuros e blazer branco, com microfone no palco.",
+        "specific_to_subject": true,
+        "date_label": "31 JAN 2027 · 20H30",
+        "city": "SÃO PAULO · SP",
+        "venue_label": "NUBANK PARQUE",
+        "ticket_label": "A PARTIR DE R$ 270 (MEIA ONLINE)",
+        "link_label": "ticketmaster.com.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para grandes shows.",
+        "photo_check": {
+          "width": 2086,
+          "height": 1564,
+          "bytes": 1218590,
+          "sha256": "399832b4200a44727a028ccc4c38104e3bac51341ab020efeadd9d88dcf37b49",
+          "run_id": "52960814488"
+        }
+      }
+    ]
+  }
+}

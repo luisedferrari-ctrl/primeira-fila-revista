@@ -2165,6 +2165,66 @@
         "reviewed_candidate_sha256": "7f714f2c08e1f425f8bfb7bf0ad961c1fc955f6261c924ed424a7fceffc7abcf",
         "reviewed_credits_sha256": "8129829bdd6b61d77b5a5f498d7645747dfe9b3902dec3850edb3996e5da78ad"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20261231-PITBULL-SP",
+      "publish_local_date": "2026-12-31",
+      "valid_through_local_date": "2027-01-31",
+      "verified_at": "2026-12-31",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Pitbull retorna à América Latina com turnê internacional e show em São Paulo com Pedro Sampaio como convidado especial; bilheteria divulga horários e preços.",
+      "source_edition_id": "EC-2026-12-26",
+      "source_item_kind": "article",
+      "source_item_id": "estadio",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/estadio/",
+      "factual_sources": [
+        "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+        "https://www.ticketmaster.com.br/event/pitbull-vg",
+        "https://www.nubankparque.com/pitbull/",
+        "https://www.ticketmaster.com.br/event/pitbull"
+      ],
+      "caption": "PITBULL EM SÃO PAULO\n\nMr. Worldwide volta à América Latina em turnê por seis países, com apresentação no Nubank Parque e Pedro Sampaio como convidado especial.\n\nQUANDO: 31 JAN 2027, portões às 16h e show às 20h30\nONDE: Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP\nINGRESSOS: Ingressos anunciados a partir de R$ 270 (meia) e R$ 540 (inteira) online, com taxa inclusa; conforme disponibilidade\nLINK OFICIAL: https://www.ticketmaster.com.br/event/pitbull-vg\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Pitbull em Las Vegas, 2018. slgckgc, via Wikimedia Commons.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 JAN 2027, portões às 16h e show às 20h30",
+          "where": "Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP",
+          "admission": "Ingressos anunciados a partir de R$ 270 (meia) e R$ 540 (inteira) online, com taxa inclusa; conforme disponibilidade",
+          "official_url": "https://www.ticketmaster.com.br/event/pitbull-vg"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Pitbull em São Paulo",
+          "eyebrow": "MÚSICA · SHOW INTERNACIONAL",
+          "subtitle": "Turnê latina com Pedro Sampaio.",
+          "asset_type": "web_photo",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Pitbull_in_Concert_in_Las_Vegas_%2826904123617%29.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Pitbull_in_Concert_in_Las_Vegas_(26904123617).jpg",
+          "photographer": "slgckgc",
+          "context": "Foto de arquivo de 28/04/2018, show de residência no Zappos Theater, Planet Hollywood, Las Vegas. Não retrata a turnê atual.",
+          "is_archival": true,
+          "depicts": "Pitbull de óculos escuros e blazer branco, com microfone no palco.",
+          "specific_to_subject": true,
+          "date_label": "31 JAN 2027 · 20H30",
+          "city": "SÃO PAULO · SP",
+          "venue_label": "NUBANK PARQUE",
+          "ticket_label": "A PARTIR DE R$ 270 (MEIA ONLINE)",
+          "link_label": "ticketmaster.com.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para grandes shows.",
+          "photo_check": {
+            "width": 2086,
+            "height": 1564,
+            "bytes": 1218590,
+            "sha256": "399832b4200a44727a028ccc4c38104e3bac51341ab020efeadd9d88dcf37b49",
+            "run_id": "52960814488"
+          }
+        }
+      ]
     }
   ]
 }
