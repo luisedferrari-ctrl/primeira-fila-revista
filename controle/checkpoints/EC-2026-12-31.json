@@ -1,0 +1,160 @@
+{
+  "id": "EC-2026-12-31",
+  "date": "2026-12-31",
+  "status": "RESEARCH_PHOTOS_INCOMPLETE",
+  "nextStep": "Completar cobertura, recuperar e inspecionar fotografias originais; selecionar pauta sem duplicar EC-2026-12-26; produzir candidato sazonal COR10, permalinks e QA real antes de qualquer publicação.",
+  "baseMain": "ac734c4c3639fe4c42fa5fe5db871928756b8753",
+  "attempt": "EC-2026-12-31-principal-080244",
+  "lastVerifiedPreparationHead": "f272e3a2660793994918ee636c21aa1f40e6100b",
+  "policySha": "1108278eddfbf0a7166b476ee87abe03c5ee47ac",
+  "seasonalPin": "d0b83dda8002f2819d20fc742f0f72dc25787bed",
+  "precheck": {
+    "mainEdition": "404",
+    "previousEdition": "EC-2026-12-26",
+    "publicar": 0,
+    "enviadas": 0,
+    "erros": 0,
+    "preparo": 0,
+    "gmail": 0,
+    "concurrentRun": false,
+    "dispatcherMarker": "ativo; marcador histórico 1.0, verificar compatibilidade 1.3 antes da distribuição"
+  },
+  "claude": {
+    "date": "2026-12-30",
+    "status": "SEM_PREPAUTA",
+    "calls": 0,
+    "revision": "COR04-v2.5",
+    "finalRead": true,
+    "reservationFound": false,
+    "prePautaFound": false,
+    "researchFound": false,
+    "decision": "Pesquisa própria; nenhuma nova chamada paga"
+  },
+  "prova": {
+    "date": "2026-12-31",
+    "categories": [
+      {
+        "category": "ciência/astronomia/tecnologia",
+        "status": "CONSULTADA COM ACHADOS; parcial",
+        "sources": [
+          "https://museuabertodeastronomia.com.br/",
+          "https://campinas.sp.gov.br/noticia/156731",
+          "https://campinas.sp.gov.br/noticias/de-eclipses-a-superluas-veja-os-fenomenos-que-iluminaram-o-ceu-de-campinas-em-2026-156311",
+          "https://www.ufrgs.br/site/events/programacao-de-verao-realidade-virtual/",
+          "https://litoralnarede.com.br/ceclimar-tera-oficinas-gratuitas-e-atividade-com-realidade-virtual-no-verao-2027-no-litoral-norte/"
+        ],
+        "findings": "Observatório reabre após 4/1; sessões sexta/domingo 18–21h, R$10/5, clima; VR UFRGS 6/1–26/2, agendamento 4/1, texto oficial indexado mas página direta falhou; verificar gratuidade e fonte de oficinas. Falta Exploratório, Planetário, Catavento e outras opções."
+      },
+      {
+        "category": "família/educação/cultura",
+        "status": "CONSULTADA COM ACHADOS; parcial",
+        "sources": [
+          "https://www.campinas.sp.gov.br/noticias/projeto-ferias-no-bosque-apresenta-os-tres-porquinhos-em-janeiro-em-campinas-157537",
+          "https://campinas.sp.gov.br/noticia/156448",
+          "https://www.ucs.br/site/eventos/sarau-de-poesias-encontro-cultural-e-artistico/",
+          "https://saba-rs.com.br/agenda-saba/"
+        ],
+        "findings": "Três Porquinhos 5–31/1; campanha de 39 espetáculos 8–31/1 já coberta; sarau UCS 17/2 15h e 19/2 18h, inscrição gratuita até 17/2, vagas limitadas; cartaz SABA lido, serviço de palestras/arte ainda incompleto."
+      },
+      {
+        "category": "agenda local",
+        "status": "CONSULTADA COM ACHADOS; parcial",
+        "sources": [
+          "https://agenda.campinas.br/",
+          "https://hojeali.com/campinas-sp/infantil/",
+          "https://campinas.com.br/agenda/",
+          "https://www.capaodacanoa.rs.gov.br/noticia/view/975/reveillon-2027-prefeitura-de-capao-da-canoa-prepara-operacao-especial-para-garantir-mais-seguranca-limpeza-e-organizacao-na-virada-de-ano",
+          "https://arroiodosal.rs.gov.br/2026/12/21/verao-2027-turismo-divulga-programacao-oficial-de-shows-e-eventos-em-arroio-do-sal/",
+          "https://www.imbe.rs.gov.br/noticia/28958/28958?titulo=Imb%C3%A9+recebe+terceira+edi%C3%A7%C3%A3o+do+Festival+Ver%C3%A3o+Ga%C3%BAcho+em+fevereiro+de+2027"
+        ],
+        "findings": "Virada já coberta; atualizar horários oficiais divergentes, não repetir matérias sem novidade. Festival Verão Gaúcho Imbé 19–21/2, gratuito, Praça Lourdes Rodrigues, programação de dança e música, horários individuais pendentes. Agregadores Campinas parcialmente desatualizados."
+      },
+      {
+        "category": "bilheterias",
+        "status": "CONSULTADA COM ACHADOS; parcial",
+        "sources": [
+          "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025",
+          "https://planetaatlantida.com.br/informacoes",
+          "https://www.sympla.com.br/evento/stand-up-do-guri/3686928"
+        ],
+        "findings": "Planeta 29–30/1, portões 16h, SABA Campestre; preço/lote a revalidar. Guri página falhou e stand-up excluído pela linha editorial. Ampliar Eventim, Ticketmaster, Astro, Ingresse e oferta SP."
+      },
+      {
+        "category": "cultura/entretenimento",
+        "status": "CONSULTADA COM ACHADOS; parcial",
+        "sources": [
+          "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027",
+          "https://tcherock.com.br/",
+          "https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/",
+          "https://araujoviannaoficial.com.br/programacao/golden-era-brasil/",
+          "https://araujoviannaoficial.com.br/programacao/placebo/",
+          "https://bluenotesp.com/shows/dominic-miller/",
+          "https://saba-rs.com.br/wp-content/uploads/Untitled-Design-2-1.png"
+        ],
+        "findings": "Grande Encontro 16/1 20h grátis, Praça Borges de Medeiros, Libras e todas as idades. Tchê Rock 8–9/1 elenco confirmado, horários/preço pendentes; Radar até completar. Summer Reggae POA 28/1 21h, ingresso/lote a verificar; Dominic Miller 5/1 20h e 22h30; completar salas de teatro e grandes shows COR23."
+      },
+      {
+        "category": "natureza/experiências",
+        "status": "CONSULTADA COM ACHADOS; parcial",
+        "sources": [
+          "https://arroiodosal.rs.gov.br/parque-tupancy-2/",
+          "https://www.sapttorres.com/",
+          "https://passaporte.torres.rs.gov.br/locais/cineclube-torres"
+        ],
+        "findings": "Tupancy trilha/observatório; horário de feriados e preço a confirmar. Museu Três Torres por agendamento a confirmar. Cineclube: não inferir sessão em recesso. Guia anterior lido, revalidar e ampliar."
+      },
+      {
+        "category": "cinema/esportes",
+        "status": "CONSULTADA COM ACHADOS; parcial",
+        "sources": [
+          "https://www.topaziocinemas.com.br/programacao",
+          "https://voleirenata.com.br/campeonatos"
+        ],
+        "findings": "Topázio lista 31/12 e 2–6/1, faltam sessões individualizadas e Campinas; Vôlei Renata e calendário FPF a verificar."
+      }
+    ],
+    "photoResearch": {
+      "status": "INCOMPLETE",
+      "verifiedOriginals": 0,
+      "attempts": [
+        {
+          "url": "https://tcherock.com.br/assets/img/hero/hero-palco-tramandai.jpg",
+          "result": "web não abriu; curl (6) Could not resolve host"
+        }
+      ],
+      "next": "CI isolado somente leitura para recuperar originais, conferir visualmente pertinência, crédito/fonte e hashes. Não usar cartaz como foto."
+    },
+    "editorialCandidates": [
+      {
+        "subject": "Festival Verão Gaúcho Imbé",
+        "source": "https://www.imbe.rs.gov.br/noticia/28958/28958?titulo=Imb%C3%A9+recebe+terceira+edi%C3%A7%C3%A3o+do+Festival+Ver%C3%A3o+Ga%C3%BAcho+em+fevereiro+de+2027"
+      },
+      {
+        "subject": "Grande Encontro Música dos Gaúchos",
+        "source": "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027"
+      },
+      {
+        "subject": "Ciência litoral UFRGS",
+        "source": "https://www.ufrgs.br/site/events/programacao-de-verao-realidade-virtual/"
+      },
+      {
+        "subject": "Férias no Bosque Campinas",
+        "source": "https://www.campinas.sp.gov.br/noticias/projeto-ferias-no-bosque-apresenta-os-tres-porquinhos-em-janeiro-em-campinas-157537"
+      }
+    ],
+    "exclusions": [
+      "Sem stand-up; sem evento vencido; não repetir virada/Planeta sem novidade; cartaz SABA lido mas sede/acesso/preço das palestras pendentes; limitar a Radar. Raça Negra Tramandaí cancelado; não recomendar."
+    ]
+  },
+  "qa": {
+    "template": "NOT_RUN",
+    "cor05": "NOT_RUN",
+    "cor09": "NOT_RUN",
+    "a01": "NOT_RUN",
+    "email": "NOT_RUN",
+    "smokeA": "NOT_RUN",
+    "smokeB": "NOT_RUN"
+  },
+  "publication": "NOT_PUBLISHED",
+  "distribution": "NOT_SENT"
+}
