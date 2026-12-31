@@ -133,5 +133,23 @@
       "service": "Agendamento obrigatório da realidade virtual a partir de 4/1: (51) 3308-1200 ou recepção do Ceclimar, Av. Tramandaí, 976, Imbé. Custo e vagas da experiência devem ser confirmados no contato.",
       "class": "news"
     }
-  ]
+  ],
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT",
+    "checked_at": "2026-12-31T18:00:39.671Z",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/53012570759",
+    "browser_commit": "ed6a5fbeecc7305f85de68320c1e0d5dce4fdedd",
+    "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/771fb3d84837457a8afdb2954427b39b3d3e9a06/controle/qa-2026-12-31/report.json",
+    "findings": {
+      "facts": "Serviço e datas confrontados com fontes municipais, institucionais e promotores; lacunas explicitadas ou encaminhadas ao Radar.",
+      "subject": "Fotos específicas do evento, local ou artista, com identificação de arquivo quando aplicável; não há cartaz no corpo da edição.",
+      "visual": "A01 browser PASS nos dois tamanhos, capturas revisadas, nove unidades ilustradas e e-mail com quatro fotos.",
+      "service": "Matérias e destaques têm local, data e acesso conforme fontes; informações ainda não divulgadas sinalizadas, sem inventar valores.",
+      "dedupe": "Pautas checadas contra edição de 26/12, com atualização factual nos casos da virada e distinção entre serviço confirmado e Radar."
+    },
+    "package_sha256": "8c74fd1506919950c3d66d4cba2307acd987c8c6e0568bc248e773dd4a98996f",
+    "metadata_sha256": "cee244e5e613b4489c263b7d2c07729bdc5f8c5c7f8888bb60c0cb8b5e6bfb60"
+  }
 }

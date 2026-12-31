@@ -100,5 +100,29 @@
     "bosque-teatro": true,
     "torres-grande-encontro": true
   },
-  "density_target_note": "Nove pautas de fotografia distinta foram verificadas; foram mantidos os eventos relevantes de serviço incompleto no Radar e a agenda compacta com programas de ciência, cultura e férias, sem transformar cartazes, fachadas impertinentes ou repetições de edição anterior em fotos."
+  "density_target_note": "Nove pautas de fotografia distinta foram verificadas; foram mantidos os eventos relevantes de serviço incompleto no Radar e a agenda compacta com programas de ciência, cultura e férias, sem transformar cartazes, fachadas impertinentes ou repetições de edição anterior em fotos.",
+  "review": {
+    "decision": "APPROVED",
+    "reviewer_type": "assistant",
+    "reviewer": "ChatGPT",
+    "checked_at": "2026-12-31T18:00:39.671Z",
+    "browser_run_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/53012570759",
+    "browser_commit": "ed6a5fbeecc7305f85de68320c1e0d5dce4fdedd",
+    "mobile_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/771fb3d84837457a8afdb2954427b39b3d3e9a06/controle/qa-2026-12-31/home-390-first.jpg",
+    "desktop_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/771fb3d84837457a8afdb2954427b39b3d3e9a06/controle/qa-2026-12-31/home-1440-first.jpg",
+    "email_screenshot_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/771fb3d84837457a8afdb2954427b39b3d3e9a06/controle/qa-2026-12-31/email-390-0.jpg",
+    "findings": {
+      "cover": "Capa de Imbé com fotografia histórica pertinente, manchete, serviço e crédito legíveis, sem corte dos elementos principais.",
+      "density_rhythm": "Nove de nove unidades principais e destaques ilustradas; quatro no e-mail. A meta de planejamento de 13 não foi atingida, mas não há imagem faltante nas unidades exigidas.",
+      "hierarchy": "Capa, caderno Verão, matérias, destaques e agenda claramente separados; matérias em páginas próprias, com serviço em bloco distinto.",
+      "image_quality": "Fotografias reais conferidas nas capturas: dança tradicional, Wailers, teatro, observatório, CECLIMAR e destaques com crédito e contextualização de arquivo.",
+      "mobile": "Capturas 390 px: navegação, títulos, fotos e blocos de serviço legíveis, sem overflow; A01 comprovou links e imagens carregados.",
+      "desktop": "Capturas 1440 px: composição de capa em duas colunas, imagens amplas e hierarquia editorial conservada; A01 sem overflow ou erros JS.",
+      "email": "Capturas móveis e desktop: quatro fotografias específicas com créditos, chamadas, botões e links; prévia aprovada nos dois tamanhos.",
+      "template_fidelity": "Mantida a variante editorial de verão vigente, cabeçalho em vermelho e verde, fundo creme, tipografia, estrutura de capa, caderno, matérias independentes e agenda com filtros."
+    },
+    "package_sha256": "313d14b195bdcb57f48ef00464994c7f0e94b4a4c810b76af7f0ecb39c78638a",
+    "metadata_sha256": "7e24e2bd8bd2309ea6057f44620950adcbe0730fd770f987bb6be97c037cb598",
+    "email_sha256": "7dfcf00681fd2c7275b025efe47f16917178442473e4892442259c72226e1bdb"
+  }
 }
