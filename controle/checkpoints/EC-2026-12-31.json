@@ -2,10 +2,10 @@
   "id": "EC-2026-12-31",
   "date": "2026-12-31",
   "status": "RESEARCH_PHOTOS_INCOMPLETE",
-  "nextStep": "Retomar diretamente os dois artefatos fotográficos e fontes já registradas. Completar pesquisa e imagens de pautas distintas, validar acesso/preços, decidir seleção e construir pacote COR10 sazonal, A01 e e-mail, gates e smokes. Sem nova chamada Claude.",
+  "nextStep": "Continuar seleção de pautas e apuração de serviço/preços em fontes diretas, verificar lacunas culturais regionais e dedupe editorial, fechar guia cumulativo, aproveitar os três artefatos fotográficos. Construir pacote sazonal e executar COR05/COR09.1/COR10/A01 e QA e-mail. Sem nova chamada Claude; sem publicação ou distribuição até aprovação integral.",
   "baseMain": "ac734c4c3639fe4c42fa5fe5db871928756b8753",
-  "attempt": "EC-2026-12-31-principal-080244",
-  "lastVerifiedPreparationHead": "e9f63244785b9226c53e02d72f06d56fe2dfa3f4",
+  "attempt": "EC-2026-12-31-independente-105540",
+  "lastVerifiedPreparationHead": "c7f1bad60caffb75901993102b4a11b702b0ac4f",
   "policySha": "1108278eddfbf0a7166b476ee87abe03c5ee47ac",
   "seasonalPin": "d0b83dda8002f2819d20fc742f0f72dc25787bed",
   "precheck": {
@@ -126,10 +126,10 @@
     ],
     "photoResearch": {
       "status": "PARTIAL_RECOVERY_VISUALLY_INSPECTED",
-      "attempts": 28,
-      "retrievedFiles": 14,
-      "hashesChecked": 14,
-      "distinctPlausibleSubjects": 3,
+      "attempts": 43,
+      "retrievedFiles": 24,
+      "hashesChecked": 24,
+      "distinctPlausibleSubjects": 13,
       "approvedPackagePhotos": 0,
       "artifacts": [
         {
@@ -145,6 +145,13 @@
           "conclusion": "success",
           "head": "bbe467123c4a04bd7c40c3b8089ccdb60dcfbf2e",
           "name": "ec31-photo-recovery-second"
+        },
+        {
+          "run": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/52977471766",
+          "artifactId": 18334572365,
+          "conclusion": "success",
+          "head": "c7f1bad60caffb75901993102b4a11b702b0ac4f",
+          "name": "ec31-photo-recovery-third"
         }
       ],
       "reviewedCandidates": [
@@ -187,6 +194,66 @@
           "sha256": "71907137552b1446ea07194b302c10babaccda393349f4e32fabd15c4a14859f",
           "source": "https://litoralnarede.com.br/wp-content/uploads/2025/08/16082025-CECLIMAR-UFRGS-IMBE.jpg",
           "note": "Fachada arquivo 2025, alternativa institucional; não ilustrar VR em Tramandaí como se fosse a sala."
+        },
+        {
+          "file": "acusticos-arquivo.webp",
+          "sha256": "ca603977fc0809431f6747b8b204f20fc0ea7a8263efb2c0381374aa35e3b9d8",
+          "source": "https://www.rbsdirect.com.br/imagesrc/25083277.jpg?a=c&h=630&version=1575255600&w=1200",
+          "note": "Retrato da banda, arquivo; Tchê Rock no radar até serviço completo."
+        },
+        {
+          "file": "wailers-arquivo.jpg",
+          "sha256": "69c6041c4010d6f4e6e1c5a0291515f89a224788e84b38bcabbb89df9e05f38d",
+          "source": "https://www.correiodopovo.com.br/image/contentid/policy%3A1.1663831%3A1761940570/IMG_8207.JPG?%24p%24f%24q%24w=bf9b4d5&f=4x3&q=0.9&w=800",
+          "note": "Foto de palco dos Wailers em 2025, arquivo; preço atual a conferir."
+        },
+        {
+          "file": "paralamas-arquivo.jpg",
+          "sha256": "5611db84ec5fe1e8bddd9d3eac1c12d40e9336139d45fb6ed58bd4fdb23c80e6",
+          "source": "https://conteudo.imguol.com.br/c/entretenimento/92/2024/04/07/o-trio-paralamas-do-sucesso-registram-em-sao-paulo-show-classicos-no-sabado-6-com-ingressos-esgotados-1712498249185_v2_4x3.jpg",
+          "note": "Foto de show em arquivo 2024; edição anterior já cobriu virada, só atualizar se fato novo."
+        },
+        {
+          "file": "observatorio-campinas.jpg",
+          "sha256": "a0c2a83bba41fd77ac48c83367aa3fb296b3da658f32d704741801e1286b0868",
+          "source": "https://portal-adm.campinas.sp.gov.br/sites/default/files/noticias/imagens-destaque/1d2a31272277f9bdf8d62f304cd9efe4.jpg",
+          "note": "Foto de arquivo do observatório, confirmar serviço de férias."
+        },
+        {
+          "file": "lauryn-wyclef-2025.jpg",
+          "sha256": "b1845df5955d361a0c39097dab4c9deaf09a1f4c7070734de5d9938358257d1b",
+          "source": "https://www.nme.com/wp-content/uploads/2025/08/Lea_Anna_Azzopardi.jpg",
+          "note": "Foto de show de Lauryn Hill e Wyclef Jean em 2025; conferir novidade e deduplicação."
+        },
+        {
+          "file": "ney-arquivo-2026.jpg",
+          "sha256": "54edcf1dfe6a070ae459986b9e08088685703a6a8c42ecfc44e3bbe37fc64e12",
+          "source": "https://s2-gshow.glbimg.com/YB7P-JGkd3DhfcVUxdIZFlKBMGM%3D/2048x0/filters%3Aformat%28jpeg%29/https%3A/i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2026/0/W/EyGYh7TqAN60HWt4sfwg/ney-matogrosso-fts-anderson-borde-agnews-1094.jpg",
+          "note": "Foto de palco de Ney em 2026; conferir serviço e novidade."
+        },
+        {
+          "file": "dominic-retrato.jpg",
+          "sha256": "e20cd712c95a806469dd569654220dd503989c85edc37e578e6eadf4425fd5a6",
+          "source": "https://dg-stage-production-pictures.s3.eu-west-1.amazonaws.com/b2024be31a921593e2e294277ed25cf0ada0ac88.jpg",
+          "note": "Retrato com violão de Dominic Miller, fonte Stage+."
+        },
+        {
+          "file": "tupancy-alt.jpg",
+          "sha256": "3251eb2c969b7119419387447d17cb717ef1abba59d7e1c4a1f4f66a265d31e2",
+          "source": "https://midia.gruposinos.com.br/_midias/jpg/2026/02/05/800x500/1_whatsapp_image_2026_02_05_at_18_52_07__1_-22676859.jpeg",
+          "note": "Paisagem da unidade de conservação, arquivo 2026, somente roteiro sobre o parque."
+        },
+        {
+          "file": "castelinho-imbe.jpg",
+          "sha256": "e6db26b230a6808fb74a3a937679de725186fd943f7e4b634745f0c4db2c9de9",
+          "source": "https://www.imbe.rs.gov.br/portal/imagens/CastelinhodaCulturaestarAfechadonaquartafeiraIvandeAndrade1774290134724_foto.jpg",
+          "note": "Foto da fachada do Castelinho, não representa evento Retrô."
+        },
+        {
+          "file": "sesc-campinas-arquivo.jpg",
+          "sha256": "f814a77228e798e6248249f6ad3acb54acb42ca3dfae247a1f515b5a14617b71",
+          "source": "https://s2-redeglobo.glbimg.com/k8ujbTxxMJkYG68TuvbVnAclzW4%3D/1600x0/filters%3Aformat%28jpeg%29/https%3A/i.s3.glbimg.com/v1/AUTH_b58693ed41d04a39826739159bf600a0/internal_photos/bs/2025/a/Q/mbDzudRJeP1vkzhXngrw/whatsapp-image-2025-01-29-at-14.43.57.jpeg",
+          "note": "Foto de programação esportiva Sesc Verão 2025; confirmar unidade e pertinência antes de aprovar."
         }
       ],
       "rejectedOrUncertain": [
@@ -196,9 +263,10 @@
         "summer-reggae e golden-era: cartazes",
         "arroio-agenda: cartaz",
         "ferias-indaiatuba: brasão",
-        "dominic-site: capa de disco"
+        "dominic-site: capa de disco",
+        "Terceira rodada: Borghetti 404; Lauryn The Town 403; Blue Note imagem abaixo do tamanho mínimo; Tupancy fonte alternativa falha TLS; Sesc fonte de imagem 403. Não contornar TLS nem acesso."
       ],
-      "remaining": "Completar imagens autênticas de pautas distintas; não aceitar arquivo apenas porque o download e SHA passaram. Artefatos conservados no Actions; não repetir downloads válidos."
+      "remaining": "24 originais recuperados em três artefatos; 10 adicionais conferidos por SHA-256, decodificação PIL e folha de contato. Até 13 assuntos visualmente plausíveis no total, não são 13 pautas aprovadas: dedupe, serviço, especificidade e seleção ainda pendentes. Reutilizar report.json e os originais dos artefatos, sem repetir downloads válidos. Nenhum asset aprovado no pacote."
     },
     "editorialCandidates": [
       {
@@ -216,6 +284,32 @@
       {
         "subject": "Férias no Bosque Campinas",
         "source": "https://www.campinas.sp.gov.br/noticias/projeto-ferias-no-bosque-apresenta-os-tres-porquinhos-em-janeiro-em-campinas-157537"
+      },
+      {
+        "subject": "Summer Reggae — The Wailers e Pato Banton",
+        "source": "https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/",
+        "date": "2027-01-28",
+        "details": "21h, abertura 19h30, Araújo Vianna, 16 anos; preço atual pendente; foto arquivo 2025."
+      },
+      {
+        "subject": "Dominic Miller",
+        "source": "https://bluenotesp.com/shows/dominic-miller/",
+        "details": "05/01/2027, 20h e 22h30; abertura 19h; Av Paulista 2073; menores somente com responsáveis; Eventim https://www.eventim.com.br/artist/blue-note-sp/dominic-miller-4288568/; valores não confirmados."
+      },
+      {
+        "subject": "Sesc Verão Campinas",
+        "source": "https://www.sescsp.org.br/editorial/melhor-juntos-sesc-verao-2027-no-sesc-campinas/",
+        "details": "09/01–21/02/2027, gratuito, várias idades; selecionar atividades específicas e verificar imagem correspondente."
+      },
+      {
+        "subject": "Tchê Rock",
+        "source": "https://tcherock.com.br/",
+        "details": "08–09/01, Avenida Beira-Mar, Tramandaí, artistas confirmados; horário individual e gratuidade oficial explícita ainda pendentes; radar."
+      },
+      {
+        "subject": "Grande Encontro Música dos Gaúchos",
+        "source": "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027",
+        "details": "16/01, 20h, Praça Borges de Medeiros, gratuito, todas as idades; foto real de Borghetti ainda não recuperada."
       }
     ],
     "exclusions": [
