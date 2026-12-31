@@ -4,5 +4,7 @@
   "attempt": "EC-2026-12-31-principal-080244",
   "acquiredAt": "2026-12-31T08:02:44-03:00",
   "leaseUntil": "2026-12-31T09:32:44-03:00",
-  "state": "HELD"
+  "state": "RELEASED",
+  "releasedAt": "2026-12-31T08:12:28-03:00",
+  "reason": "RESEARCH_PHOTOS_INCOMPLETE; checkpoint persisted; no publication"
 }
