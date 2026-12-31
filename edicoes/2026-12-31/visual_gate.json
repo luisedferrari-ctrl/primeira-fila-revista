@@ -1,0 +1,104 @@
+{
+  "version": "entressala-cor09-v2",
+  "id": "EC-2026-12-31",
+  "template_version": "entressala-editorial-template-v1",
+  "template_variant": "entressala-editorial-template-v1.1-verao",
+  "highlights": [
+    {
+      "id": "torres-virada",
+      "kind": "photo",
+      "subject": "Torres: Paralamas às 00h15",
+      "sources": [
+        "https://torres.rs.gov.br/2026/12/30/reveillon-torres-2027-confira-a-programacao-completa-de-shows-a-beira-mar-para-celebrar-a-chegada-do-novo-ano/"
+      ],
+      "checked_at": "2026-12-31",
+      "source_url": "https://conteudo.imguol.com.br/c/entretenimento/92/2024/04/07/o-trio-paralamas-do-sucesso-registram-em-sao-paulo-show-classicos-no-sabado-6-com-ingressos-esgotados-1712498249185_v2_4x3.jpg",
+      "source_key": "photo:5611db84ec5fe1e8bddd9d3eac1c12d40e9336139d45fb6ed58bd4fdb23c80e6",
+      "source_file": "assets/torres-virada.jpg",
+      "final_file": "assets/torres-virada.jpg",
+      "source_sha256": "5611db84ec5fe1e8bddd9d3eac1c12d40e9336139d45fb6ed58bd4fdb23c80e6",
+      "final_sha256": "5611db84ec5fe1e8bddd9d3eac1c12d40e9336139d45fb6ed58bd4fdb23c80e6",
+      "depicts": "Os Paralamas do Sucesso em um show de 2024",
+      "subject_specific": true,
+      "context": "Arquivo 2024 — show em São Paulo",
+      "credit": "Fonte: UOL",
+      "archive": true,
+      "archive_reason": "Imagem de arquivo diretamente pertinente ao artista ou evento; não documenta a apresentação futura.",
+      "source_page_url": "https://www.uol.com.br/splash/noticias/2024/04/07/paralamas-do-sucesso-tornam-os-embalos-de-sabado-em-uma-noite-inesquecivel.htm"
+    },
+    {
+      "id": "capao-virada",
+      "kind": "photo",
+      "subject": "Capão: os detalhes da festa da virada",
+      "sources": [
+        "https://capaodacanoa.rs.gov.br/noticia/view/975/reveillon-2027-prefeitura-de-capao-da-canoa-prepara-operacao-especial-para-garantir-mais-seguranca-limpeza-e-organizacao-na-virada-de-ano"
+      ],
+      "checked_at": "2026-12-31",
+      "source_url": "https://www.correiodopovo.com.br/image/contentid/policy:1.1650575:1758376497/turma%20do%20pagode.PNG?a=191%3A100&q=0.6&w=1200&$p$a$q$w=e573902",
+      "source_key": "photo:65137d234c2eb4d5ad5913ec45906544b8fbb79eda4b999ab445d489ee27b9e1",
+      "source_file": "assets/capao-virada.jpg",
+      "final_file": "assets/capao-virada.jpg",
+      "source_sha256": "65137d234c2eb4d5ad5913ec45906544b8fbb79eda4b999ab445d489ee27b9e1",
+      "final_sha256": "65137d234c2eb4d5ad5913ec45906544b8fbb79eda4b999ab445d489ee27b9e1",
+      "depicts": "Integrantes da Turma do Pagode em fotografia de divulgação",
+      "subject_specific": true,
+      "context": "Arquivo de divulgação do grupo — edição anterior",
+      "credit": "Fonte: Correio do Povo",
+      "archive": true,
+      "archive_reason": "Imagem de arquivo diretamente pertinente ao artista ou evento; não documenta a apresentação futura.",
+      "source_page_url": "https://jplitoral.com.br/reveillon-em-capao-da-canoa-tera-atracoes-em-cinco-localidades/"
+    },
+    {
+      "id": "tche-rock",
+      "kind": "photo",
+      "subject": "Tchê Rock: duas noites de rock gaúcho",
+      "sources": [
+        "https://tcherock.com.br/",
+        "https://motociclistasunidos.com.br/evento/tche-rock-tramandai/"
+      ],
+      "checked_at": "2026-12-31",
+      "source_url": "https://www.rbsdirect.com.br/imagesrc/25083277.jpg?a=c&h=630&version=1575255600&w=1200",
+      "source_key": "photo:ca603977fc0809431f6747b8b204f20fc0ea7a8263efb2c0381374aa35e3b9d8",
+      "source_file": "assets/tche-rock.webp",
+      "final_file": "assets/tche-rock.webp",
+      "source_sha256": "ca603977fc0809431f6747b8b204f20fc0ea7a8263efb2c0381374aa35e3b9d8",
+      "final_sha256": "ca603977fc0809431f6747b8b204f20fc0ea7a8263efb2c0381374aa35e3b9d8",
+      "depicts": "Integrantes dos Acústicos & Valvulados, atração do dia 9",
+      "subject_specific": true,
+      "context": "Arquivo da banda — 2019",
+      "credit": "Fonte: RBS / Pioneiro",
+      "archive": true,
+      "archive_reason": "Imagem de arquivo diretamente pertinente ao artista ou evento; não documenta a apresentação futura.",
+      "source_page_url": "https://gauchazh.clicrbs.com.br/pioneiro/cultura-e-lazer/noticia/2019/03/agenda-banda-acusticos-valvulados-faz-show-em-caxias-no-dia-23-10814638.html"
+    },
+    {
+      "id": "torres-grande-encontro",
+      "kind": "photo",
+      "subject": "Gaita, violão e canção à beira-mar",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027"
+      ],
+      "checked_at": "2026-12-31",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Renatoborghetti2006.jpg",
+      "source_key": "photo:0ee6bc3a43c8cb7f8ccba38219aaaf321a667b5fdfcc6a40ebb75b9be4f22e4f",
+      "source_file": "assets/torres-grande-encontro.jpg",
+      "final_file": "assets/torres-grande-encontro.jpg",
+      "source_sha256": "0ee6bc3a43c8cb7f8ccba38219aaaf321a667b5fdfcc6a40ebb75b9be4f22e4f",
+      "final_sha256": "0ee6bc3a43c8cb7f8ccba38219aaaf321a667b5fdfcc6a40ebb75b9be4f22e4f",
+      "depicts": "Renato Borghetti tocando gaita em apresentação em Brasília",
+      "subject_specific": true,
+      "context": "Arquivo de 2006 — apresentação em Brasília",
+      "credit": "Wilson Dias/Agência Brasil · CC BY 3.0 BR",
+      "archive": true,
+      "archive_reason": "Imagem de arquivo diretamente pertinente ao artista ou evento; não documenta a apresentação futura.",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Renatoborghetti2006.jpg"
+    }
+  ],
+  "email_units": {
+    "imbe-verao-gaucho": true,
+    "wailers-reggae": true,
+    "bosque-teatro": true,
+    "torres-grande-encontro": true
+  },
+  "density_target_note": "Nove pautas de fotografia distinta foram verificadas; foram mantidos os eventos relevantes de serviço incompleto no Radar e a agenda compacta com programas de ciência, cultura e férias, sem transformar cartazes, fachadas impertinentes ou repetições de edição anterior em fotos."
+}
