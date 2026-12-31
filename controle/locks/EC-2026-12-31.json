@@ -4,5 +4,7 @@
   "attempt": "EC-2026-12-31-manual-175034",
   "acquiredAt": "2026-12-31T17:50:34.790+00:00",
   "leaseUntil": "2026-12-31T19:20:34.790+00:00",
-  "state": "HELD"
+  "state": "RELEASED",
+  "releasedAt": "2026-12-31T18:09:06.277Z",
+  "releaseReason": "Site aprovado e publicado; manifesto único verificado na fila; próxima recuperação apenas conciliar, sem duplicar."
 }
