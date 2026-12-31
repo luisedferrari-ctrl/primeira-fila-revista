@@ -4,5 +4,7 @@
   "attempt": "EC-2026-12-31-independente-105540",
   "acquiredAt": "2026-12-31T10:55:40-03:00",
   "leaseUntil": "2026-12-31T12:25:40-03:00",
-  "state": "HELD"
+  "state": "RELEASED",
+  "releasedAt": "2026-12-31T11:02:33-03:00",
+  "reason": "Pesquisa recuperada parcialmente; terceiro artefato verificado e checkpoint preservado. Seleção, serviço, pacote e QA pendentes; nenhuma publicação ou distribuição."
 }
