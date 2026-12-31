@@ -1,0 +1,97 @@
+name: ENTRESSALA - EC31 disponibilizar capturas de revisão
+on:
+  push:
+    branches: [entressala-edicao-2026-12-31]
+    paths: ['.github/workflows/entressala-review-captures-20261231.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - name: Obtain the two exact approved QA workflow artifacts
+        run: |
+          set -eu
+          for i in $(seq 1 100); do
+            data=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&per_page=30")
+            a=$(echo "$data" | jq -r '.workflow_runs[] | select(.name=="ENTRESSALA - A01 visual QA") | .id' | head -1)
+            e=$(echo "$data" | jq -r '.workflow_runs[] | select(.name=="ENTRESSALA - Email QA") | .id' | head -1)
+            if [ -n "$a" ] && [ -n "$e" ]; then
+              sa=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$a" --jq .status)
+              se=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$e" --jq .status)
+              if [ "$sa" = completed ] && [ "$se" = completed ]; then break; fi
+            fi
+            sleep 8
+          done
+          test -n "$a" && test -n "$e"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$a" --jq .conclusion)" = success
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$e" --jq .conclusion)" = success
+          gh run download "$a" -n "visual-qa-$GITHUB_SHA" -D qa-a01
+          gh run download "$e" -n "email-qa-$GITHUB_SHA-1" -D qa-email
+      - name: Render review excerpts from the unaltered screenshots
+        run: |
+          PYTHONPATH=controle/cor05 python - <<'PY'
+          import json,os,math
+          from pathlib import Path
+          from PIL import Image,ImageDraw
+          from revista_visual import check_visual
+          from editorial_gate import valid_editorial_rights,legacy_rights_ok
+          out=Path("controle/qa-2026-12-31")
+          out.mkdir(exist_ok=True)
+          r=Path("edicoes/2026-12-31")
+          p=json.loads((r/"editorial_gate.json").read_text()); m=json.loads((r/p["edition_manifest"]).read_text())
+          qa=json.loads(Path("qa-a01/report.json").read_text())
+          em=json.loads(Path("qa-email/report.json").read_text())
+          assert qa["commit"]==em["commit"]==os.environ["GITHUB_SHA"] and qa["verdict"]==em["verdict"]=="PASS"
+          report=check_visual(r,m,p,False,valid_editorial_rights,legacy_rights_ok)
+          assert not report["errors"],report
+          (out/"report.json").write_text(json.dumps({"candidate":os.environ["GITHUB_SHA"],"a01":qa,"email":em,"visual":report},ensure_ascii=False,indent=2))
+          print(json.dumps(report))
+          def jpg(im,name):
+              im.convert("RGB").save(out/(name+".jpg"),quality=82,optimize=True)
+          for w,h in [(390,844),(1440,900)]:
+              im=Image.open("qa-a01/"+str(w)+"-0.png").convert("RGB")
+              tiles=[]
+              for y in range(0,im.height,h):
+                  crop=im.crop((0,y,im.width,min(im.height,y+h)))
+                  if y==0: jpg(crop,"home-"+str(w)+"-first")
+                  crop.thumbnail((390,600))
+                  tiles.append((y,crop))
+              columns=3 if w==390 else 2
+              for i in range(0,len(tiles),columns*4):
+                  batch=tiles[i:i+columns*4]
+                  tw=400; th=625 if w==390 else 270
+                  sheet=Image.new("RGB",(tw*columns,th*math.ceil(len(batch)/columns)),"#eee")
+                  draw=ImageDraw.Draw(sheet)
+                  for j,(y,crop) in enumerate(batch):
+                      if w==1440: crop.thumbnail((390,240))
+                      x=(j%columns)*tw; yy=(j//columns)*th
+                      sheet.paste(crop,(x,yy)); draw.text((x+4,yy+th-20),f"Screenshot {w}px, y={y}",fill="black")
+                  jpg(sheet,"home-"+str(w)+"-section-"+str(i//(columns*4)))
+              articles=sorted(Path("qa-a01").glob(str(w)+"-*.png"),key=lambda x:int(x.stem.split("-")[1]))
+              # Each article's original screenshot retains all bytes in the A01 artifact.
+              for f in articles[1:]:
+                  im=Image.open(f).convert("RGB")
+                  jpg(im.crop((0,0,im.width,min(h,im.height))),"article-"+f.stem)
+              im=Image.open("qa-email/email-"+str(w)+".png").convert("RGB")
+              # View actual email center with max 640px message width for desktop; preserve mobile full width.
+              l=max(0,(im.width-680)//2); rr=min(im.width,l+680)
+              for i,y in enumerate(range(0,im.height,h)):
+                  jpg(im.crop((l,y,rr,min(im.height,y+h))),"email-"+str(w)+"-"+str(i))
+          PY
+      - name: Preserve review screenshots in preparation control area only
+        run: |
+          test "$GITHUB_REF_NAME" = 'entressala-edicao-2026-12-31'
+          test "$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)" = "$GITHUB_SHA"
+          python -c 'import json; d=json.load(open("controle/locks/EC-2026-12-31.json")); assert d["state"]=="HELD" and d["attempt"]=="EC-2026-12-31-manual-175034"'
+          git config user.name "ENTRESSALA QA"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- controle/qa-2026-12-31
+          git commit -m "EC-2026-12-31: preservar capturas reais dos dois QA, sem aprovar"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
