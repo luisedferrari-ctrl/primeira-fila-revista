@@ -2,7 +2,7 @@
   "id": "EC-2026-12-31",
   "date": "2026-12-31",
   "status": "PUBLICATION_VERIFIED_DISTRIBUTION_QUEUED",
-  "nextStep": "Manifesto único, preparado e conferido, movido para 01 - Publicar. Não criar outro manifesto e não enviar diretamente. Conciliar MESMO ID em 01/02/03 e Gmail Enviados, comparar conjunto exato de sete destinatários, assunto, URL e HTML, registrar confirmação e encerrar.",
+  "nextStep": "Recuperação independente às 16h BRT: somente conciliar o mesmo manifesto em 01/02/03 e Gmail; não recriar, enviar diretamente ou alterar pacote. Se em 02 e uma mensagem com sete exatos, registrar entrega comprovada; se pendência, manter estado e indicar falha/espera com prova. Próximo ciclo programado mantém fluxo normal.",
   "baseMain": "ac734c4c3639fe4c42fa5fe5db871928756b8753",
   "attempt": "EC-2026-12-31-manual-175034",
   "lastVerifiedPreparationHead": "ead502f25d054c33888120ab19184d873228228d",
@@ -375,10 +375,11 @@
     "state": "QUEUED",
     "manifestId": "1dhh-AnklVFV7QikEPK8jwEAnS56HenkVIonSykPkvRs",
     "manifestName": "EC-2026-12-31.json",
-    "checkedAt": "2026-12-31T18:04:34.596Z",
+    "checkedAt": "2026-12-31T18:09:04.431Z",
     "htmlSHA256": "7dfcf00681fd2c7275b025efe47f16917178442473e4892442259c72226e1bdb",
-    "manifestPrecheck": "Exact JSON and approved hash verified before move; Drive export after move showed identical JSON plus UTF-8 BOM; direct Docs read temporarily rate-limited.",
-    "duplicateCount": 0
+    "manifestPrecheck": "JSON compacto, todos os campos e SHA-256 do HTML aprovado conferidos integralmente pelo mesmo ID antes e depois do movimento.",
+    "duplicateCount": 0,
+    "lastObserved": "Um manifesto em 01, zero em 02 e 03, nenhuma mensagem com assunto da edição em Gmail Enviados. Expedição não confirmada; aguardar acionador, sem duplicação."
   },
   "stagedControls": {
     "pin": "d0b83dda8002f2819d20fc742f0f72dc25787bed",
