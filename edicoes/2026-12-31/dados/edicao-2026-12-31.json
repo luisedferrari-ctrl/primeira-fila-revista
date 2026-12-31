@@ -875,5 +875,8 @@
       "tipo": "roteiro"
     }
   ],
-  "qaPending": []
+  "qaPending": [],
+  "publishedVerifiedAt": "2026-12-31T15:02:52.894-03:00",
+  "publicationEvidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/53013279888",
+  "publicationVerification": "VERIFIED_PRODUCTION_SMOKE"
 }
