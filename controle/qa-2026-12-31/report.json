@@ -1,0 +1,1195 @@
+{
+  "candidate": "ed6a5fbeecc7305f85de68320c1e0d5dce4fdedd",
+  "a01": {
+    "commit": "ed6a5fbeecc7305f85de68320c1e0d5dce4fdedd",
+    "edition": "2026-12-31",
+    "checks": [
+      {
+        "name": "positive image control",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "negative image control",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "negative overflow control",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "positive link control",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "negative link control",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "article count",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/ceu-campinas.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/ceclimar-verao.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/torres-virada.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/capao-virada.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/tche-rock.webp",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/torres-grande-encontro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/bosque-teatro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/ceclimar-verao/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/ceu-campinas/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/destaque-capao-virada/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/destaque-tche-rock/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/destaque-torres-grande-encontro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/destaque-torres-virada/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 article links",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 nav verao",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 nav materias",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 nav destaques",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 nav agenda",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 nav cinema",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 nav esporte",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 nav radar",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 nav roteiros",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 agenda rows",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 filter #agenda-search",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 filter #agenda-city",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 filter #agenda-period",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 search excludes",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 search reset",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 data-city",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-0 data-period",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/bosque-teatro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-1 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/ceclimar-verao.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/ceclimar-verao/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-2 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/ceu-campinas.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/ceu-campinas/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-3 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-4 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-4 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-4 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-4 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-5 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-5 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-5 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-5 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-6 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-6 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-6 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-6 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-7 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-7 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-7 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-7 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/bosque-teatro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-8 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/bosque-teatro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390-9 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "390 JS errors",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1440-0 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/ceu-campinas.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/ceclimar-verao.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/torres-virada.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/capao-virada.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/tche-rock.webp",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/torres-grande-encontro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/bosque-teatro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/ceclimar-verao/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/ceu-campinas/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/destaque-capao-virada/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/destaque-tche-rock/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/destaque-torres-grande-encontro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/destaque-torres-virada/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 article links",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 nav verao",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 nav materias",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 nav destaques",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 nav agenda",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 nav cinema",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 nav esporte",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 nav radar",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 nav roteiros",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 agenda rows",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 filter #agenda-search",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 filter #agenda-city",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 filter #agenda-period",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 search excludes",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 search reset",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 data-city",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-0 data-period",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/bosque-teatro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-1 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/ceclimar-verao.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/ceclimar-verao/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-2 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/ceu-campinas.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/ceu-campinas/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-3 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-4 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-4 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-4 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-4 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-5 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-5 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-5 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-5 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-6 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-6 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-6 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-6 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-7 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-7 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-7 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-7 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/bosque-teatro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-8 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 HTTP",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 brand",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 overflow",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 image http://127.0.0.1:8765/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 local link http://127.0.0.1:8765/edicoes/2026-12-31/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/bosque-teatro/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/imbe-verao-gaucho/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440-9 local link http://127.0.0.1:8765/edicoes/2026-12-31/materias/wailers-reggae/",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "name": "1440 JS errors",
+        "ok": true,
+        "detail": "[]"
+      }
+    ],
+    "failures": [],
+    "verdict": "PASS"
+  },
+  "email": {
+    "commit": "ed6a5fbeecc7305f85de68320c1e0d5dce4fdedd",
+    "edition": "EC-2026-12-31",
+    "email_sha256": "7dfcf00681fd2c7275b025efe47f16917178442473e4892442259c72226e1bdb",
+    "checks": [
+      {
+        "overflow": false,
+        "images": [
+          {
+            "src": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+            "alt": "Grupos de dança tradicionalista reunidos em edição anterior do festival",
+            "loaded": true,
+            "unit": "imbe-verao-gaucho"
+          },
+          {
+            "src": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+            "alt": "The Wailers em apresentação ao vivo no Araújo Vianna",
+            "loaded": true,
+            "unit": "wailers-reggae"
+          },
+          {
+            "src": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+            "alt": "Atores caracterizados na montagem Os Três Porquinhos da Companhia Sotac",
+            "loaded": true,
+            "unit": "bosque-teatro"
+          },
+          {
+            "src": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/assets/torres-grande-encontro.jpg",
+            "alt": "Renato Borghetti tocando gaita em apresentação em Brasília",
+            "loaded": true,
+            "unit": "torres-grande-encontro"
+          }
+        ],
+        "edition": true,
+        "width": 390,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "overflow": false,
+        "images": [
+          {
+            "src": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/assets/imbe-verao-gaucho.jpg",
+            "alt": "Grupos de dança tradicionalista reunidos em edição anterior do festival",
+            "loaded": true,
+            "unit": "imbe-verao-gaucho"
+          },
+          {
+            "src": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/assets/wailers-reggae.jpg",
+            "alt": "The Wailers em apresentação ao vivo no Araújo Vianna",
+            "loaded": true,
+            "unit": "wailers-reggae"
+          },
+          {
+            "src": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/assets/bosque-teatro.jpg",
+            "alt": "Atores caracterizados na montagem Os Três Porquinhos da Companhia Sotac",
+            "loaded": true,
+            "unit": "bosque-teatro"
+          },
+          {
+            "src": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/assets/torres-grande-encontro.jpg",
+            "alt": "Renato Borghetti tocando gaita em apresentação em Brasília",
+            "loaded": true,
+            "unit": "torres-grande-encontro"
+          }
+        ],
+        "edition": true,
+        "width": 1440,
+        "status": 200,
+        "ok": true
+      }
+    ],
+    "verdict": "PASS"
+  },
+  "visual": {
+    "version": "entressala-cor09-v2",
+    "errors": [],
+    "verdict": "PASS_STRUCTURE_ONLY",
+    "photo_count": 9,
+    "denominator": 9,
+    "minimum": 9,
+    "main_photo_count": 5,
+    "main_denominator": 5,
+    "main_minimum": 5,
+    "highlight_photo_count": 4,
+    "highlight_denominator": 4,
+    "highlight_minimum": 4,
+    "planning_photo_target": 13,
+    "email_photo_count": 4,
+    "email_photo_target": 4,
+    "package_sha256": "313d14b195bdcb57f48ef00464994c7f0e94b4a4c810b76af7f0ecb39c78638a",
+    "metadata_sha256": "7e24e2bd8bd2309ea6057f44620950adcbe0730fd770f987bb6be97c037cb598",
+    "email_sha256": "7dfcf00681fd2c7275b025efe47f16917178442473e4892442259c72226e1bdb"
+  }
+}
