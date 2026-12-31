@@ -2,10 +2,10 @@
   "id": "EC-2026-12-31",
   "date": "2026-12-31",
   "status": "RESEARCH_PHOTOS_INCOMPLETE",
-  "nextStep": "Completar cobertura, recuperar e inspecionar fotografias originais; selecionar pauta sem duplicar EC-2026-12-26; produzir candidato sazonal COR10, permalinks e QA real antes de qualquer publicação.",
+  "nextStep": "Retomar diretamente os dois artefatos fotográficos e fontes já registradas. Completar pesquisa e imagens de pautas distintas, validar acesso/preços, decidir seleção e construir pacote COR10 sazonal, A01 e e-mail, gates e smokes. Sem nova chamada Claude.",
   "baseMain": "ac734c4c3639fe4c42fa5fe5db871928756b8753",
   "attempt": "EC-2026-12-31-principal-080244",
-  "lastVerifiedPreparationHead": "f272e3a2660793994918ee636c21aa1f40e6100b",
+  "lastVerifiedPreparationHead": "e9f63244785b9226c53e02d72f06d56fe2dfa3f4",
   "policySha": "1108278eddfbf0a7166b476ee87abe03c5ee47ac",
   "seasonalPin": "d0b83dda8002f2819d20fc742f0f72dc25787bed",
   "precheck": {
@@ -52,9 +52,13 @@
           "https://www.campinas.sp.gov.br/noticias/projeto-ferias-no-bosque-apresenta-os-tres-porquinhos-em-janeiro-em-campinas-157537",
           "https://campinas.sp.gov.br/noticia/156448",
           "https://www.ucs.br/site/eventos/sarau-de-poesias-encontro-cultural-e-artistico/",
-          "https://saba-rs.com.br/agenda-saba/"
+          "https://saba-rs.com.br/agenda-saba/",
+          "https://teatrosotac.com.br/ferias-no-bosque/",
+          "https://teatrosotac.com.br/programacao/",
+          "https://www.sescsp.org.br/editorial/melhor-juntos-sesc-verao-2027-no-sesc-campinas/",
+          "https://indaiatuba.sesisp.org.br/noticia/diversao-nas-ferias-sesi-campinas-e-indaiatuba-preparam-programacao-especial-para-criancas"
         ],
-        "findings": "Três Porquinhos 5–31/1; campanha de 39 espetáculos 8–31/1 já coberta; sarau UCS 17/2 15h e 19/2 18h, inscrição gratuita até 17/2, vagas limitadas; cartaz SABA lido, serviço de palestras/arte ainda incompleto."
+        "findings": "Três Porquinhos 5–31/1; campanha de 39 espetáculos 8–31/1 já coberta; sarau UCS 17/2 15h e 19/2 18h, inscrição gratuita até 17/2, vagas limitadas; cartaz SABA lido, serviço de palestras/arte ainda incompleto. Teatro Sotac: duas páginas oficiais divergem nos valores R$60/30 e R$63/31,50; não fixar preço sem reconciliação. Sesc Campinas 9/1–21/2, atividades gratuitas; SESI 4–22/1 Indaiatuba e 11–29/1 Campinas 13–17h, confirmar valor e idades."
       },
       {
         "category": "agenda local",
@@ -65,9 +69,12 @@
           "https://campinas.com.br/agenda/",
           "https://www.capaodacanoa.rs.gov.br/noticia/view/975/reveillon-2027-prefeitura-de-capao-da-canoa-prepara-operacao-especial-para-garantir-mais-seguranca-limpeza-e-organizacao-na-virada-de-ano",
           "https://arroiodosal.rs.gov.br/2026/12/21/verao-2027-turismo-divulga-programacao-oficial-de-shows-e-eventos-em-arroio-do-sal/",
-          "https://www.imbe.rs.gov.br/noticia/28958/28958?titulo=Imb%C3%A9+recebe+terceira+edi%C3%A7%C3%A3o+do+Festival+Ver%C3%A3o+Ga%C3%BAcho+em+fevereiro+de+2027"
+          "https://www.imbe.rs.gov.br/noticia/28958/28958?titulo=Imb%C3%A9+recebe+terceira+edi%C3%A7%C3%A3o+do+Festival+Ver%C3%A3o+Ga%C3%BAcho+em+fevereiro+de+2027",
+          "https://arroiodosal.rs.gov.br/2026/12/17/feirinha-de-natal-comeca-nesta-sexta-feira-com-edicao-estendida-ate-3-de-janeiro/",
+          "https://arroiodosal.rs.gov.br/2026/12/28/feira-da-agroindustria-familiar-2027-integra-programacao-do-varaneio-em-arroio-do-sal/",
+          "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36404/"
         ],
-        "findings": "Virada já coberta; atualizar horários oficiais divergentes, não repetir matérias sem novidade. Festival Verão Gaúcho Imbé 19–21/2, gratuito, Praça Lourdes Rodrigues, programação de dança e música, horários individuais pendentes. Agregadores Campinas parcialmente desatualizados."
+        "findings": "Virada já coberta; atualizar horários oficiais divergentes, não repetir matérias sem novidade. Festival Verão Gaúcho Imbé 19–21/2, gratuito, Praça Lourdes Rodrigues, programação de dança e música, horários individuais pendentes. Agregadores Campinas parcialmente desatualizados. Arroio: feira de artesanato até 3/1, 17h, 24 expositores Rua Coberta; agroindústria 8–11/1, 15 expositores, 13–23h sex-dom, seg 10–18h; confirmar acesso. Indaiatuba Férias Eu Escolho Você 4–13/1 três centros esportivos, 6–14 e 16+; verificar inscrição."
       },
       {
         "category": "bilheterias",
@@ -89,9 +96,12 @@
           "https://araujoviannaoficial.com.br/programacao/golden-era-brasil/",
           "https://araujoviannaoficial.com.br/programacao/placebo/",
           "https://bluenotesp.com/shows/dominic-miller/",
-          "https://saba-rs.com.br/wp-content/uploads/Untitled-Design-2-1.png"
+          "https://saba-rs.com.br/wp-content/uploads/Untitled-Design-2-1.png",
+          "https://www2.clubedoingresso.com/evento/cenabr-festival-2027",
+          "https://revistarotars.com.br/2026/12/tche-rock-tramandai-sera-a-capital-do-rock-gaucho-em-festival-com-entrada-gratuita/",
+          "https://www.campinas.sp.gov.br/noticias/campanha-de-popularizacao-das-artes-da-cena-2027-comeca-em-8-de-janeiro-ingressos-ja-estao-disponiveis-157487"
         ],
-        "findings": "Grande Encontro 16/1 20h grátis, Praça Borges de Medeiros, Libras e todas as idades. Tchê Rock 8–9/1 elenco confirmado, horários/preço pendentes; Radar até completar. Summer Reggae POA 28/1 21h, ingresso/lote a verificar; Dominic Miller 5/1 20h e 22h30; completar salas de teatro e grandes shows COR23."
+        "findings": "Grande Encontro 16/1 20h grátis, Praça Borges de Medeiros, Libras e todas as idades. Tchê Rock 8–9/1 elenco confirmado, horários/preço pendentes; Radar até completar. Summer Reggae POA 28/1 21h, ingresso/lote a verificar; Dominic Miller 5/1 20h e 22h30; completar salas de teatro e grandes shows COR23. CENABR 30/1 Komplexo Tempo 14h, 18+, elenco com Terno Rei e Dead Fish, vendas abertas; conferir preço oficial. Wailers 28/1 21h, lote inicial R$105 meia, R$110 solidária, R$210 inteira, atual não confirmado. Golden Era 21/1 21h, lote inicial R$55/60/110, verificar lote. Tchê Rock imprensa indica gratuito, fonte organizador aberto ao público; confirmar expressamente preço."
       },
       {
         "category": "natureza/experiências",
@@ -99,9 +109,10 @@
         "sources": [
           "https://arroiodosal.rs.gov.br/parque-tupancy-2/",
           "https://www.sapttorres.com/",
-          "https://passaporte.torres.rs.gov.br/locais/cineclube-torres"
+          "https://passaporte.torres.rs.gov.br/locais/cineclube-torres",
+          "https://torres.rs.gov.br/agenda_eventos/espaco-ambiental/"
         ],
-        "findings": "Tupancy trilha/observatório; horário de feriados e preço a confirmar. Museu Três Torres por agendamento a confirmar. Cineclube: não inferir sessão em recesso. Guia anterior lido, revalidar e ampliar."
+        "findings": "Tupancy trilha/observatório; horário de feriados e preço a confirmar. Museu Três Torres por agendamento a confirmar. Cineclube: não inferir sessão em recesso. Guia anterior lido, revalidar e ampliar. Espaço Ambiental Guarita, trilhas agendadas e Geoparque, verificar funcionamento/preços de temporada."
       },
       {
         "category": "cinema/esportes",
@@ -114,15 +125,80 @@
       }
     ],
     "photoResearch": {
-      "status": "INCOMPLETE",
-      "verifiedOriginals": 0,
-      "attempts": [
+      "status": "PARTIAL_RECOVERY_VISUALLY_INSPECTED",
+      "attempts": 28,
+      "retrievedFiles": 14,
+      "hashesChecked": 14,
+      "distinctPlausibleSubjects": 3,
+      "approvedPackagePhotos": 0,
+      "artifacts": [
         {
-          "url": "https://tcherock.com.br/assets/img/hero/hero-palco-tramandai.jpg",
-          "result": "web não abriu; curl (6) Could not resolve host"
+          "run": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/52953690982",
+          "artifactId": 18324443552,
+          "conclusion": "success",
+          "head": "43094a129f16d86e69c244130e2a7984c57aab67",
+          "name": "ec31-photo-recovery"
+        },
+        {
+          "run": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/actions/runs/52953911960",
+          "artifactId": 18324908914,
+          "conclusion": "success",
+          "head": "bbe467123c4a04bd7c40c3b8089ccdb60dcfbf2e",
+          "name": "ec31-photo-recovery-second"
         }
       ],
-      "next": "CI isolado somente leitura para recuperar originais, conferir visualmente pertinência, crédito/fonte e hashes. Não usar cartaz como foto."
+      "reviewedCandidates": [
+        {
+          "file": "imbe-festival-current.jpg",
+          "sha256": "903030a412380845f17bf1e89ad2f686633b4c844cdeb8e0af16bbeb21437531",
+          "source": "https://www.imbe.rs.gov.br/portal/imagens/ImbArecebeterceiraediAAodoFestivalVerAoGaAchoemfevereirode2027fotoSMCT_f4b726432eb64f69a25692603a63cfed1798571008180_foto.jpg",
+          "credit": "SMCT",
+          "note": "Imagem de danças em edição anterior; declarar arquivo; selecionar se pertinente."
+        },
+        {
+          "file": "imbe-festival-2026.jpg",
+          "sha256": "efd233494b568d1d6631a50e62e746bf841768f8a7f5ff4f43da94807d743f51",
+          "source": "https://www.imbe.rs.gov.br/portal/imagens/2AFestivalVerAoGaAchoencerracomcompetiAAesemuitamAsicafotoIvandeAndrade11771871387720_foto.jpg",
+          "credit": "Ivan de Andrade",
+          "note": "Arquivo 2026; alternativa, não contar como nova pauta."
+        },
+        {
+          "file": "bosque-sotac.jpg",
+          "sha256": "1a5a6bc12bedcdf4df72c9ad97245b8825f490b176976be5246a7bede65ba507",
+          "source": "https://campinas.com.br/wp-content/uploads/2026/12/foto2261-800x480.jpg",
+          "credit": "Fonte: Campinas.com.br / Teatro Sotac",
+          "note": "Fotografia de espetáculo, não cartaz. Alternativa bosque-tv; indicar arquivo/produção."
+        },
+        {
+          "file": "bosque-tv.jpg",
+          "sha256": "8130f6af869394ff2a7075cfa6b63e4adcec26f22eac2e8cfdfab5835267c3b5",
+          "source": "https://tvcampinas.com.br/wp-content/uploads/2026/12/os-tres-porquinhos-animam-janeiro-1024x576.jpg",
+          "credit": "Divulgação / TV Campinas",
+          "note": "Alternativa mesma pauta; não duplicar."
+        },
+        {
+          "file": "ceclimar-correio.jpg",
+          "sha256": "20999bb3fbe129a4c7eb904fdc2cce907578328d0b7957a4433a826c0ab6fa28",
+          "source": "https://www.correiodoimbe.com.br/uploads/images/2026/12/ceclimar-ufrgs-divulga-programacao-de-verao-2027-com-oficinas-gratuitas-e-atividade-em-realidade-virtual-sobre-eventos-climaticos-extremos.jpg",
+          "note": "Vista aérea da sede; válida somente para matéria institucional sobre Ceclimar, não usar como foto de oficina/VR. Crédito disponível a conferir; fonte identificada."
+        },
+        {
+          "file": "ceclimar-alt.jpg",
+          "sha256": "71907137552b1446ea07194b302c10babaccda393349f4e32fabd15c4a14859f",
+          "source": "https://litoralnarede.com.br/wp-content/uploads/2025/08/16082025-CECLIMAR-UFRGS-IMBE.jpg",
+          "note": "Fachada arquivo 2025, alternativa institucional; não ilustrar VR em Tramandaí como se fosse a sala."
+        }
+      ],
+      "rejectedOrUncertain": [
+        "torres-encontro: composição promocional não comprova fotografia autêntica",
+        "torres-borghetti: cartaz",
+        "tche-rock: palco promocional de autenticidade não comprovada; procurar foto de bandas",
+        "summer-reggae e golden-era: cartazes",
+        "arroio-agenda: cartaz",
+        "ferias-indaiatuba: brasão",
+        "dominic-site: capa de disco"
+      ],
+      "remaining": "Completar imagens autênticas de pautas distintas; não aceitar arquivo apenas porque o download e SHA passaram. Artefatos conservados no Actions; não repetir downloads válidos."
     },
     "editorialCandidates": [
       {
@@ -156,5 +232,15 @@
     "smokeB": "NOT_RUN"
   },
   "publication": "NOT_PUBLISHED",
-  "distribution": "NOT_SENT"
+  "distribution": "NOT_SENT",
+  "stagedControls": {
+    "pin": "d0b83dda8002f2819d20fc742f0f72dc25787bed",
+    "commit": "e9f63244785b9226c53e02d72f06d56fe2dfa3f4",
+    "verifiedModules": 6,
+    "a01Pin": "2c6050d33191b1e9416e8161f4cfacc530dd4a41",
+    "a01Blob": "963168690f5faa1d65b70126ed3a8d0c1147e487",
+    "emailPin": "7f8ba353adc545beb59eccf17c32cfc83a6bf18c",
+    "emailBlob": "dd5692280d756bbf168823339aac7b86f807c95f",
+    "a01AndEmail": "read and verified source; not copied or run before candidate"
+  }
 }
