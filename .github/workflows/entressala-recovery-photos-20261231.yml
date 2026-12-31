@@ -1,0 +1,79 @@
+name: ENTRESSALA - EC31 recuperacao fotografica (somente leitura)
+on:
+  push:
+    branches: [entressala-edicao-2026-12-31]
+    paths: ['.github/workflows/entressala-recovery-photos-20261231.yml']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: pip install requests pillow beautifulsoup4
+      - name: Retrieve original public photo candidates for editorial inspection
+        run: |
+          python - <<'PY'
+          import concurrent.futures as cf, hashlib, io, json, pathlib, requests
+          from bs4 import BeautifulSoup
+          from PIL import Image,ImageOps,ImageDraw
+          from urllib.parse import urljoin
+          root=pathlib.Path('photo-evidence')
+          root.mkdir(exist_ok=True)
+          rows=json.loads("[[\"imbe-festival\",\"https://www.imbe.rs.gov.br/noticia/28958/28958?titulo=Imb%C3%A9+recebe+terceira+edi%C3%A7%C3%A3o+do+Festival+Ver%C3%A3o+Ga%C3%BAcho+em+fevereiro+de+2027\",\"\"],[\"torres-encontro\",\"https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027\",\"\"],[\"torres-encontro-alt\",\"https://torres.rs.gov.br/2026/12/08/cultura-e-tradicao-o-grande-encontro-gaucho-confirma-retorno-a-torres-em-janeiro-de-2027/\",\"\"],[\"tche-rock\",\"https://tcherock.com.br/\",\"https://tcherock.com.br/assets/img/hero/hero-palco-tramandai.jpg\"],[\"tche-rock-alt\",\"https://revistarotars.com.br/2026/12/tche-rock-tramandai-sera-a-capital-do-rock-gaucho-em-festival-com-entrada-gratuita/\",\"\"],[\"ceclimar\",\"https://www.ufrgs.br/site/events/programacao-de-verao-realidade-virtual/\",\"\"],[\"ceclimar-alt\",\"https://litoralnarede.com.br/ceclimar-tera-oficinas-gratuitas-e-atividade-com-realidade-virtual-no-verao-2027-no-litoral-norte/\",\"\"],[\"ferias-bosque\",\"https://www.campinas.sp.gov.br/noticias/projeto-ferias-no-bosque-apresenta-os-tres-porquinhos-em-janeiro-em-campinas-157537\",\"\"],[\"observatorio\",\"https://campinas.sp.gov.br/noticias/de-eclipses-a-superluas-veja-os-fenomenos-que-iluminaram-o-ceu-de-campinas-em-2026-156311\",\"\"],[\"dominic-miller\",\"https://bluenotesp.com/shows/dominic-miller/\",\"\"],[\"summer-reggae\",\"https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/\",\"\"],[\"golden-era\",\"https://araujoviannaoficial.com.br/programacao/golden-era-brasil/\",\"\"],[\"arroio-agenda\",\"https://arroiodosal.rs.gov.br/2026/12/21/verao-2027-turismo-divulga-programacao-oficial-de-shows-e-eventos-em-arroio-do-sal/\",\"\"],[\"tupancy\",\"https://arroiodosal.rs.gov.br/parque-tupancy-2/\",\"\"],[\"ucs-sarau\",\"https://www.ucs.br/site/eventos/sarau-de-poesias-encontro-cultural-e-artistico/\",\"\"],[\"cenabr\",\"https://www2.clubedoingresso.com/evento/cenabr-festival-2027\",\"\"],[\"campanha\",\"https://www.campinas.sp.gov.br/noticias/campanha-de-popularizacao-das-artes-da-cena-2027-comeca-em-8-de-janeiro-ingressos-ja-estao-disponiveis-157487\",\"\"]]")
+          def fetch(url):
+              if not url.startswith('https://'): raise ValueError('not HTTPS')
+              r=requests.get(url,timeout=18,headers={'User-Agent':'Mozilla/5.0'},stream=True)
+              r.raise_for_status()
+              data=bytearray()
+              for chunk in r.iter_content(65536):
+                  data.extend(chunk)
+                  if len(data)>18000000: raise ValueError('too large')
+              return bytes(data),r.url
+          def work(row):
+              ident,page,direct=row
+              result={'id':ident,'source_page_url':page,'attempts':[]}
+              urls=[direct] if direct else []
+              try:
+                  data,final=fetch(page)
+                  soup=BeautifulSoup(data,'html.parser')
+                  for tag in soup.select('meta[property="og:image"],meta[name="twitter:image"],meta[property="og:image:secure_url"]'):
+                      if tag.get('content'): urls.append(urljoin(final,tag['content']))
+                  for tag in soup.select('article img,.entry-content img,main img'):
+                      for a in ['data-src','data-lazy-src','src']:
+                          if tag.get(a): urls.append(urljoin(final,tag[a]))
+              except Exception as e: result['attempts'].append({'url':page,'error':str(e)})
+              for url in list(dict.fromkeys(urls))[:10]:
+                  try:
+                      data,final=fetch(url)
+                      im=Image.open(io.BytesIO(data)); im.load()
+                      if min(im.size)<300 or max(im.size)<600: raise ValueError('dimensions below candidate floor')
+                      ext={'JPEG':'jpg','PNG':'png','WEBP':'webp'}.get(im.format)
+                      if not ext: raise ValueError('unsupported actual image format')
+                      name=ident+'.'+ext
+                      (root/name).write_bytes(data)
+                      result.update({'file':name,'source_url':url,'final_url':final,'sha256':hashlib.sha256(data).hexdigest(),'size':im.size,'format':im.format})
+                      break
+                  except Exception as e: result['attempts'].append({'url':url,'error':str(e)})
+              return result
+          with cf.ThreadPoolExecutor(max_workers=7) as e: report=list(e.map(work,rows))
+          (root/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          sheet=Image.new('RGB',(1000,((len(report)+3)//4)*210),'white');draw=ImageDraw.Draw(sheet)
+          for i,row in enumerate(report):
+              x,y=(i%4)*250,(i//4)*210
+              if 'file' in row:
+                  im=Image.open(root/row['file']).convert('RGB'); im.thumbnail((242,180));sheet.paste(im,(x,y))
+              draw.text((x+3,y+182),row['id']+('' if 'file' in row else ' / MISSING'),fill='black')
+          sheet.save(root/'contact.jpg')
+          print(json.dumps(report,ensure_ascii=False))
+          
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ec31-photo-recovery
+          path: photo-evidence/
+          retention-days: 30
