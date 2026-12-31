@@ -249,6 +249,12 @@
       "publish_local_date": "2026-12-30",
       "source_image_sha256": "73eb0bf53a1297799669e59ef3ee9171cf665fa30d3bfa19999650774f63a91b",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/3/36/Pitbull_in_Concert_in_Las_Vegas_%2826904123617%29.jpg": {
+      "post_id": "ENTRESSALA-IG-20261231-PITBULL-SP",
+      "publish_local_date": "2026-12-31",
+      "source_image_sha256": "399832b4200a44727a028ccc4c38104e3bac51341ab020efeadd9d88dcf37b49",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -383,6 +389,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/7/7b/Rush_in_Philly%21_2012_%288095284314%29.jpg",
       "publish_local_date": "2026-12-30"
+    },
+    "c0c5c4dcecdc927cd36f532c433843374333430f43310333831d4c9c0cce0cde": {
+      "post_id": "ENTRESSALA-IG-20261231-PITBULL-SP",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/3/36/Pitbull_in_Concert_in_Las_Vegas_%2826904123617%29.jpg",
+      "publish_local_date": "2026-12-31"
     }
   }
 }

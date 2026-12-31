@@ -1044,6 +1044,85 @@
       "date_city_visible": true,
       "image_uniqueness_checked": true,
       "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20261231-PITBULL-SP",
+      "publish_local_date": "2026-12-31",
+      "valid_through_local_date": "2027-01-31",
+      "verified_at": "2026-12-31",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Pitbull retorna à América Latina com turnê internacional e show em São Paulo com Pedro Sampaio como convidado especial; bilheteria divulga horários e preços.",
+      "source_edition_id": "EC-2026-12-26",
+      "source_item_kind": "article",
+      "source_item_id": "estadio",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/estadio/",
+      "factual_sources": [
+        "https://events.lat/pt/blog/sao-paulo-janeiro-2027-shows-eventos",
+        "https://www.ticketmaster.com.br/event/pitbull-vg",
+        "https://www.nubankparque.com/pitbull/",
+        "https://www.ticketmaster.com.br/event/pitbull"
+      ],
+      "caption": "PITBULL EM SÃO PAULO\n\nMr. Worldwide volta à América Latina em turnê por seis países, com apresentação no Nubank Parque e Pedro Sampaio como convidado especial.\n\nQUANDO: 31 JAN 2027, portões às 16h e show às 20h30\nONDE: Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP\nINGRESSOS: Ingressos anunciados a partir de R$ 270 (meia) e R$ 540 (inteira) online, com taxa inclusa; conforme disponibilidade\nLINK OFICIAL: https://www.ticketmaster.com.br/event/pitbull-vg\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Pitbull em Las Vegas, 2018. slgckgc, via Wikimedia Commons.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "31 JAN 2027, portões às 16h e show às 20h30",
+          "where": "Nubank Parque, Rua Palestra Itália, 200, São Paulo, SP",
+          "admission": "Ingressos anunciados a partir de R$ 270 (meia) e R$ 540 (inteira) online, com taxa inclusa; conforme disponibilidade",
+          "official_url": "https://www.ticketmaster.com.br/event/pitbull-vg"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261231-PITBULL-SP/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261231-PITBULL-SP/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261231-PITBULL-SP/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20261231-PITBULL-SP",
+        "test_only": false,
+        "candidate_sha256": "ac29ec2c78fb3ebc09533cab51f6d47180ebb278fa97c6e3626eaac6a45b2d08",
+        "media_sha256": [
+          "8a97544352b87c7ec7a09618c48d0d4d4664519b644413532563f0b901148f16"
+        ],
+        "source_sha256": [
+          "399832b4200a44727a028ccc4c38104e3bac51341ab020efeadd9d88dcf37b49"
+        ],
+        "caption_sha256": "4926bc7f782434cab6973466ded3a4976c026716be159e69affd4a7c9da1d975",
+        "credits_sha256": "50a47e6ab519e8e0c9fddc74792574fe0ae65ee4419338f8a134e4ba462e3b1d",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20261231-PITBULL-SP/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
     }
   ],
   "notice": "Publishing must verify images, factual validity and idempotency. Auto-publish only after verified assets; no synthesized event photography."
