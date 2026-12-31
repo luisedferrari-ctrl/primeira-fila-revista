@@ -2224,7 +2224,36 @@
             "run_id": "52960814488"
           }
         }
-      ]
+      ],
+      "editorial_review": {
+        "reviewer_type": "assistant",
+        "reviewer": "ChatGPT",
+        "decision": "APPROVED",
+        "checked_at": "2026-12-31T09:58:47-03:00",
+        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/7754a175f16272a37f62ea9240d61c2c01eee45e/instagram/assets/ENTRESSALA-IG-20261231-PITBULL-SP/QA-PREVIEW.json",
+        "facts_checked": true,
+        "subject_match_checked": true,
+        "visual_mobile_checked": true,
+        "caption_checked": true,
+        "dedupe_checked": true,
+        "editorial_appeal_checked": true,
+        "authenticity_checked": true,
+        "findings": {
+          "facts_checked": "Ticketmaster venda geral e Live Nation reconfirmam 31/01/2027, portões às 16h, show às 20h30 e Nubank Parque. Ticketmaster e a arena confirmam endereço e participação de Pedro Sampaio. A tabela atual da bilheteria oficial online e sua central de ajuda anunciam R$270 meia/R$540 inteira com taxa de 20%; a arena tem tabela divergente com taxa adicional, portanto prevalece o preço anunciado no canal de venda vinculado, sujeito à disponibilidade.",
+          "subject_match_checked": "Prévia móvel e JPEG final abertos: Pitbull de óculos escuros, blazer branco e microfone no palco, em foto específica do artista. Pedro Sampaio é citado como convidado, não como retratado.",
+          "visual_mobile_checked": "Prévia 390x488 e JPEG final 1080x1350 inspecionados. Título, subtítulo, data, ano, horário, cidade, local, preço, domínio, CTA e crédito legíveis, sem corte de texto. Enquadramento corta parte superior da cabeça sem ocultar rosto nem identificação.",
+          "caption_checked": "Legenda final integral conferida: serviço, URL de venda geral, valor anunciado sujeito à disponibilidade, CTA, crédito de arquivo e link de créditos. Hash da legenda recalculado e coincidente. A tabela da arena diverge da bilheteria, sendo preservado o preço anunciado pela Ticketmaster.",
+          "dedupe_checked": "Fila relida com um único candidato de 31/12 e snapshot idêntico ao FINAL READY; nenhum outro candidato na fila menciona Pitbull. Histórico da URL, hash original e hash visual pertencem exclusivamente ao mesmo ID; run de render correspondente concluído com sucesso.",
+          "editorial_appeal_checked": "Turnê internacional de oito shows em seis países latino-americanos, retorno à região após uma década e apresentação em estádio, confirmados pela bilheteria e arena. FINAL READY tem 30 avaliações e seleção MAJOR_SHOW; ambos os manifestos PUBLISHED e artigo estadio em main reconfirmados. Permalink público inacessível pela ferramenta de navegação.",
+          "authenticity_checked": "Commons identifica foto real de Pitbull em Las Vegas, em 28/04/2018, autoria slgckgc, 2086 x 1564. Arte, legenda e créditos identificam arquivo; não há alegação de imagem da turnê atual. Recalculados SHA-256 de JPEG final, legenda, snapshot canônico e créditos, todos coincidentes com QA-PREVIEW."
+        },
+        "reviewed_media_sha256": [
+          "8a97544352b87c7ec7a09618c48d0d4d4664519b644413532563f0b901148f16"
+        ],
+        "reviewed_caption_sha256": "4926bc7f782434cab6973466ded3a4976c026716be159e69affd4a7c9da1d975",
+        "reviewed_candidate_sha256": "ac29ec2c78fb3ebc09533cab51f6d47180ebb278fa97c6e3626eaac6a45b2d08",
+        "reviewed_credits_sha256": "50a47e6ab519e8e0c9fddc74792574fe0ae65ee4419338f8a134e4ba462e3b1d"
+      }
     }
   ]
 }
