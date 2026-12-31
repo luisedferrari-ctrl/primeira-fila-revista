@@ -1,0 +1,109 @@
+[
+  {
+    "id": "imbe-verao-gaucho",
+    "file": "imbe-festival-current.jpg",
+    "sha256": "903030a412380845f17bf1e89ad2f686633b4c844cdeb8e0af16bbeb21437531",
+    "source_url": "https://www.imbe.rs.gov.br/portal/imagens/ImbArecebeterceiraediAAodoFestivalVerAoGaAchoemfevereirode2027fotoSMCT_f4b726432eb64f69a25692603a63cfed1798571008180_foto.jpg",
+    "source_page_url": "https://www.imbe.rs.gov.br/noticia/28958/28958?titulo=Imb%C3%A9+recebe+terceira+edi%C3%A7%C3%A3o+do+Festival+Ver%C3%A3o+Ga%C3%BAcho+em+fevereiro+de+2027",
+    "credit": "SMCT",
+    "depicts": "Grupos de dança tradicionalista reunidos em edição anterior do festival",
+    "context": "Arquivo de edição anterior do Festival Verão Gaúcho",
+    "archive": true,
+    "archive_reason": "Fotografia de arquivo diretamente relacionada ao tema; não representa a edição futura do evento."
+  },
+  {
+    "id": "wailers-reggae",
+    "file": "wailers-arquivo.jpg",
+    "sha256": "69c6041c4010d6f4e6e1c5a0291515f89a224788e84b38bcabbb89df9e05f38d",
+    "source_url": "https://www.correiodopovo.com.br/image/contentid/policy%3A1.1663831%3A1761940570/IMG_8207.JPG?%24p%24f%24q%24w=bf9b4d5&f=4x3&q=0.9&w=800",
+    "source_page_url": "https://www.correiodopovo.com.br/arteagenda/the-wailers-transforma-o-araujo-vianna-com-a-energia-e-o-som-do-reggae-1.1663838",
+    "credit": "Fonte: Correio do Povo",
+    "depicts": "The Wailers em apresentação ao vivo no Araújo Vianna",
+    "context": "Arquivo de 2025 — apresentação anterior",
+    "archive": true,
+    "archive_reason": "Fotografia de arquivo diretamente relacionada ao tema; não representa a edição futura do evento."
+  },
+  {
+    "id": "bosque-teatro",
+    "file": "bosque-sotac.jpg",
+    "sha256": "1a5a6bc12bedcdf4df72c9ad97245b8825f490b176976be5246a7bede65ba507",
+    "source_url": "https://campinas.com.br/wp-content/uploads/2026/12/foto2261-800x480.jpg",
+    "source_page_url": "https://campinas.com.br/agenda/",
+    "credit": "Fonte: Campinas.com.br / Teatro Sotac",
+    "depicts": "Atores caracterizados na montagem Os Três Porquinhos da Companhia Sotac",
+    "context": "Foto de divulgação da montagem — arquivo",
+    "archive": true,
+    "archive_reason": "Fotografia de arquivo diretamente relacionada ao tema; não representa a edição futura do evento."
+  },
+  {
+    "id": "ceu-campinas",
+    "file": "observatorio-campinas.jpg",
+    "sha256": "a0c2a83bba41fd77ac48c83367aa3fb296b3da658f32d704741801e1286b0868",
+    "source_url": "https://portal-adm.campinas.sp.gov.br/sites/default/files/noticias/imagens-destaque/1d2a31272277f9bdf8d62f304cd9efe4.jpg",
+    "source_page_url": "https://campinas.sp.gov.br/noticias/observatorio-jean-nicolini-recebe-publico-para-observacao-e-entretenimento-98511",
+    "credit": "Fonte: Prefeitura de Campinas",
+    "depicts": "Instalações do Observatório Municipal Jean Nicolini em Campinas",
+    "context": "Arquivo do Observatório Jean Nicolini",
+    "archive": true,
+    "archive_reason": "Fotografia de arquivo diretamente relacionada ao tema; não representa a edição futura do evento."
+  },
+  {
+    "id": "ceclimar-verao",
+    "file": "ceclimar-correio.jpg",
+    "sha256": "20999bb3fbe129a4c7eb904fdc2cce907578328d0b7957a4433a826c0ab6fa28",
+    "source_url": "https://www.correiodoimbe.com.br/uploads/images/2026/12/ceclimar-ufrgs-divulga-programacao-de-verao-2027-com-oficinas-gratuitas-e-atividade-em-realidade-virtual-sobre-eventos-climaticos-extremos.jpg",
+    "source_page_url": "https://www.correiodoimbe.com.br/noticia/ceclimar-ufrgs-divulga-programacao-de-verao-2027-com-oficinas-gratuitas-e-atividade-em-realidade-virtual-sobre-eventos-climaticos-extremos",
+    "credit": "Fonte: Correio do Imbé",
+    "depicts": "Vista aérea da sede do Ceclimar, em Imbé",
+    "context": "Arquivo institucional da sede em Imbé — não é a sala de realidade virtual",
+    "archive": true,
+    "archive_reason": "Fotografia de arquivo diretamente relacionada ao tema; não representa a edição futura do evento."
+  },
+  {
+    "id": "torres-virada",
+    "file": "paralamas-arquivo.jpg",
+    "sha256": "5611db84ec5fe1e8bddd9d3eac1c12d40e9336139d45fb6ed58bd4fdb23c80e6",
+    "source_url": "https://conteudo.imguol.com.br/c/entretenimento/92/2024/04/07/o-trio-paralamas-do-sucesso-registram-em-sao-paulo-show-classicos-no-sabado-6-com-ingressos-esgotados-1712498249185_v2_4x3.jpg",
+    "source_page_url": "https://www.uol.com.br/splash/noticias/2024/04/07/paralamas-do-sucesso-tornam-os-embalos-de-sabado-em-uma-noite-inesquecivel.htm",
+    "credit": "Fonte: UOL",
+    "depicts": "Os Paralamas do Sucesso em um show de 2024",
+    "context": "Arquivo 2024 — show em São Paulo",
+    "archive": true,
+    "archive_reason": "Imagem de arquivo diretamente pertinente ao artista ou evento; não documenta a apresentação futura."
+  },
+  {
+    "id": "capao-virada",
+    "file": "capao.jpg",
+    "sha256": "65137d234c2eb4d5ad5913ec45906544b8fbb79eda4b999ab445d489ee27b9e1",
+    "source_url": "https://www.correiodopovo.com.br/image/contentid/policy:1.1650575:1758376497/turma%20do%20pagode.PNG?a=191%3A100&q=0.6&w=1200&$p$a$q$w=e573902",
+    "source_page_url": "https://jplitoral.com.br/reveillon-em-capao-da-canoa-tera-atracoes-em-cinco-localidades/",
+    "credit": "Fonte: Correio do Povo",
+    "depicts": "Integrantes da Turma do Pagode em fotografia de divulgação",
+    "context": "Arquivo de divulgação do grupo — edição anterior",
+    "archive": true,
+    "archive_reason": "Imagem de arquivo diretamente pertinente ao artista ou evento; não documenta a apresentação futura."
+  },
+  {
+    "id": "tche-rock",
+    "file": "acusticos-arquivo.webp",
+    "sha256": "ca603977fc0809431f6747b8b204f20fc0ea7a8263efb2c0381374aa35e3b9d8",
+    "source_url": "https://www.rbsdirect.com.br/imagesrc/25083277.jpg?a=c&h=630&version=1575255600&w=1200",
+    "source_page_url": "https://gauchazh.clicrbs.com.br/pioneiro/cultura-e-lazer/noticia/2019/03/agenda-banda-acusticos-valvulados-faz-show-em-caxias-no-dia-23-10814638.html",
+    "credit": "Fonte: RBS / Pioneiro",
+    "depicts": "Integrantes dos Acústicos & Valvulados, atração do dia 9",
+    "context": "Arquivo da banda — 2019",
+    "archive": true,
+    "archive_reason": "Imagem de arquivo diretamente pertinente ao artista ou evento; não documenta a apresentação futura."
+  },
+  {
+    "id": "torres-grande-encontro",
+    "file": "borghetti-2006.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Renatoborghetti2006.jpg",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Renatoborghetti2006.jpg",
+    "credit": "Wilson Dias/Agência Brasil · CC BY 3.0 BR",
+    "depicts": "Renato Borghetti tocando gaita em apresentação em Brasília",
+    "context": "Arquivo de 2006 — apresentação em Brasília",
+    "archive": true,
+    "archive_reason": "Imagem de arquivo diretamente pertinente ao artista ou evento; não documenta a apresentação futura."
+  }
+]

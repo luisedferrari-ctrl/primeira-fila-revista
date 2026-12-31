@@ -1,0 +1,57 @@
+name: ENTRESSALA - EC31 materializar candidato isolado
+on:
+  push:
+    branches: [entressala-edicao-2026-12-31]
+    paths: ['controle/retomada-2026-12-31/**', '.github/workflows/entressala-build-20261231.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: ec31-photo-recovery
+          path: photo-inputs/one
+          github-token: ${{ github.token }}
+          run-id: 52953690982
+      - uses: actions/download-artifact@v4
+        with:
+          name: ec31-photo-recovery-second
+          path: photo-inputs/two
+          github-token: ${{ github.token }}
+          run-id: 52953911960
+      - uses: actions/download-artifact@v4
+        with:
+          name: ec31-photo-recovery-third
+          path: photo-inputs/three
+          github-token: ${{ github.token }}
+          run-id: 52977471766
+      - run: python -m pip install pillow
+      - name: Materialize verified originals and canonical package
+        run: |
+          python controle/retomada-2026-12-31/build.py
+          python controle/cor05/revista_template.py --root edicoes/2026-12-31 --render
+          python controle/cor05/editorial_origin.py --edition-root edicoes/2026-12-31 --require-home-links
+          python controle/cor05/editorial_gate.py --root edicoes/2026-12-31 --packet edicoes/2026-12-31/editorial_gate.json --preview
+      - name: Commit the isolated unreviewed package only
+        run: |
+          test "$GITHUB_REF_NAME" = 'entressala-edicao-2026-12-31'
+          test "$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)" = "$GITHUB_SHA"
+          git config user.name "ENTRESSALA build"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- edicoes/2026-12-31
+          git diff --cached --name-only
+          git commit -m "EC-2026-12-31: materializar candidato editorial e fotos, sem revisão"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ec31-unreviewed-package
+          path: edicoes/2026-12-31/
+          retention-days: 30
