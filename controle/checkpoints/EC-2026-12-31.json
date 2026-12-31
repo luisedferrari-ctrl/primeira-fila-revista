@@ -1,11 +1,11 @@
 {
   "id": "EC-2026-12-31",
   "date": "2026-12-31",
-  "status": "RESEARCH_PHOTOS_INCOMPLETE",
-  "nextStep": "Continuar seleção de pautas e apuração de serviço/preços em fontes diretas, verificar lacunas culturais regionais e dedupe editorial, fechar guia cumulativo, aproveitar os três artefatos fotográficos. Construir pacote sazonal e executar COR05/COR09.1/COR10/A01 e QA e-mail. Sem nova chamada Claude; sem publicação ou distribuição até aprovação integral.",
+  "status": "PUBLICATION_VERIFIED_DISTRIBUTION_QUEUED",
+  "nextStep": "Manifesto único, preparado e conferido, movido para 01 - Publicar. Não criar outro manifesto e não enviar diretamente. Conciliar MESMO ID em 01/02/03 e Gmail Enviados, comparar conjunto exato de sete destinatários, assunto, URL e HTML, registrar confirmação e encerrar.",
   "baseMain": "ac734c4c3639fe4c42fa5fe5db871928756b8753",
-  "attempt": "EC-2026-12-31-independente-105540",
-  "lastVerifiedPreparationHead": "c7f1bad60caffb75901993102b4a11b702b0ac4f",
+  "attempt": "EC-2026-12-31-manual-175034",
+  "lastVerifiedPreparationHead": "ead502f25d054c33888120ab19184d873228228d",
   "policySha": "1108278eddfbf0a7166b476ee87abe03c5ee47ac",
   "seasonalPin": "d0b83dda8002f2819d20fc742f0f72dc25787bed",
   "precheck": {
@@ -314,19 +314,72 @@
     ],
     "exclusions": [
       "Sem stand-up; sem evento vencido; não repetir virada/Planeta sem novidade; cartaz SABA lido mas sede/acesso/preço das palestras pendentes; limitar a Radar. Raça Negra Tramandaí cancelado; não recomendar."
-    ]
+    ],
+    "recovery": {
+      "checkedAt": "2026-12-31T18:04:34.596Z",
+      "build": {
+        "run": 53012399369,
+        "commit": "936fbe3a96608458b7f16f7306a0970ddf4cdaff",
+        "photoCount": 9
+      },
+      "editorial": {
+        "features": 4,
+        "news": 1,
+        "highlights": 4,
+        "agenda": 19,
+        "radar": 15,
+        "cinema": 3,
+        "sports": 1,
+        "routes": 8
+      },
+      "coverage": "Litoral: Capão, Torres, Arroio do Sal, Imbé, Tramandaí, Xangri-lá e SABA; fontes oficiais e redes publicamente indexadas. Limitação: acesso direto a redes/cobertura de clubes não exaustivo. Guia cumulativo revalidado parcialmente; cinco gastronômicos e três roteiros. Cinema Indaiatuba, esporte vivência Campinas; lacunas em cinema Campinas e confrontos competitivos. Nove fotos de nove unidades, meta desejável 13 não atingida; sem dispensar pisos. Quatro fotos e-mail.",
+      "priorities": "Atualizações da virada de Torres e Capão; Imbé festival, Porto Alegre reggae, Campinas teatro e observatório, CECLIMAR, Tramandaí Tchê Rock; palestra SABA Radar."
+    }
   },
   "qa": {
-    "template": "NOT_RUN",
-    "cor05": "NOT_RUN",
-    "cor09": "NOT_RUN",
-    "a01": "NOT_RUN",
-    "email": "NOT_RUN",
-    "smokeA": "NOT_RUN",
-    "smokeB": "NOT_RUN"
+    "template": "PASS",
+    "cor05": "PASS_EVIDENCE_STRUCTURE",
+    "cor09": "APPROVED",
+    "a01": {
+      "status": "PASS",
+      "run": 53012570759,
+      "repeat": 53013086277,
+      "commit": "ed6a5fbeecc7305f85de68320c1e0d5dce4fdedd",
+      "evidence": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/771fb3d84837457a8afdb2954427b39b3d3e9a06/controle/qa-2026-12-31/report.json"
+    },
+    "email": {
+      "status": "PASS",
+      "run": 53013086420,
+      "hash": "7dfcf00681fd2c7275b025efe47f16917178442473e4892442259c72226e1bdb"
+    },
+    "smokeA": {
+      "status": "PASS",
+      "run": 53013279888,
+      "commit": "6af0104452b64715a267d15390d19f6055dcd282"
+    },
+    "smokeB": {
+      "status": "PASS",
+      "run": 53013413009,
+      "commit": "7bea0c45f0774ccaef766cf7805b5b12f2a5755f"
+    }
   },
-  "publication": "NOT_PUBLISHED",
-  "distribution": "NOT_SENT",
+  "publication": {
+    "state": "VERIFIED_PRODUCTION_SMOKE",
+    "url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/",
+    "shaA": "6af0104452b64715a267d15390d19f6055dcd282",
+    "shaB": "7bea0c45f0774ccaef766cf7805b5b12f2a5755f",
+    "baseRun": 53013279888,
+    "verifiedRun": 53013413009
+  },
+  "distribution": {
+    "state": "QUEUED",
+    "manifestId": "1dhh-AnklVFV7QikEPK8jwEAnS56HenkVIonSykPkvRs",
+    "manifestName": "EC-2026-12-31.json",
+    "checkedAt": "2026-12-31T18:04:34.596Z",
+    "htmlSHA256": "7dfcf00681fd2c7275b025efe47f16917178442473e4892442259c72226e1bdb",
+    "manifestPrecheck": "Exact JSON and approved hash verified before move; Drive export after move showed identical JSON plus UTF-8 BOM; direct Docs read temporarily rate-limited.",
+    "duplicateCount": 0
+  },
   "stagedControls": {
     "pin": "d0b83dda8002f2819d20fc742f0f72dc25787bed",
     "commit": "e9f63244785b9226c53e02d72f06d56fe2dfa3f4",
