@@ -132,97 +132,6 @@
       "newsfirst_option_b_checked": true
     },
     {
-      "id": "ENTRESSALA-IG-20261202-CONVIVENCIA",
-      "publish_local_date": "2026-12-02",
-      "valid_through_local_date": "2026-12-31",
-      "verified_at": "2026-12-02",
-      "approved": true,
-      "eligibleForScheduling": true,
-      "kind": "news",
-      "editorial_scope": "regional",
-      "editorial_angle": "O balanço mede acesso cultural em Campinas sem confundir frequência com público único.",
-      "source_edition_id": "EC-2026-11-26",
-      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-11-26/materias/convivencia/",
-      "factual_sources": [
-        "https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760",
-        "https://commons.wikimedia.org/wiki/File:Centro_de_Conviv%C3%AAncia_-_Campinas_-_20260912152506.jpeg"
-      ],
-      "caption": "O Centro de Convivência voltou a ocupar um lugar concreto no mapa cultural de Campinas: balanço municipal aponta 59 mil frequentadores em 2026 e 60% da programação gratuita. São dados de frequência e oferta — não de público único —, mas um bom termômetro para acompanhar a retomada do espaço.\n\nDATA DA NOTÍCIA: 20 NOV 2026\nASSUNTO: Centro de Convivência registra 59 mil frequentadores e 60% de eventos gratuitos em 2026\nFONTE: Prefeitura de Campinas\nLINK: https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760\nABRANGÊNCIA: Campinas, SP\n\nSiga @entressala_ para acompanhar a cultura regional com serviço e contexto.\n\nFoto de arquivo: Ygor G. Alves de Souza · CC BY-SA 4.0.",
-      "service_items": [
-        {
-          "kind": "news",
-          "when": "20 NOV 2026",
-          "topic": "Centro de Convivência registra 59 mil frequentadores e 60% de eventos gratuitos em 2026",
-          "source_name": "Prefeitura de Campinas",
-          "source_url": "https://campinas.sp.gov.br/noticias/centro-de-convivencia-reune-59-mil-pessoas-e-tem-60-dos-eventos-gratuitos-em-2026-153760",
-          "verified": true
-        }
-      ],
-      "editorial_review": {
-        "reviewer_type": "assistant",
-        "reviewer": "ChatGPT",
-        "decision": "APPROVED",
-        "checked_at": "2026-12-02T09:03:00-03:00",
-        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/QA-PREVIEW.json",
-        "facts_checked": true,
-        "rights_evidence_checked": true,
-        "subject_match_checked": true,
-        "visual_mobile_checked": true,
-        "caption_checked": true,
-        "dedupe_checked": true,
-        "editorial_appeal_checked": true,
-        "authenticity_checked": true,
-        "findings": {
-          "facts_checked": "O dado, a data, o alcance e a fonte municipal foram conferidos na matéria individual publicada da edição canônica.",
-          "rights_evidence_checked": "Foto Commons de Ygor G. Alves de Souza tem autoria, licença CC BY-SA 4.0 e adaptação documentadas.",
-          "subject_match_checked": "A imagem mostra o Centro de Convivência, que é o próprio tema factual da notícia, sem sugerir um evento específico.",
-          "visual_mobile_checked": "Prévia JPEG de 390 px visualizada: manchete, data, cidade, assunto, fonte, CTA e crédito permanecem legíveis.",
-          "caption_checked": "Legenda final reproduz data, assunto, fonte e URL oficial; inclui contexto, CTA e crédito breve.",
-          "dedupe_checked": "Arquivo canônico e hash de origem foram confrontados com fila, histórico e saídas existentes sem repetição.",
-          "editorial_appeal_checked": "Capa apresenta dado cultural concreto, referência visual do equipamento e leitura direta em escala móvel.",
-          "authenticity_checked": "A capa usa fotografia real licenciada do Centro de Convivência, sem mídia sintética ou cartaz promocional."
-        },
-        "reviewed_media_sha256": [
-          "81403e2b767267b1559c7a71d6bbf9d0c398b685caa2b99cf142327a87083f05"
-        ],
-        "reviewed_caption_sha256": "b4cf0113287c9de3823b9cdc6f5e849610840645085e418fd3eeb4909be9ac50",
-        "reviewed_candidate_sha256": "21a22c60571be0a2967eb6ac8d45dbab48a7abb654966666a7d6cfd50229a753",
-        "reviewed_credits_sha256": "64f0ee1223afa445ee298d11989bc4dce228d44b5cbad7a45f3856067f25468f"
-      },
-      "images": [
-        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/01.jpg"
-      ],
-      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/CREDITOS.md",
-      "first_comment": "Fontes e direitos das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/CREDITOS.md",
-      "assetsReady": false,
-      "editorial_qa": {
-        "version": "entressala-social-qa-v2.0",
-        "id": "ENTRESSALA-IG-20261202-CONVIVENCIA",
-        "test_only": false,
-        "candidate_sha256": "21a22c60571be0a2967eb6ac8d45dbab48a7abb654966666a7d6cfd50229a753",
-        "media_sha256": [
-          "81403e2b767267b1559c7a71d6bbf9d0c398b685caa2b99cf142327a87083f05"
-        ],
-        "source_sha256": [
-          "ec4508f9d0d45306c582f5095c37846a62664c07d0336b99cafd01acc2423e8e"
-        ],
-        "caption_sha256": "b4cf0113287c9de3823b9cdc6f5e849610840645085e418fd3eeb4909be9ac50",
-        "credits_sha256": "64f0ee1223afa445ee298d11989bc4dce228d44b5cbad7a45f3856067f25468f",
-        "status": "BLOCKED_REVIEW",
-        "issues": [
-          {
-            "code": "REVIEW_STALE",
-            "field": "editorial_review.checked_at",
-            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
-          }
-        ],
-        "preview_file": "instagram/assets/ENTRESSALA-IG-20261202-CONVIVENCIA/QA-PREVIEW.json"
-      },
-      "date_city_visible": true,
-      "image_uniqueness_checked": true,
-      "newsfirst_option_b_checked": true
-    },
-    {
       "id": "ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE",
       "publish_local_date": "2026-12-20",
       "valid_through_local_date": "2027-02-28",
@@ -309,283 +218,6 @@
           }
         ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261220-PLACEBO-PORTO-ALEGRE/QA-PREVIEW.json"
-      },
-      "date_city_visible": true,
-      "image_uniqueness_checked": true,
-      "newsfirst_option_b_checked": true
-    },
-    {
-      "id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
-      "publish_local_date": "2026-12-21",
-      "valid_through_local_date": "2026-12-31",
-      "verified_at": "2026-12-21",
-      "approved": true,
-      "eligibleForScheduling": true,
-      "kind": "event",
-      "editorial_scope": "regional",
-      "editorial_angle": "A agenda oficial dos Paralamas confirma show gratuito na virada em Torres; oportunidade de planejar a celebração na praia com uma banda de mais de quatro décadas de carreira.",
-      "source_edition_id": "EC-2026-12-19",
-      "source_item_kind": "article",
-      "source_item_id": "torres",
-      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/torres/",
-      "factual_sources": [
-        "https://www.osparalamas.com.br/evento/torres-rs/",
-        "https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027",
-        "https://www.pucrs.br/cultura/evento/merito-cultural-os-paralamas-do-sucesso-classicos-40-anos/"
-      ],
-      "caption": "OS PARALAMAS DO SUCESSO NA VIRADA DE TORRES\n\nHerbert Vianna, Bi Ribeiro e João Barone levam à beira-mar a trajetória de mais de quatro décadas do rock brasileiro. O show gratuito de 31 de dezembro está confirmado na agenda oficial da banda. O portal municipal ainda não divulgou o horário da apresentação.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Orla da Praia Grande, Torres, RS\nENTRADA: Entrada gratuita\nLINK OFICIAL: https://www.osparalamas.com.br/evento/torres-rs/\nPROGRAMAÇÃO MUNICIPAL: https://passaporte.torres.rs.gov.br/eventos/reveillon-de-torres-2026-2027\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: Markos Fortes, via PUCRS.",
-      "service_items": [
-        {
-          "kind": "event",
-          "when": "31 DEZ 2026, à noite; horário do show a divulgar",
-          "where": "Orla da Praia Grande, Torres, RS",
-          "admission": "Entrada gratuita",
-          "official_url": "https://www.osparalamas.com.br/evento/torres-rs/"
-        }
-      ],
-      "editorial_review": {
-        "reviewer_type": "assistant",
-        "reviewer": "ChatGPT",
-        "decision": "APPROVED",
-        "checked_at": "2026-12-21T09:56:17-03:00",
-        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/0624233300b155547dacf31a4c7d074d399bf65e/instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/QA-PREVIEW.json",
-        "facts_checked": true,
-        "subject_match_checked": true,
-        "visual_mobile_checked": true,
-        "caption_checked": true,
-        "dedupe_checked": true,
-        "editorial_appeal_checked": true,
-        "authenticity_checked": true,
-        "findings": {
-          "facts_checked": "Agenda oficial da banda confirma 31/12/2026 e entrada gratuita; portal municipal confirma Praia Grande e noite da virada, sem horario do show divulgado; materia publicada de Torres confere.",
-          "subject_match_checked": "A previa JPEG mostra os tres integrantes do grupo, condizente com a fotografia e o credito Markos Fortes da pagina cultural PUCRS, sem atribuir imagem ao evento futuro.",
-          "visual_mobile_checked": "Previa mobile 390x488 inspecionada: titulo em duas linhas sem corte, data e cidade em destaque, contraste claro sobre fundo escuro, local, entrada, site, CTA e credito legiveis.",
-          "caption_checked": "Legenda final conferida: data, local, gratuidade, horario a divulgar, URLs oficiais, CTA e credito de arquivo, com link de creditos. SHA da legenda recalculado e coincidente.",
-          "dedupe_checked": "URL da foto e SHA original no historico pertencem apenas a este ID; registro visual tambem pertence ao mesmo ID, workflow de dedupe aprovado; candidato unico e snapshot conferidos.",
-          "editorial_appeal_checked": "Grande show de rock nacional gratuito na virada de Torres, relevante e acionavel; PUCRS documenta quatro decadas de carreira e Allianz Parque esgotado em 2025.",
-          "authenticity_checked": "Fotografia real do trio em pagina cultural da PUCRS com credito Markos Fortes, rotulada como arquivo na arte e legenda; JPEG final e documento de creditos conferidos por SHA."
-        },
-        "reviewed_media_sha256": [
-          "7961e7e5ff26d3f338b79e0b8b00a6be29bc43db6f3f719bc11fb6e8e4989dd0"
-        ],
-        "reviewed_caption_sha256": "7c056eb72227ab24b392876be7ea02a5492a5341b546847ae4da2fc18d7d5e5a",
-        "reviewed_candidate_sha256": "cddbea2c2a745adc30b2e48122ba66a81542a27146e69df9bff55241fda703ff",
-        "reviewed_credits_sha256": "18eb8d574b389a257fb353c141776660055a5ecddaf12735f6acaca8aed3e12d"
-      },
-      "images": [
-        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/01.jpg"
-      ],
-      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/CREDITOS.md",
-      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/CREDITOS.md",
-      "assetsReady": false,
-      "editorial_qa": {
-        "version": "entressala-social-qa-v2.0",
-        "id": "ENTRESSALA-IG-20261221-PARALAMAS-TORRES",
-        "test_only": false,
-        "candidate_sha256": "cddbea2c2a745adc30b2e48122ba66a81542a27146e69df9bff55241fda703ff",
-        "media_sha256": [
-          "7961e7e5ff26d3f338b79e0b8b00a6be29bc43db6f3f719bc11fb6e8e4989dd0"
-        ],
-        "source_sha256": [
-          "0bf4c06a0e2ab90ba449bf5cb3f9e5b9b0487cce318a699c096ad28ba2e7f729"
-        ],
-        "caption_sha256": "7c056eb72227ab24b392876be7ea02a5492a5341b546847ae4da2fc18d7d5e5a",
-        "credits_sha256": "18eb8d574b389a257fb353c141776660055a5ecddaf12735f6acaca8aed3e12d",
-        "photo_source_policy": "public",
-        "status": "BLOCKED_REVIEW",
-        "issues": [
-          {
-            "code": "REVIEW_STALE",
-            "field": "editorial_review.checked_at",
-            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
-          }
-        ],
-        "preview_file": "instagram/assets/ENTRESSALA-IG-20261221-PARALAMAS-TORRES/QA-PREVIEW.json"
-      },
-      "date_city_visible": true,
-      "image_uniqueness_checked": true,
-      "newsfirst_option_b_checked": true
-    },
-    {
-      "id": "ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO",
-      "publish_local_date": "2026-12-22",
-      "valid_through_local_date": "2026-12-31",
-      "verified_at": "2026-12-22",
-      "approved": true,
-      "eligibleForScheduling": true,
-      "kind": "event",
-      "editorial_scope": "regional",
-      "editorial_angle": "Show nacional na virada em Capão da Canoa, com contratação municipal registrada e acesso gratuito informado na divulgação regional.",
-      "source_edition_id": "EC-2026-12-19",
-      "source_item_kind": "highlight",
-      "source_item_id": "capao",
-      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/destaque-capao/",
-      "factual_sources": [
-        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79",
-        "https://litoralnarede.com.br/?p=131736",
-        "https://www.youtube.com/watch?v=BzY2APx5Yaw"
-      ],
-      "caption": "TURMA DO PAGODE NA VIRADA DE CAPÃO\n\nO grupo paulista leva o pagode à beira-mar na noite de 31 de dezembro. A contratação para o Réveillon está registrada no Diário Oficial dos Municípios do RS; a divulgação regional informa entrada gratuita. O horário específico ainda não foi localizado nos canais oficiais.\n\nQUANDO: 31 DEZ 2026, à noite; horário do show a divulgar\nONDE: Largo do Baronda, beira-mar, Capão da Canoa, RS\nENTRADA: Entrada gratuita, segundo a divulgação regional\nLINK OFICIAL: https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79\n\nSiga @entressala_ para acompanhar grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo (Turma Futebol Clube, 2026): Cadu Fernandes / Aurora Cultural.",
-      "service_items": [
-        {
-          "kind": "event",
-          "when": "31 DEZ 2026, à noite; horário do show a divulgar",
-          "where": "Largo do Baronda, beira-mar, Capão da Canoa, RS",
-          "admission": "Entrada gratuita, segundo a divulgação regional",
-          "official_url": "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
-        }
-      ],
-      "editorial_review": {
-        "reviewer_type": "assistant",
-        "reviewer": "ChatGPT",
-        "decision": "APPROVED",
-        "checked_at": "2026-12-22T10:05:43-03:00",
-        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/de270610f45ad8b38c57bf8bbf8ee10bea1e4557/instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/QA-PREVIEW.json",
-        "facts_checked": true,
-        "subject_match_checked": true,
-        "visual_mobile_checked": true,
-        "caption_checked": true,
-        "dedupe_checked": true,
-        "editorial_appeal_checked": true,
-        "authenticity_checked": true,
-        "findings": {
-          "facts_checked": "Contrato municipal 571/2026, Diário de 08/10, p. 79, confirma Turma do Pagode na virada 31/12–01/01 no Baronda; Litoral na Rede confirma gratuidade. Notícias de 21/12 indicam início geral da programação às 0h15 de 01/01, sem individualizar o horário do grupo; a legenda não promete horário específico.",
-          "subject_match_checked": "Foto de Cadu Fernandes na Aurora Cultural de 18/09/2026, mostra o palco Turma Futebol Clube e o grupo em apresentação, explicitamente arquivo e não foto do evento futuro.",
-          "visual_mobile_checked": "Prévia mobile e JPEG final vistos: título, data de referência da virada, cidade, local, gratuidade, domínio e CTA legíveis; foto de palco escura em plano aberto, mas identificável, sem cortes no texto ou sobreposição.",
-          "caption_checked": "Legenda final contém serviço, fonte oficial, ressalva de horário individual a confirmar, CTA, crédito Cadu Fernandes/Aurora Cultural e link de créditos, sem duplicações ou promessa de horário.",
-          "dedupe_checked": "Histórico reserva URL, SHA original e hash visual apenas para este ID; render antirreuso aprovado, nenhuma reserva de outro ID identificada; quatro hashes recalculados e coincidentes.",
-          "editorial_appeal_checked": "Show gratuito de atração nacional na virada de Capão, contratação municipal comprovada e prioridade COR23. Uma fotografia de apresentação real com serviço útil e chamada cultural.",
-          "authenticity_checked": "Fotografia original publicada em matéria de 18/09/2026, crédito Cadu Fernandes; prévia e JPEG conferidos, arquivo identificado, SHA original vinculado ao COR21 51064287150."
-        },
-        "reviewed_media_sha256": [
-          "c5198519c1298766b963a32e697bbf7cef1b988c85a5cc807ec3483c0cbe3d46"
-        ],
-        "reviewed_caption_sha256": "b28a933f974b611294ec7567de5e63b0508335fbe60d23f484de7d5a79dfdd8f",
-        "reviewed_candidate_sha256": "50bc5a968fe9454e9b8c08405f72e4e7d02ec3a409cf4c1bacde133f4725e368",
-        "reviewed_credits_sha256": "18ba1e05f8f577d7fd01edcb68158deac7256225ef18231d9c4134516cef55ba"
-      },
-      "images": [
-        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/01.jpg"
-      ],
-      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/CREDITOS.md",
-      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/CREDITOS.md",
-      "assetsReady": false,
-      "editorial_qa": {
-        "version": "entressala-social-qa-v2.0",
-        "id": "ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO",
-        "test_only": false,
-        "candidate_sha256": "50bc5a968fe9454e9b8c08405f72e4e7d02ec3a409cf4c1bacde133f4725e368",
-        "media_sha256": [
-          "c5198519c1298766b963a32e697bbf7cef1b988c85a5cc807ec3483c0cbe3d46"
-        ],
-        "source_sha256": [
-          "000b46cee0563d1d7efc9988d2250c5ea324769377a85761a02eeead2c0d7931"
-        ],
-        "caption_sha256": "b28a933f974b611294ec7567de5e63b0508335fbe60d23f484de7d5a79dfdd8f",
-        "credits_sha256": "18ba1e05f8f577d7fd01edcb68158deac7256225ef18231d9c4134516cef55ba",
-        "photo_source_policy": "public",
-        "status": "BLOCKED_REVIEW",
-        "issues": [
-          {
-            "code": "REVIEW_STALE",
-            "field": "editorial_review.checked_at",
-            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
-          }
-        ],
-        "preview_file": "instagram/assets/ENTRESSALA-IG-20261222-TURMA-DO-PAGODE-CAPAO/QA-PREVIEW.json"
-      },
-      "date_city_visible": true,
-      "image_uniqueness_checked": true,
-      "newsfirst_option_b_checked": true
-    },
-    {
-      "id": "ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA",
-      "publish_local_date": "2026-12-23",
-      "valid_through_local_date": "2026-12-31",
-      "verified_at": "2026-12-23",
-      "approved": true,
-      "eligibleForScheduling": true,
-      "kind": "event",
-      "editorial_scope": "regional",
-      "editorial_angle": "Dupla brasileira de projeção internacional no Réveillon do Privilège, com bilheteria ativa e serviço confirmado pelo produtor.",
-      "source_edition_id": "EC-2026-12-19",
-      "source_item_kind": "highlight",
-      "source_item_id": "dubdogz",
-      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-19/materias/destaque-dubdogz/",
-      "factual_sources": [
-        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842",
-        "https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842",
-        "https://metropole.agency/dubdogz",
-        "https://www.insomniac.com/music/artists/dubdogz/"
-      ],
-      "caption": "DUBDOGZ NA VIRADA DE XANGRI-LÁ\n\nOs irmãos Marcos e Lucas Schmidt, com passagens por Tomorrowland e Rock in Rio, são a atração confirmada da festa de Réveillon do Privilège Sul. A noite tem dez horas de programação; o horário individual do duo ainda não foi divulgado.\n\nQUANDO: 31 DEZ 2026, 23h, até 01 JAN 2027, 9h; horário do set a confirmar\nONDE: Privilège Sul, RS-389, 6500, Balneário Maristela, Xangri-lá, RS\nINGRESSOS: A partir de R$ 250 (lotes dinâmicos); 18 anos\nLINK OFICIAL: https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842\n\nSiga @entressala_ para descobrir grandes shows e planejar sua agenda cultural.\n\nFoto de arquivo: Insomniac.",
-      "service_items": [
-        {
-          "kind": "event",
-          "when": "31 DEZ 2026, 23h, até 01 JAN 2027, 9h; horário do set a confirmar",
-          "where": "Privilège Sul, RS-389, 6500, Balneário Maristela, Xangri-lá, RS",
-          "admission": "A partir de R$ 250 (lotes dinâmicos); 18 anos",
-          "official_url": "https://www.sympla.com.br/evento/reveillon-privilege-xangri-la-dubdogz-2027/3336842"
-        }
-      ],
-      "editorial_review": {
-        "reviewer_type": "assistant",
-        "reviewer": "ChatGPT",
-        "decision": "APPROVED",
-        "checked_at": "2026-12-23T11:06:58-03:00",
-        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/0102cae70734399890df881186d05b7eaa70f311/instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/QA-PREVIEW.json",
-        "facts_checked": true,
-        "subject_match_checked": true,
-        "visual_mobile_checked": true,
-        "caption_checked": true,
-        "dedupe_checked": true,
-        "editorial_appeal_checked": true,
-        "authenticity_checked": true,
-        "findings": {
-          "facts_checked": "Página oficial do produtor na Sympla confirma 31/12 às 23h até 01/01 às 9h, Privilège Sul, endereço e 18 anos; horário individual não anunciado. Versão indexada da bilheteria consultada hoje mostra setor a partir de R$250; página direta confirma lotes dinâmicos, mas não exibe preço atual no texto acessível. Legenda alerta sobre lotes dinâmicos, sem garantir disponibilidade. Agência Metropole confirma Tomorrowland e Rock in Rio.",
-          "subject_match_checked": "Retrato da página de artista Insomniac e fotografia original abertos: Marcos e Lucas Schmidt com jaquetas pretas em fundo claro; JPEG final corresponde à mesma fotografia, identificada como arquivo.",
-          "visual_mobile_checked": "Prévia 390x488 e JPEG final de 1080x1350 inspecionados: título em duas linhas, rostos íntegros, data, cidade, local, preço, 18+, domínio e CTA visíveis, contraste suficiente, sem cortes no texto. Crédito discreto no rodapé.",
-          "caption_checked": "Legenda final inclui data/horário de abertura e encerramento, set a confirmar, endereço completo, preço de referência com lotes dinâmicos, restrição etária, URL oficial, CTA e crédito de arquivo mais link de créditos; hash recalculado e coincidente.",
-          "dedupe_checked": "Histórico de origem e SHA original reservados apenas para este ID, registro visual do mesmo ID, preflight COR23 e render antirreuso concluídos com sucesso; fila única e snapshot confirmado.",
-          "editorial_appeal_checked": "Dupla brasileira com projeção internacional documentada pela agência, incluindo festivais Tomorrowland e Rock in Rio; evento futuro de Réveillon com bilheteria e serviço útil, priorizado conforme COR23.",
-          "authenticity_checked": "Retrato real da página de artista Insomniac, sem autoria individual informada, identificado como arquivo na arte e legenda, original medido no COR21 de hoje. JPEG e créditos verificados e quatro hashes recalculados independentemente."
-        },
-        "reviewed_media_sha256": [
-          "60bf10a9faad9509c7b8c81d35ad9b0428d17e659bc2cffc7ec595b5d60fa099"
-        ],
-        "reviewed_caption_sha256": "29aaf239dbfcb67ae54a6d387c469516417040c25ddd8005380b03ca4decb8ef",
-        "reviewed_candidate_sha256": "bd6ccb3bdb1558bf74daa8e3b5e961c4727f063262624ab4045caca9aaea666f",
-        "reviewed_credits_sha256": "cddee2a7d83ee18eaf6e21e39206335faea2cdf54131877898a646c8dcd71b4d"
-      },
-      "images": [
-        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/01.jpg"
-      ],
-      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/CREDITOS.md",
-      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/CREDITOS.md",
-      "assetsReady": false,
-      "editorial_qa": {
-        "version": "entressala-social-qa-v2.0",
-        "id": "ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA",
-        "test_only": false,
-        "candidate_sha256": "bd6ccb3bdb1558bf74daa8e3b5e961c4727f063262624ab4045caca9aaea666f",
-        "media_sha256": [
-          "60bf10a9faad9509c7b8c81d35ad9b0428d17e659bc2cffc7ec595b5d60fa099"
-        ],
-        "source_sha256": [
-          "d7a74dc0c05dfb626c174fcb69dc1fd81390bd8e4c720abdcdc4512f1a47d323"
-        ],
-        "caption_sha256": "29aaf239dbfcb67ae54a6d387c469516417040c25ddd8005380b03ca4decb8ef",
-        "credits_sha256": "cddee2a7d83ee18eaf6e21e39206335faea2cdf54131877898a646c8dcd71b4d",
-        "photo_source_policy": "public",
-        "status": "BLOCKED_REVIEW",
-        "issues": [
-          {
-            "code": "REVIEW_STALE",
-            "field": "editorial_review.checked_at",
-            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
-          }
-        ],
-        "preview_file": "instagram/assets/ENTRESSALA-IG-20261223-DUBDOGZ-XANGRI-LA/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,
@@ -684,98 +316,6 @@
       "newsfirst_option_b_checked": true
     },
     {
-      "id": "ENTRESSALA-IG-20261227-REVEILLON-PAULISTA",
-      "publish_local_date": "2026-12-27",
-      "valid_through_local_date": "2026-12-31",
-      "verified_at": "2026-12-27",
-      "approved": true,
-      "eligibleForScheduling": true,
-      "kind": "event",
-      "editorial_scope": "regional",
-      "editorial_angle": "Programação gratuita de grande porte com artistas nacionais e serviço de horários para planejar a virada na Avenida Paulista.",
-      "source_edition_id": "EC-2026-12-26",
-      "source_item_kind": "article",
-      "source_item_id": "paulista",
-      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/paulista/",
-      "factual_sources": [
-        "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos",
-        "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais",
-        "https://prefeitura.sp.gov.br/web/cultura/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-silenciosos-1"
-      ],
-      "caption": "RÉVEILLON NA PAULISTA\n\nA virada reúne grandes nomes da música brasileira em uma programação gratuita. Às 13h, Flavio Vitor abre os shows; Frei Gilson às 14h30, Padre Marcelo Rossi às 15h45, Lauana Prado às 17h20, Joelma às 18h40, Jão às 20h, Alcione às 22h e Péricles com convidados às 23h20. À meia-noite, fogos de baixa emissão sonora. Baby do Brasil encerra a festa às 1h40 de 1º de janeiro.\n\nQUANDO: 31 DEZ 2026, a partir das 13h, até a madrugada de 1º JAN 2027\nONDE: Avenida Paulista, altura do nº 2.355, São Paulo, SP\nINGRESSOS: Entrada gratuita\nLINK OFICIAL: https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Prefeitura de São Paulo / Divulgação (via Melhores Destinos).",
-      "service_items": [
-        {
-          "kind": "event",
-          "when": "31 DEZ 2026, a partir das 13h, até a madrugada de 1º JAN 2027",
-          "where": "Avenida Paulista, altura do nº 2.355, São Paulo, SP",
-          "admission": "Entrada gratuita",
-          "official_url": "https://prefeitura.sp.gov.br/pt/w/r%C3%A9veillon-da-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais"
-        }
-      ],
-      "editorial_review": {
-        "reviewer_type": "assistant",
-        "reviewer": "ChatGPT",
-        "decision": "APPROVED",
-        "checked_at": "2026-12-27T10:03:55-03:00",
-        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/48583444b1f0e4f531d33a5d178a5c2ac0115857/instagram/assets/ENTRESSALA-IG-20261227-REVEILLON-PAULISTA/QA-PREVIEW.json",
-        "facts_checked": true,
-        "subject_match_checked": true,
-        "visual_mobile_checked": true,
-        "caption_checked": true,
-        "dedupe_checked": true,
-        "editorial_appeal_checked": true,
-        "authenticity_checked": true,
-        "findings": {
-          "facts_checked": "Prefeitura de São Paulo, nota de 17/12/2026 reconsultada hoje, confirma shows gratuitos a partir das 13h em 31/12, elenco e horários da legenda, Péricles às 23h20, Baby do Brasil às 1h40 de 01/01 e endereço Paulista 2.355. Horário da São Silvestre não é citado na pauta.",
-          "subject_match_checked": "Original aberto na matéria Melhores Destinos de 18/12/2026 e JPEG final comparados: mesmos prédios, palco, fogos e enquadramento da Paulista; imagem de arquivo, não da edição futura.",
-          "visual_mobile_checked": "Prévia móvel 390x488 e JPEG 1080x1350 efetivamente abertos: título, artistas, data, hora, cidade, endereço, gratuidade, domínio, CTA e crédito de arquivo legíveis, sem texto cortado. Foto com contraste e composição editorial.",
-          "caption_checked": "Legenda final relida, incluindo horários, virada de ano, endereço, gratuidade, URL oficial, CTA, crédito de arquivo e link automático de créditos. SHA-256 da legenda recalculado e coincidente.",
-          "dedupe_checked": "Um candidato do dia, FINAL READY e snapshot coincidentes; histórico de origem, SHA original e hash visual reservados para este mesmo ID, render e preflight COR23 concluídos com sucesso; nenhum outro ID com a origem/hash conferido.",
-          "editorial_appeal_checked": "Evento gratuito de grande porte com artistas nacionais e 14 horas de programação confirmadas pelo município; selecionado como MAJOR_SHOW no inventário das duas edições. Serviço acionável a quatro dias da virada.",
-          "authenticity_checked": "Foto real aberta no endereço original vinculado pela matéria de 18/12, crédito Prefeitura de São Paulo / Divulgação confirmado na página; identificada como arquivo na arte, legenda e CREDITOS.md. Quatro SHA-256 recalculados independentemente sobre JPEG, legenda, candidato e créditos e todos coincidentes."
-        },
-        "reviewed_media_sha256": [
-          "c53da09abfccaf228f8cda23145edf61db886cbabdf017ddbc291cf23598cc5d"
-        ],
-        "reviewed_caption_sha256": "3c99fa20cbb28061ab299e9cf92c960f7b2504a2ed7a05cdfe549a349a11c173",
-        "reviewed_candidate_sha256": "94dd6e4093f18ae0e257483dfe73b92f38ae92c57c6f27fea0a51de9f32e4896",
-        "reviewed_credits_sha256": "3804e1b4765e91ff366f43ec7beb9d26df50c41e31b866051c67e1ae5f73f466"
-      },
-      "images": [
-        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261227-REVEILLON-PAULISTA/01.jpg"
-      ],
-      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261227-REVEILLON-PAULISTA/CREDITOS.md",
-      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261227-REVEILLON-PAULISTA/CREDITOS.md",
-      "assetsReady": false,
-      "editorial_qa": {
-        "version": "entressala-social-qa-v2.0",
-        "id": "ENTRESSALA-IG-20261227-REVEILLON-PAULISTA",
-        "test_only": false,
-        "candidate_sha256": "94dd6e4093f18ae0e257483dfe73b92f38ae92c57c6f27fea0a51de9f32e4896",
-        "media_sha256": [
-          "c53da09abfccaf228f8cda23145edf61db886cbabdf017ddbc291cf23598cc5d"
-        ],
-        "source_sha256": [
-          "4f8097d50da7563f22f158e184e6850431e6b49a7f6fc8d09311d00427deb397"
-        ],
-        "caption_sha256": "3c99fa20cbb28061ab299e9cf92c960f7b2504a2ed7a05cdfe549a349a11c173",
-        "credits_sha256": "3804e1b4765e91ff366f43ec7beb9d26df50c41e31b866051c67e1ae5f73f466",
-        "photo_source_policy": "public",
-        "status": "BLOCKED_REVIEW",
-        "issues": [
-          {
-            "code": "REVIEW_STALE",
-            "field": "editorial_review.checked_at",
-            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
-          }
-        ],
-        "preview_file": "instagram/assets/ENTRESSALA-IG-20261227-REVEILLON-PAULISTA/QA-PREVIEW.json"
-      },
-      "date_city_visible": true,
-      "image_uniqueness_checked": true,
-      "newsfirst_option_b_checked": true
-    },
-    {
       "id": "ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP",
       "publish_local_date": "2026-12-28",
       "valid_through_local_date": "2027-01-16",
@@ -863,93 +403,6 @@
           }
         ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261228-LAURYN-HILL-WYCLEF-SP/QA-PREVIEW.json"
-      },
-      "date_city_visible": true,
-      "image_uniqueness_checked": true,
-      "newsfirst_option_b_checked": true
-    },
-    {
-      "id": "ENTRESSALA-IG-20261229-REVEILLON-HARMONIA",
-      "publish_local_date": "2026-12-29",
-      "valid_through_local_date": "2026-12-31",
-      "verified_at": "2026-12-29",
-      "approved": true,
-      "eligibleForScheduling": true,
-      "kind": "event",
-      "editorial_scope": "regional",
-      "editorial_angle": "Oito horas de música gratuita na virada oficial de Porto Alegre, com Projota e Os Travessos; a prefeitura detalhou também os acessos e o transporte em 28/12.",
-      "source_edition_id": "EC-2026-12-26",
-      "source_item_kind": "article",
-      "source_item_id": "harmonia",
-      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-26/materias/harmonia/",
-      "factual_sources": [
-        "https://prefeitura.poa.br/reveillonpoa",
-        "https://prefeitura.poa.br/gp/noticias/parque-harmonia-recebera-o-reveillon-2027-com-oito-horas-de-programacao-gratuita",
-        "https://prefeitura.poa.br/eptc/noticias/confira-o-esquema-de-transito-e-transporte-para-o-reveillon-2027-no-parque-harmonia",
-        "https://www.rsnoticias.top/2026/12/reveillon-2027-no-rs-festas-gratuitas.html"
-      ],
-      "caption": "PROJOTA E OS TRAVESSOS NA VIRADA DE PORTO ALEGRE\n\nO Parque Harmonia recebe oito horas de programação musical gratuita. Imperadores do Samba abre a festa, seguida de Dalaya, Tchê Guri, Projota e Os Travessos. À meia-noite, fogos de baixo ruído. O horário individual dos shows não foi divulgado nas páginas oficiais consultadas.\n\nQUANDO: 31 DEZ 2026, 19h, até 1 JAN 2027, 3h\nONDE: Parque Harmonia, Avenida Edvaldo Pereira Paiva, 63, Praia de Belas, Porto Alegre, RS\nINGRESSOS: Entrada gratuita na área geral; VIP e camarote pagos\nLINK OFICIAL: https://prefeitura.poa.br/reveillonpoa\n\nConfira as orientações de trânsito e os itens permitidos no site da prefeitura.\n\nSiga @entressala_ para descobrir grandes shows e festivais no Sul e em São Paulo.\n\nFoto de arquivo: Projota na Virada Cultural Paulista, 2017. ASCOM Prefeitura de Votuporanga, via Wikimedia Commons.",
-      "service_items": [
-        {
-          "kind": "event",
-          "when": "31 DEZ 2026, 19h, até 1 JAN 2027, 3h",
-          "where": "Parque Harmonia, Avenida Edvaldo Pereira Paiva, 63, Praia de Belas, Porto Alegre, RS",
-          "admission": "Entrada gratuita na área geral; VIP e camarote pagos",
-          "official_url": "https://prefeitura.poa.br/reveillonpoa"
-        }
-      ],
-      "editorial_review": {
-        "reviewer_type": "assistant",
-        "reviewer": "ChatGPT",
-        "decision": "APPROVED",
-        "checked_at": "2026-12-29T10:02:04-03:00",
-        "evidence_url": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/1b4ad4d0e98f9637a5fa9ed81a8bda068bdc01c7/instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/QA-PREVIEW.json",
-        "facts_checked": true,
-        "subject_match_checked": true,
-        "visual_mobile_checked": true,
-        "caption_checked": true,
-        "dedupe_checked": true,
-        "editorial_appeal_checked": true,
-        "authenticity_checked": true,
-        "findings": {
-          "facts_checked": "Prefeitura e Zig confirmam 31/12/2026 19h a 01/01/2027 03h, artistas, endereço e área geral gratuita; VIP/camarote pagos; horários individuais não anunciados.",
-          "subject_match_checked": "Prévia mostra Projota cantando ao microfone, assunto principal; o título inclui Os Travessos como segunda atração, sem afirmar que ambos aparecem na foto.",
-          "visual_mobile_checked": "Prévia JPEG aberta: título, data, cidade, local, gratuidade, domínio, CTA e crédito de arquivo legíveis; composição íntegra, sem corte de texto.",
-          "caption_checked": "Legenda final lida: serviço, URL oficial, CTA, crédito de arquivo e link de créditos presentes; concorda com a arte e fontes primárias.",
-          "dedupe_checked": "Histórico de URL e SHA256 original conferido: registro pertence apenas ao ID de hoje; candidato único e snapshot coincidente, render confirmou unicidade.",
-          "editorial_appeal_checked": "Duas atrações nacionais em programação municipal gratuita e iminente; inventário COR23 de 30 itens com seleção MAJOR_SHOW, regular e Verão publicados.",
-          "authenticity_checked": "Foto de arquivo específica de Projota, fonte Commons/ASCOM Prefeitura de Votuporanga com publicação em maio de 2017, identificada como arquivo na arte e legenda; sem mídia sintética."
-        },
-        "reviewed_media_sha256": [
-          "11a39503ce420991a637661d90e6a3fe44260793f704fa87d0158b8d6181453d"
-        ],
-        "reviewed_caption_sha256": "1ac4f3d570210cd974348eae4d78d68589725922d8cb569bf9181ae0849e938c",
-        "reviewed_candidate_sha256": "24edc3a82d0c7e8f94ce612185bf8f1b64e94b5f9f087e57a477b1384e17b7ef",
-        "reviewed_credits_sha256": "7dde215fb1b9dbefbdeb20bd3bbba9736464dc136f56fbcf5ce80497640fb6a2"
-      },
-      "images": [
-        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/01.jpg"
-      ],
-      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/CREDITOS.md",
-      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/CREDITOS.md",
-      "assetsReady": true,
-      "editorial_qa": {
-        "version": "entressala-social-qa-v2.0",
-        "id": "ENTRESSALA-IG-20261229-REVEILLON-HARMONIA",
-        "test_only": false,
-        "candidate_sha256": "24edc3a82d0c7e8f94ce612185bf8f1b64e94b5f9f087e57a477b1384e17b7ef",
-        "media_sha256": [
-          "11a39503ce420991a637661d90e6a3fe44260793f704fa87d0158b8d6181453d"
-        ],
-        "source_sha256": [
-          "17d6936aa3021555328b4f51156b966d198ac40c5bad62c1c0d52609275b2d6c"
-        ],
-        "caption_sha256": "1ac4f3d570210cd974348eae4d78d68589725922d8cb569bf9181ae0849e938c",
-        "credits_sha256": "7dde215fb1b9dbefbdeb20bd3bbba9736464dc136f56fbcf5ce80497640fb6a2",
-        "photo_source_policy": "public",
-        "status": "APPROVED",
-        "issues": [],
-        "preview_file": "instagram/assets/ENTRESSALA-IG-20261229-REVEILLON-HARMONIA/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,
@@ -1127,6 +580,86 @@
         "status": "APPROVED",
         "issues": [],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261231-PITBULL-SP/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE",
+      "publish_local_date": "2027-01-01",
+      "valid_through_local_date": "2027-01-28",
+      "verified_at": "2027-01-01",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A turnê mundial dos 50 anos de Exodus chega a Porto Alegre com dois shows completos, The Wailers e Pato Banton, e bilheteria aberta.",
+      "source_edition_id": "EC-2026-12-31",
+      "source_item_kind": "article",
+      "source_item_id": "wailers-reggae",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/materias/wailers-reggae/",
+      "factual_sources": [
+        "https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/",
+        "https://www.thewailers.com/tour/",
+        "https://www.thewailers.com/the-wailers-exodus-album-of-the-century-2027-world-tour/",
+        "https://www.sympla.com.br/eventos?city=porto-alegre-rs",
+        "https://bileto.sympla.com.br/event/129945"
+      ],
+      "caption": "SUMMER REGGAE EM PORTO ALEGRE\n\nThe Wailers celebra os 50 anos de Exodus em turnê mundial e divide a noite com Pato Banton no Araújo Vianna. Serão dois shows completos.\n\nQUANDO: 28 JAN 2027, abertura às 19h30 e shows às 21h\nONDE: Auditório Araújo Vianna, Avenida Osvaldo Aranha, 685, Porto Alegre, RS\nINGRESSOS: Ingressos: a partir de R$ 145 anunciados na Sympla; consulte lote, taxas e disponibilidade. Classificação de 16 anos.\nLINK OFICIAL: https://bileto.sympla.com.br/event/129945\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Mitchell Brunings, vocalista do The Wailers, 2022. Fonte: site oficial da banda.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "28 JAN 2027, abertura às 19h30 e shows às 21h",
+          "where": "Auditório Araújo Vianna, Avenida Osvaldo Aranha, 685, Porto Alegre, RS",
+          "admission": "Ingressos: a partir de R$ 145 anunciados na Sympla; consulte lote, taxas e disponibilidade. Classificação de 16 anos.",
+          "official_url": "https://bileto.sympla.com.br/event/129945"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE",
+        "test_only": false,
+        "candidate_sha256": "dd0d31047e32b8fc1324a57b8fa32b1cb422a32b597e52ee13401b2660db3a3d",
+        "media_sha256": [
+          "37cfb607a114e253c9ec09d0619e7ce5d4bc7a76d49be622754a457ab22c01d0"
+        ],
+        "source_sha256": [
+          "9b9d2a9053b0be490380f63f38a29d44145f7411a5d4bb95dd87d07434d1b5ac"
+        ],
+        "caption_sha256": "3ebfad5fb1906adc5319b669edf394f96ff2e8c28a9afa1c06851b35448db5dd",
+        "credits_sha256": "d3b9e906a129fc68d34389ecdf87a2da8f883bb19e3edb85acaef2b059940435",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,

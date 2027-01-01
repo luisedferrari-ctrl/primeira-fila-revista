@@ -255,6 +255,12 @@
       "publish_local_date": "2026-12-31",
       "source_image_sha256": "399832b4200a44727a028ccc4c38104e3bac51341ab020efeadd9d88dcf37b49",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://www.thewailers.com/wp-content/uploads/2023/02/2022-the-wailers-mitchell-brunings.jpg": {
+      "post_id": "ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE",
+      "publish_local_date": "2027-01-01",
+      "source_image_sha256": "9b9d2a9053b0be490380f63f38a29d44145f7411a5d4bb95dd87d07434d1b5ac",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -395,6 +401,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/3/36/Pitbull_in_Concert_in_Las_Vegas_%2826904123617%29.jpg",
       "publish_local_date": "2026-12-31"
+    },
+    "60fc62fc337c32fc34bc095c515ec95ec85fc9bfe66ff0dfd8bfdaaebb3fb93f": {
+      "post_id": "ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://www.thewailers.com/wp-content/uploads/2023/02/2022-the-wailers-mitchell-brunings.jpg",
+      "publish_local_date": "2027-01-01"
     }
   }
 }
