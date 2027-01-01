@@ -1,0 +1,304 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2027-01-01",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2027-01-01T09:00:48-03:00",
+  "attempt_id": "bridge-20270101-09-090048",
+  "status": "READY",
+  "edition_id": "EC-2026-12-31",
+  "edition_ids": [
+    "EC-2026-12-31",
+    "EC-2026-12-19"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-31:article:imbe-verao-gaucho",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de tradição gaúcha com shows gratuitos de 19 a 21/02; foto COR21 aprovada, mas programação musical sem horários individuais; alternativa após turnê mundial.",
+      "sources": [
+        "https://www.imbe.rs.gov.br/noticia/28958/28958?titulo=Imb%C3%A9+recebe+terceira+edi%C3%A7%C3%A3o+do+Festival+Ver%C3%A3o+Ga%C3%BAcho+em+fevereiro+de+2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-31:article:wailers-reggae",
+      "decision": "SELECTED",
+      "reason": "Dois shows internacionais em 28/01 com bilheteria aberta e turnê mundial Exodus confirmada; retrato oficial do vocalista medido no COR21 alternativo.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/",
+        "https://www.thewailers.com/tour/",
+        "https://www.thewailers.com/the-wailers-exodus-album-of-the-century-2027-world-tour/",
+        "https://bileto.sympla.com.br/event/129945",
+        "https://www.sympla.com.br/eventos?city=porto-alegre-rs"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda da banda confirma turnê mundial Exodus 2027 e a casa anuncia dois shows completos com Pato Banton."
+    },
+    {
+      "key": "EC-2026-12-31:article:bosque-teatro",
+      "decision": "ALTERNATIVE",
+      "reason": "Temporada infantil de 05 a 31/01 com sessões e preço descritos no artigo; foto original respondeu 403 e alternativa fotográfica ainda precisaria de apuração.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/projeto-ferias-no-bosque-apresenta-os-tres-porquinhos-em-janeiro-em-campinas-157537"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-31:article:ceu-campinas",
+      "decision": "ALTERNATIVE",
+      "reason": "Visitação do observatório anunciada para janeiro, com condições meteorológicas e preço no artigo; original abaixo do mínimo COR21, requer outra foto.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/de-eclipses-a-superluas-veja-os-fenomenos-que-iluminaram-o-ceu-de-campinas-em-2026-156311"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-31:article:ceclimar-verao",
+      "decision": "ALTERNATIVE",
+      "reason": "Oficinas e realidade virtual em janeiro e fevereiro, agendamento a partir de 4/1; foto da sede medida, mas página UFRGS não abriu nesta consulta.",
+      "sources": [
+        "https://www.ufrgs.br/site/events/programacao-de-verao-realidade-virtual/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-31:highlight:torres-virada",
+      "decision": "REJECTED",
+      "reason": "Show dos Paralamas previsto para 00h15 de hoje já ocorreu na janela da virada; sem utilidade para publicação noturna.",
+      "sources": [
+        "https://torres.rs.gov.br/2026/12/30/reveillon-torres-2027-confira-a-programacao-completa-de-shows-a-beira-mar-para-celebrar-a-chegada-do-novo-ano/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Programação oficial de Réveillon de Torres teve Os Paralamas do Sucesso como atração nacional.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-31:highlight:capao-virada",
+      "decision": "REJECTED",
+      "reason": "Operação da virada encerrada até 2h30 de 1/1; evento não estará vigente no horário de publicação.",
+      "sources": [
+        "https://capaodacanoa.rs.gov.br/noticia/view/975/reveillon-2027-prefeitura-de-capao-da-canoa-prepara-operacao-especial-para-garantir-mais-seguranca-limpeza-e-organizacao-na-virada-de-ano"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Programação municipal da virada no Largo do Baronda e atração Turma do Pagode de projeção nacional.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-31:highlight:tche-rock",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival aberto ao público em 8 e 9/1 com programação oficial por dia; original de RBS abaixo do mínimo COR21, requer nova foto; horários individuais ainda ausentes.",
+      "sources": [
+        "https://tcherock.com.br/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Programação oficial reúne Rosa Tattooada, Acústicos & Valvulados, Nei Van Soria e Sady Homrich em dois dias."
+    },
+    {
+      "key": "EC-2026-12-31:highlight:torres-grande-encontro",
+      "decision": "ALTERNATIVE",
+      "reason": "Show gratuito de 16/1 às 20h, confirmado pelo guia oficial; foto de Renato Borghetti medida e alternativa de alto mérito após turnê internacional.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Guia municipal confirma Renato Borghetti, Os Fagundes e outras 12 atrações musicais."
+    },
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento gastronômico de 23/1 com visita gratuita mediante cadastro confirmado pela organização; foto original abaixo do mínimo, requer nova foto.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Extraordinário de 19/12 publicado com divisão por dia e venda em Capão; fontes atuais confirmam programação já coberta, sem novidade comprovada.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes",
+        "https://www.instagram.com/p/DhJj-_Ljb4A/",
+        "https://uhuu.com/evento/rs/xangri-la/planeta-atlantida-2027-17025"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Organizador e bilheteria confirmam festival nacional de dois dias, com Anitta, Luan Santana e Jorge & Mateus.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "REJECTED",
+      "reason": "Apresentação dos Paralamas na virada já encerrada no início de 1/1, e também abordada em 21/12.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Agenda oficial da banda nacional Os Paralamas do Sucesso confirma o espetáculo em Torres.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "REJECTED",
+      "reason": "Festa de Réveillon iniciada em 31/12 às 21h, não vigente na publicação noturna de 1/1.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "REJECTED",
+      "reason": "Mesmo show e turnê já selecionados no candidato regular de 20/12, sem novidade comprovada no inventário.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/",
+        "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/fila-editorial.json"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Casa de shows anuncia apresentação da banda britânica em turnê comemorativa internacional RE:CREATED.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Evento Pipa Parade no Ramblas ocorreu em 20/12; data publicada já encerrada.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "REJECTED",
+      "reason": "Show de Réveillon da Turma do Pagode já encerrado e candidato regular anterior de 22/12 cobre o mesmo evento.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Contratação municipal da banda Turma do Pagode, atração de projeção nacional na virada.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "REJECTED",
+      "reason": "Festa anunciada até 9h de 1/1, não estará vigente às 19h; já abordada no candidato de 23/12.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Bilheteria Sympla anuncia a dupla brasileira Dubdogz de projeção internacional no Réveillon Privilège.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Prova em 16/1 com regulamento oficial e inscrições encerradas; pode servir a espectadores, foto COR21 passou.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "REJECTED",
+      "reason": "Parque da Guarita já foi pauta regular de 26/12; não há novidade específica comprovada.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita",
+        "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/fila-editorial.json"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Restaurante Cantinho do Pescador permanece opção de roteiro de temporada no guia municipal; foto medida, prioridade inferior à música.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "REJECTED",
+      "reason": "Programação municipal de 31/12 junto à plataforma já terminou; não está vigente no horário da publicação.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Datas de abril confirmadas no guia municipal, atrações e horários detalhados ainda pendentes; foto de arquivo medida.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE",
+    "publish_local_date": "2027-01-01",
+    "valid_through_local_date": "2027-01-28",
+    "verified_at": "2027-01-01",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "A turnê mundial dos 50 anos de Exodus chega a Porto Alegre com dois shows completos, The Wailers e Pato Banton, e bilheteria aberta.",
+    "source_edition_id": "EC-2026-12-31",
+    "source_item_kind": "article",
+    "source_item_id": "wailers-reggae",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/materias/wailers-reggae/",
+    "factual_sources": [
+      "https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/",
+      "https://www.thewailers.com/tour/",
+      "https://www.thewailers.com/the-wailers-exodus-album-of-the-century-2027-world-tour/",
+      "https://www.sympla.com.br/eventos?city=porto-alegre-rs",
+      "https://bileto.sympla.com.br/event/129945"
+    ],
+    "caption": "SUMMER REGGAE EM PORTO ALEGRE\n\nThe Wailers celebra os 50 anos de Exodus em turnê mundial e divide a noite com Pato Banton no Araújo Vianna. Serão dois shows completos.\n\nQUANDO: 28 JAN 2027, abertura às 19h30 e shows às 21h\nONDE: Auditório Araújo Vianna, Avenida Osvaldo Aranha, 685, Porto Alegre, RS\nINGRESSOS: Ingressos: a partir de R$ 145 anunciados na Sympla; consulte lote, taxas e disponibilidade. Classificação de 16 anos.\nLINK OFICIAL: https://bileto.sympla.com.br/event/129945\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Mitchell Brunings, vocalista do The Wailers, 2022. Fonte: site oficial da banda.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "28 JAN 2027, abertura às 19h30 e shows às 21h",
+        "where": "Auditório Araújo Vianna, Avenida Osvaldo Aranha, 685, Porto Alegre, RS",
+        "admission": "Ingressos: a partir de R$ 145 anunciados na Sympla; consulte lote, taxas e disponibilidade. Classificação de 16 anos.",
+        "official_url": "https://bileto.sympla.com.br/event/129945"
+      }
+    ],
+    "slides": [
+      {
+        "title": "The Wailers e Pato Banton",
+        "eyebrow": "MÚSICA · SHOW INTERNACIONAL",
+        "subtitle": "50 anos de Exodus em Porto Alegre.",
+        "asset_type": "web_photo",
+        "image_url": "https://www.thewailers.com/wp-content/uploads/2023/02/2022-the-wailers-mitchell-brunings.jpg",
+        "source_page_url": "https://www.thewailers.com/the-wailers-live-photos/",
+        "context": "Retrato de arquivo de 2022 de Mitchell Brunings, vocalista do The Wailers, publicado na galeria oficial da banda. Não retrata Pato Banton ou a turnê de 2027.",
+        "is_archival": true,
+        "depicts": "Mitchell Brunings de boné e camisa xadrez, posando diante de escadas.",
+        "specific_to_subject": true,
+        "date_label": "28 JAN 2027 · 21H",
+        "city": "PORTO ALEGRE · RS",
+        "venue_label": "ARAÚJO VIANNA",
+        "ticket_label": "A PARTIR DE R$ 145",
+        "link_label": "bileto.sympla.com.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para grandes shows.",
+        "photo_check": {
+          "width": 800,
+          "height": 803,
+          "bytes": 67204,
+          "sha256": "9b9d2a9053b0be490380f63f38a29d44145f7411a5d4bb95dd87d07434d1b5ac",
+          "run_id": "53135611686"
+        }
+      }
+    ]
+  }
+}

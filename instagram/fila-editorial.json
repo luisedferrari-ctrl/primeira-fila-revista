@@ -2254,6 +2254,66 @@
         "reviewed_candidate_sha256": "ac29ec2c78fb3ebc09533cab51f6d47180ebb278fa97c6e3626eaac6a45b2d08",
         "reviewed_credits_sha256": "50a47e6ab519e8e0c9fddc74792574fe0ae65ee4419338f8a134e4ba462e3b1d"
       }
+    },
+    {
+      "id": "ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE",
+      "publish_local_date": "2027-01-01",
+      "valid_through_local_date": "2027-01-28",
+      "verified_at": "2027-01-01",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "A turnê mundial dos 50 anos de Exodus chega a Porto Alegre com dois shows completos, The Wailers e Pato Banton, e bilheteria aberta.",
+      "source_edition_id": "EC-2026-12-31",
+      "source_item_kind": "article",
+      "source_item_id": "wailers-reggae",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/materias/wailers-reggae/",
+      "factual_sources": [
+        "https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/",
+        "https://www.thewailers.com/tour/",
+        "https://www.thewailers.com/the-wailers-exodus-album-of-the-century-2027-world-tour/",
+        "https://www.sympla.com.br/eventos?city=porto-alegre-rs",
+        "https://bileto.sympla.com.br/event/129945"
+      ],
+      "caption": "SUMMER REGGAE EM PORTO ALEGRE\n\nThe Wailers celebra os 50 anos de Exodus em turnê mundial e divide a noite com Pato Banton no Araújo Vianna. Serão dois shows completos.\n\nQUANDO: 28 JAN 2027, abertura às 19h30 e shows às 21h\nONDE: Auditório Araújo Vianna, Avenida Osvaldo Aranha, 685, Porto Alegre, RS\nINGRESSOS: Ingressos: a partir de R$ 145 anunciados na Sympla; consulte lote, taxas e disponibilidade. Classificação de 16 anos.\nLINK OFICIAL: https://bileto.sympla.com.br/event/129945\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Mitchell Brunings, vocalista do The Wailers, 2022. Fonte: site oficial da banda.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "28 JAN 2027, abertura às 19h30 e shows às 21h",
+          "where": "Auditório Araújo Vianna, Avenida Osvaldo Aranha, 685, Porto Alegre, RS",
+          "admission": "Ingressos: a partir de R$ 145 anunciados na Sympla; consulte lote, taxas e disponibilidade. Classificação de 16 anos.",
+          "official_url": "https://bileto.sympla.com.br/event/129945"
+        }
+      ],
+      "slides": [
+        {
+          "title": "The Wailers e Pato Banton",
+          "eyebrow": "MÚSICA · SHOW INTERNACIONAL",
+          "subtitle": "50 anos de Exodus em Porto Alegre.",
+          "asset_type": "web_photo",
+          "image_url": "https://www.thewailers.com/wp-content/uploads/2023/02/2022-the-wailers-mitchell-brunings.jpg",
+          "source_page_url": "https://www.thewailers.com/the-wailers-live-photos/",
+          "context": "Retrato de arquivo de 2022 de Mitchell Brunings, vocalista do The Wailers, publicado na galeria oficial da banda. Não retrata Pato Banton ou a turnê de 2027.",
+          "is_archival": true,
+          "depicts": "Mitchell Brunings de boné e camisa xadrez, posando diante de escadas.",
+          "specific_to_subject": true,
+          "date_label": "28 JAN 2027 · 21H",
+          "city": "PORTO ALEGRE · RS",
+          "venue_label": "ARAÚJO VIANNA",
+          "ticket_label": "A PARTIR DE R$ 145",
+          "link_label": "bileto.sympla.com.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para grandes shows.",
+          "photo_check": {
+            "width": 800,
+            "height": 803,
+            "bytes": 67204,
+            "sha256": "9b9d2a9053b0be490380f63f38a29d44145f7411a5d4bb95dd87d07434d1b5ac",
+            "run_id": "53135611686"
+          }
+        }
+      ]
     }
   ]
 }
