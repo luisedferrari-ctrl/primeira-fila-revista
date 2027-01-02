@@ -475,7 +475,7 @@
       ],
       "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/CREDITOS.md",
       "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/CREDITOS.md",
-      "assetsReady": true,
+      "assetsReady": false,
       "editorial_qa": {
         "version": "entressala-social-qa-v2.0",
         "id": "ENTRESSALA-IG-20261230-RUSH-SP",
@@ -490,8 +490,14 @@
         "caption_sha256": "b43423d722264300abda301c70fcfc8335a23fc50d26ae804ff12328787d04fe",
         "credits_sha256": "8129829bdd6b61d77b5a5f498d7645747dfe9b3902dec3850edb3996e5da78ad",
         "photo_source_policy": "public",
-        "status": "APPROVED",
-        "issues": [],
+        "status": "BLOCKED_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          }
+        ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20261230-RUSH-SP/QA-PREVIEW.json"
       },
       "date_city_visible": true,
@@ -660,6 +666,84 @@
           }
         ],
         "preview_file": "instagram/assets/ENTRESSALA-IG-20270101-WAILERS-PORTO-ALEGRE/QA-PREVIEW.json"
+      },
+      "date_city_visible": true,
+      "image_uniqueness_checked": true,
+      "newsfirst_option_b_checked": true
+    },
+    {
+      "id": "ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES",
+      "publish_local_date": "2027-01-02",
+      "valid_through_local_date": "2027-01-16",
+      "verified_at": "2027-01-02",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Quatorze atrações de música gaúcha se encontram em uma noite gratuita à beira-mar em Torres, com Renato Borghetti e Os Fagundes.",
+      "source_edition_id": "EC-2026-12-31",
+      "source_item_kind": "highlight",
+      "source_item_id": "torres-grande-encontro",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/materias/destaque-torres-grande-encontro/",
+      "factual_sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027",
+        "https://torres.rs.gov.br/2026/12/08/cultura-e-tradicao-o-grande-encontro-gaucho-confirma-retorno-a-torres-em-janeiro-de-2027/",
+        "https://araujoviannaoficial.com.br/programacao/o-grande-encontro-2/"
+      ],
+      "caption": "O GRANDE ENCONTRO EM TORRES\n\nRenato Borghetti, Os Fagundes, Marcello Caminha e outros grandes nomes da música gaúcha dividem o palco da Prainha. O espetáculo reúne 14 atrações e leva à beira-mar um projeto que já percorreu o estado.\n\nQUANDO: 16 JAN 2027, às 20h\nONDE: Praça Borges de Medeiros (Praça da Prainha), Avenida Beira-Mar, Torres, RS\nINGRESSOS: Entrada franca para todas as idades; interpretação em Libras. Leve sua cadeira.\nLINK OFICIAL: https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Renato Borghetti, Brasília, 2006 — Wilson Dias/ABr, via Wikimedia Commons.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "16 JAN 2027, às 20h",
+          "where": "Praça Borges de Medeiros (Praça da Prainha), Avenida Beira-Mar, Torres, RS",
+          "admission": "Entrada franca para todas as idades; interpretação em Libras. Leve sua cadeira.",
+          "official_url": "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027"
+        }
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/luisedferrari-ctrl/primeira-fila-revista/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES/01.jpg"
+      ],
+      "credits_document": "https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES/CREDITOS.md",
+      "first_comment": "Fontes das imagens: https://github.com/luisedferrari-ctrl/primeira-fila-revista/blob/entressala-piloto-2026-11/instagram/assets/ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES/CREDITOS.md",
+      "assetsReady": false,
+      "editorial_qa": {
+        "version": "entressala-social-qa-v2.0",
+        "id": "ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES",
+        "test_only": false,
+        "candidate_sha256": "29fff2832a42b3a8623e7936a1344c584e6980f676a782b4ef76acdeaa995bfc",
+        "media_sha256": [
+          "607560e314485c441b6f4fce8058d935bcf046c71d8afbba729e8901080afd38"
+        ],
+        "source_sha256": [
+          "0ee6bc3a43c8cb7f8ccba38219aaaf321a667b5fdfcc6a40ebb75b9be4f22e4f"
+        ],
+        "caption_sha256": "e180b17ab12d26c8d84d80e189d1d949104982dee826fc02d636f9ce06f0d9fb",
+        "credits_sha256": "e4695d8bc1685e9e15e062f9ab97978dfc549505d5359902201378e5cbeee972",
+        "photo_source_policy": "public",
+        "status": "PENDING_REVIEW",
+        "issues": [
+          {
+            "code": "REVIEW_MISSING",
+            "field": "editorial_review",
+            "finding": "Segunda passagem editorial real com observacoes e evidencias obrigatoria."
+          },
+          {
+            "code": "REVIEW_STALE",
+            "field": "editorial_review.checked_at",
+            "finding": "Revisao sem horario valido ou fora da janela de 48 horas."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Revisao nao corresponde aos arquivos e legenda finais."
+          },
+          {
+            "code": "REVIEW_CONTENT_MISMATCH",
+            "field": "editorial_review",
+            "finding": "Pauta ou creditos mudaram depois da revisao."
+          }
+        ],
+        "preview_file": "instagram/assets/ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES/QA-PREVIEW.json"
       },
       "date_city_visible": true,
       "image_uniqueness_checked": true,

@@ -261,6 +261,12 @@
       "publish_local_date": "2027-01-01",
       "source_image_sha256": "9b9d2a9053b0be490380f63f38a29d44145f7411a5d4bb95dd87d07434d1b5ac",
       "channel": "Buffer"
+    },
+    "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/1/1f/Renatoborghetti2006.jpg": {
+      "post_id": "ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES",
+      "publish_local_date": "2027-01-02",
+      "source_image_sha256": "0ee6bc3a43c8cb7f8ccba38219aaaf321a667b5fdfcc6a40ebb75b9be4f22e4f",
+      "channel": "Buffer"
     }
   },
   "visual_hashes": {
@@ -407,6 +413,12 @@
       "slide_number": 1,
       "image_key": "authorized_photo:https://www.thewailers.com/wp-content/uploads/2023/02/2022-the-wailers-mitchell-brunings.jpg",
       "publish_local_date": "2027-01-01"
+    },
+    "6011600690073483fe99fe9d7f0c7f0f7e4d7e5d7edf6cd74eff5bf711f710c6": {
+      "post_id": "ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES",
+      "slide_number": 1,
+      "image_key": "authorized_photo:https://upload.wikimedia.org/wikipedia/commons/1/1f/Renatoborghetti2006.jpg",
+      "publish_local_date": "2027-01-02"
     }
   }
 }
