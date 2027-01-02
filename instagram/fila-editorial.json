@@ -2314,6 +2314,65 @@
           }
         }
       ]
+    },
+    {
+      "id": "ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES",
+      "publish_local_date": "2027-01-02",
+      "valid_through_local_date": "2027-01-16",
+      "verified_at": "2027-01-02",
+      "approved": true,
+      "eligibleForScheduling": true,
+      "kind": "event",
+      "editorial_scope": "regional",
+      "editorial_angle": "Quatorze atrações de música gaúcha se encontram em uma noite gratuita à beira-mar em Torres, com Renato Borghetti e Os Fagundes.",
+      "source_edition_id": "EC-2026-12-31",
+      "source_item_kind": "highlight",
+      "source_item_id": "torres-grande-encontro",
+      "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/materias/destaque-torres-grande-encontro/",
+      "factual_sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027",
+        "https://torres.rs.gov.br/2026/12/08/cultura-e-tradicao-o-grande-encontro-gaucho-confirma-retorno-a-torres-em-janeiro-de-2027/",
+        "https://araujoviannaoficial.com.br/programacao/o-grande-encontro-2/"
+      ],
+      "caption": "O GRANDE ENCONTRO EM TORRES\n\nRenato Borghetti, Os Fagundes, Marcello Caminha e outros grandes nomes da música gaúcha dividem o palco da Prainha. O espetáculo reúne 14 atrações e leva à beira-mar um projeto que já percorreu o estado.\n\nQUANDO: 16 JAN 2027, às 20h\nONDE: Praça Borges de Medeiros (Praça da Prainha), Avenida Beira-Mar, Torres, RS\nINGRESSOS: Entrada franca para todas as idades; interpretação em Libras. Leve sua cadeira.\nLINK OFICIAL: https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Renato Borghetti, Brasília, 2006 — Wilson Dias/ABr, via Wikimedia Commons.",
+      "service_items": [
+        {
+          "kind": "event",
+          "when": "16 JAN 2027, às 20h",
+          "where": "Praça Borges de Medeiros (Praça da Prainha), Avenida Beira-Mar, Torres, RS",
+          "admission": "Entrada franca para todas as idades; interpretação em Libras. Leve sua cadeira.",
+          "official_url": "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027"
+        }
+      ],
+      "slides": [
+        {
+          "title": "O Grande Encontro",
+          "eyebrow": "MÚSICA · GRANDES SHOWS",
+          "subtitle": "Renato Borghetti e Os Fagundes em Torres.",
+          "asset_type": "web_photo",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Renatoborghetti2006.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Renatoborghetti2006.jpg",
+          "photographer": "Wilson Dias/ABr",
+          "context": "Foto de arquivo publicada no Wikimedia Commons: Renato Borghetti em apresentação em Brasília em setembro de 2006. Não retrata o evento de 2027.",
+          "is_archival": true,
+          "depicts": "Renato Borghetti com chapéu e gaita-ponto em palco iluminado.",
+          "specific_to_subject": true,
+          "date_label": "16 JAN 2027 · 20H",
+          "city": "TORRES · RS",
+          "venue_label": "PRAÇA DA PRAINHA",
+          "ticket_label": "ENTRADA FRANCA",
+          "link_label": "passaporte.torres.rs.gov.br",
+          "appeal_tier": "cover",
+          "cta_label": "Siga @entressala_ para grandes shows.",
+          "photo_check": {
+            "width": 2598,
+            "height": 1911,
+            "bytes": 651315,
+            "sha256": "0ee6bc3a43c8cb7f8ccba38219aaaf321a667b5fdfcc6a40ebb75b9be4f22e4f",
+            "run_id": "53294431860"
+          }
+        }
+      ]
     }
   ]
 }

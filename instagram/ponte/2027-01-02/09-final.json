@@ -1,0 +1,301 @@
+{
+  "version": "entressala-bridge-v1",
+  "date": "2027-01-02",
+  "slot": "09",
+  "origin": "AGENDADA",
+  "at": "2027-01-02T09:00:53-03:00",
+  "attempt_id": "bridge-20270102-09-090053",
+  "status": "READY",
+  "edition_id": "EC-2026-12-31",
+  "edition_ids": [
+    "EC-2026-12-31",
+    "EC-2026-12-19"
+  ],
+  "evaluations": [
+    {
+      "key": "EC-2026-12-31:article:imbe-verao-gaucho",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival tradicionalista de fevereiro com shows gratuitos e competições; menos urgente que a noite de 16 de janeiro.",
+      "sources": [
+        "https://www.imbe.rs.gov.br/noticia/28958/28958?titulo=Imb%C3%A9+recebe+terceira+edi%C3%A7%C3%A3o+do+Festival+Ver%C3%A3o+Ga%C3%BAcho+em+fevereiro+de+2027"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirma seis atrações musicais, evento de três dias e participação de entidades de diversas regiões."
+    },
+    {
+      "key": "EC-2026-12-31:article:wailers-reggae",
+      "decision": "REJECTED",
+      "reason": "Mesma atração já selecionada e renderizada em 01/01, com reserva de imagem; sem novidade editorial comprovada.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/summer-reggae-the-wailers-pato-banton/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turnê mundial de cinquenta anos de Exodus e dois shows internacionais no Araújo Vianna.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-31:article:bosque-teatro",
+      "decision": "ALTERNATIVE",
+      "reason": "Montagem infantil de Os Três Porquinhos a partir de 5 de janeiro; alternativa cultural, não grande show musical.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/projeto-ferias-no-bosque-apresenta-os-tres-porquinhos-em-janeiro-em-campinas-157537"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-31:article:ceu-campinas",
+      "decision": "ALTERNATIVE",
+      "reason": "Observatório retorna em janeiro, programa científico com visita pública e observação dependente do clima.",
+      "sources": [
+        "https://www.campinas.sp.gov.br/noticias/de-eclipses-a-superluas-veja-os-fenomenos-que-iluminaram-o-ceu-de-campinas-em-2026-156311"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-31:article:ceclimar-verao",
+      "decision": "ALTERNATIVE",
+      "reason": "Atividade científica de férias em janeiro e fevereiro, com proposta de realidade virtual; não é show.",
+      "sources": [
+        "https://www.ufrgs.br/site/events/programacao-de-verao-realidade-virtual/"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-31:highlight:torres-virada",
+      "decision": "REJECTED",
+      "reason": "Réveillon de Torres encerrado em 1º de janeiro; não há oportunidade futura no item publicado.",
+      "sources": [
+        "https://torres.rs.gov.br/2026/12/30/reveillon-torres-2027-confira-a-programacao-completa-de-shows-a-beira-mar-para-celebrar-a-chegada-do-novo-ano/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Programação municipal anunciava apresentação dos Paralamas do Sucesso na virada.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-31:highlight:capao-virada",
+      "decision": "REJECTED",
+      "reason": "Festa de 31 de dezembro e 1º de janeiro já encerrada, sem novo serviço futuro.",
+      "sources": [
+        "https://capaodacanoa.rs.gov.br/noticia/view/975/reveillon-2027-prefeitura-de-capao-da-canoa-prepara-operacao-especial-para-garantir-mais-seguranca-limpeza-e-organizacao-na-virada-de-ano"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura confirmou Turma do Pagode como atração principal da virada na orla.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-31:highlight:tche-rock",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de rock em 8 e 9 de janeiro confirmado no site oficial; foto original insuficiente no COR21, alternativa para outro slot. O espetáculo de Torres tem escala histórica documentada, serviço completo e foto aferida.",
+      "sources": [
+        "https://tcherock.com.br/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Programação oficial confirma Rosa Tattooada, Eternos Cascavelletes, Pata de Elefante, Acústicos & Valvulados e outros nomes do rock gaúcho."
+    },
+    {
+      "key": "EC-2026-12-31:highlight:torres-grande-encontro",
+      "decision": "SELECTED",
+      "reason": "Espetáculo gratuito com 14 atrações, horário e local oficiais completos, escala histórica documentada e fotografia autêntica medida no COR21.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027",
+        "https://torres.rs.gov.br/2026/12/08/cultura-e-tradicao-o-grande-encontro-gaucho-confirma-retorno-a-torres-em-janeiro-de-2027/",
+        "https://araujoviannaoficial.com.br/programacao/o-grande-encontro-2/",
+        "https://commons.wikimedia.org/wiki/File:Renatoborghetti2006.jpg"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "O Araújo Vianna informa mais de 100 mil espectadores presenciais ao longo da trajetória do projeto; turismo oficial confirma 14 atrações em Torres."
+    },
+    {
+      "key": "EC-2026-12-19:article:paleta",
+      "decision": "ALTERNATIVE",
+      "reason": "Evento gastronômico de 23 de janeiro com shows acessórios e visita gratuita mediante cadastro; foco principal em churrasco.",
+      "sources": [
+        "https://paletaatlantida.com.br/xangri-la-2027"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:article:planeta",
+      "decision": "REJECTED",
+      "reason": "Festival já coberto no extraordinário de 19/12; não se identificou novidade em relação à matéria publicada.",
+      "sources": [
+        "https://planetaatlantida.com.br/informacoes"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Programação por dia do festival inclui Anitta e Dominguinho, artistas de alcance nacional.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:article:torres",
+      "decision": "REJECTED",
+      "reason": "Show dos Paralamas na noite de 31 de dezembro já encerrado; também foi objeto da pauta de 21/12.",
+      "sources": [
+        "https://www.osparalamas.com.br/evento/torres-rs/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "A própria banda anunciou a apresentação na Praia Grande na virada.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:article:mazah",
+      "decision": "REJECTED",
+      "reason": "Show da virada de 31 de dezembro em Arroio do Sal já encerrado.",
+      "sources": [
+        "https://arroiodosal.rs.gov.br/2026/12/07/banda-mazah-sera-a-atracao-do-show-da-virada-2027-em-arroio-do-sal/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Prefeitura anunciou reunião de músicos do rock gaúcho com Mazah e convidados.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:article:placebo",
+      "decision": "REJECTED",
+      "reason": "Mesma apresentação de Placebo já selecionada na pauta de 20/12 e registrada no histórico de imagem, sem novidade comprovada.",
+      "sources": [
+        "https://araujoviannaoficial.com.br/programacao/placebo/"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Turnê internacional RE:CREATED de 30 anos com apresentação no Araújo Vianna.",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:pipa",
+      "decision": "REJECTED",
+      "reason": "Etapa de domingo 20 de dezembro no Ramblas já encerrada.",
+      "sources": [
+        "https://serraelitoral.com.br/pipa-parade-leva-arte-espumantes-e-musica-ao-litoral-norte-gaucho-neste-fim-de-semana/"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:capao",
+      "decision": "REJECTED",
+      "reason": "Show de Turma do Pagode da virada de 31 de dezembro já encerrado.",
+      "sources": [
+        "https://www.diariomunicipal.com.br/famurs/download/edicao/F45C4E01#page=79"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Contratação municipal do grupo paulista de projeção nacional para show público.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:dubdogz",
+      "decision": "REJECTED",
+      "reason": "Festa de 31 de dezembro a 1º de janeiro já encerrada.",
+      "sources": [
+        "https://www.sympla.com.br/evento/rEveillon-privilege-sul--2027/3336842"
+      ],
+      "editorial_priority": "MAJOR_SHOW",
+      "priority_evidence": "Dupla mineira Dubdogz anunciada pela bilheteria da festa de dez horas.",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:ttt",
+      "decision": "ALTERNATIVE",
+      "reason": "Travessia de 16 de janeiro com inscrições esgotadas; ainda oferece possibilidade de acompanhar os atletas.",
+      "sources": [
+        "https://www.esportif.com.br/evento/TTT"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:guarita",
+      "decision": "REJECTED",
+      "reason": "Parque já foi objeto da pauta de 26/12 registrada no histórico de imagens; sem novidade editorial publicada.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/locais/parque-da-guarita"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "DUPLICATE"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:mampituba",
+      "decision": "ALTERNATIVE",
+      "reason": "Restaurante e roteiro à beira do rio durante a temporada; alternativa de gastronomia, não show.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/parceiros/restaurante-cantinho-do-pescador?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:tramandai",
+      "decision": "REJECTED",
+      "reason": "Programação substituta de Réveillon de Tramandaí já encerrada em 31 de dezembro e 1º de janeiro.",
+      "sources": [
+        "https://tramandai.rs.gov.br/evento/285"
+      ],
+      "editorial_priority": "OTHER",
+      "code": "EXPIRED"
+    },
+    {
+      "key": "EC-2026-12-19:highlight:baloes",
+      "decision": "ALTERNATIVE",
+      "reason": "Festival de balonismo em abril; grade de atrações musicais ainda não divulgada na matéria.",
+      "sources": [
+        "https://passaporte.torres.rs.gov.br/eventos/festival-internacional-de-balonismo-2027?idioma=pt-BR"
+      ],
+      "editorial_priority": "OTHER"
+    }
+  ],
+  "candidate_id": "ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES",
+  "candidate_snapshot": {
+    "id": "ENTRESSALA-IG-20270102-GRANDE-ENCONTRO-TORRES",
+    "publish_local_date": "2027-01-02",
+    "valid_through_local_date": "2027-01-16",
+    "verified_at": "2027-01-02",
+    "approved": true,
+    "eligibleForScheduling": true,
+    "kind": "event",
+    "editorial_scope": "regional",
+    "editorial_angle": "Quatorze atrações de música gaúcha se encontram em uma noite gratuita à beira-mar em Torres, com Renato Borghetti e Os Fagundes.",
+    "source_edition_id": "EC-2026-12-31",
+    "source_item_kind": "highlight",
+    "source_item_id": "torres-grande-encontro",
+    "source_article_url": "https://primeira-fila-revista.pages.dev/edicoes/2026-12-31/materias/destaque-torres-grande-encontro/",
+    "factual_sources": [
+      "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027",
+      "https://torres.rs.gov.br/2026/12/08/cultura-e-tradicao-o-grande-encontro-gaucho-confirma-retorno-a-torres-em-janeiro-de-2027/",
+      "https://araujoviannaoficial.com.br/programacao/o-grande-encontro-2/"
+    ],
+    "caption": "O GRANDE ENCONTRO EM TORRES\n\nRenato Borghetti, Os Fagundes, Marcello Caminha e outros grandes nomes da música gaúcha dividem o palco da Prainha. O espetáculo reúne 14 atrações e leva à beira-mar um projeto que já percorreu o estado.\n\nQUANDO: 16 JAN 2027, às 20h\nONDE: Praça Borges de Medeiros (Praça da Prainha), Avenida Beira-Mar, Torres, RS\nINGRESSOS: Entrada franca para todas as idades; interpretação em Libras. Leve sua cadeira.\nLINK OFICIAL: https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027\n\nSiga @entressala_ para planejar sua agenda de grandes shows.\n\nFoto de arquivo: Renato Borghetti, Brasília, 2006 — Wilson Dias/ABr, via Wikimedia Commons.",
+    "service_items": [
+      {
+        "kind": "event",
+        "when": "16 JAN 2027, às 20h",
+        "where": "Praça Borges de Medeiros (Praça da Prainha), Avenida Beira-Mar, Torres, RS",
+        "admission": "Entrada franca para todas as idades; interpretação em Libras. Leve sua cadeira.",
+        "official_url": "https://passaporte.torres.rs.gov.br/eventos/o-grande-encontro-musica-dos-gauchos-torres-2027"
+      }
+    ],
+    "slides": [
+      {
+        "title": "O Grande Encontro",
+        "eyebrow": "MÚSICA · GRANDES SHOWS",
+        "subtitle": "Renato Borghetti e Os Fagundes em Torres.",
+        "asset_type": "web_photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Renatoborghetti2006.jpg",
+        "source_page_url": "https://commons.wikimedia.org/wiki/File:Renatoborghetti2006.jpg",
+        "photographer": "Wilson Dias/ABr",
+        "context": "Foto de arquivo publicada no Wikimedia Commons: Renato Borghetti em apresentação em Brasília em setembro de 2006. Não retrata o evento de 2027.",
+        "is_archival": true,
+        "depicts": "Renato Borghetti com chapéu e gaita-ponto em palco iluminado.",
+        "specific_to_subject": true,
+        "date_label": "16 JAN 2027 · 20H",
+        "city": "TORRES · RS",
+        "venue_label": "PRAÇA DA PRAINHA",
+        "ticket_label": "ENTRADA FRANCA",
+        "link_label": "passaporte.torres.rs.gov.br",
+        "appeal_tier": "cover",
+        "cta_label": "Siga @entressala_ para grandes shows.",
+        "photo_check": {
+          "width": 2598,
+          "height": 1911,
+          "bytes": 651315,
+          "sha256": "0ee6bc3a43c8cb7f8ccba38219aaaf321a667b5fdfcc6a40ebb75b9be4f22e4f",
+          "run_id": "53294431860"
+        }
+      }
+    ]
+  }
+}
